@@ -67,7 +67,7 @@ const STORIES = [
     lean: "center",
     date: "2026-07-30"
   },
-,
+
   {
     headline: "Priyanka Gandhi's remarks on new Education Minister Pralhad Joshi expunged by Speaker — big commotion in Lok Sabha",
     blurb: "Congress MP Priyanka Gandhi said in the House that Joshi had welcomed the freeing of the accused in a rape case involving a pregnant woman. The Speaker expunged the remarks after Joshi demanded an apology. The incident underlines how charged the atmosphere in Parliament remains even after the opposition agreed to participate in the paper leak debate.",
@@ -86,7 +86,6 @@ const STORIES = [
     lean: "left",
     date: "2026-07-30"
   },
-,
 
   // ── 29 JULY 2026 ─────────────────────────────────────────
 
