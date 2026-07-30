@@ -5,7 +5,57 @@
 
 const STORIES = [
 
+
+  // ── ASSAM FLOODS ─────────────────────────────────────────
+
+  {
+    headline: "Assam floods: 68 dead, over 10 lakh affected — IAF helicopters air-dropping supplies to cut-off villages",
+    blurb: "The 2026 Assam flood season has claimed 68 lives and displaced more than ten lakh people across districts including Charaideo, Golaghat, Jorhat, Nagaon and Sivasagar. The Indian Air Force has deployed helicopters to drop food, drinking water, baby food and emergency supplies into villages that roads can no longer reach. PM Modi spoke directly with CM Himanta Biswa Sarma and assured full central government support.",
+    source: "Outlook India",
+    url: "https://www.outlookindia.com/national/assam-flood-situation-improves-even-as-toll-rises-to-68-with-two-more-deaths-3",
+    category: "states",
+    lean: "center",
+    date: "2026-07-27"
+  },
+  {
+    headline: "Assam floods every year — and every year the response is relief camps, not solutions. When does that change?",
+    blurb: "The Brahmaputra and its tributaries have crossed danger levels once again, submerging hundreds of villages and destroying tens of thousands of hectares of farmland. Researchers point to a combination of factors — climate change intensifying rainfall, riverbank erosion, sedimentation and land-use changes — as making the floods worse over time. 354 relief camps are operating, but the question of long-term flood management in the Brahmaputra valley remains largely unanswered by any government.",
+    source: "Coverfox News",
+    url: "https://www.coverfox.com/news/assam-floods-2026-death-toll-damage-latest-updates/",
+    category: "opinion",
+    lean: "center",
+    date: "2026-07-28"
+  },
+
   // ── 30 JULY 2026 — TODAY ─────────────────────────────────
+
+  {
+    headline: "Assam floods: 68 dead, 5.24 lakh still affected, Brahmaputra nearly tripled in width at some stretches",
+    blurb: "The 2026 Assam floods have killed 68 people and left over 5 lakh people affected across five districts as of July 27, with Charaideo the worst-hit with nearly 1.9 lakh people still underwater. The Brahmaputra and its tributaries breached embankments across upper Assam after sustained extreme rainfall nearly tripled the river's width at several points. The Centre has sent an inter-ministerial assessment team and Home Minister Amit Shah has assured full support.",
+    source: "Outlook India",
+    url: "https://www.outlookindia.com/national/assam-flood-situation-improves-even-as-toll-rises-to-68-with-two-more-deaths-3",
+    category: "states",
+    lean: "center",
+    date: "2026-07-30"
+  },
+  {
+    headline: "CM Sarma: 50,000 people in Nazira and 30,000 in Sivasagar still unreached at the height of the floods — relief on a 'war footing'",
+    blurb: "At the peak of the crisis, Assam Chief Minister Himanta Biswa Sarma disclosed that government teams had been unable to reach approximately 80,000 people across two of the worst-hit areas. The state mobilised district administrations, NDRF, SDRF, NGOs and local volunteers simultaneously. PM Modi's Cabinet discussed the Assam situation formally; Union Minister Sarbananda Sonowal said Centre-state coordination has been continuous.",
+    source: "The Daily Guardian",
+    url: "https://thedailyguardian.com/india/assam-floods-2026-death-toll-rises-to-50-as-thousands-remain-stranded-in-upper-assam-740956/",
+    category: "states",
+    lean: "center",
+    date: "2026-07-30"
+  },
+  {
+    headline: "Assam floods are not a disaster — they are a policy failure repeated every monsoon for decades",
+    blurb: "Assam Times notes that Assam floods the same districts — Dhemaji, Lakhimpur, Majuli, Sivasagar, Charaideo, Dibrugarh, Golaghat — almost every year, and yet embankment repair, upstream drainage and early warning infrastructure remain chronically underfunded. Over 35,000 hectares of cropland has been damaged this year alone. The question is not when Assam will flood again, but why successive governments have refused to build infrastructure that reduces the damage each time.",
+    source: "Assam Times",
+    url: "https://www.assamtimes.org/article/assam-flood-situation-slightly-improves-death-toll-rises-to-66",
+    category: "opinion",
+    lean: "center",
+    date: "2026-07-30"
+  },
 
   {
     headline: "Parliament finally debates the Anti-Paper Leak Bill — but opposition raises concerns about what it won't actually fix",
@@ -16,15 +66,7 @@ const STORIES = [
     lean: "center",
     date: "2026-07-30"
   },
-  {
-    headline: "Spain wins the 2026 FIFA World Cup — Ferran Torres scores in extra time to sink Argentina's dream of back-to-back titles",
-    blurb: "Spain claimed its second World Cup title at New York New Jersey Stadium, defeating reigning champions Argentina 1-0 in extra time. Ferran Torres scored the only goal in the 106th minute. Argentina, led by Lionel Messi, had won the 2022 edition and were targeting back-to-back titles. The tournament — the first to feature 48 teams — was hosted across the USA, Canada and Mexico.",
-    source: "CBS Sports",
-    url: "https://www.cbssports.com/soccer/world-cup/",
-    category: "world",
-    lean: "center",
-    date: "2026-07-30"
-  },
+,
   {
     headline: "Priyanka Gandhi's remarks on new Education Minister Pralhad Joshi expunged by Speaker — big commotion in Lok Sabha",
     blurb: "Congress MP Priyanka Gandhi said in the House that Joshi had welcomed the freeing of the accused in a rape case involving a pregnant woman. The Speaker expunged the remarks after Joshi demanded an apology. The incident underlines how charged the atmosphere in Parliament remains even after the opposition agreed to participate in the paper leak debate.",
@@ -43,15 +85,7 @@ const STORIES = [
     lean: "left",
     date: "2026-07-30"
   },
-  {
-    headline: "World Cup 2026 — all three host nations knocked out in the Round of 16 as Spain and Argentina meet in the final",
-    blurb: "In what became one of the tournament's defining storylines, Canada lost to Morocco, Mexico fell to England and the USA was eliminated by Belgium — none of the three host nations made it past the last 16. France and England played a 6-4 thriller in the third place match. The final at the New York New Jersey Stadium produced a 1-0 win for Spain.",
-    source: "Yahoo Sports",
-    url: "https://sports.yahoo.com/soccer/article/2026-world-cup-results-standings-and-schedule-live-scores-group-stage-updates-and-how-to-watch-050724193.html",
-    category: "world",
-    lean: "center",
-    date: "2026-07-30"
-  },
+,
 
   // ── 29 JULY 2026 ─────────────────────────────────────────
 
