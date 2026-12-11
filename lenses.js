@@ -10,7 +10,7 @@ const LENSES = [
   date: "2026-12-10",
   summary: "Parliament passed the Constitution (132nd) Amendment, which expands the Lok Sabha, reserves seats for women and freezes each state's share of seats. States then had to ratify it. Here is how different voices describe the same moment.",
   agree: [
-    "Parliament passed it: Lok Sabha 363 to 166 on 1 December, Rajya Sabha 177 to 65 on 3 December.",
+    "Parliament passed it: Lok Sabha 363 to 166 on 1 December, Rajya Sabha with 177 votes in favour on 3 December.",
     "The Lok Sabha cap rises to 850 seats, 33% are reserved for women, the 2011 Census is the base, and each state's share is frozen until 2051.",
     "At least 14 of 28 states had to ratify, and the 14th (West Bengal) did so on 10 December."
   ],

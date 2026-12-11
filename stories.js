@@ -1,6 +1,6 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 11 December 2026
+// Last updated: 12 December 2026
 // ============================================================
 
 const STORIES = [
@@ -9,21 +9,66 @@ const STORIES = [
 
   {
     headline: "Parliament passes Constitution (132nd Amendment) Bill: Lok Sabha cap raised to 850, 33% women's reservation, seats frozen by state share till 2051",
-    blurb: "The Lok Sabha passed the amendment 363-166 on December 1 along with the Delimitation (Second) Bill, and the Rajya Sabha cleared it 177-65 on December 3. It raises the Lok Sabha cap to 850 (815 for states, 35 for Union Territories) through a uniform 50% increase, reserves 33% of seats for women, uses the 2011 Census as the base and freezes each state's share of seats until 2051. An earlier version, the 131st Amendment, had failed in April by 298-230, short of the 352 votes needed.",
+    blurb: "The Lok Sabha passed the amendment 363-166 on December 1 along with the Delimitation (Second) Bill, and the Rajya Sabha cleared it on December 3 with 177 votes in favour. It raises the Lok Sabha cap to 850 (815 for states, 35 for Union Territories) through a uniform 50% increase, reserves 33% of seats for women, uses the 2011 Census as the base and freezes each state's share of seats until 2051. An earlier version, the 131st Amendment, had failed in April by 298-230, short of the 352 votes needed.",
     source: "Hans India",
     url: "https://www.thehansindia.com",
     category: "national",
     lean: "center",
-    date: "2026-12-03"
+    date: "2026-12-03",
+    topic: "delimitation"
   },
+  // ── 11 DECEMBER ──────────────────────────────────────────
+
   {
-    headline: "Odisha and West Bengal ratify the 132nd Amendment on December 10, taking the reported tally to 11 of the 14 states needed",
-    blurb: "Odisha's Assembly ratified the Constitution (132nd Amendment) Bill on December 10 by voice vote, with the Congress and BJD MLAs not backing it, and West Bengal reportedly followed the same day as the 11th state, with a Trinamool faction, the CPI(M) and the Indian Secular Front opposing. Earlier, Assam, Andhra Pradesh, Bihar, Madhya Pradesh and Manipur ratified on December 7, and Mizoram, Meghalaya and Arunachal Pradesh joined on December 9. At least 14 of 28 states must ratify under Article 368 before the President can give assent. The West Bengal count comes from a news digest, so check it against the state's own announcement.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line-4245427",
+    headline: "Rajasthan, Haryana, Sikkim and Tripura ratify the delimitation amendment on December 11; Delhi's Assembly also votes, though it does not count",
+    blurb: "Haryana's Assembly ratified the Constitution (132nd) Amendment Bill 49 to 38, with Congress and INLD's Arjun Chautala voting against, according to The Tribune. Rajasthan ratified by voice vote after more than nine hours of debate, Sikkim adopted the resolution unanimously, and Tripura took it up on a motion by CM Manik Saha. Delhi passed a resolution by voice vote, with AAP calling the special session unconstitutional, but as a Union Territory it does not count towards the 14 states needed. Nagaland's Assembly was to discuss it on December 12. By our count at least 18 states have now ratified, and the bill can go to President Droupadi Murmu for assent, after which a Delimitation Commission will be set up.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/haryana/haryana-assembly-ratifies-womens-reservation-delimitation-bills-49-mlas-vote-in-favour-38-against/",
     category: "states",
     lean: "center",
-    date: "2026-12-10"
+    date: "2026-12-11",
+    topic: "delimitation"
+  },
+  {
+    headline: "Rahul Gandhi launches Congress's UP campaign in Mathura: 'not just your votes, your future is being stolen'",
+    blurb: "At the 'Haq Ki Ladai' rally, Rahul Gandhi said the 2014, 2019 and 2024 Lok Sabha elections were manipulated and alleged that opposition MPs were threatened and offered inducements during the delimitation vote, which only Congress resisted. He criticised Chief Election Commissioner Gyanesh Kumar and named Adani and Ambani while saying the BJP was taking people's money and future. The Tribune notes he did not present evidence for the manipulation claims in the reported portion of his speech.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/uttar-pradesh/bjp-will-eat-up-all-parties-but-cannot-touch-congress-says-rahul-gandhi-at-mathura-rally/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "mathura"
+  },
+  {
+    headline: "Why Congress is taking its UP campaign to Krishna's Mathura: a 'soft Hindutva' push, and leverage in its alliance with the SP",
+    blurb: "ThePrint reported before the rally that Congress sees Mathura as a way to answer the BJP's religious messaging, revive its weak western UP unit and press for more seats in its alliance with the Samajwadi Party. It also noted the rally comes a day before Akhilesh Yadav's Ayodhya visit. UP BJP spokesperson Rakesh Tripathi said the Mathura programme was hastily planned and that Congress would not succeed.",
+    source: "ThePrint",
+    url: "https://theprint.in/politics/soft-hindutva-hard-politics-why-rahul-gandhi-is-taking-congress-to-krishnas-mathura/3119670/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-08",
+    topic: "mathura"
+  },
+
+  {
+    headline: "Delimitation amendment clears the 14-state ratification test: West Bengal is the 14th on December 10",
+    blurb: "Bihar, Andhra Pradesh, Madhya Pradesh, Maharashtra, Manipur and Assam ratified the 132nd Amendment on December 7, Meghalaya, Arunachal Pradesh and Mizoram on December 9, and Odisha, Gujarat, Chhattisgarh, Uttarakhand and West Bengal on December 10, meeting the requirement of at least 14 of 28 states. The Tribune reports sources saying as many as 21 states could ratify by December 12, with the bill going to President Droupadi Murmu for assent around December 13. In Gujarat AAP opposed the motion and Congress MLAs walked out, and in Odisha Congress walked out while the BJD held a sit-in.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "delimitation"
+  },
+  {
+    headline: "Kerala Assembly rejects the delimitation amendment, the only state to do so so far",
+    blurb: "The Kerala Assembly rejected the resolution to ratify the amendment. The Tribune reports that both the ruling Congress-led UDF and the opposition LDF backed rejection, with Chief Minister VD Satheesan calling it historic, and that three BJP legislators voted in favour.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "delimitation"
   },
   {
     headline: "Tamil Nadu still undecided on delimitation: TVK government silent, DMK says it backed the Bills after two written assurances",
@@ -32,7 +77,8 @@ const STORIES = [
     url: "https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre",
     category: "states",
     lean: "center",
-    date: "2026-12-06"
+    date: "2026-12-06",
+    topic: "delimitation"
   },
   {
     headline: "Karnataka: BJP MLAs and MLCs protest overnight inside Vidhana Soudha against Congress bills on RSS activities and repeal of anti-conversion law",
@@ -41,7 +87,8 @@ const STORIES = [
     url: "https://enewsinsight.com/tni-morning-news-headlines-december-11-2026/",
     category: "states",
     lean: "right",
-    date: "2026-12-11"
+    date: "2026-12-11",
+    topic: "karnataka-rss"
   },
   {
     headline: "West Bengal Assembly unanimously passes resolution to rename the state 'Paschim Banga' in all languages",
@@ -50,7 +97,8 @@ const STORIES = [
     url: "https://enewsinsight.com/tni-morning-news-headlines-december-11-2026/",
     category: "states",
     lean: "center",
-    date: "2026-12-10"
+    date: "2026-12-10",
+    topic: "wb-rename"
   },
   {
     headline: "Maharashtra Assembly unanimously passes exam malpractice bill: up to 10 years in jail, fines up to Rs 10 crore for organised fraud",
@@ -59,7 +107,8 @@ const STORIES = [
     url: "https://indianopinion.org/today-in-india-11-december-2026",
     category: "states",
     lean: "center",
-    date: "2026-12-10"
+    date: "2026-12-10",
+    topic: "maha-exam"
   },
   {
     headline: "NCP (SP) split over the delimitation bill: Rohit Pawar opposes party's support, resigns from organisational posts",
@@ -68,16 +117,8 @@ const STORIES = [
     url: "https://indianopinion.org/today-in-india-11-december-2026",
     category: "national",
     lean: "center",
-    date: "2026-12-10"
-  },
-  {
-    headline: "Rahul Gandhi to address Mathura rally today; EVM-VVPAT demonstration in Lucknow ahead of 2027 UP polls",
-    blurb: "The Leader of the Opposition is due to address a public rally in Mathura, reportedly launching the next phase of Congress mobilisation ahead of the 2027 Uttar Pradesh Assembly elections. A demonstration of EVMs and VVPATs for the media and recognised parties is also scheduled in Lucknow.",
-    source: "Dainik Jagran English",
-    url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
-    category: "national",
-    lean: "center",
-    date: "2026-12-11"
+    date: "2026-12-10",
+    topic: "delimitation"
   },
 
   // ── DEFENCE & WORLD ──────────────────────────────────────
@@ -89,7 +130,8 @@ const STORIES = [
     url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
     category: "world",
     lean: "center",
-    date: "2026-12-10"
+    date: "2026-12-10",
+    topic: "foreign-secy"
   },
   {
     headline: "PM Modi in Canada Dec 11-12, first bilateral visit since 2015; India-Czech ties upgraded to strategic partnership",
@@ -98,7 +140,8 @@ const STORIES = [
     url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
     category: "world",
     lean: "center",
-    date: "2026-12-11"
+    date: "2026-12-11",
+    topic: "modi-canada"
   },
   {
     headline: "Gujarat ATS arrests three in alleged terror conspiracy and online radicalisation case; 49 arrested across 8 states over fake government apps",
@@ -107,7 +150,8 @@ const STORIES = [
     url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
     category: "defence",
     lean: "center",
-    date: "2026-12-10"
+    date: "2026-12-10",
+    topic: "gujarat-ats"
   },
   {
     headline: "Special NIA court in Ahmedabad rejects Lawrence Bishnoi's plea for interim bail to attend his father's last rites",
@@ -116,7 +160,8 @@ const STORIES = [
     url: "https://enewsinsight.com/tni-morning-news-headlines-december-11-2026/",
     category: "courts",
     lean: "center",
-    date: "2026-12-10"
+    date: "2026-12-10",
+    topic: "bishnoi"
   },
 
   {
@@ -126,7 +171,8 @@ const STORIES = [
     url: "https://www.thehansindia.com",
     category: "opinion",
     lean: "center",
-    date: "2026-12-08"
+    date: "2026-12-08",
+    topic: "delimitation"
   },
   {
     headline: "Opinion: Delimitation and the Renewal of India's Representative Democracy",
@@ -135,7 +181,8 @@ const STORIES = [
     url: "https://organiser.org",
     category: "opinion",
     lean: "right",
-    date: "2026-12-09"
+    date: "2026-12-09",
+    topic: "delimitation"
   },
   {
     headline: "Opinion: Newslaundry's Shivasundar on what the delimitation law really means",
@@ -144,7 +191,8 @@ const STORIES = [
     url: "https://www.newslaundry.com",
     category: "opinion",
     lean: "left",
-    date: "2026-12-06"
+    date: "2026-12-06",
+    topic: "delimitation"
   },
   {
     headline: "Opinion: Free Press Journal's Ali Chougule weighs the delimitation deal",
@@ -153,7 +201,8 @@ const STORIES = [
     url: "https://www.freepressjournal.in",
     category: "opinion",
     lean: "center",
-    date: "2026-12-07"
+    date: "2026-12-07",
+    topic: "delimitation"
   },
   {
     headline: "Opinion: Countercurrents and the left critique of the 850-seat Lok Sabha",
@@ -162,7 +211,8 @@ const STORIES = [
     url: "https://countercurrents.org/2026/12/delimitation-and-the-politics-of-power-is-south-india-being-silenced-in-parliament/",
     category: "opinion",
     lean: "left",
-    date: "2026-12-05"
+    date: "2026-12-05",
+    topic: "delimitation"
   },
   {
     headline: "Opinion: ThePrint's R Jagannathan on the politics of the delimitation deal",
@@ -171,7 +221,8 @@ const STORIES = [
     url: "https://theprint.in",
     category: "opinion",
     lean: "right",
-    date: "2026-12-04"
+    date: "2026-12-04",
+    topic: "delimitation"
   },
 
   // ── ECONOMY ──────────────────────────────────────────────
@@ -183,7 +234,8 @@ const STORIES = [
     url: "https://www.thehansindia.com",
     category: "economy",
     lean: "center",
-    date: "2026-12-04"
+    date: "2026-12-04",
+    topic: "rbi"
   },
 
   // ── COURTS ───────────────────────────────────────────────
@@ -195,7 +247,8 @@ const STORIES = [
     url: "https://www.livelaw.in",
     category: "courts",
     lean: "center",
-    date: "2026-12-08"
+    date: "2026-12-08",
+    topic: "cec"
   },
 
   // ── STATES ───────────────────────────────────────────────
@@ -207,7 +260,8 @@ const STORIES = [
     url: "https://www.nationalheraldindia.com",
     category: "states",
     lean: "left",
-    date: "2026-12-07"
+    date: "2026-12-07",
+    topic: "ladakh"
   },
   {
     headline: "Odisha: Balasore hooch tragedy toll reaches about 42; opposition demands Excise Minister's resignation",
@@ -216,7 +270,8 @@ const STORIES = [
     url: "https://www.thehansindia.com",
     category: "states",
     lean: "center",
-    date: "2026-12-05"
+    date: "2026-12-05",
+    topic: "hooch"
   },
   {
     headline: "Winter Session of Parliament set for December 21 to 30",
@@ -225,7 +280,8 @@ const STORIES = [
     url: "https://www.thehansindia.com",
     category: "national",
     lean: "center",
-    date: "2026-12-09"
+    date: "2026-12-09",
+    topic: "winter-session"
   }
 
 ];

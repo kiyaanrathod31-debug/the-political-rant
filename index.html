@@ -196,13 +196,13 @@
   document.getElementById('bigL').innerHTML = `
     <p class="eyebrow"><span class="dot" style="color:var(--red)">●</span> Constitution (132nd Amendment) · delimitation + women's reservation</p>
     <h3>Lok Sabha grows to 850 seats, a third reserved for women, and every state's share freezes till 2051.</h3>
-    <p>It passed the Lok Sabha 363 to 166 and the Rajya Sabha 177 to 65, then needed at least 14 states to ratify. Kerala said no. Tamil Nadu is still undecided. Here's the whole picture.</p>
+    <p>It passed the Lok Sabha 363 to 166 and the Rajya Sabha with 177 votes in favour, then needed at least 14 states to ratify. More than a dozen said yes by 11 December. Kerala said no. Tamil Nadu is still undecided. Here's the whole picture.</p>
     <div class="cta" style="margin-top:20px"><a class="btn solid btn-sm" href="tracker.html">Open the tracker</a><a class="btn btn-sm" href="lenses.html">Compare the coverage</a></div>`;
   document.getElementById('bigR').innerHTML = `
     <p class="eyebrow">States that have ratified</p>
     <div class="meter-num">${ratified}<small> / ${TRACKER.needed} needed</small></div>
     <div class="meter"><span id="mfill"></span><i style="left:calc(${TRACKER.needed/TRACKER.needed*100}% - 2px)"></i></div>
-    <p class="meter-cap">${ratified >= TRACKER.needed ? 'Threshold crossed on 10 Dec' : 'Still counting'} · updated ${TRACKER.updated}</p>`;
+    <p class="meter-cap">${ratified >= TRACKER.needed ? 'Threshold crossed on 10 Dec, still counting' : 'Still counting'} · updated ${TRACKER.updated}</p>`;
   setTimeout(() => document.getElementById('mfill').style.width = Math.min(100, ratified/TRACKER.needed*100) + '%', 400);
 
   // fresh
