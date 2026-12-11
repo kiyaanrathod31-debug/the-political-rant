@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trackers — The Political Rant</title>
+<meta name="description" content="State-by-state ratification map for the delimitation amendment, Parliament's Winter Session countdown and court dates to watch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .head{padding:44px 0 26px}
+  .head h1{font-family:var(--display);font-size:clamp(34px,7vw,64px);text-transform:uppercase;line-height:.95}
+  .head h1 .r{color:var(--red)}
+  .head p.lead{color:var(--ink-dim);max-width:60ch;margin-top:14px;font-size:16px}
+  .layout{display:grid;grid-template-columns:1.4fr 1fr;gap:34px;align-items:start}
+  .gauge{border:2px solid var(--ink);padding:22px;margin-bottom:22px}
+  .big-num{font-family:var(--display);font-size:84px;line-height:.9}
+  .big-num small{font-size:28px;color:var(--ink-dim)}
+  .meter{height:14px;border:1px solid var(--rule);background:#0d0d0d;margin:14px 0 8px;position:relative}
+  .meter span{position:absolute;inset:0 auto 0 0;background:var(--green);width:0;transition:width 1.2s ease}
+  .meter-cap{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.05em}
+  .grid{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;max-width:640px}
+  .tile{aspect-ratio:1;border:1px solid var(--rule);background:#161616;color:var(--ink-dim);font-family:var(--mono);font-size:clamp(10px,1.8vw,13px);font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;position:relative;transition:transform .12s,border-color .12s;padding:0}
+  .tile:hover,.tile.sel{transform:translateY(-2px) rotate(-1.5deg);border-color:var(--ink);z-index:3}
+  .tile.ratified{background:var(--green);color:#fff;border-color:#3aa56d}
+  .tile.scheduled{background:repeating-linear-gradient(45deg,#2a2412,#2a2412 6px,#3a3116 6px,#3a3116 12px);color:var(--yellow);border-color:#6b5a14}
+  .tile.rejected{background:var(--red);color:#fff;border-color:#ff6a47}
+  .tile.undecided{background:#1d2535;color:var(--blue);border-color:#3b5a8a;border-style:dashed}
+  .tile.unknown{background:#161616;color:#59574f;border-style:dotted}
+  .tile.void{visibility:hidden;cursor:default}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin:18px 0;font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.04em}
+  .legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid var(--rule)}
+  .legend .ratified i{background:var(--green)} .legend .scheduled i{background:#3a3116} .legend .rejected i{background:var(--red)} .legend .undecided i{background:#1d2535;border-style:dashed} .legend .unknown i{border-style:dotted}
+  .detail{min-height:92px;border:1px dashed var(--ink-dim);padding:16px;margin-top:6px}
+  .detail b{font-family:var(--display);font-weight:400;font-size:18px}
+  .detail p{font-size:14px;color:var(--ink-dim);margin-top:6px}
+  .pill{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border:1px solid currentColor;margin-left:8px;vertical-align:2px}
+  .pill.ratified{color:#58c487}.pill.scheduled{color:var(--yellow)}.pill.rejected{color:#ff7a5c}.pill.undecided{color:var(--blue)}.pill.unknown{color:#7a786f}
+  .assent{padding:24px 22px 40px;margin-bottom:22px}
+  .assent h3{font-family:var(--display);text-transform:uppercase;font-size:19px;margin:6px 0 8px}
+  .assent p{font-size:14.5px;color:#2c2a26}
+  .assent .eyebrow{color:#6b675d}
+  .watch .w{border-top:1px solid var(--rule);padding:18px 0}
+  .watch .w:last-child{border-bottom:1px solid var(--rule)}
+  .watch .d{font-family:var(--display);font-size:34px;line-height:1}
+  .watch .d small{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em;margin-left:6px}
+  .watch h4{font-family:var(--display);font-weight:400;font-size:16px;margin:8px 0 4px;line-height:1.25}
+  .watch p{font-size:13.5px;color:var(--ink-dim)}
+  .updated{font-family:var(--mono);font-size:11px;color:var(--ink-dim);margin-top:16px;letter-spacing:.03em}
+  .lists{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .lists h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+  .lists p{font-size:14px;color:var(--ink-dim)}
+  @media(max-width:900px){.layout{grid-template-columns:1fr}.lists{grid-template-columns:1fr}.grid{gap:4px}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="wrap">
+
+  <header class="head">
+    <p class="eyebrow"><span class="dot">●</span> Trackers · updated by hand</p>
+    <h1>Where things<br><span class="r">actually stand</span></h1>
+    <p class="lead">The delimitation amendment needed at least 14 of 28 state assemblies to say yes. Here is every state, plus the dates in Parliament and the courts that decide what happens next.</p>
+  </header>
+
+  <div class="layout">
+    <div>
+      <div class="gauge" id="gauge"></div>
+      <div class="legend">
+        <span class="ratified"><i></i>Ratified</span><span class="scheduled"><i></i>Scheduled</span><span class="rejected"><i></i>Rejected</span><span class="undecided"><i></i>Undecided</span><span class="unknown"><i></i>No word found</span>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="hand" style="margin:14px 0 4px;font-size:22px">tap a state ↑</p>
+      <div class="detail" id="detail"><span style="color:var(--ink-dim);font-size:14px">Pick any tile to see its status, date and what happened in that Assembly.</span></div>
+      <p class="updated" id="updated"></p>
+    </div>
+
+    <aside>
+      <div class="scrap assent tilt-r"><p class="eyebrow">What happens next</p><h3>The President's assent</h3><p id="assent"></p></div>
+      <h3 class="hand" style="margin:0 0 6px;font-size:28px">dates to circle:</h3>
+      <div class="watch" id="watch"></div>
+    </aside>
+  </div>
+
+  <div class="lists" id="lists"></div>
+
+</div>
+</div>
+
+<script src="tracker.js"></script>
+<script src="site.js"></script>
+<script>
+  PR.mountNav('tracker.html'); PR.mountFooter(); PR.initCommon();
+  const T = TRACKER, S = T.states;
+  const count = k => Object.values(S).filter(x => x.s===k).length;
+  const rat = count('ratified');
+  const LABEL = {ratified:'Ratified',scheduled:'Scheduled',rejected:'Rejected',undecided:'Undecided',unknown:'No word found'};
+
+  document.getElementById('gauge').innerHTML = `
+    <p class="eyebrow">Constitution (132nd Amendment) Bill · state ratification</p>
+    <div class="big-num" style="margin-top:8px">${rat}<small> / ${T.needed} needed</small></div>
+    <div class="meter"><span id="fill"></span></div>
+    <p class="meter-cap">${rat>=T.needed?'Threshold crossed on 10 December · more states still voting':'Still counting'} · ${count('scheduled')} more scheduled · ${count('rejected')} rejected</p>`;
+  setTimeout(()=>document.getElementById('fill').style.width = Math.min(100,rat/T.needed*100)+'%',300);
+
+  // grid
+  const cells = []; let maxR = 0;
+  Object.values(T.grid).forEach(([c,r]) => { if(r>maxR) maxR=r; });
+  for(let r=0;r<=maxR;r++) for(let c=0;c<9;c++) cells.push({c,r});
+  const byPos = {}; Object.entries(T.grid).forEach(([k,[c,r]]) => byPos[c+','+r]=k);
+  document.getElementById('grid').innerHTML = cells.map(({c,r}) => {
+    const k = byPos[c+','+r];
+    if(!k) return '<div class="tile void"></div>';
+    return `<button class="tile ${S[k].s}" data-k="${k}" title="${S[k].n}"><span>${k}</span></button>`;
+  }).join('');
+  const detail = document.getElementById('detail');
+  document.getElementById('grid').addEventListener('click', e => {
+    const b = e.target.closest('.tile[data-k]'); if(!b) return;
+    document.querySelectorAll('.tile.sel').forEach(t=>t.classList.remove('sel')); b.classList.add('sel');
+    const st = S[b.dataset.k];
+    detail.innerHTML = `<b>${st.n}</b><span class="pill ${st.s}">${LABEL[st.s]}</span>
+      <p>${st.d ? (st.s==='scheduled'?'Scheduled for ':'On ')+st.d+'. ' : ''}${st.note ? PR.esc(st.note) : (st.s==='unknown'?'We could not find a report of this Assembly taking it up yet.':'')}</p>`;
+  });
+
+  document.getElementById('updated').textContent = 'Last updated ' + T.updated + ' from news reports. Delhi is voting too, but as a Union Territory it does not count towards the 14. States marked "no word found" simply have no report in our research yet.';
+  document.getElementById('assent').textContent = T.assent;
+
+  // countdowns
+  const today = new Date(); today.setHours(0,0,0,0);
+  document.getElementById('watch').innerHTML = T.watch.map(w => {
+    const d = new Date(w.date+'T00:00:00'); const days = Math.round((d - today)/86400000);
+    const big = days > 0 ? `${days}<small>day${days===1?'':'s'} to go</small>` : days===0 ? `Today<small></small>` : `<span style="font-size:22px">Happened</span><small>${-days} day${days===-1?'':'s'} ago</small>`;
+    return `<div class="w"><div class="d">${big}</div><h4>${PR.esc(w.title)}</h4><p>${PR.fmtDate(w.date)}. ${PR.esc(w.note)}</p></div>`;
+  }).join('');
+
+  const names = k => Object.values(S).filter(x => x.s===k).map(x => x.n).join(', ');
+  document.getElementById('lists').innerHTML = `
+    <div><h4 style="color:var(--yellow)">Scheduled</h4><p>${names('scheduled')}</p></div>
+    <div><h4 style="color:#ff7a5c">Rejected</h4><p>${names('rejected')}</p><h4 style="color:var(--blue);margin-top:14px">Undecided</h4><p>${names('undecided')}</p></div>
+    <div><h4 style="color:#7a786f">No word found</h4><p>${names('unknown')}</p></div>`;
+</script>
+</body>
+</html>
