@@ -1,0 +1,90 @@
+/* THE POLITICAL RANT — shared helpers */
+const PR = (() => {
+  const WORKER_URL = 'https://soft-scene-602a.kiyaan-rathod31.workers.dev';
+  const LEAN_TIPS = {
+    left: "Left-leaning outlet. Tends to scrutinise the ruling government critically and focus on minority rights, civil liberties and inequality.",
+    right: "Right-leaning outlet. Tends to be more favourable toward the BJP and frames issues through Hindu nationalist or cultural conservative ideas.",
+    center: "Mainstream/centrist outlet. Does not firmly align with either side, though individual journalists within it can vary widely.",
+    "state-run": "Government-funded outlet. Its editorial line is directly influenced by whoever is currently in power."
+  };
+  const NAV = [
+    ['index.html','Home'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
+    ['politics101.html','Politics 101'],['about.html','About'],['support.html','Support']
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const leanLabel = l => ({left:'LEFT',right:'RIGHT',center:'CENTER','state-run':'STATE-RUN'}[l] || String(l).toUpperCase());
+  const fmtDate = d => new Date(d + 'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+  const sortedStories = () => [...STORIES].sort((a,b) => new Date(b.date) - new Date(a.date));
+
+  function leanBadge(lean){
+    return `<span class="lean-wrap lean-${lean}" data-leantip><span class="lean-badge lean-${lean}">${leanLabel(lean)}</span><span class="lean-tip">${esc(LEAN_TIPS[lean]||'')}</span></span>`;
+  }
+
+  function mountNav(active){
+    const links = NAV.map(([h,t]) => `<a href="${h}"${h===active?' class="active"':''}>${t}</a>`).join('');
+    document.body.insertAdjacentHTML('afterbegin',
+      `<div class="topbar"><div class="wrap"><a class="logo" href="index.html"><i></i>The Political <b>Rant</b></a>
+       <button class="menu-btn" id="menuBtn" aria-label="Menu">Menu</button><nav class="navlinks" id="navlinks">${links}</nav></div></div>`);
+    document.getElementById('menuBtn').onclick = () => document.getElementById('navlinks').classList.toggle('open');
+  }
+
+  function mountFooter(){
+    const el = document.createElement('footer');
+    el.className = 'site';
+    el.innerHTML = `<div class="wrap"><div class="cols">
+      <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>Built and curated by hand. No ads, no algorithm.</div>
+      <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="tracker.html">Trackers</a></div>
+      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="support.html">Support us</a></div>
+    </div></div>`;
+    document.querySelector('.page').appendChild(el);
+  }
+
+  // ---- reading diet (stored only in this browser) ----
+  const DK = 'pr_diet_v1';
+  function getDiet(){
+    try { return JSON.parse(localStorage.getItem(DK)) || {left:0,center:0,right:0,'state-run':0}; }
+    catch(e){ return {left:0,center:0,right:0,'state-run':0}; }
+  }
+  function recordRead(lean){
+    try { const d = getDiet(); d[lean] = (d[lean]||0)+1; localStorage.setItem(DK, JSON.stringify(d)); } catch(e){}
+  }
+  function resetDiet(){ try{ localStorage.removeItem(DK);}catch(e){} }
+  function dietHTML(){
+    const d = getDiet(); const keys = ['left','center','right','state-run'];
+    const total = keys.reduce((a,k)=>a+(d[k]||0),0);
+    if(!total) return `<p class="eyebrow" style="margin-bottom:6px">Nothing read yet</p><p style="color:var(--ink-dim);font-size:14px">Open a few stories from the feed and this bar fills up with the political spread of what you actually read. It stays on your device, nobody else sees it.</p>`;
+    const bar = keys.map(k => `<span class="d-${k}" style="width:${(d[k]||0)/total*100}%"></span>`).join('');
+    const leg = keys.map(k => `<span><i class="d-${k}"></i>${leanLabel(k)} ${Math.round((d[k]||0)/total*100)}%</span>`).join('');
+    const top = keys.slice().sort((a,b)=>(d[b]||0)-(d[a]||0))[0];
+    const share = (d[top]||0)/total;
+    const missing = ['left','right','center'].filter(k => (d[k]||0)/total < .15);
+    let note;
+    if(total < 5) note = `Only ${total} read so far. Keep going, the picture gets honest after about ten.`;
+    else if(share > .6) note = `Most of what you read leans <b>${leanLabel(top).toLowerCase()}</b>. Try a ${(missing[0]||'different')} outlet or two from the <a href="lenses.html" style="border-bottom:1px solid var(--red)">Lenses page</a>.`;
+    else note = `That's a decent spread. Nice.`;
+    return `<div class="diet-bar">${bar}</div><div class="diet-legend">${leg}</div><p style="margin-top:12px;font-size:14px;color:var(--ink-dim)">${note}</p>`;
+  }
+
+  async function callWorker(messages, system){
+    try{
+      const res = await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages,system})});
+      const data = await res.json();
+      if(data.content && data.content[0]) return data.content[0].text;
+      return 'Sorry, something went wrong. Please try again.';
+    }catch(e){ return 'Could not reach the AI. Please check your connection and try again.'; }
+  }
+
+  function initCommon(){
+    document.addEventListener('click', e => {
+      const lw = e.target.closest('[data-leantip]');
+      document.querySelectorAll('.lean-wrap.active').forEach(w => { if(w!==lw) w.classList.remove('active'); });
+      if(lw){ e.preventDefault(); e.stopPropagation(); lw.classList.toggle('active'); }
+    }, true);
+    if('IntersectionObserver' in window){
+      const io = new IntersectionObserver(es => es.forEach(x => { if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} }),{threshold:.12});
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+
+  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,getDiet,recordRead,resetDiet,dietHTML,callWorker,initCommon};
+})();

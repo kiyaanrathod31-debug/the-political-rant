@@ -3,597 +3,223 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Political Rant — Unfiltered India</title>
-<meta name="description" content="Raw, unfiltered news aggregation from across the Indian political spectrum.">
-
+<title>The Political Rant — India's politics, from every side of the room</title>
+<meta name="description" content="A hand-curated home for Indian politics: headlines from left, right and center, side-by-side comparisons, blindspots, live trackers and plain-English explainers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root{
-    --paper:#121212;
-    --paper-raised:#1a1a1a;
-    --ink:#ECE9E2;
-    --ink-dim:#8c8a85;
-    --rule:#34322e;
-    --red:#e8401f;
-    --yellow:#e8b800;
-    --green:#2f8f5b;
-    --display: 'Archivo Black', sans-serif;
-    --body: 'IBM Plex Sans', sans-serif;
-    --mono: 'IBM Plex Mono', monospace;
-  }
+  .hero{padding:54px 0 40px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:44px;align-items:center}
+  .hero .greet{margin-bottom:16px}
+  .hero .sub{font-size:18px;color:var(--ink-dim);max-width:44ch;margin:22px 0 26px}
+  .hero .sub b{color:var(--ink);font-weight:600}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .aside-note{position:absolute;font-family:var(--hand);font-size:25px;color:var(--yellow);transform:rotate(-6deg);line-height:1}
+  .today{padding:26px 24px 64px}
+  .today .eyebrow{color:#6b675d}
+  .today h3{font-family:var(--display);font-size:22px;line-height:1.15;margin:10px 0 12px}
+  .today p{font-size:14.5px;color:#3a3833}
+  .today .meta{display:flex;gap:8px;align-items:center;margin-top:14px;font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#6b675d}
+  .today a.go{display:inline-block;margin-top:16px;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--scrap-ink);border-bottom:2px solid var(--red);text-decoration:none}
 
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--body);
-    line-height:1.5;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;}
+  section.blk{padding:64px 0 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+  .sec-head .hand{font-size:26px;transform:rotate(-2deg)}
 
-  body::before{
-    content:"";
-    position:fixed; inset:0;
-    pointer-events:none;
-    background-image:radial-gradient(circle, rgba(255,255,255,0.025) 1px, transparent 1px);
-    background-size:3px 3px;
-    z-index:1;
-  }
+  /* big story + meter */
+  .bigstory{display:grid;grid-template-columns:1.3fr 1fr;gap:0;border:2px solid var(--ink)}
+  .bigstory .l{padding:30px;border-right:2px solid var(--ink)}
+  .bigstory .r{padding:30px;background:#171717}
+  .bigstory h3{font-family:var(--display);font-size:clamp(22px,3.2vw,30px);line-height:1.12;margin:12px 0 12px}
+  .bigstory p{color:var(--ink-dim);font-size:15px}
+  .meter-num{font-family:var(--display);font-size:78px;line-height:.9}
+  .meter-num small{font-size:26px;color:var(--ink-dim)}
+  .meter{height:14px;border:1px solid var(--rule);background:#0d0d0d;margin:14px 0 8px;position:relative}
+  .meter span{position:absolute;inset:0 auto 0 0;background:var(--green);width:0;transition:width 1.2s ease}
+  .meter i{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--yellow)}
+  .meter-cap{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.05em}
 
-  .wrap{max-width:680px; margin:0 auto; position:relative; z-index:2;}
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .step{background:var(--paper-raised);border:1px solid var(--rule);padding:26px 22px 24px;position:relative}
+  .step:nth-child(1){transform:rotate(-1.4deg)} .step:nth-child(2){transform:rotate(.9deg);margin-top:10px} .step:nth-child(3){transform:rotate(-.6deg)}
+  .step::before{content:"";position:absolute;top:-9px;left:24px;width:62px;height:20px;background:rgba(232,184,0,.5);transform:rotate(-4deg)}
+  .step .no{font-family:var(--display);font-size:46px;color:var(--red);line-height:1}
+  .step h3{font-family:var(--display);font-size:19px;text-transform:uppercase;margin:6px 0 8px}
+  .step p{font-size:14.5px;color:var(--ink-dim)}
 
-  /* ---------- MASTHEAD ---------- */
-  header.masthead{
-    position:relative;
-    padding:28px 20px 22px;
-    border-bottom:3px solid var(--ink);
-    overflow:visible;
-  }
-  .eyebrow-row{
-    display:flex; justify-content:space-between; align-items:center;
-    font-family:var(--mono);
-    font-size:11px;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
-    color:var(--ink-dim);
-    margin-bottom:14px;
-  }
-  .eyebrow-row .dot{color:var(--red);}
+  /* tools */
+  .tools{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink)}
+  .tool{padding:26px 24px 56px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);text-decoration:none;position:relative;transition:background .15s;display:block}
+  .tool:nth-child(3n){border-right:0} .tool:nth-last-child(-n+3){border-bottom:0}
+  .tool:hover{background:#1c1c1c}
+  .tool:hover h3{color:var(--red)}
+  .tool .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim)}
+  .tool h3{font-family:var(--display);font-size:20px;line-height:1.1;margin:10px 0 8px;text-transform:uppercase;transition:color .15s}
+  .tool p{font-size:14px;color:var(--ink-dim)}
+  .tool .arrow{position:absolute;right:20px;top:22px;font-family:var(--mono);color:var(--ink-dim)}
+  .tool .new{position:absolute;right:16px;bottom:18px}
 
-  h1.title{
-    font-family:var(--display);
-    font-size:clamp(40px, 11vw, 58px);
-    line-height:0.92;
-    letter-spacing:-0.01em;
-    text-transform:uppercase;
-  }
-  h1.title .rant{color:var(--red);}
+  /* fresh */
+  .fresh a{display:grid;grid-template-columns:90px 1fr auto;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+  .fresh a:hover h4{color:var(--red)}
+  .fresh .when{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase}
+  .fresh h4{font-family:var(--display);font-size:17px;line-height:1.25;font-weight:400;transition:color .15s}
+  .fresh .src{font-family:var(--mono);font-size:11px;color:var(--ink-dim);margin-top:4px;text-transform:uppercase;letter-spacing:.03em}
 
-  .tagline{
-    font-family:var(--body);
-    font-size:14px;
-    color:var(--ink-dim);
-    margin-top:10px;
-    max-width:46ch;
-  }
+  /* diet + note */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .note{padding:36px 32px 52px}
+  .note h3{font-family:var(--display);font-size:24px;line-height:1.1;margin-bottom:14px;text-transform:uppercase}
+  .note p{font-size:15.5px;margin-bottom:12px;color:#2c2a26}
+  .note .sign{font-family:var(--hand);font-size:34px;color:var(--red);transform:rotate(-3deg);display:inline-block;margin-top:4px}
 
-  .nav-row{
-    display:flex; gap:16px; margin-top:16px;
-    font-family:var(--mono); font-size:11.5px;
-    letter-spacing:0.04em; text-transform:uppercase;
-  }
-  .nav-row a{
-    color:var(--ink-dim); text-decoration:none;
-    border-bottom:1px solid transparent; padding-bottom:2px;
-    transition:all 0.15s ease;
-  }
-  .nav-row a:hover, .nav-row a.active{
-    color:var(--ink); border-bottom-color:var(--red);
-  }
-
-  /* ---------- FILTERS ---------- */
-  .filters{
-    display:flex; gap:8px; overflow-x:auto;
-    padding:18px 20px;
-    border-bottom:1px solid var(--rule);
-    -ms-overflow-style:none; scrollbar-width:none;
-  }
-  .filters::-webkit-scrollbar{display:none;}
-  .chip{
-    flex:0 0 auto;
-    font-family:var(--mono); font-size:11.5px;
-    letter-spacing:0.04em; text-transform:uppercase;
-    padding:7px 13px;
-    border:1px solid var(--rule); border-radius:100px;
-    background:transparent; color:var(--ink-dim);
-    cursor:pointer; transition:all 0.15s ease; white-space:nowrap;
-  }
-  .chip:hover{border-color:var(--ink-dim); color:var(--ink);}
-  .chip.active{
-    background:var(--ink); color:var(--paper);
-    border-color:var(--ink); font-weight:600;
-  }
-
-  /* ---------- FEED ---------- */
-  .feed{padding:6px 20px 80px;}
-
-  /* card is now a div, not an <a> */
-  .card{
-    border-bottom:1px solid var(--rule);
-    padding:24px 0 0;
-  }
-
-  .card-link{
-    display:block; text-decoration:none;
-    padding-bottom:16px;
-    transition:opacity 0.15s ease;
-  }
-  .card-link:hover .headline{color:var(--red);}
-  .card-link:hover{opacity:0.96;}
-
-  .card-meta{
-    display:flex; align-items:center; gap:10px;
-    font-family:var(--mono); font-size:11px;
-    letter-spacing:0.04em; text-transform:uppercase;
-    color:var(--ink-dim); margin-bottom:10px; flex-wrap:wrap;
-  }
-  .source-tag{color:var(--ink); font-weight:600;}
-  .lean-badge{
-    font-size:9.5px; padding:2px 7px;
-    border-radius:3px; border:1px solid currentColor;
-    cursor:pointer;
-  }
-  .lean-left{color:#5b9be8;}
-  .lean-right{color:var(--red);}
-  .lean-center{color:var(--ink-dim);}
-  .lean-state-run{color:var(--yellow);}
-  .cat-tag{color:var(--ink-dim);}
-  .cat-tag::before{content:"· ";}
-
-  /* ---------- LEAN TOOLTIP ---------- */
-  .lean-wrap{
-    position:relative;
-    display:inline-flex;
-  }
-  .lean-tip{
-    display:none;
-    position:absolute;
-    top:calc(100% + 8px);
-    left:0;
-    width:220px;
-    background:#1e1e1e;
-    border:1px solid var(--rule);
-    border-left:2px solid currentColor;
-    padding:10px 12px;
-    font-family:var(--body);
-    font-size:12px;
-    font-weight:400;
-    color:var(--ink-dim);
-    line-height:1.5;
-    letter-spacing:0;
-    text-transform:none;
-    z-index:100;
-    pointer-events:none;
-  }
-  /* keep tooltip on screen on right side of feed */
-  .lean-tip.flip{
-    left:auto;
-    right:0;
-  }
-  .lean-tip::before{
-    content:"";
-    position:absolute;
-    top:-5px; left:10px;
-    width:8px; height:8px;
-    background:#1e1e1e;
-    border-left:1px solid var(--rule);
-    border-top:1px solid var(--rule);
-    transform:rotate(45deg);
-  }
-  .lean-tip.flip::before{
-    left:auto; right:10px;
-  }
-  .lean-wrap:hover .lean-tip,
-  .lean-wrap.active .lean-tip{
-    display:block;
-  }
-
-  .headline{
-    font-family:var(--display); font-size:21px;
-    line-height:1.22; text-transform:none;
-    margin-bottom:8px; transition:color 0.15s ease;
-  }
-  .blurb{
-    font-size:14.5px; color:var(--ink-dim);
-    margin-bottom:10px; max-width:58ch;
-  }
-  .card-bottom-row{
-    display:flex; align-items:center;
-    justify-content:space-between; gap:12px;
-    padding-bottom:16px;
-  }
-  .read-link{
-    font-family:var(--mono); font-size:11.5px;
-    letter-spacing:0.04em; text-transform:uppercase;
-    color:var(--ink); display:inline-flex; align-items:center; gap:5px;
-  }
-  .read-link::after{content:"→"; transition:transform 0.15s ease;}
-  .card-link:hover .read-link::after{transform:translateX(3px);}
-
-  /* ---------- ASK AI BUTTON ---------- */
-  .ask-ai-btn{
-    font-family:var(--mono); font-size:11px;
-    letter-spacing:0.04em; text-transform:uppercase;
-    background:transparent; border:1px solid var(--rule);
-    color:var(--ink-dim); padding:6px 12px;
-    cursor:pointer; transition:all 0.15s ease;
-    display:inline-flex; align-items:center; gap:5px;
-    white-space:nowrap; flex-shrink:0;
-  }
-  .ask-ai-btn:hover{border-color:var(--red); color:var(--red);}
-  .ask-ai-btn.open{border-color:var(--red); color:var(--red); background:rgba(232,64,31,0.06);}
-  .ask-ai-btn .chevron{transition:transform 0.2s ease; display:inline-block;}
-  .ask-ai-btn.open .chevron{transform:rotate(180deg);}
-
-  /* ---------- CHAT PANEL ---------- */
-  .chat-panel{
-    max-height:0; overflow:hidden;
-    transition:max-height 0.3s ease;
-    background:#1a1a1a;
-    border-left:2px solid var(--red);
-  }
-  .chat-panel.open{max-height:600px;}
-
-  .chat-inner{padding:16px;}
-
-  .chat-messages{
-    display:flex; flex-direction:column; gap:12px;
-    margin-bottom:14px;
-    max-height:300px; overflow-y:auto;
-  }
-
-  .msg{
-    font-size:14px; line-height:1.55;
-    max-width:100%;
-  }
-  .msg-ai{
-    color:var(--ink);
-  }
-  .msg-ai .msg-label{
-    font-family:var(--mono); font-size:10px;
-    letter-spacing:0.06em; text-transform:uppercase;
-    color:var(--red); margin-bottom:4px;
-  }
-  .msg-user{
-    color:var(--ink-dim);
-    text-align:right;
-  }
-  .msg-user .msg-label{
-    font-family:var(--mono); font-size:10px;
-    letter-spacing:0.06em; text-transform:uppercase;
-    color:var(--ink-dim); margin-bottom:4px;
-  }
-  .msg-text{
-    background:#242424; padding:10px 14px;
-    border-radius:2px; display:inline-block;
-    text-align:left;
-  }
-  .msg-ai .msg-text{background:#242424;}
-  .msg-user .msg-text{background:#1e1e1e; color:var(--ink-dim);}
-
-  .typing{
-    display:inline-flex; gap:4px; align-items:center;
-    padding:10px 14px; background:#242424;
-  }
-  .typing span{
-    width:5px; height:5px; border-radius:50%;
-    background:var(--ink-dim); animation:blink 1.2s infinite;
-  }
-  .typing span:nth-child(2){animation-delay:0.2s;}
-  .typing span:nth-child(3){animation-delay:0.4s;}
-  @keyframes blink{0%,80%,100%{opacity:0.2;}40%{opacity:1;}}
-
-  .chat-input-row{
-    display:flex; gap:8px; align-items:stretch;
-  }
-  .chat-input{
-    flex:1; background:#242424;
-    border:1px solid var(--rule); color:var(--ink);
-    font-family:var(--body); font-size:14px;
-    padding:10px 14px; outline:none;
-    transition:border-color 0.15s ease;
-  }
-  .chat-input:focus{border-color:var(--ink-dim);}
-  .chat-input::placeholder{color:var(--ink-dim);}
-  .chat-send{
-    font-family:var(--mono); font-size:11px;
-    letter-spacing:0.04em; text-transform:uppercase;
-    background:var(--ink); color:var(--paper);
-    border:none; padding:10px 14px; cursor:pointer;
-    transition:opacity 0.15s ease; white-space:nowrap;
-  }
-  .chat-send:hover{opacity:0.85;}
-  .chat-send:disabled{opacity:0.4; cursor:not-allowed;}
-
-  .chat-disclaimer{
-    font-family:var(--mono); font-size:10px;
-    color:var(--ink-dim); margin-top:10px;
-    letter-spacing:0.02em;
-  }
-
-  .empty-state{
-    padding:60px 0; text-align:center;
-    color:var(--ink-dim); font-family:var(--mono); font-size:13px;
-  }
-
-  /* ---------- FOOTER ---------- */
-  footer{
-    padding:30px 20px 50px;
-    border-top:1px solid var(--rule);
-    font-family:var(--mono); font-size:11px;
-    color:var(--ink-dim); line-height:1.7;
-  }
-  footer strong{color:var(--ink);}
-  footer a{color:var(--ink); border-bottom:1px solid var(--red);}
-
-  @media (prefers-reduced-motion: reduce){
-    *{transition:none !important; scroll-behavior:auto !important;}
+  @media(max-width:860px){
+    .hero-grid,.bigstory,.two{grid-template-columns:1fr}
+    .bigstory .l{border-right:0;border-bottom:2px solid var(--ink)}
+    .steps{grid-template-columns:1fr}
+    .tools{grid-template-columns:1fr}
+    .tool{border-right:0!important;border-bottom:1px solid var(--rule)!important}
+    .aside-note{display:none}
+    .fresh a{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body>
+<div class="page">
 
-<div class="wrap">
+  <div class="ticker" aria-label="Latest headlines"><div class="ticker-track" id="ticker"></div></div>
 
-  <header class="masthead">
-    <div class="eyebrow-row">
-      <span><span class="dot">●</span> LIVE FEED — NO EDITING, NO SPIN</span>
-      <span id="story-count"></span>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow greet" id="greet"></p>
+        <h1 class="big">The<br>Political<br><span class="rant scribble">Rant</span></h1>
+        <p class="sub">India's politics, <b>from every side of the room.</b> One person reads the left, the right and the middle, so you can see how the same day looks from each seat.</p>
+        <div class="cta">
+          <a class="btn solid" href="feed.html">Read today's feed →</a>
+          <a class="btn" href="lenses.html">One story, four lenses</a>
+        </div>
+      </div>
+      <div style="position:relative">
+        <span class="aside-note" style="top:-34px;left:-26px">fresh tonight ↓</span>
+        <div class="scrap today tilt-r" id="today"></div>
+      </div>
     </div>
-    <h1 class="title">THE POLITICAL<br><span class="rant">RANT</span></h1>
-    <p class="tagline">Headlines pulled straight from across India's political spectrum — left, right, and everything in between. We don't pick a side. You see all of them.</p>
-    <nav class="nav-row">
-      <a href="index.html" class="active">Feed</a>
-      <a href="politics101.html">Politics 101</a>
-      <a href="about.html">About Us</a>
-      <a href="support.html">Support Us</a>
-    </nav>
   </header>
 
-  <nav class="filters" id="filters"></nav>
-  <main class="feed" id="feed"></main>
+  <main class="wrap">
 
-  <footer>
-    <p><strong>What "unfiltered" means here:</strong> every story below links to its original source. We don't rewrite reporting or pick a winner between outlets — we show you headlines from across the spectrum so you can judge the framing yourself.</p>
-    <p style="margin-top:10px;">Lean tags (left / right / center / state-run) are a rough editorial estimate of each outlet's general tendency, not a fact-check of the specific story.</p>
-    <p style="margin-top:10px;">Built and curated manually. No ads, no algorithm. <a href="about.html">More about this project →</a></p>
-  </footer>
+    <section class="blk reveal">
+      <div class="sec-head"><h2 class="sec">The big one <span class="mark">right now</span></h2><span class="hand">tracked state by state →</span></div>
+      <div class="bigstory">
+        <div class="l" id="bigL"></div>
+        <div class="r" id="bigR"></div>
+      </div>
+    </section>
 
+    <section class="blk reveal">
+      <div class="sec-head"><h2 class="sec">How this works</h2><span class="hand">no algorithm, promise</span></div>
+      <div class="steps">
+        <div class="step"><div class="no">1</div><h3>Read every side</h3><p>Every headline is tagged left, right, center or state-run, so you always know whose voice you're hearing.</p></div>
+        <div class="step"><div class="no">2</div><h3>Put them side by side</h3><p>The Lenses page lines up one story across outlets and shows what everyone agrees on and where they split.</p></div>
+        <div class="step"><div class="no">3</div><h3>Ask anything</h3><p>Lost on a term like Article 368? Every story has an AI explainer that stays neutral and keeps it simple.</p></div>
+      </div>
+    </section>
+
+    <section class="blk reveal">
+      <div class="sec-head"><h2 class="sec">What's in the room</h2></div>
+      <div class="tools">
+        <a class="tool" href="lenses.html"><span class="tag">New · 01</span><span class="arrow">→</span><h3>Same story, four lenses</h3><p>One event, the left, center, right and government voices lined up next to each other.</p><span class="stamp new">new</span></a>
+        <a class="tool" href="lenses.html#blindspots"><span class="tag">New · 02</span><span class="arrow">→</span><h3>Blindspots</h3><p>Stories only one side of the spectrum is covering in our feed.</p><span class="stamp new">new</span></a>
+        <a class="tool" href="tracker.html"><span class="tag">New · 03</span><span class="arrow">→</span><h3>Trackers</h3><p>The delimitation ratification map, the Parliament countdown and court dates to watch.</p><span class="stamp new">new</span></a>
+        <a class="tool" href="feed.html"><span class="tag">Daily</span><span class="arrow">→</span><h3>The feed</h3><p>Search it, filter by outlet lean, share any story as a card, explain it like you're 15.</p></a>
+        <a class="tool" href="politics101.html"><span class="tag">Learn</span><span class="arrow">→</span><h3>Politics 101</h3><p>How the system works, in plain language, with a chatbot that answers your follow-ups.</p></a>
+        <a class="tool" href="#diet"><span class="tag">New · 04</span><span class="arrow">↓</span><h3>Your reading diet</h3><p>A private bar that shows how left, right and center your reading really is.</p><span class="stamp new">new</span></a>
+      </div>
+    </section>
+
+    <section class="blk reveal">
+      <div class="sec-head"><h2 class="sec">Fresh off the desk</h2><a class="btn btn-sm" href="feed.html">All stories →</a></div>
+      <div class="fresh" id="fresh"></div>
+    </section>
+
+    <section class="blk reveal" id="diet">
+      <div class="two">
+        <div>
+          <h2 class="sec" style="margin-bottom:8px">Your reading <span class="mark">diet</span></h2>
+          <p class="eyebrow" style="margin-bottom:18px">Stays on your device. Nobody sees it, not even us.</p>
+          <div class="card-plain"><div id="dietBox"></div><button class="btn btn-sm" style="margin-top:16px" id="resetDiet">Reset</button></div>
+        </div>
+        <div class="scrap note tilt-l">
+          <p class="eyebrow" style="color:#6b675d;margin-bottom:8px">A note from the desk</p>
+          <h3>Why this exists</h3>
+          <p>I got tired of seeing one version of every story. A headline reads one way on one channel and the opposite on another, and both feel true by the time they reach the family WhatsApp group.</p>
+          <p>So this is my attempt: read everything, tag who said it, put it side by side, and let people decide. No ads, no algorithm, no one paying for a nicer headline. It's one person with a lot of tabs open, so if I get something wrong, tell me.</p>
+          <span class="sign">— the person behind the Rant</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
 </div>
 
 <script src="stories.js"></script>
+<script src="tracker.js"></script>
+<script src="site.js"></script>
 <script>
-  // ── CONFIG ──────────────────────────────────────────────────
-  // Replace with your Cloudflare Worker URL after setting it up
-  const WORKER_URL = 'https://soft-scene-602a.kiyaan-rathod31.workers.dev/';
-  // ────────────────────────────────────────────────────────────
+  PR.mountNav('index.html'); PR.mountFooter(); PR.initCommon();
+  const stories = PR.sortedStories();
 
-  const LEAN_TIPS = {
-    left: "Left-leaning outlet. Tends to scrutinise the ruling government critically and focus on minority rights, civil liberties and inequality.",
-    right: "Right-leaning outlet. Tends to be more favourable toward the BJP and frames issues through Hindu nationalist or cultural conservative ideas.",
-    center: "Mainstream/centrist outlet. Does not firmly align with either side, though individual journalists within it can vary widely.",
-    "state-run": "Government-funded outlet. Its editorial line is directly influenced by whoever is currently in power."
-  };
+  // greeting
+  const h = new Date().getHours();
+  const part = h < 5 ? 'Late night' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
+  document.getElementById('greet').innerHTML = `<span style="color:var(--red)">●</span> ${part}, India. Here's what everyone is arguing about.`;
 
-  function toggleLeanTip(e, el){
-    e.stopPropagation();
-    const isActive = el.classList.contains('active');
-    document.querySelectorAll('.lean-wrap.active').forEach(w => w.classList.remove('active'));
-    if(!isActive) el.classList.add('active');
-  }
-  document.addEventListener('click', () => {
-    document.querySelectorAll('.lean-wrap.active').forEach(w => w.classList.remove('active'));
+  // ticker
+  const tk = stories.slice(0,10).map(s => `<a href="feed.html"><em>${PR.leanLabel(s.lean)}</em>${PR.esc(s.headline)}</a>`).join('');
+  document.getElementById('ticker').innerHTML = tk + tk;
+
+  // story of the day
+  const lead = stories.find(s => /^Delimitation amendment clears/.test(s.headline)) || stories[0];
+  document.getElementById('today').innerHTML = `
+    <p class="eyebrow">Tonight's lead · ${PR.fmtDate(lead.date)}</p>
+    <h3>${PR.esc(lead.headline)}</h3>
+    <p>${PR.esc(lead.blurb.split('. ')[0])}.</p>
+    <div class="meta"><span>${PR.esc(lead.source)}</span>${PR.leanBadge(lead.lean)}</div>
+    <a class="go" href="lenses.html">See it from four sides →</a>`;
+
+  // big story + meter
+  const ratified = Object.values(TRACKER.states).filter(x => x.s==='ratified').length;
+  document.getElementById('bigL').innerHTML = `
+    <p class="eyebrow"><span class="dot" style="color:var(--red)">●</span> Constitution (132nd Amendment) · delimitation + women's reservation</p>
+    <h3>Lok Sabha grows to 850 seats, a third reserved for women, and every state's share freezes till 2051.</h3>
+    <p>It passed the Lok Sabha 363 to 166 and the Rajya Sabha 177 to 65, then needed at least 14 states to ratify. Kerala said no. Tamil Nadu is still undecided. Here's the whole picture.</p>
+    <div class="cta" style="margin-top:20px"><a class="btn solid btn-sm" href="tracker.html">Open the tracker</a><a class="btn btn-sm" href="lenses.html">Compare the coverage</a></div>`;
+  document.getElementById('bigR').innerHTML = `
+    <p class="eyebrow">States that have ratified</p>
+    <div class="meter-num">${ratified}<small> / ${TRACKER.needed} needed</small></div>
+    <div class="meter"><span id="mfill"></span><i style="left:calc(${TRACKER.needed/TRACKER.needed*100}% - 2px)"></i></div>
+    <p class="meter-cap">${ratified >= TRACKER.needed ? 'Threshold crossed on 10 Dec' : 'Still counting'} · updated ${TRACKER.updated}</p>`;
+  setTimeout(() => document.getElementById('mfill').style.width = Math.min(100, ratified/TRACKER.needed*100) + '%', 400);
+
+  // fresh
+  document.getElementById('fresh').innerHTML = stories.slice(0,6).map(s => `
+    <a href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
+      <span class="when">${PR.fmtDate(s.date)}</span>
+      <div><h4>${PR.esc(s.headline)}</h4><div class="src">${PR.esc(s.source)} · ${PR.esc(s.category)}</div></div>
+      ${PR.leanBadge(s.lean)}
+    </a>`).join('');
+  document.getElementById('fresh').addEventListener('click', e => {
+    const a = e.target.closest('a[data-lean]'); if(a && !e.target.closest('[data-leantip]')) PR.recordRead(a.dataset.lean);
   });
 
-  const CATEGORIES = ["all","national","states","economy","courts","defence","world","opinion"];
-  const feedEl = document.getElementById('feed');
-  const filtersEl = document.getElementById('filters');
-  const countEl = document.getElementById('story-count');
-  let activeCategory = "all";
-  let currentFiltered = [];
-  const chatHistories = {};
-
-  function leanLabel(lean){
-    const map = {left:"LEFT", right:"RIGHT", center:"CENTER", "state-run":"STATE-RUN"};
-    return map[lean] || lean.toUpperCase();
-  }
-
-  function formatDate(d){
-    const date = new Date(d + "T00:00:00");
-    return date.toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' });
-  }
-
-  function renderFilters(){
-    filtersEl.innerHTML = "";
-    CATEGORIES.forEach(cat => {
-      const btn = document.createElement('button');
-      btn.className = 'chip' + (cat === activeCategory ? ' active' : '');
-      btn.textContent = cat === "all" ? "All Stories" : cat;
-      btn.onclick = () => { activeCategory = cat; render(); };
-      filtersEl.appendChild(btn);
-    });
-  }
-
-  function render(){
-    renderFilters();
-    const sorted = [...STORIES].sort((a,b) => new Date(b.date) - new Date(a.date));
-    currentFiltered = activeCategory === "all"
-      ? sorted
-      : sorted.filter(s => s.category === activeCategory);
-
-    countEl.textContent = currentFiltered.length + " STORIES";
-
-    if(currentFiltered.length === 0){
-      feedEl.innerHTML = '<div class="empty-state">No stories in this category yet.</div>';
-      return;
-    }
-
-    feedEl.innerHTML = currentFiltered.map((s, i) => `
-      <div class="card">
-        <a class="card-link" href="${s.url}" target="_blank" rel="noopener noreferrer">
-          <div class="card-meta">
-            <span class="source-tag">${s.source}</span>
-            <span class="lean-wrap lean-${s.lean}" onclick="toggleLeanTip(event, this)">
-              <span class="lean-badge lean-${s.lean}">${leanLabel(s.lean)}</span>
-              <span class="lean-tip">${LEAN_TIPS[s.lean]}</span>
-            </span>
-            <span class="cat-tag">${s.category}</span>
-            <span>· ${formatDate(s.date)}</span>
-          </div>
-          <div class="headline">${s.headline}</div>
-          <div class="blurb">${s.blurb}</div>
-        </a>
-        <div class="card-bottom-row">
-          <span class="read-link" onclick="window.open('${s.url}','_blank')">Read on ${s.source}</span>
-          <button class="ask-ai-btn" id="btn-${i}" onclick="toggleChat(${i})">
-            Ask AI <span class="chevron">▾</span>
-          </button>
-        </div>
-        <div class="chat-panel" id="chat-${i}">
-          <div class="chat-inner">
-            <div class="chat-messages" id="messages-${i}"></div>
-            <div class="chat-input-row">
-              <input class="chat-input" id="input-${i}" type="text"
-                placeholder="Ask a follow-up question..."
-                onkeydown="if(event.key==='Enter' && !event.shiftKey) sendMessage(${i})">
-              <button class="chat-send" id="send-${i}" onclick="sendMessage(${i})">Send</button>
-            </div>
-            <div class="chat-disclaimer">AI explanations are a starting point, not a substitute for reading the full article.</div>
-          </div>
-        </div>
-      </div>
-    `).join('');
-  }
-
-  // ── CHAT LOGIC ───────────────────────────────────────────────
-
-  function toggleChat(i){
-    const panel = document.getElementById('chat-' + i);
-    const btn = document.getElementById('btn-' + i);
-    const isOpen = panel.classList.contains('open');
-
-    // Close all other panels
-    document.querySelectorAll('.chat-panel').forEach(p => p.classList.remove('open'));
-    document.querySelectorAll('.ask-ai-btn').forEach(b => b.classList.remove('open'));
-
-    if(!isOpen){
-      panel.classList.add('open');
-      btn.classList.add('open');
-      // Auto-explain on first open
-      if(!chatHistories[i]){
-        chatHistories[i] = [];
-        autoExplain(i);
-      }
-    }
-  }
-
-  async function autoExplain(i){
-    const s = currentFiltered[i];
-    addTyping(i);
-
-    const system = `You are a helpful assistant for The Political Rant, an Indian political news aggregator. 
-A reader wants to briefly understand a news story. Give a clear, neutral, plain-language explanation in 3-4 sentences. 
-Do not take any political side. Do not editorialize. Use simple language any Indian reader can understand.`;
-
-    const firstMsg = `Briefly explain this Indian news story to me:
-Headline: ${s.headline}
-Summary: ${s.blurb}
-Source: ${s.source} (${s.lean}-leaning outlet)
-Category: ${s.category}`;
-
-    chatHistories[i].push({role:'user', content: firstMsg});
-    const reply = await callWorker(chatHistories[i], system);
-    chatHistories[i].push({role:'assistant', content: reply});
-    removeTyping(i);
-    addMessage(i, 'ai', reply);
-  }
-
-  async function sendMessage(i){
-    const input = document.getElementById('input-' + i);
-    const sendBtn = document.getElementById('send-' + i);
-    const text = input.value.trim();
-    if(!text) return;
-
-    input.value = '';
-    input.disabled = true;
-    sendBtn.disabled = true;
-
-    addMessage(i, 'user', text);
-    addTyping(i);
-
-    const s = currentFiltered[i];
-    chatHistories[i].push({role:'user', content: text});
-
-    const system = `You are a helpful assistant for The Political Rant, an Indian political news aggregator.
-The reader is asking about this news story: "${s.headline}" — ${s.blurb} (Source: ${s.source})
-Answer clearly, neutrally and concisely. Do not take any political side. Use simple language.`;
-
-    const reply = await callWorker(chatHistories[i], system);
-    chatHistories[i].push({role:'assistant', content: reply});
-    removeTyping(i);
-    addMessage(i, 'ai', reply);
-
-    input.disabled = false;
-    sendBtn.disabled = false;
-    input.focus();
-  }
-
-  async function callWorker(messages, system){
-    try {
-      const res = await fetch(WORKER_URL, {
-        method:'POST',
-        headers:{'Content-Type':'application/json'},
-        body: JSON.stringify({messages, system})
-      });
-      const data = await res.json();
-      if(data.content && data.content[0]) return data.content[0].text;
-      return 'Sorry, something went wrong. Please try again.';
-    } catch(err){
-      return 'Could not reach the AI. Please check your connection and try again.';
-    }
-  }
-
-  function addMessage(i, role, text){
-    const box = document.getElementById('messages-' + i);
-    const div = document.createElement('div');
-    div.className = 'msg msg-' + role;
-    div.innerHTML = `<div class="msg-label">${role === 'ai' ? 'AI Explainer' : 'You'}</div><div class="msg-text">${text}</div>`;
-    box.appendChild(div);
-    box.scrollTop = box.scrollHeight;
-  }
-
-  function addTyping(i){
-    const box = document.getElementById('messages-' + i);
-    const div = document.createElement('div');
-    div.className = 'msg msg-ai';
-    div.id = 'typing-' + i;
-    div.innerHTML = '<div class="msg-label">AI Explainer</div><div class="typing"><span></span><span></span><span></span></div>';
-    box.appendChild(div);
-    box.scrollTop = box.scrollHeight;
-  }
-
-  function removeTyping(i){
-    const t = document.getElementById('typing-' + i);
-    if(t) t.remove();
-  }
-
-  render();
+  // diet
+  const dietBox = document.getElementById('dietBox');
+  dietBox.innerHTML = PR.dietHTML();
+  document.getElementById('resetDiet').onclick = () => { PR.resetDiet(); dietBox.innerHTML = PR.dietHTML(); };
 </script>
-
 </body>
 </html>

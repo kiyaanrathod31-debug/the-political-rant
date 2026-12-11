@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Feed — The Political Rant</title>
+<meta name="description" content="Every headline tagged by outlet lean. Search, filter, explain, and share.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .feed-head{padding:40px 0 20px;border-bottom:3px solid var(--ink)}
+  .feed-head h1{font-family:var(--display);font-size:clamp(34px,7vw,54px);text-transform:uppercase;line-height:.95}
+  .feed-head h1 .r{color:var(--red)}
+  .feed-head p{color:var(--ink-dim);max-width:52ch;margin-top:10px;font-size:15px}
+  .tools-row{padding:16px 0;border-bottom:1px solid var(--rule);display:grid;gap:12px}
+  .search{width:100%;background:#1a1a1a;border:1px solid var(--rule);color:var(--ink);font-family:var(--mono);font-size:13px;padding:11px 14px;outline:none}
+  .search:focus{border-color:var(--ink-dim)}
+  .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;padding:7px 13px;border:1px solid var(--rule);border-radius:100px;background:transparent;color:var(--ink-dim);cursor:pointer;transition:.15s;white-space:nowrap}
+  .chip:hover{border-color:var(--ink-dim);color:var(--ink)}
+  .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
+  .chip.l-left.active{background:var(--blue);border-color:var(--blue)} .chip.l-right.active{background:var(--red);border-color:var(--red);color:#fff} .chip.l-state-run.active{background:var(--yellow);border-color:var(--yellow)}
+  .count{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em}
+
+  .card{border-bottom:1px solid var(--rule);padding:24px 0 0}
+  .card-link{display:block;text-decoration:none;padding-bottom:14px}
+  .card-link:hover .headline{color:var(--red)}
+  .card-meta{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:10px;flex-wrap:wrap}
+  .source-tag{color:var(--ink);font-weight:600}
+  .headline{font-family:var(--display);font-size:21px;line-height:1.22;margin-bottom:8px;transition:color .15s}
+  .blurb{font-size:14.5px;color:var(--ink-dim);max-width:62ch}
+  .actions{display:flex;align-items:center;gap:8px;padding-bottom:16px;flex-wrap:wrap}
+  .actions .read-link{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;margin-right:auto;text-decoration:none;color:var(--ink)}
+  .actions .read-link::after{content:" →"}
+  .abtn{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;background:transparent;border:1px solid var(--rule);color:var(--ink-dim);padding:6px 12px;cursor:pointer;transition:.15s}
+  .abtn:hover,.abtn.open{border-color:var(--red);color:var(--red)}
+  .abtn.open{background:rgba(232,64,31,.06)}
+
+  .chat-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;background:#1a1a1a;border-left:2px solid var(--red)}
+  .chat-panel.open{max-height:760px}
+  .chat-inner{padding:16px}
+  .quick{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+  .quick button{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;text-transform:uppercase;background:#242424;border:1px solid var(--rule);color:var(--ink);padding:6px 10px;cursor:pointer}
+  .quick button:hover{border-color:var(--yellow);color:var(--yellow)}
+  .chat-messages{display:flex;flex-direction:column;gap:12px;margin-bottom:14px;max-height:300px;overflow-y:auto}
+  .msg{font-size:14px;line-height:1.55}
+  .msg-label{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .msg-ai .msg-label{color:var(--red)} .msg-user{text-align:right;color:var(--ink-dim)} .msg-user .msg-label{color:var(--ink-dim)}
+  .msg-text{background:#242424;padding:10px 14px;display:inline-block;text-align:left;white-space:pre-wrap}
+  .typing{display:inline-flex;gap:4px;padding:10px 14px;background:#242424}
+  .typing span{width:5px;height:5px;border-radius:50%;background:var(--ink-dim);animation:blink 1.2s infinite}
+  .typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,80%,100%{opacity:.2}40%{opacity:1}}
+  .chat-input-row{display:flex;gap:8px}
+  .chat-input{flex:1;background:#242424;border:1px solid var(--rule);color:var(--ink);font-family:var(--body);font-size:14px;padding:10px 14px;outline:none}
+  .chat-input:focus{border-color:var(--ink-dim)}
+  .chat-send{font-family:var(--mono);font-size:11px;text-transform:uppercase;background:var(--ink);color:var(--paper);border:none;padding:10px 14px;cursor:pointer}
+  .chat-send:disabled{opacity:.4}
+  .chat-disclaimer{font-family:var(--mono);font-size:10px;color:var(--ink-dim);margin-top:10px}
+  .empty{padding:60px 0;text-align:center;color:var(--ink-dim);font-family:var(--mono);font-size:13px}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:12px;padding:10px 16px;z-index:200;opacity:0;pointer-events:none;transition:opacity .2s}
+  .toast.show{opacity:1}
+  .diet-strip{margin:18px 0 0;padding:14px 16px;border:1px dashed var(--rule)}
+  .diet-strip summary{cursor:pointer;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-dim)}
+  .diet-strip[open] summary{margin-bottom:14px}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="wrap narrow">
+
+  <header class="feed-head">
+    <p class="eyebrow"><span class="dot">●</span> The feed · every story links to its source</p>
+    <h1 style="margin-top:10px">Headlines, <span class="r">tagged</span></h1>
+    <p>Search, filter by outlet lean, ask the AI to explain anything, or turn a story into a shareable card.</p>
+    <details class="diet-strip"><summary>Your reading diet ▾</summary><div id="dietBox"></div></details>
+  </header>
+
+  <div class="tools-row">
+    <input class="search" id="search" type="search" placeholder="Search headlines, outlets, topics…" autocomplete="off">
+    <div class="chips" id="catChips"></div>
+    <div class="chips" id="leanChips"></div>
+    <span class="count" id="count"></span>
+  </div>
+
+  <main id="feed"></main>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="stories.js"></script>
+<script src="site.js"></script>
+<script>
+  PR.mountNav('feed.html'); PR.mountFooter(); PR.initCommon();
+
+  const CATS = ["all","national","states","economy","courts","defence","world","opinion"];
+  const LEANS = ["all","left","center","right","state-run"];
+  const ALL = PR.sortedStories().map((s,i) => ({...s, id:i}));
+  let cat = "all", lean = "all", q = "";
+  const chat = {};
+  const feedEl = document.getElementById('feed');
+
+  function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2200); }
+
+  function chips(){
+    document.getElementById('catChips').innerHTML = CATS.map(c => `<button class="chip${c===cat?' active':''}" data-cat="${c}">${c==='all'?'All stories':c}</button>`).join('');
+    document.getElementById('leanChips').innerHTML = LEANS.map(l => `<button class="chip l-${l}${l===lean?' active':''}" data-lean="${l}">${l==='all'?'Any lean':PR.leanLabel(l)}</button>`).join('');
+  }
+  document.getElementById('catChips').onclick = e => { const b=e.target.closest('[data-cat]'); if(b){cat=b.dataset.cat; render();} };
+  document.getElementById('leanChips').onclick = e => { const b=e.target.closest('[data-lean]'); if(b){lean=b.dataset.lean; render();} };
+  document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
+
+  function visible(){
+    return ALL.filter(s => (cat==='all'||s.category===cat) && (lean==='all'||s.lean===lean) &&
+      (!q || (s.headline+' '+s.blurb+' '+s.source+' '+s.category).toLowerCase().includes(q)));
+  }
+
+  function render(){
+    chips();
+    const list = visible();
+    document.getElementById('count').textContent = list.length + ' ' + (list.length===1?'story':'stories');
+    if(!list.length){ feedEl.innerHTML = '<div class="empty">Nothing matches. Try clearing a filter.</div>'; return; }
+    feedEl.innerHTML = list.map(s => `
+      <article class="card" data-id="${s.id}">
+        <a class="card-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
+          <div class="card-meta"><span class="source-tag">${PR.esc(s.source)}</span>${PR.leanBadge(s.lean)}<span>· ${PR.esc(s.category)}</span><span>· ${PR.fmtDate(s.date)}</span></div>
+          <div class="headline">${PR.esc(s.headline)}</div>
+          <div class="blurb">${PR.esc(s.blurb)}</div>
+        </a>
+        <div class="actions">
+          <a class="read-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">Read on ${PR.esc(s.source)}</a>
+          <button class="abtn" data-share="${s.id}">Share card</button>
+          <button class="abtn" id="btn-${s.id}" data-ask="${s.id}">Ask AI ▾</button>
+        </div>
+        <div class="chat-panel" id="chat-${s.id}"><div class="chat-inner">
+          <div class="quick">
+            <button data-q="${s.id}" data-t="Explain this to me like I'm 15.">Explain like I'm 15</button>
+            <button data-q="${s.id}" data-t="Why does this matter for ordinary people?">Why it matters</button>
+            <button data-q="${s.id}" data-t="What do supporters of the government and what do critics say about this? Give both fairly.">Both sides</button>
+            <button data-q="${s.id}" data-t="What background do I need to understand this story? Define any jargon.">Background</button>
+          </div>
+          <div class="chat-messages" id="messages-${s.id}"></div>
+          <div class="chat-input-row"><input class="chat-input" id="input-${s.id}" type="text" placeholder="Ask a follow-up question..."><button class="chat-send" id="send-${s.id}" data-send="${s.id}">Send</button></div>
+          <div class="chat-disclaimer">AI explanations are a starting point, not a substitute for reading the full article.</div>
+        </div></div>
+      </article>`).join('');
+  }
+
+  // record reads (links), but not when tapping the lean badge
+  feedEl.addEventListener('click', e => {
+    const a = e.target.closest('a[data-lean]');
+    if(a && !e.target.closest('[data-leantip]')){ PR.recordRead(a.dataset.lean); document.getElementById('dietBox').innerHTML = PR.dietHTML(); return; }
+    const ask = e.target.closest('[data-ask]'); if(ask){ toggleChat(+ask.dataset.ask); return; }
+    const sh = e.target.closest('[data-share]'); if(sh){ shareCard(+sh.dataset.share); return; }
+    const qb = e.target.closest('[data-q]'); if(qb){ send(+qb.dataset.q, qb.dataset.t); return; }
+    const sd = e.target.closest('[data-send]'); if(sd){ const id=+sd.dataset.send; const inp=document.getElementById('input-'+id); const t=inp.value.trim(); if(t){ inp.value=''; send(id,t);} }
+  });
+  feedEl.addEventListener('keydown', e => {
+    if(e.key==='Enter' && e.target.classList.contains('chat-input')){ const id=+e.target.id.replace('input-',''); const t=e.target.value.trim(); if(t){ e.target.value=''; send(id,t);} }
+  });
+
+  function toggleChat(id){
+    const panel = document.getElementById('chat-'+id), btn = document.getElementById('btn-'+id);
+    const was = panel.classList.contains('open');
+    document.querySelectorAll('.chat-panel').forEach(p=>p.classList.remove('open'));
+    document.querySelectorAll('.abtn.open').forEach(b=>b.classList.remove('open'));
+    if(!was){ panel.classList.add('open'); btn.classList.add('open'); if(!chat[id]){ chat[id]=[]; send(id,"Briefly explain this story to me in 3-4 plain sentences.", true); } }
+  }
+
+  function addMsg(id, role, text){
+    const box = document.getElementById('messages-'+id), d = document.createElement('div');
+    d.className = 'msg msg-'+role;
+    d.innerHTML = `<div class="msg-label">${role==='ai'?'AI Explainer':'You'}</div><div class="msg-text">${PR.esc(text)}</div>`;
+    box.appendChild(d); box.scrollTop = box.scrollHeight;
+  }
+  function typing(id,on){
+    const box = document.getElementById('messages-'+id);
+    if(on){ const d=document.createElement('div'); d.className='msg msg-ai'; d.id='typing-'+id; d.innerHTML='<div class="msg-label">AI Explainer</div><div class="typing"><span></span><span></span><span></span></div>'; box.appendChild(d); box.scrollTop=box.scrollHeight; }
+    else { const t=document.getElementById('typing-'+id); if(t) t.remove(); }
+  }
+
+  async function send(id, text, silent){
+    if(!chat[id]) chat[id] = [];
+    const s = ALL.find(x => x.id===id);
+    const input = document.getElementById('input-'+id), btn = document.getElementById('send-'+id);
+    if(!silent) addMsg(id,'user',text);
+    typing(id,true); input.disabled = true; btn.disabled = true;
+    chat[id].push({role:'user', content:text});
+    const system = `You are a helpful assistant for The Political Rant, an Indian political news site. The reader is asking about this story.
+Headline: ${s.headline}
+Summary: ${s.blurb}
+Source: ${s.source} (${s.lean}-leaning outlet)
+Rules: be neutral and fair to supporters and critics of every party, use plain language any Indian teenager could follow, keep answers under 120 words, and use plain text with no markdown, bullets or asterisks. If you are not sure of a fact, say so instead of guessing.`;
+    const reply = await PR.callWorker(chat[id], system);
+    chat[id].push({role:'assistant', content:reply});
+    typing(id,false); addMsg(id,'ai',reply);
+    input.disabled = false; btn.disabled = false; if(!silent) input.focus();
+  }
+
+  // ---- shareable story card ----
+  function wrap(ctx, text, maxW, maxLines){
+    const words = text.split(' '), lines = []; let line = '';
+    for(const w of words){ const t = line ? line+' '+w : w;
+      if(ctx.measureText(t).width > maxW && line){ lines.push(line); line = w; } else line = t; }
+    if(line) lines.push(line);
+    if(lines.length > maxLines){ lines.length = maxLines; lines[maxLines-1] = lines[maxLines-1].replace(/\s*\S*$/,'') + '…'; }
+    return lines;
+  }
+  async function shareCard(id){
+    const s = ALL.find(x => x.id===id);
+    try{ await document.fonts.load('40px "Archivo Black"'); await document.fonts.load('30px "IBM Plex Mono"'); await document.fonts.load('60px "Caveat"'); }catch(e){}
+    const W=1080,H=1350, c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+    x.fillStyle='#121212'; x.fillRect(0,0,W,H);
+    for(let i=0;i<9000;i++){ x.fillStyle=`rgba(255,255,255,${Math.random()*.05})`; x.fillRect(Math.random()*W,Math.random()*H,2,2); }
+    x.fillStyle='#ECE9E2'; x.fillRect(60,60,W-120,6);
+    x.fillStyle='#e8401f'; x.beginPath(); x.arc(78,128,12,0,7); x.fill();
+    x.fillStyle='#ECE9E2'; x.font='34px "Archivo Black"'; x.textBaseline='middle'; x.fillText('THE POLITICAL',104,128);
+    const tw = x.measureText('THE POLITICAL ').width; x.fillStyle='#e8401f'; x.fillText('RANT',104+tw,128);
+    const col = {left:'#5b9be8',right:'#e8401f',center:'#8c8a85','state-run':'#e8b800'}[s.lean]||'#8c8a85';
+    x.font='500 28px "IBM Plex Mono"'; const lab = PR.leanLabel(s.lean); const lw = x.measureText(lab).width+34;
+    x.strokeStyle=col; x.lineWidth=3; x.strokeRect(60,220,lw,56); x.fillStyle=col; x.fillText(lab,77,249);
+    x.fillStyle='#8c8a85'; x.fillText(s.source.toUpperCase()+'  ·  '+PR.fmtDate(s.date).toUpperCase(),60+lw+24,249);
+    x.fillStyle='#ECE9E2'; x.font='68px "Archivo Black"'; x.textBaseline='alphabetic';
+    const lines = wrap(x, s.headline, W-120, 9); lines.forEach((l,i) => x.fillText(l,60,400+i*84));
+    const yEnd = 400+lines.length*84;
+    x.fillStyle='#e8b800'; x.font='700 52px "Caveat"'; x.save(); x.translate(60,Math.min(yEnd+50,1130)); x.rotate(-.03); x.fillText('see it from every side →',0,0); x.restore();
+    x.fillStyle='#ECE9E2'; x.fillRect(60,H-150,W-120,3);
+    x.fillStyle='#8c8a85'; x.font='500 28px "IBM Plex Mono"'; x.fillText('thepoliticalrant.com',60,H-90);
+    x.fillText('No ads. No algorithm. Every side.',60,H-50);
+    c.toBlob(async blob => {
+      if(!blob){ toast('Could not make the card'); return; }
+      const file = new File([blob],'political-rant-card.png',{type:'image/png'});
+      try{
+        if(navigator.canShare && navigator.canShare({files:[file]})){ await navigator.share({files:[file], title:'The Political Rant', text:s.headline}); return; }
+      }catch(e){ if(e && e.name==='AbortError') return; }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'political-rant-card.png'; a.click(); toast('Card saved as an image');
+    },'image/png');
+  }
+
+  document.getElementById('dietBox').innerHTML = PR.dietHTML();
+  render();
+</script>
+</body>
+</html>
