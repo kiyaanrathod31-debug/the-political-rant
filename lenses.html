@@ -72,7 +72,7 @@
     <p class="eyebrow"><span class="dot">●</span> Compare the coverage</p>
     <h1>Same story,<br><span class="r">four lenses</span></h1>
     <p class="lead">A headline tells you what happened. The way it's worded tells you who's telling it. Here one event is lined up across the political spectrum, with what everyone agrees on and where they split.</p>
-    <div class="jump"><a class="btn btn-sm" href="#lens">The lens</a><a class="btn btn-sm" href="#blindspots">Blindspots</a></div>
+    <div class="jump"><a class="btn btn-sm" href="#lens">The lenses</a><a class="btn btn-sm" href="#blindspots">Blindspots</a></div>
   </header>
 
   <section id="lens"></section>
@@ -93,22 +93,20 @@
 <script src="site.js"></script>
 <script>
   PR.mountNav('lenses.html'); PR.mountFooter(); PR.initCommon();
-  const lens = LENSES[0];
 
-  const lane = (key, label) => {
+  const lane = (lens, key, label) => {
     const items = lens.voices.filter(v => v.kind==='outlet' && v.lean===key);
     const body = items.length ? items.map(v => `<div class="vc"><div class="src">${PR.esc(v.source)}</div><p>${PR.esc(v.line)}</p><a href="${v.url}" target="_blank" rel="noopener noreferrer" data-lean="${key}">Read it →</a></div>`).join('')
       : `<div class="vc empty">We haven't added a ${label.toLowerCase()} source for this story yet.</div>`;
     return `<div class="lane ${key}"><h3>${label}</h3>${body}</div>`;
   };
 
-  const actors = lens.voices.filter(v => v.kind==='actor');
-  document.getElementById('lens').innerHTML = `
-    <p class="eyebrow">Lens 01 · ${PR.fmtDate(lens.date)}</p>
+  const renderLens = (lens, i) => { const actors = lens.voices.filter(v => v.kind==='actor'); return `<article class="lens-block" data-i="${i}" id="lens-${lens.id}" style="margin-bottom:56px">
+    <p class="eyebrow">Lens ${String(i+1).padStart(2,'0')} · ${PR.fmtDate(lens.date)}</p>
     <h2 class="lens-title">${PR.esc(lens.title)}</h2>
     <p class="lens-sum">${PR.esc(lens.summary)}</p>
 
-    <div class="lanes">${lane('left','Left')}${lane('center','Center')}${lane('right','Right')}${lane('state-run','State-run')}</div>
+    <div class="lanes">${lane(lens,'left','Left')}${lane(lens,'center','Center')}${lane(lens,'right','Right')}${lane(lens,'state-run','State-run')}</div>
 
     <h3 class="hand" style="margin-bottom:14px">And the people in the story</h3>
     <div class="voices">${actors.map(v => `<div class="voice"><h4>${PR.esc(v.voice)}</h4><p>${PR.esc(v.line)}</p><div class="src">${PR.esc(v.source)} · <a href="${v.url}" target="_blank" rel="noopener noreferrer">source →</a></div></div>`).join('')}</div>
@@ -121,23 +119,25 @@
     <div class="ai-box">
       <p class="eyebrow">Want a second opinion on the framing?</p>
       <h3 style="font-family:var(--display);font-size:20px;text-transform:uppercase;margin:6px 0 12px">Ask the AI to compare these voices</h3>
-      <button class="btn solid btn-sm" id="aiBtn">Compare the framing</button>
-      <div class="ai-out" id="aiOut"></div>
+      <button class="btn solid btn-sm aiBtn">Compare the framing</button>
+      <div class="ai-out"></div>
       <p class="caveat">The AI only sees the summaries above, so treat its comparison as a prompt for you to read the originals.</p>
-    </div>`;
+    </div></article>`; };
+  document.getElementById('lens').innerHTML = LENSES.map(renderLens).join('');
 
   document.getElementById('lens').addEventListener('click', e => {
     const a = e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean);
   });
 
-  document.getElementById('aiBtn').onclick = async function(){
-    const out = document.getElementById('aiOut'); this.disabled = true; out.textContent = 'Reading all the voices…';
+  document.querySelectorAll('.aiBtn').forEach(btn => btn.onclick = async function(){
+    const lens = LENSES[+this.closest('.lens-block').dataset.i];
+    const out = this.parentElement.querySelector('.ai-out'); this.disabled = true; out.textContent = 'Reading all the voices…';
     const list = lens.voices.map(v => `- ${v.kind==='outlet' ? v.source+' ('+v.lean+'-leaning)' : v.voice}: ${v.line}`).join('\n');
     const system = `You are a media-literacy assistant for The Political Rant, an Indian political news site. Be strictly neutral between parties. Use plain text only, no markdown, no bullets, no asterisks. Keep it under 170 words.`;
     const msg = `Here is how different voices described the same event: ${lens.title}.\n${list}\n\nIn plain language, explain how the word choices and emphasis differ between these voices, and what a reader should look for in the original articles. Do not say which side is right.`;
     out.textContent = await PR.callWorker([{role:'user',content:msg}], system);
     this.disabled = false; this.textContent = 'Compare again';
-  };
+  });
 
   // ---- blindspots ----
   const byTopic = {};

@@ -15,23 +15,70 @@ const LENSES = [
     "At least 14 of 28 states had to ratify, and the 14th (West Bengal) did so on 10 December."
   ],
   split: [
-    {q: "Does the freeze protect the south?", a: "The Home Minister said in April that delimitation would benefit southern states and shared a state-wise seat breakdown. Others, such as Hans India's opinion headline, argue South India 'remains a minority forever'."},
+    {q: "Does the freeze protect the south?", a: "The Home Minister said in April that delimitation would benefit southern states and shared a state-wise seat breakdown. A Hans India opinion piece headlined 'South India remains a minority forever' argues the debate is now about how legislatures expand and how representation is calculated, and says the revised proposal addresses southern concerns."},
     {q: "Was the ratification a rush or an orderly next step?", a: "The National Herald's headline says NDA states 'rush' to ratify. Swarajya's says the amendment 'moves to the next stage as states fast-track' sessions. The Wire's says it happened 'amid opposition protests'."},
     {q: "Where should the states stand?", a: "Kerala rejected it, backed by both the UDF and the LDF. The DMK backed the Bills after two written assurances. Tamil Nadu's TVK government has not announced a stand."}
   ],
   voices: [
     {kind:"outlet", lean:"left", source:"The Wire", line:"Headline: 'Amid opposition protests, five BJP-ruled states ratify delimitation bill'. It frames the vote as happening over opposition objections.", url:"https://thewire.in/politics/amid-opposition-protests-five-bjp-ruled-states-ratify-delimitation-bill"},
     {kind:"outlet", lean:"left", source:"National Herald", line:"Headline: 'Five NDA states rush to ratify women's quota Bill linked to delimitation'. The word 'rush' and the 'linked to' wording set its tone.", url:"https://www.nationalheraldindia.com/politics/five-nda-states-ratify-womens-reservation-delimitation-bill"},
-    {kind:"outlet", lean:"left", source:"Countercurrents", line:"Runs a piece asking 'What happens to South India if…' and whether South India is being silenced in Parliament.", url:"https://countercurrents.org/2026/12/delimitation-and-the-politics-of-power-is-south-india-being-silenced-in-parliament/"},
+    {kind:"outlet", lean:"left", source:"Countercurrents", line:"Runs a piece titled 'Delimitation and the Politics of Power: Is South India Being Silenced in Parliament?'", url:"https://countercurrents.org/2026/12/delimitation-and-the-politics-of-power-is-south-india-being-silenced-in-parliament/"},
     {kind:"outlet", lean:"center", source:"The Tribune", line:"Headline: 'Delimitation Bill clears 14-state ratification test'. Reports Kerala as the only state to reject it and Gujarat and Odisha walkouts.", url:"https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"},
-    {kind:"outlet", lean:"center", source:"Hans India", line:"Opinion headline: 'Delimitation: South India remains a minority forever'.", url:"https://www.thehansindia.com"},
+    {kind:"outlet", lean:"center", source:"Hans India", line:"Opinion by Dr M Sridhar Acharyulu: says the revised proposal addresses southern concerns after April's failed bill, but that the government must explain its constitutional reasoning and give Parliament time.", url:"https://www.thehansindia.com/hans/opinion/news-analysis/delimitation-south-india-remains-a-minority-forever-1147327"},
     {kind:"outlet", lean:"center", source:"DT Next", line:"Headline: 'NDA states sprint; Tamil Nadu says no word from Centre'. Focuses on the state with no official communication yet.", url:"https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre"},
-    {kind:"outlet", lean:"right", source:"Organiser", line:"Opinion headline: 'Delimitation and the Renewal of India's Representative Democracy'. It frames the package as renewal.", url:"https://organiser.org"},
+    {kind:"outlet", lean:"right", source:"Organiser", line:"Opinion headline: 'Delimitation and the Renewal of India's Representative Democracy'. It frames the package as renewal.", url:"https://organiser.org/2026/12/09/431298/bharat/delimitation-and-the-renewal-of-indias-representative-democracy/"},
     {kind:"outlet", lean:"right", source:"Swarajya", line:"Headline: the amendment 'moves to next stage as states fast-track assembly sessions for ratification'. A procedural, forward-moving framing.", url:"https://swarajyamag.com/politics/constitutional-amendment-enabling-delimitation-womens-quota-moves-to-next-stage-as-states-fast-track-assembly-sessions-for-ratification"},
     {kind:"actor", voice:"The government", source:"India TV, 16 April", line:"Amit Shah said delimitation will benefit southern states and shared a state-wise seat breakdown (the earlier 131st Amendment attempt, which failed 298 to 230).", url:"https://www.indiatvnews.com/news/india/amit-shah-says-delimitation-will-benefit-southern-states-shares-state-wise-seat-breakdown-amid-debate-on-women-reservation-bill-latest-updates-2026-04-16-1037781"},
     {kind:"actor", voice:"Kerala", source:"The Tribune", line:"The Assembly rejected the resolution. The ruling UDF and the opposition LDF both backed rejection.", url:"https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"},
     {kind:"actor", voice:"Opposition in BJP-ruled states", source:"ETV Bharat", line:"In Gujarat AAP opposed and Congress MLAs walked out. In Odisha Congress walked out and the BJD was absent.", url:"https://www.etvbharat.com/en/bharat/10-states-ratify-constitution-amendment-bill-gujarat-holds-special-session-chhattisgarh-passes-it-enn26121001212"},
     {kind:"actor", voice:"Tamil Nadu parties", source:"DT Next", line:"DMK leader MK Stalin said his party backed the Bills after securing two written assurances. The TVK government has not announced a decision.", url:"https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre"}
+  ]
+ },
+ {
+  id: "mathura",
+  title: "Rahul Gandhi's Mathura rally launching Congress's UP campaign",
+  date: "2026-12-11",
+  summary: "On 11 December Rahul Gandhi launched Congress's campaign for the 2027 UP Assembly elections in Mathura, then visited the Banke Bihari temple in Vrindavan. Here is how different outlets and people described it. We have not yet added a right-leaning outlet for this one, so the BJP's own reaction is shown under the people in the story.",
+  agree: [
+    "The rally was held in Mathura on 11 December under the banner 'Haq Ki Ladai' and launched Congress's 2027 UP Assembly election campaign.",
+    "Gandhi repeated his 'vote chori' charge against the BJP and said he faces 45 defamation cases.",
+    "He visited the Banke Bihari temple in Vrindavan after the rally."
+  ],
+  split: [
+    {q: "What was the rally about?", a: "National Herald's headline puts jobs, farmers and electoral reforms first. ETV Bharat's headline puts his claim that the BJP used threats and money against opposition parties first. The Tribune's coverage leads with his claim that elections were manipulated."},
+    {q: "Is the Mathura choice about faith or politics?", a: "ThePrint's pre-rally piece describes it as a 'soft Hindutva' move and as leverage in Congress's alliance talks with the SP. The BJP's Gaurav Bhatia, per Deccan Herald's headline, called Gandhi a 'Dhongi Hindu' trying to deceive people of UP."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"left", source:"National Herald", line:"Headline: 'Rahul Gandhi turns focus to jobs, farmers & electoral reforms in Mathura'. Reports his charges as his allegations and includes few rebuttals from the government or BJP.", url:"https://www.nationalheraldindia.com/politics/rahul-gandhi-mathura-rally-vote-chori-delimitation-farmers-jobs-uttar-pradesh-elections"},
+    {kind:"outlet", lean:"center", source:"The Tribune", line:"Reports his claims that the 2014, 2019 and 2024 elections were manipulated, and notes he did not present evidence for them in the reported part of his speech.", url:"https://www.tribuneindia.com/news/uttar-pradesh/bjp-will-eat-up-all-parties-but-cannot-touch-congress-says-rahul-gandhi-at-mathura-rally/"},
+    {kind:"outlet", lean:"center", source:"ETV Bharat", line:"Headline: 'Rahul Gandhi Visits Banke Bihari Temple, Accuses BJP Of Using Threats And Money To Weaken Opposition'. Also reports BJP criticism of the temple visits by Gandhi and Akhilesh Yadav as politically motivated.", url:"https://www.etvbharat.com/en/bharat/only-congress-mps-resisted-bjp-threats-inducements-during-delimitation-vote-rahul-gandhi-at-mathura-rally-enn26121103957"},
+    {kind:"outlet", lean:"center", source:"ThePrint", line:"Before the rally: Congress sees Mathura as a way to answer the BJP's religious messaging, revive its western UP unit and press for more seats from the SP.", url:"https://theprint.in/politics/soft-hindutva-hard-politics-why-rahul-gandhi-is-taking-congress-to-krishnas-mathura/3119670/"},
+    {kind:"actor", voice:"Rahul Gandhi", source:"ETV Bharat", line:"Alleged that the BJP used threats and inducements during the delimitation vote, said only Congress MPs resisted, and called BJP leaders 'chors' over the Ram temple.", url:"https://www.etvbharat.com/en/bharat/only-congress-mps-resisted-bjp-threats-inducements-during-delimitation-vote-rahul-gandhi-at-mathura-rally-enn26121103957"},
+    {kind:"actor", voice:"The BJP", source:"Deccan Herald", line:"Headline: 'Dhongi Hindu' trying to deceive people of UP: BJP's Gaurav Bhatia slams Rahul Gandhi on Congress' Mathura poll rally.", url:"https://www.deccanherald.com/india/dhongi-hindu-trying-to-deceive-people-of-up-bjps-gaurav-bhatia-slams-rahul-gandhi-on-congresss-mathura-poll-rally-4250566"},
+    {kind:"actor", voice:"UP BJP", source:"ThePrint", line:"Spokesperson Rakesh Tripathi said the Mathura programme was hastily planned and that Congress would not succeed.", url:"https://theprint.in/politics/soft-hindutva-hard-politics-why-rahul-gandhi-is-taking-congress-to-krishnas-mathura/3119670/"}
+  ]
+ },
+ {
+  id: "karnataka",
+  title: "Karnataka's bills on anti-conversion law repeal and use of public property",
+  date: "2026-12-09",
+  summary: "On 9 December Karnataka's Congress government tabled a bill to repeal the 2022 anti-conversion law, alongside another regulating use of government premises and public property. We have no right-leaning outlet on this yet; the BJP's position is shown through what its leaders said, as reported by ThePrint and Siasat.",
+  agree: [
+    "The 2022 law, passed under the previous BJP government, bars conversion by force, fraud or allurement, and repealing it was in Congress's 2023 manifesto.",
+    "The bills were taken up in the Assembly in Belagavi on 9 December.",
+    "The BJP opposes the repeal."
+  ],
+  split: [
+    {q: "Is the public-property bill aimed at the RSS?", a: "ThePrint says it is widely seen as targeting the RSS, which the government denies. Outlook traces it to a dispute over an RSS route march in Chittapur, and the government says it applies to all organisations."},
+    {q: "Why is the government bringing these bills now?", a: "Congress says it is honouring its 2023 manifesto. BJP state president BY Vijayendra called it a diversion from drought relief, and Leader of the Opposition R Ashoka called the repeal 'anti-Hindu'."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"center", source:"ThePrint", line:"Reports the Repeal Bill 2026 was tabled by Krishna Byre Gowda on behalf of Home Minister Priyank Kharge, and that the second bill is widely seen as targeting the RSS, which the government denies.", url:"https://theprint.in/india/bill-to-repeal-bjp-era-anti-conversion-law-tabled-in-karnataka-legislative-assembly/3122017/"},
+    {kind:"outlet", lean:"center", source:"Outlook", line:"Explains the public-space bill, which would formalise a rule that organisations get police and revenue clearance three days before using public property, and traces it to the RSS route march dispute.", url:"https://www.outlookindia.com/national/karnataka-hm-priyank-kharge-to-table-karnataka-bills-on-public-space-use-anti-conversion-law-repeal"},
+    {kind:"outlet", lean:"center", source:"Siasat", line:"Reports sources saying the central BNS and BNSS already cover conversion, and that the public-places bill would apply to all organisations and parties. Also carries the BJP's attacks on CM DK Shivakumar.", url:"https://www.siasat.com/karnataka-moves-to-scrap-anti-conversion-cattle-laws-bjp-targets-cm-3596868/"},
+    {kind:"actor", voice:"Karnataka BJP", source:"ThePrint", line:"R Ashoka called the repeal 'anti-Hindu' and said the BJP would fight it to the end of the session. BY Vijayendra said it diverts attention from farmers' issues, including unpaid drought relief.", url:"https://theprint.in/india/ktaka-bjp-to-oppose-move-to-repeal-anti-conversion-law-calls-it-anti-hindu/3121653/"},
+    {kind:"actor", voice:"Karnataka government", source:"Outlook", line:"Priyank Kharge said on 1 December that 'It is not about any community putting pressure.' The government says the public-space provisions apply to all organisations.", url:"https://www.outlookindia.com/national/karnataka-hm-priyank-kharge-to-table-karnataka-bills-on-public-space-use-anti-conversion-law-repeal"},
+    {kind:"actor", voice:"Christian groups", source:"ThePrint", line:"Minority groups, particularly Christians, have long demanded repeal, alleging the law is used to target their community.", url:"https://theprint.in/india/bill-to-repeal-bjp-era-anti-conversion-law-tabled-in-karnataka-legislative-assembly/3122017/"}
   ]
  }
 ];
