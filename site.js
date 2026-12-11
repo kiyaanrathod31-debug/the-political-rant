@@ -9,7 +9,7 @@ const PR = (() => {
   };
   const NAV = [
     ['index.html','Home'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
-    ['politics101.html','Politics 101'],['about.html','About'],['support.html','Support']
+    ['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['support.html','Support']
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const leanLabel = l => ({left:'LEFT',right:'RIGHT',center:'CENTER','state-run':'STATE-RUN'}[l] || String(l).toUpperCase());

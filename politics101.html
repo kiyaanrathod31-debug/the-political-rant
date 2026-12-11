@@ -8,77 +8,22 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 
 <style>
-  :root{
-    --paper:#121212;
-    --ink:#ECE9E2;
-    --ink-dim:#8c8a85;
-    --rule:#34322e;
-    --red:#e8401f;
-    --yellow:#e8b800;
-    --display: 'Archivo Black', sans-serif;
-    --body: 'IBM Plex Sans', sans-serif;
-    --mono: 'IBM Plex Mono', monospace;
-  }
+  
 
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--body);
-    line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;}
 
-  body::before{
-    content:"";
-    position:fixed; inset:0;
-    pointer-events:none;
-    background-image:radial-gradient(circle, rgba(255,255,255,0.025) 1px, transparent 1px);
-    background-size:3px 3px;
-    z-index:1;
-  }
 
-  .wrap{max-width:680px; margin:0 auto; position:relative; z-index:2;}
 
-  header.masthead{
-    padding:28px 20px 22px;
-    border-bottom:3px solid var(--ink);
-  }
-  .eyebrow-row{
-    font-family:var(--mono); font-size:11px;
-    letter-spacing:0.08em; text-transform:uppercase;
-    color:var(--ink-dim); margin-bottom:14px;
-  }
-  .eyebrow-row .dot{color:var(--red);}
 
-  h1.title{
-    font-family:var(--display);
-    font-size:clamp(32px, 9vw, 46px);
-    line-height:0.95; text-transform:uppercase;
-  }
-  h1.title .rant{color:var(--red);}
-
-  .nav-row{
-    display:flex; gap:16px; margin-top:16px;
-    font-family:var(--mono); font-size:11.5px;
-    letter-spacing:0.04em; text-transform:uppercase; flex-wrap:wrap;
-  }
-  .nav-row a{
-    color:var(--ink-dim); text-decoration:none;
-    border-bottom:1px solid transparent; padding-bottom:2px;
-    transition:all 0.15s ease;
-  }
-  .nav-row a:hover, .nav-row a.active{color:var(--ink); border-bottom-color:var(--red);}
 
   /* ---------- CHAT BOX ---------- */
   .chat-box{
     border:1px solid var(--red);
     background:#1a1a1a;
-    margin:0 20px;
+    margin:0 0 28px;
   }
   .chat-box-header{
     padding:16px 20px;
@@ -178,7 +123,7 @@
   }
 
   /* ---------- CONTENT ---------- */
-  main{padding:36px 20px 80px;}
+  main{padding:6px 0 60px;}
 
   .toc{
     border:1px solid var(--rule);
@@ -205,6 +150,7 @@
   }
 
   h2{
+    text-transform:uppercase;
     font-family:var(--display);
     font-size:clamp(22px, 5vw, 28px);
     line-height:1.15; margin-bottom:16px; scroll-margin-top:24px;
@@ -256,32 +202,22 @@
   .lean-center{color:var(--ink-dim);}
   .lean-state-run{color:#e8b800;}
 
-  footer{
-    padding:30px 20px 50px;
-    border-top:1px solid var(--rule);
-    font-family:var(--mono); font-size:11px;
-    color:var(--ink-dim); line-height:1.7;
-  }
-  footer a{ color:var(--ink); border-bottom:1px solid var(--red); text-decoration:none; }
+
+  a{text-decoration:none}
+  p a,li a,.callout a{border-bottom:1px solid var(--red)}
+  .callout{background:rgba(232,64,31,.06)}
 </style>
 <style>.nav-row{flex-wrap:wrap;row-gap:8px}</style>
 </head>
 <body>
 
-<div class="wrap">
+<div class="page">
+<div class="wrap narrow">
 
-  <header class="masthead">
-    <div class="eyebrow-row"><span class="dot">●</span> POLITICS 101</div>
-    <h1 class="title">THE POLITICAL<br><span class="rant">RANT</span></h1>
-    <nav class="nav-row">
-      <a href="index.html">Home</a>
-      <a href="feed.html">Feed</a>
-      <a href="lenses.html">Lenses</a>
-      <a href="tracker.html">Tracker</a>
-      <a href="politics101.html" class="active">Politics 101</a>
-      <a href="about.html">About Us</a>
-      <a href="support.html">Support Us</a>
-    </nav>
+  <header class="page-head">
+    <p class="eyebrow"><span class="dot">●</span> Learn as you read</p>
+    <h1>Politics <span class="r">101</span></h1>
+    <p class="lead">How Indian politics works, explained from scratch. Ask the AI anything, or read the basics below.</p>
   </header>
 
   <!-- TOP CHAT BOX -->
@@ -477,7 +413,7 @@
   </main>
 
   <!-- BOTTOM CHAT BOX -->
-  <div class="chat-box" id="chat-bottom" style="margin:0 20px 60px;">
+  <div class="chat-box" id="chat-bottom" style="margin:0 0 40px;">
     <div class="chat-box-header">
       <span class="chat-box-icon">&#x1F4AC;</span>
       <span class="chat-box-title">Still have questions? Ask the AI</span>
@@ -503,13 +439,13 @@
     <div class="chat-disclaimer">Answers are a starting point. Always read further for a complete picture.</div>
   </div>
 
-  <footer>
-    <p>This page is a factual overview intended to help readers understand the news, not to advocate for any political position.</p>
-    <p style="margin-top:10px;"><a href="feed.html">← Back to the feed</a></p>
-  </footer>
+  <p class="page-note">This page is a factual overview intended to help readers understand the news, not to advocate for any political position.</p>
+
 
 </div>
-
+</div>
+<script src="site.js"></script>
+<script>PR.mountNav('politics101.html'); PR.mountFooter(); PR.initCommon();</script>
 <script>
   // ── CONFIG — same Worker URL as index.html ────────────────
   const WORKER_URL = 'https://soft-scene-602a.kiyaan-rathod31.workers.dev/';
