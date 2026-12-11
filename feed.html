@@ -38,6 +38,15 @@
   .abtn{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;background:transparent;border:1px solid var(--rule);color:var(--ink-dim);padding:6px 12px;cursor:pointer;transition:.15s}
   .abtn:hover,.abtn.open{border-color:var(--red);color:var(--red)}
   .abtn.open{background:rgba(232,64,31,.06)}
+  .views-panel{display:none;border-top:1px dashed var(--rule);padding:14px 18px 16px}
+  .views-panel.open{display:block}
+  .views-panel h4{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin:0 0 10px;font-weight:600}
+  .view-item{display:block;padding:10px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit}
+  .view-item:last-of-type{border-bottom:0}
+  .view-item .vm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:var(--mono);font-size:11px;color:var(--ink-dim);margin-bottom:4px}
+  .view-item .vh{font-size:14px;line-height:1.4}
+  .view-item:hover .vh{color:var(--red)}
+  .views-note{font-size:12px;color:var(--ink-dim);margin:10px 0 0}
 
   .chat-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;background:#1a1a1a;border-left:2px solid var(--red)}
   .chat-panel.open{max-height:760px}
@@ -118,6 +127,22 @@
       (!q || (s.headline+' '+s.blurb+' '+s.source+' '+s.category).toLowerCase().includes(q)));
   }
 
+  // other stories in this feed on the same event (same topic)
+  function related(s){
+    if(!s.topic) return [];
+    return ALL.filter(o => o.id!==s.id && o.topic===s.topic)
+      .sort((a,b) => (b.lean!==s.lean) - (a.lean!==s.lean));
+  }
+  function viewsPanel(s){
+    const r = related(s); if(!r.length) return '';
+    const leans = new Set([s.lean, ...r.map(o=>o.lean)]);
+    const note = leans.size===1 ? `Every story we have on this is tagged ${PR.leanLabel(s.lean)}, so this feed may be missing other perspectives. It does not mean other outlets ignored it.` : 'These are other stories in our feed on the same event. Read a few before you decide.';
+    return `<div class="views-panel" id="views-${s.id}"><h4>Other coverage of this story</h4>${r.map(o => `
+      <a class="view-item" href="${o.url}" target="_blank" rel="noopener noreferrer" data-lean="${o.lean}">
+        <div class="vm"><span class="source-tag">${PR.esc(o.source)}</span>${PR.leanBadge(o.lean)}<span>· ${PR.fmtDate(o.date)}</span></div>
+        <div class="vh">${PR.esc(o.headline)}</div></a>`).join('')}<p class="views-note">${note}</p></div>`;
+  }
+
   function render(){
     chips();
     const list = visible();
@@ -132,9 +157,11 @@
         </a>
         <div class="actions">
           <a class="read-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">Read on ${PR.esc(s.source)}</a>
+          ${related(s).length ? `<button class="abtn" id="vbtn-${s.id}" data-views="${s.id}">Other views (${related(s).length}) ▾</button>` : ''}
           <button class="abtn" data-share="${s.id}">Share card</button>
           <button class="abtn" id="btn-${s.id}" data-ask="${s.id}">Ask AI ▾</button>
         </div>
+        ${viewsPanel(s)}
         <div class="chat-panel" id="chat-${s.id}"><div class="chat-inner">
           <div class="quick">
             <button data-q="${s.id}" data-t="Explain this to me like I'm 15.">Explain like I'm 15</button>
@@ -153,6 +180,7 @@
   feedEl.addEventListener('click', e => {
     const a = e.target.closest('a[data-lean]');
     if(a && !e.target.closest('[data-leantip]')){ PR.recordRead(a.dataset.lean); document.getElementById('dietBox').innerHTML = PR.dietHTML(); return; }
+    const vw = e.target.closest('[data-views]'); if(vw){ const id=vw.dataset.views; const p=document.getElementById('views-'+id); const o=p.classList.toggle('open'); vw.classList.toggle('open',o); return; }
     const ask = e.target.closest('[data-ask]'); if(ask){ toggleChat(+ask.dataset.ask); return; }
     const sh = e.target.closest('[data-share]'); if(sh){ shareCard(+sh.dataset.share); return; }
     const qb = e.target.closest('[data-q]'); if(qb){ send(+qb.dataset.q, qb.dataset.t); return; }
