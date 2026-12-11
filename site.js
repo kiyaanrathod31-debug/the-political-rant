@@ -32,9 +32,9 @@ const PR = (() => {
     const el = document.createElement('footer');
     el.className = 'site';
     el.innerHTML = `<div class="wrap"><div class="cols">
-      <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>Built and curated by hand. No ads, no algorithm.</div>
+      <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
       <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="tracker.html">Trackers</a></div>
-      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="support.html">Support us</a></div>
+      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
   }
