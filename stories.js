@@ -1,175 +1,231 @@
+// ============================================================
+// THE POLITICAL RANT — STORY FEED
+// Last updated: 11 December 2026
+// ============================================================
+
 const STORIES = [
 
+  // ── DELIMITATION & WOMEN'S RESERVATION ───────────────────
+
   {
-    headline: "Bajrang Dal mob attacks Ahmedabad book readers with bats and iron rods — six injured, FIR filed, three arrested",
-    blurb: "Around 50 people had gathered peacefully at AUDA Garden in Vastrapur on August 27 to read I Am Malala and The Diary of a Young Girl — books recently dropped from Anand Niketan School after VHP and Bajrang Dal protests. At 6 PM a mob of 45-50 men in saffron scarves carrying baseball bats, hockey sticks and iron rods entered the garden. Books were torn, six people were injured including a policeman, and one attacker was caught on camera saying 'Check if they are Muslims by pulling down their pants.' The Bajrang Dal Gujarat social media account confirmed its members were present, saying they had 'explained in Bajrangi language' after their objections were not accepted.",
-    source: "Alt News",
-    url: "https://www.altnews.in/vhp-bajrang-dal-attack-reading-session-in-ahmedabad-tear-malala-anne-frank-books/",
-    category: "national",
-    lean: "left",
-    date: "2026-08-28"
-  },
-  {
-    headline: "How a piece of glass in a school canteen became a book burning in Gujarat — the full story of the Anand Niketan controversy",
-    blurb: "The Ahmedabad crisis began on August 11 when a piece of glass was allegedly found in food at Anand Niketan School's canteen. VHP and Bajrang Dal members joined parent protests, expanding their complaint to the inclusion of I Am Malala and Anne Frank's diary in the school's reading list, labelling both books anti-national because of Malala's Kashmir stance. The school dropped the books. Civil society organised a public reading in protest. The public reading was then attacked. Outlook India traces how a canteen hygiene complaint turned into an assault on readers in a public park.",
-    source: "Outlook India",
-    url: "https://www.outlookindia.com/national/why-did-bajrang-dal-workers-allegedly-assault-a-group-reading-malala-yousafzais-book-in-ahmedabad",
+    headline: "Parliament passes Constitution (132nd Amendment) Bill: Lok Sabha cap raised to 850, 33% women's reservation, seats frozen by state share till 2051",
+    blurb: "The Lok Sabha passed the amendment 363-166 on December 1 along with the Delimitation (Second) Bill, and the Rajya Sabha cleared it 177-65 on December 3. It raises the Lok Sabha cap to 850 (815 for states, 35 for Union Territories) through a uniform 50% increase, reserves 33% of seats for women, uses the 2011 Census as the base and freezes each state's share of seats until 2051. An earlier version, the 131st Amendment, had failed in April by 298-230, short of the 352 votes needed.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com",
     category: "national",
     lean: "center",
-    date: "2026-08-28"
+    date: "2026-12-03"
   },
   {
-    headline: "Bajrang Dal says Malala's Kashmir views make her book anti-national — here is the right-wing case against the school reading list",
-    blurb: "Organiser and the Bajrang Dal's own account frame their objection to I Am Malala not as opposition to reading or education but as a specific objection to a book by someone they describe as having expressed anti-India positions on Kashmir. They argue that a Pakistani national's memoir, which they say frames Kashmiris' interests against India, should not be assigned by an Indian school. The Organiser's coverage describes the reading session as organised by Congress and CJP activists rather than ordinary citizens, and frames the Bajrang Dal's presence as a response to provocation.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/08/29/377571/bharat/malalas-book-reading-in-ahmedabad-sparks-row-bajrang-dal-disrupts-session-over-anti-national-literature-claim/",
-    category: "national",
-    lean: "right",
-    date: "2026-08-28"
-  },
-  {
-    headline: "Opinion — Anne Frank, Malala and the dangerous politics of fearing books",
-    blurb: "An editorial in Nenow argues that removing a Holocaust victim's diary and a Nobel Peace Prize winner's memoir from a school library is an act of spectacular illiteracy masquerading as patriotism. It says VHP and Bajrang Dal members bullying peaceful readers have clearly no relationship with books, education or the ideas their own movement claims to defend. It draws a straight line from book removal to book burning.",
-    source: "Nenow",
-    url: "https://nenow.in/opinion/anne-frank-malala-and-the-dangerous-politics-of-fearing-books.html",
-    category: "opinion",
-    lean: "center",
-    date: "2026-08-30"
-  },
-  {
-    headline: "Opinion — When a public park becomes a crime scene for reading, something fundamental has broken in Gujarat's civic order: ThePrint",
-    blurb: "ThePrint's reporting frames the Vastrapur incident as a test case for the Gujarat government's willingness to protect the right to peaceful assembly and free reading. It notes that journalists from the BBC, Indian Express and Gujarat Samachar were present as witnesses, that the police FIR named specific Bajrang Dal members, and asks whether the state government will pursue the case or allow the attackers to treat leniency as permission.",
-    source: "ThePrint",
-    url: "https://theprint.in/feature/gujarat-ahmedabad-i-am-malala-book-bajrang-dal-vhp/3027543/",
-    category: "opinion",
-    lean: "center",
-    date: "2026-08-29"
-  },
-  {
-    headline: "Census 2027 begins in October 2026 — the first since 2011 and the first ever to include a caste count",
-    blurb: "The Registrar General announced that Census 2027 will begin October 1 with enumeration of hilly areas in J&K, Himachal Pradesh, Uttarakhand and Ladakh, with the rest of the country following from March 2027. For the first time in independent India's history the census will simultaneously count castes. The data will have profound implications for reservation policy, electoral politics and welfare planning.",
-    source: "Akashvani",
-    url: "https://newsonair.gov.in",
-    category: "national",
-    lean: "state-run",
-    date: "2026-08-31"
-  },
-  {
-    headline: "Opinion — The caste census is long overdue and the government deserves credit for finally doing it: OpIndia",
-    blurb: "OpIndia argues that comprehensive caste data is a basic administrative need that successive governments avoided for political reasons. It frames the BJP decision to include caste enumeration as political confidence rather than capitulation to opposition pressure, saying accurate data is the foundation of serious welfare policy.",
-    source: "OpIndia",
-    url: "https://www.opindia.com",
-    category: "opinion",
-    lean: "right",
-    date: "2026-08-31"
-  },
-  {
-    headline: "Opinion — The caste census is welcome, but watch how the data is used and who controls its release: The Wire",
-    blurb: "The Wire welcomes the decision to count castes but raises questions about methodology, timing and transparency. It asks whether all castes and sub-castes will be counted with equal rigour, whether the data will be released before the next general election, and whether there will be independent scrutiny of the collection process.",
-    source: "The Wire",
-    url: "https://thewire.in",
-    category: "opinion",
-    lean: "left",
-    date: "2026-08-31"
-  },
-  {
-    headline: "CDS General Anil Chauhan: Operation Sindoor forced Pakistan to carry out hurried constitutional amendments",
-    blurb: "Chief of Defence Staff General Anil Chauhan said publicly that Operation Sindoor's strategic impact extended beyond the strikes themselves, forcing Islamabad to make rapid constitutional changes in response to the shift in the regional balance of power. He said the operation had redrawn India's deterrence posture in ways that would outlast any ceasefire arrangement.",
-    source: "Akashvani",
-    url: "https://newsonair.gov.in",
-    category: "defence",
-    lean: "state-run",
-    date: "2026-08-28"
-  },
-  {
-    headline: "Oman and Iran hold talks to ease maritime passage through the Strait of Hormuz — India watches closely",
-    blurb: "Oman hosted negotiations between Iranian officials and regional interlocutors aimed at reducing tensions around the Strait of Hormuz, through which a significant share of India's oil imports pass. India has maintained neutrality in the Iran war while managing a domestic energy crisis linked to the strait's partial closure. Any easing of passage would immediately reduce fuel costs for Indian consumers.",
-    source: "Akashvani",
-    url: "https://newsonair.gov.in",
-    category: "world",
-    lean: "state-run",
-    date: "2026-08-31"
-  },
-  {
-    headline: "India-US trade deal cuts tariffs from 50 per cent to 18 per cent — what it means and what it costs",
-    blurb: "The finalised India-US Bilateral Trade Agreement reduces American tariffs on Indian goods from nearly 50 per cent to 18 per cent, part of the Mission 500 initiative to reach USD 500 billion in bilateral trade by 2030. In exchange India has committed to reduce Russian oil imports, increase purchases of US LNG and open sectors including data centres and agriculture to American investment.",
-    source: "Drishti IAS",
-    url: "https://www.drishtiias.com/daily-updates/daily-news-analysis/india-us-trade-deal-2026",
-    category: "economy",
-    lean: "center",
-    date: "2026-08-28"
-  },
-  {
-    headline: "Opinion — The India-US deal is Modi's biggest economic achievement since 1991: Swarajya",
-    blurb: "Swarajya argues the trade agreement is the single most consequential economic deal India has signed since liberalisation in 1991. It frames the tariff reduction as a permanent structural advantage for exporters and says the data centre and energy cooperation provisions will define India's digital and clean energy trajectory for decades.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/topic/india",
-    category: "opinion",
-    lean: "right",
-    date: "2026-08-25"
-  },
-  {
-    headline: "Opinion — The India-US deal is welcome but the Russian oil clause tests India's strategic autonomy: Deloitte",
-    blurb: "Deloitte's India economic analysis notes the deal helps India by restoring export competitiveness but flags that the commitment to reduce Russian crude imports strains ties with Moscow, India's largest defence supplier. It warns that true strategic autonomy means not being cornered by any single partner's requirements.",
-    source: "Deloitte India",
-    url: "https://www.deloitte.com/us/en/insights/topics/economy/asia-pacific/india-economic-outlook.html",
-    category: "opinion",
-    lean: "center",
-    date: "2026-08-26"
-  },
-  {
-    headline: "Monsoon Session ends with 12 bills passed but Lok Sabha functioned at just 19 per cent productivity",
-    blurb: "Both Houses adjourned sine die on August 13 after 19 sittings. Twelve bills were passed including the Anti-Paper Leak Bill, MSME Development Amendment and the Kerala to Keralam renaming bill. The FCRA Amendment was sent to a Joint Parliamentary Committee. Lok Sabha functioned at 19 per cent productivity, Rajya Sabha at 39 per cent.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/amp/markets/capital-market-news/parliament-monsoon-session-ends-with-12-bills-passed-amid-disruptions-126081400121_1.html",
-    category: "national",
-    lean: "center",
-    date: "2026-08-14"
-  },
-  {
-    headline: "Modi's 80th Independence Day speech: Sapta Dhara vision, AI training for one crore youth, semiconductor push",
-    blurb: "PM Modi's 78-minute Red Fort address unveiled a seven-pillar Sapta Dhara framework covering manufacturing, farming, technology, infrastructure, defence, green economy and soft power. He announced AI training for one crore youth, free online coaching for competitive exams and three semiconductor plants already operational with five to eight more in the pipeline. Vande Mataram was sung in full from the Red Fort for the first time in India's independent history.",
-    source: "Tribune India",
-    url: "https://www.tribuneindia.com/news/top-headlines/atmanirbhar-bharat-push-ai-trained-youth-in-pm-modis-sapta-dhara-plan-for-developed-india-by-2047/",
-    category: "national",
-    lean: "center",
-    date: "2026-08-15"
-  },
-  {
-    headline: "India finishes fourth at Commonwealth Games 2026 — boxing leads with a record seven gold medals",
-    blurb: "India won 13 gold, 17 silver and nine bronze medals at the Glasgow Commonwealth Games despite competing without wrestling, badminton, table tennis, hockey and shooting. The boxing team was the standout, winning seven gold medals — the most won by any nation in boxing at a single Commonwealth Games edition.",
-    source: "Olympics.com",
-    url: "https://www.olympics.com/en/news/commonwealth-games-2026-india-medals-tally-winners-table-cwg",
-    category: "national",
-    lean: "center",
-    date: "2026-08-03"
-  },
-  {
-    headline: "Netanyahu calls UK the Islamic Republic of Britain — Burnham summons ambassador",
-    blurb: "Israeli PM Benjamin Netanyahu said the UK had become the first Islamic republic with nuclear weapons after Britain imposed sanctions on Israeli settlement activity. New UK PM Andy Burnham called the remark unacceptable, summoned the Israeli ambassador and said it was an insult to both communities. The diplomatic rupture is the sharpest between the two countries in decades.",
-    source: "NDTV",
-    url: "https://www.ndtv.com",
-    category: "world",
-    lean: "center",
-    date: "2026-08-15"
-  },
-  {
-    headline: "Supreme Court orders RBI to act on digital arrest scams that have stolen crores from elderly Indians",
-    blurb: "The Supreme Court directed the Reserve Bank of India to implement specific countermeasures against digital arrest fraud, in which scammers impersonate police officers in video calls and coerce victims into transferring money. The scam has targeted retired professionals and senior citizens across the country.",
-    source: "Indian News Network",
-    url: "https://www.indianewsnetwork.com",
-    category: "courts",
-    lean: "center",
-    date: "2026-08-15"
-  },
-  {
-    headline: "Assam floods: 68 dead, ten lakh displaced, IAF helicopters dropping supplies to cut-off villages",
-    blurb: "The 2026 Assam floods killed 68 people and displaced over ten lakh across five districts. The Brahmaputra swelled to near-record widths, cutting off hundreds of villages the IAF reached only by helicopter. PM Modi spoke with CM Himanta Biswa Sarma and assured full central support.",
-    source: "Outlook India",
-    url: "https://www.outlookindia.com/national/assam-flood-situation-improves-even-as-toll-rises-to-68-with-two-more-deaths-3",
+    headline: "Odisha and West Bengal ratify the 132nd Amendment on December 10, taking the reported tally to 11 of the 14 states needed",
+    blurb: "Odisha's Assembly ratified the Constitution (132nd Amendment) Bill on December 10 by voice vote, with the Congress and BJD MLAs not backing it, and West Bengal reportedly followed the same day as the 11th state, with a Trinamool faction, the CPI(M) and the Indian Secular Front opposing. Earlier, Assam, Andhra Pradesh, Bihar, Madhya Pradesh and Manipur ratified on December 7, and Mizoram, Meghalaya and Arunachal Pradesh joined on December 9. At least 14 of 28 states must ratify under Article 368 before the President can give assent. The West Bengal count comes from a news digest, so check it against the state's own announcement.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/five-states-ratify-delimitation-linked-womens-quota-amendment-more-in-line-4245427",
     category: "states",
     lean: "center",
-    date: "2026-07-30"
+    date: "2026-12-10"
+  },
+  {
+    headline: "Tamil Nadu still undecided on delimitation: TVK government silent, DMK says it backed the Bills after two written assurances",
+    blurb: "As NDA-ruled states moved to ratify, Tamil Nadu said it had received no official word from the Centre and no special Assembly session was proposed. The state government and the ruling TVK, which recently joined the INDIA bloc, had taken no official decision, though second-rung TVK leaders say the party opposes the bill and Chief Minister C Joseph Vijay has not said so. DMK leader MK Stalin said his party backed the Bills after getting two written assurances.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre",
+    category: "states",
+    lean: "center",
+    date: "2026-12-06"
+  },
+  {
+    headline: "Karnataka: BJP MLAs and MLCs protest overnight inside Vidhana Soudha against Congress bills on RSS activities and repeal of anti-conversion law",
+    blurb: "BJP legislators held an overnight protest inside the Suvarna Vidhana Soudha against two bills brought by the Congress state government, one on RSS activities and one repealing the anti-conversion law.",
+    source: "The News Insight",
+    url: "https://enewsinsight.com/tni-morning-news-headlines-december-11-2026/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-11"
+  },
+  {
+    headline: "West Bengal Assembly unanimously passes resolution to rename the state 'Paschim Banga' in all languages",
+    blurb: "The West Bengal Assembly passed a resolution proposing the name Paschim Banga across all languages. It is a proposal; a formal name change needs action at the Centre.",
+    source: "The News Insight",
+    url: "https://enewsinsight.com/tni-morning-news-headlines-december-11-2026/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10"
+  },
+  {
+    headline: "Maharashtra Assembly unanimously passes exam malpractice bill: up to 10 years in jail, fines up to Rs 10 crore for organised fraud",
+    blurb: "The amendment passed on December 10 proposes jail terms of up to 10 years and fines up to Rs 10 crore for organised exam fraud, with a Special Task Force and fast-track courts.",
+    source: "Indian Opinion",
+    url: "https://indianopinion.org/today-in-india-11-december-2026",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10"
+  },
+  {
+    headline: "NCP (SP) split over the delimitation bill: Rohit Pawar opposes party's support, resigns from organisational posts",
+    blurb: "NCP (SP) MLA Rohit Pawar skipped the faction's dinner meeting in Nagpur on December 9 and opposed its support for the bill. He questioned senior leader Jayant Patil's claim that the party remained with the Opposition, and resigned from all organisational posts.",
+    source: "Indian Opinion",
+    url: "https://indianopinion.org/today-in-india-11-december-2026",
+    category: "national",
+    lean: "center",
+    date: "2026-12-10"
+  },
+  {
+    headline: "Rahul Gandhi to address Mathura rally today; EVM-VVPAT demonstration in Lucknow ahead of 2027 UP polls",
+    blurb: "The Leader of the Opposition is due to address a public rally in Mathura, reportedly launching the next phase of Congress mobilisation ahead of the 2027 Uttar Pradesh Assembly elections. A demonstration of EVMs and VVPATs for the media and recognised parties is also scheduled in Lucknow.",
+    source: "Dainik Jagran English",
+    url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
+    category: "national",
+    lean: "center",
+    date: "2026-12-11"
+  },
+
+  // ── DEFENCE & WORLD ──────────────────────────────────────
+
+  {
+    headline: "Pavan Kapoor named next Foreign Secretary, to replace Vikram Misri on December 30",
+    blurb: "Pavan Kapoor has been named India's next Foreign Secretary and will take over from Vikram Misri on December 30.",
+    source: "Dainik Jagran English",
+    url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
+    category: "world",
+    lean: "center",
+    date: "2026-12-10"
+  },
+  {
+    headline: "PM Modi in Canada Dec 11-12, first bilateral visit since 2015; India-Czech ties upgraded to strategic partnership",
+    blurb: "Modi's Canada visit includes talks with PM Mark Carney in Ottawa on December 12 on trade, energy, critical minerals and defence, plus a meeting with the diaspora in Toronto. Earlier, in Prague, India and the Czech Republic upgraded ties to a strategic partnership and set a five-year goal to triple bilateral trade after talks with Czech PM Andrej Babis.",
+    source: "Dainik Jagran English",
+    url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
+    category: "world",
+    lean: "center",
+    date: "2026-12-11"
+  },
+  {
+    headline: "Gujarat ATS arrests three in alleged terror conspiracy and online radicalisation case; 49 arrested across 8 states over fake government apps",
+    blurb: "Gujarat ATS arrested three people in an alleged terror conspiracy and online radicalisation case, and 49 arrests were made across eight states over fake government apps, with Home Minister Amit Shah urging cyber safety.",
+    source: "Dainik Jagran English",
+    url: "https://english.dainikjagranmpcg.com/top-stories/december-11-2026-top-national-and-international-news/article-50386",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-10"
+  },
+  {
+    headline: "Special NIA court in Ahmedabad rejects Lawrence Bishnoi's plea for interim bail to attend his father's last rites",
+    blurb: "A special NIA court in Ahmedabad rejected Lawrence Bishnoi's plea for 15 days' interim bail to attend his father's funeral rites, with the funeral delayed for a third day.",
+    source: "The News Insight",
+    url: "https://enewsinsight.com/tni-morning-news-headlines-december-11-2026/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-10"
+  },
+
+  {
+    headline: "Opinion: Delimitation: South India remains a minority forever",
+    blurb: "Hans India carries a piece arguing that even with the freeze on each state's share until 2051, southern states stay a permanent minority in the Lok Sabha because the bigger northern states keep the larger bloc of seats.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com",
+    category: "opinion",
+    lean: "center",
+    date: "2026-12-08"
+  },
+  {
+    headline: "Opinion: Delimitation and the Renewal of India's Representative Democracy",
+    blurb: "Organiser, the RSS-linked weekly, argues the delimitation package renews representative democracy by expanding the House and bringing women's reservation into effect, and presents the freeze as a way to protect the shares of all states.",
+    source: "Organiser",
+    url: "https://organiser.org",
+    category: "opinion",
+    lean: "right",
+    date: "2026-12-09"
+  },
+  {
+    headline: "Opinion: Newslaundry's Shivasundar on what the delimitation law really means",
+    blurb: "Newslaundry runs a critical column on the delimitation package and the way it was pushed through Parliament within days, questioning whether a 2011 Census base and a 2051 freeze really answer the concerns of states worried about losing political weight.",
+    source: "Newslaundry",
+    url: "https://www.newslaundry.com",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-06"
+  },
+  {
+    headline: "Opinion: Free Press Journal's Ali Chougule weighs the delimitation deal",
+    blurb: "Free Press Journal's Ali Chougule looks at the delimitation and women's reservation package, weighing its promise of more women in the House against the federal anxieties around seat distribution.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in",
+    category: "opinion",
+    lean: "center",
+    date: "2026-12-07"
+  },
+  {
+    headline: "Opinion: Countercurrents and the left critique of the 850-seat Lok Sabha",
+    blurb: "Left-leaning Countercurrents is critical of the amendment, questioning the speed of passage and what an enlarged House means for states that fear losing voice in national decisions.",
+    source: "Countercurrents",
+    url: "https://countercurrents.org/2026/12/delimitation-and-the-politics-of-power-is-south-india-being-silenced-in-parliament/",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-05"
+  },
+  {
+    headline: "Opinion: ThePrint's R Jagannathan on the politics of the delimitation deal",
+    blurb: "R Jagannathan, writing in ThePrint, examines the politics behind the delimitation package and why it cleared Parliament this time after the April attempt failed.",
+    source: "ThePrint",
+    url: "https://theprint.in",
+    category: "opinion",
+    lean: "right",
+    date: "2026-12-04"
+  },
+
+  // ── ECONOMY ──────────────────────────────────────────────
+
+  {
+    headline: "RBI hikes repo rate by 50 bps to 6.00% as October inflation hits 6.1%",
+    blurb: "The Reserve Bank of India raised its policy repo rate by 50 basis points to 6.00% on December 4. Retail inflation for October was 6.1%. A hike of this size means loans linked to the repo rate, including home loans, are likely to get costlier.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-04"
+  },
+
+  // ── COURTS ───────────────────────────────────────────────
+
+  {
+    headline: "Supreme Court five-judge bench hears challenge to 2023 law on appointing the Chief Election Commissioner and ECs",
+    blurb: "A five-judge bench is hearing the challenge to the 2023 law governing appointments of the CEC and Election Commissioners. The next hearing is on January 19. Notice has also been issued on a plea against the appointment of CEC Gyanesh Kumar.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-08"
+  },
+
+  // ── STATES ───────────────────────────────────────────────
+
+  {
+    headline: "Ladakh hill council polls: Congress wins 50 seats, BJP 20, NC 4, Independents 21-23",
+    blurb: "Results of the Ladakh hill council elections on December 6 gave Congress 50 seats, the BJP 20 and the National Conference 4, while Independents won between 21 and 23. Congress claims it as a strong showing in a region that has been at the centre of political debate.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com",
+    category: "states",
+    lean: "left",
+    date: "2026-12-07"
+  },
+  {
+    headline: "Odisha: Balasore hooch tragedy toll reaches about 42; opposition demands Excise Minister's resignation",
+    blurb: "About 42 people have died in the Balasore illicit liquor tragedy, and officials count roughly 150 deaths across nine incidents in Odisha this year. On December 10 the opposition demanded Excise Minister Prithiviraj Harichandan's resignation over the Simulia hooch tragedy.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com",
+    category: "states",
+    lean: "center",
+    date: "2026-12-05"
+  },
+  {
+    headline: "Winter Session of Parliament set for December 21 to 30",
+    blurb: "Parliament's Winter Session will run from December 21 to 30, with the delimitation package's ratification by states, inflation and the Supreme Court's election-commission hearing expected to dominate the political conversation.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com",
+    category: "national",
+    lean: "center",
+    date: "2026-12-09"
   }
 
 ];
