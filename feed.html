@@ -7,7 +7,7 @@
 <meta name="description" content="Every headline tagged by outlet lean. Search, filter, explain, and share.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <style>
   .feed-head{padding:40px 0 20px;border-bottom:3px solid var(--ink)}
@@ -211,7 +211,7 @@ Rules: be neutral and fair to supporters and critics of every party, use plain l
   }
   async function shareCard(id){
     const s = ALL.find(x => x.id===id);
-    try{ await document.fonts.load('40px "Archivo Black"'); await document.fonts.load('30px "IBM Plex Mono"'); await document.fonts.load('60px "Caveat"'); }catch(e){}
+    try{ await document.fonts.load('40px "Archivo Black"'); await document.fonts.load('30px "IBM Plex Mono"'); await document.fonts.load('600 40px "Space Grotesk"'); }catch(e){}
     const W=1080,H=1350, c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
     x.fillStyle='#121212'; x.fillRect(0,0,W,H);
     for(let i=0;i<9000;i++){ x.fillStyle=`rgba(255,255,255,${Math.random()*.05})`; x.fillRect(Math.random()*W,Math.random()*H,2,2); }
@@ -226,10 +226,10 @@ Rules: be neutral and fair to supporters and critics of every party, use plain l
     x.fillStyle='#ECE9E2'; x.font='68px "Archivo Black"'; x.textBaseline='alphabetic';
     const lines = wrap(x, s.headline, W-120, 9); lines.forEach((l,i) => x.fillText(l,60,400+i*84));
     const yEnd = 400+lines.length*84;
-    x.fillStyle='#e8b800'; x.font='700 52px "Caveat"'; x.save(); x.translate(60,Math.min(yEnd+50,1130)); x.rotate(-.03); x.fillText('see it from every side →',0,0); x.restore();
+    x.fillStyle='#e8b800'; x.font='600 38px "Space Grotesk"'; x.save(); x.translate(60,Math.min(yEnd+50,1130)); x.rotate(-.03); x.fillText('See it from every side →',0,0); x.restore();
     x.fillStyle='#ECE9E2'; x.fillRect(60,H-150,W-120,3);
     x.fillStyle='#8c8a85'; x.font='500 28px "IBM Plex Mono"'; x.fillText('thepoliticalrant.com',60,H-90);
-    x.fillText('No ads. No algorithm. Every side.',60,H-50);
+    x.fillText('No algorithms. Just different views.',60,H-50);
     c.toBlob(async blob => {
       if(!blob){ toast('Could not make the card'); return; }
       const file = new File([blob],'political-rant-card.png',{type:'image/png'});

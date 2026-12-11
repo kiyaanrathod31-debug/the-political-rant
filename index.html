@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Political Rant — India's politics, from every side of the room</title>
-<meta name="description" content="A hand-curated home for Indian politics: headlines from left, right and center, side-by-side comparisons, blindspots, live trackers and plain-English explainers.">
+<meta name="description" content="India's political news from left, right and center, side by side. No algorithms, just different views. And a place to learn how politics works while you read.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Caveat:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <style>
   .hero{padding:54px 0 40px;position:relative}
@@ -16,7 +16,7 @@
   .hero .sub{font-size:18px;color:var(--ink-dim);max-width:44ch;margin:22px 0 26px}
   .hero .sub b{color:var(--ink);font-weight:600}
   .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .aside-note{position:absolute;font-family:var(--hand);font-size:25px;color:var(--yellow);transform:rotate(-6deg);line-height:1}
+  .aside-note{position:absolute;font-family:var(--hand);font-size:16px;font-weight:600;color:var(--yellow);transform:rotate(-4deg);line-height:1;letter-spacing:.02em}
   .today{padding:26px 24px 64px}
   .today .eyebrow{color:#6b675d}
   .today h3{font-family:var(--display);font-size:22px;line-height:1.15;margin:10px 0 12px}
@@ -26,7 +26,7 @@
 
   section.blk{padding:64px 0 0}
   .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:28px;flex-wrap:wrap}
-  .sec-head .hand{font-size:26px;transform:rotate(-2deg)}
+  .sec-head .hand{font-size:16px}
 
   /* big story + meter */
   .bigstory{display:grid;grid-template-columns:1.3fr 1fr;gap:0;border:2px solid var(--ink)}
@@ -41,6 +41,11 @@
   .meter i{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--yellow)}
   .meter-cap{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.05em}
 
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .duo .pane{border:1px solid var(--rule);background:var(--paper-raised);padding:28px 26px}
+  .duo .pane .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+  .duo .pane h3{font-family:var(--display);font-size:22px;line-height:1.15;text-transform:uppercase;margin:10px 0 10px}
+  .duo .pane p{font-size:15px;color:var(--ink-dim);margin-bottom:16px}
   /* steps */
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
   .step{background:var(--paper-raised);border:1px solid var(--rule);padding:26px 22px 24px;position:relative}
@@ -74,10 +79,10 @@
   .note{padding:36px 32px 52px}
   .note h3{font-family:var(--display);font-size:24px;line-height:1.1;margin-bottom:14px;text-transform:uppercase}
   .note p{font-size:15.5px;margin-bottom:12px;color:#2c2a26}
-  .note .sign{font-family:var(--hand);font-size:34px;color:var(--red);transform:rotate(-3deg);display:inline-block;margin-top:4px}
+  .note .sign{font-family:var(--hand);font-size:17px;font-weight:600;color:var(--red);display:inline-block;margin-top:6px}
 
   @media(max-width:860px){
-    .hero-grid,.bigstory,.two{grid-template-columns:1fr}
+    .hero-grid,.bigstory,.two,.duo{grid-template-columns:1fr}
     .bigstory .l{border-right:0;border-bottom:2px solid var(--ink)}
     .steps{grid-template-columns:1fr}
     .tools{grid-template-columns:1fr}
@@ -97,14 +102,14 @@
       <div>
         <p class="eyebrow greet" id="greet"></p>
         <h1 class="big">The<br>Political<br><span class="rant scribble">Rant</span></h1>
-        <p class="sub">India's politics, <b>from every side of the room.</b> One person reads the left, the right and the middle, so you can see how the same day looks from each seat.</p>
+        <p class="sub">India's politics, <b>from every side of the room.</b> Read the left, the right and the middle side by side, with no algorithm deciding what you see, and learn how politics works while you do.</p>
         <div class="cta">
           <a class="btn solid" href="feed.html">Read today's feed →</a>
           <a class="btn" href="lenses.html">One story, four lenses</a>
         </div>
       </div>
       <div style="position:relative">
-        <span class="aside-note" style="top:-34px;left:-26px">fresh tonight ↓</span>
+        <span class="aside-note" style="top:-34px;left:-26px">Fresh tonight ↓</span>
         <div class="scrap today tilt-r" id="today"></div>
       </div>
     </div>
@@ -113,7 +118,7 @@
   <main class="wrap">
 
     <section class="blk reveal">
-      <div class="sec-head"><h2 class="sec">The big one <span class="mark">right now</span></h2><span class="hand">tracked state by state →</span></div>
+      <div class="sec-head"><h2 class="sec">The big one <span class="mark">right now</span></h2><span class="hand">Tracked state by state →</span></div>
       <div class="bigstory">
         <div class="l" id="bigL"></div>
         <div class="r" id="bigR"></div>
@@ -121,11 +126,19 @@
     </section>
 
     <section class="blk reveal">
-      <div class="sec-head"><h2 class="sec">How this works</h2><span class="hand">no algorithm, promise</span></div>
+      <div class="sec-head"><h2 class="sec">News, and a <span class="mark">classroom</span></h2></div>
+      <div class="duo">
+        <div class="pane"><span class="tag">Stay informed</span><h3>The day's politics, every side</h3><p>Headlines from left, right, center and state-run outlets, each tagged so you know whose voice you're hearing, with live trackers for the stories that matter.</p><a class="btn btn-sm" href="feed.html">Open the feed →</a></div>
+        <div class="pane"><span class="tag">Understand it</span><h3>Learn politics as you read</h3><p>New to all this? Politics 101 explains parties, Parliament, elections and the media from scratch, and an AI explainer is one tap away on every story.</p><a class="btn btn-sm" href="politics101.html">Start Politics 101 →</a></div>
+      </div>
+    </section>
+
+    <section class="blk reveal">
+      <div class="sec-head"><h2 class="sec">How this works</h2><span class="hand">No algorithms. Just different views.</span></div>
       <div class="steps">
         <div class="step"><div class="no">1</div><h3>Read every side</h3><p>Every headline is tagged left, right, center or state-run, so you always know whose voice you're hearing.</p></div>
         <div class="step"><div class="no">2</div><h3>Put them side by side</h3><p>The Lenses page lines up one story across outlets and shows what everyone agrees on and where they split.</p></div>
-        <div class="step"><div class="no">3</div><h3>Ask anything</h3><p>Lost on a term like Article 368? Every story has an AI explainer that stays neutral and keeps it simple.</p></div>
+        <div class="step"><div class="no">3</div><h3>Learn as you read</h3><p>Lost on a term like Article 368? Every story has an AI explainer, and Politics 101 teaches the basics from scratch.</p></div>
       </div>
     </section>
 
@@ -157,8 +170,8 @@
           <p class="eyebrow" style="color:#6b675d;margin-bottom:8px">A note from the desk</p>
           <h3>Why this exists</h3>
           <p>I got tired of seeing one version of every story. A headline reads one way on one channel and the opposite on another, and both feel true by the time they reach the family WhatsApp group.</p>
-          <p>So this is my attempt: read everything, tag who said it, put it side by side, and let people decide. No ads, no algorithm, no one paying for a nicer headline. It's one person with a lot of tabs open, so if I get something wrong, tell me.</p>
-          <span class="sign">— the person behind the Rant</span>
+          <p>So this is my attempt: show everything, tag who said it, put it side by side, and let people decide. No ads, no algorithms, no one paying for a nicer headline, just different views. It's also meant to be a place where you learn how politics works while you follow the news. If I get something wrong, tell me.</p>
+          <span class="sign">— The person behind the Rant</span>
         </div>
       </div>
     </section>

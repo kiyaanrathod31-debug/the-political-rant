@@ -7,7 +7,7 @@
   --rule:#34322e; --red:#e8401f; --yellow:#e8b800; --green:#2f8f5b; --blue:#5b9be8;
   --scrap:#e9e3d3; --scrap-ink:#1b1a18;
   --display:'Archivo Black',sans-serif; --body:'IBM Plex Sans',sans-serif;
-  --mono:'IBM Plex Mono',monospace; --hand:'Caveat',cursive; --type:'Special Elite','IBM Plex Mono',monospace;
+  --mono:'IBM Plex Mono',monospace; --hand:'Space Grotesk','IBM Plex Sans',sans-serif; --type:'Special Elite','IBM Plex Mono',monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -56,7 +56,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;back
 h1.big{font-family:var(--display);text-transform:uppercase;line-height:.9;letter-spacing:-.015em;font-size:clamp(46px,12.5vw,118px)}
 h1.big .rant{color:var(--red);position:relative;display:inline-block}
 h2.sec{font-family:var(--display);font-size:clamp(26px,5vw,40px);line-height:1.02;text-transform:uppercase;letter-spacing:-.01em}
-.hand{font-family:var(--hand);font-size:24px;line-height:1.05;color:var(--yellow);font-weight:700}
+.hand{font-family:var(--hand);font-size:17px;line-height:1.25;color:var(--yellow);font-weight:600;letter-spacing:.01em}
 .mark{background:linear-gradient(transparent 58%,rgba(232,184,0,.55) 58%,rgba(232,184,0,.55) 92%,transparent 92%);padding:0 3px;color:inherit}
 .scribble{position:relative;display:inline-block}
 .scribble::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-10px;height:12px;
