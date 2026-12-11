@@ -29,7 +29,7 @@ const TRACKER = {
   assent: "As of 11 December reports, President Droupadi Murmu had not yet given assent. The Centre can forward the bill to her now. After she signs it, a Delimitation Commission will be set up. Delhi also voted to ratify on 11 Dec, but as a Union Territory it does not count.",
   watch: [
     {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Runs 21 to 30 December."},
-    {title:"Supreme Court: CEC and Election Commissioners appointment law", date:"2027-01-19", note:"A five-judge bench is hearing the challenge to the 2023 law. Notice was also issued on a plea against CEC Gyanesh Kumar's appointment."},
+    {title:"Supreme Court: CEC and Election Commissioners appointment law", date:"2027-01-19", note:"A five-judge bench is hearing the challenge to the 2023 law."},
     {title:"Foreign Secretary changes", date:"2026-12-30", note:"Pavan Kapoor takes over from Vikram Misri."}
   ]
 };
