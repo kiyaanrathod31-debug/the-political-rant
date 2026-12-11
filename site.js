@@ -9,7 +9,7 @@ const PR = (() => {
   };
   const NAV = [
     ['index.html','Home'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
-    ['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['support.html','Support']
+    ['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['profile.html','My reading'],['support.html','Support']
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const leanLabel = l => ({left:'LEFT',right:'RIGHT',center:'CENTER','state-run':'STATE-RUN'}[l] || String(l).toUpperCase());
@@ -33,7 +33,7 @@ const PR = (() => {
     el.className = 'site';
     el.innerHTML = `<div class="wrap"><div class="cols">
       <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
-      <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="tracker.html">Trackers</a></div>
+      <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
       <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
@@ -45,10 +45,29 @@ const PR = (() => {
     try { return JSON.parse(localStorage.getItem(DK)) || {left:0,center:0,right:0,'state-run':0}; }
     catch(e){ return {left:0,center:0,right:0,'state-run':0}; }
   }
-  function recordRead(lean){
-    try { const d = getDiet(); d[lean] = (d[lean]||0)+1; localStorage.setItem(DK, JSON.stringify(d)); } catch(e){}
+  // ---- reading log (stored only in this browser) ----
+  const LK = 'pr_log_v1', NK = 'pr_name_v1';
+  function getLog(){ try{ const l = JSON.parse(localStorage.getItem(LK)); return Array.isArray(l) ? l : []; }catch(e){ return []; } }
+  function metaFor(url){
+    try{
+      if(typeof STORIES !== 'undefined'){ const s = STORIES.find(x => x.url === url); if(s) return {title:s.headline, source:s.source, topic:s.topic||''}; }
+      if(typeof LENSES !== 'undefined'){ for(const l of LENSES){ const v = l.voices.find(x => x.url === url); if(v) return {title:(v.source+': '+(v.line||'')).slice(0,140), source:v.source, topic:l.id}; } }
+    }catch(e){}
+    return null;
   }
-  function resetDiet(){ try{ localStorage.removeItem(DK);}catch(e){} }
+  function recordRead(lean, a){
+    try { const d = getDiet(); d[lean] = (d[lean]||0)+1; localStorage.setItem(DK, JSON.stringify(d)); } catch(e){}
+    try {
+      if(!a || !a.href) return;
+      const m = metaFor(a.getAttribute('href')) || {title:(a.textContent||'').trim().slice(0,140) || a.hostname, source:a.hostname.replace(/^www\./,''), topic:''};
+      const log = getLog(); log.push({t:Date.now(), url:a.href, title:m.title, source:m.source, topic:m.topic, lean});
+      localStorage.setItem(LK, JSON.stringify(log.slice(-500)));
+    } catch(e){}
+  }
+  function clearLog(){ try{ localStorage.removeItem(LK);}catch(e){} }
+  function getName(){ try{ return localStorage.getItem(NK) || ''; }catch(e){ return ''; } }
+  function setName(n){ try{ n ? localStorage.setItem(NK, n) : localStorage.removeItem(NK); }catch(e){} }
+  function resetDiet(){ try{ localStorage.removeItem(DK); localStorage.removeItem(LK);}catch(e){} }
   function dietHTML(){
     const d = getDiet(); const keys = ['left','center','right','state-run'];
     const total = keys.reduce((a,k)=>a+(d[k]||0),0);
@@ -86,5 +105,5 @@ const PR = (() => {
     } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
   }
 
-  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,getDiet,recordRead,resetDiet,dietHTML,callWorker,initCommon};
+  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,initCommon};
 })();

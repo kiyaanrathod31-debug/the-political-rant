@@ -179,7 +179,7 @@
   // record reads (links), but not when tapping the lean badge
   feedEl.addEventListener('click', e => {
     const a = e.target.closest('a[data-lean]');
-    if(a && !e.target.closest('[data-leantip]')){ PR.recordRead(a.dataset.lean); document.getElementById('dietBox').innerHTML = PR.dietHTML(); return; }
+    if(a && !e.target.closest('[data-leantip]')){ PR.recordRead(a.dataset.lean, a); document.getElementById('dietBox').innerHTML = PR.dietHTML(); return; }
     const vw = e.target.closest('[data-views]'); if(vw){ const id=vw.dataset.views; const p=document.getElementById('views-'+id); const o=p.classList.toggle('open'); vw.classList.toggle('open',o); return; }
     const ask = e.target.closest('[data-ask]'); if(ask){ toggleChat(+ask.dataset.ask); return; }
     const sh = e.target.closest('[data-share]'); if(sh){ shareCard(+sh.dataset.share); return; }

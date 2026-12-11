@@ -126,7 +126,7 @@
   document.getElementById('lens').innerHTML = LENSES.map(renderLens).join('');
 
   document.getElementById('lens').addEventListener('click', e => {
-    const a = e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean);
+    const a = e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean, a);
   });
 
   document.querySelectorAll('.aiBtn').forEach(btn => btn.onclick = async function(){
@@ -154,7 +154,7 @@
     col('left','Only the left covered','the right side of the room is quiet', groups.left, 'Nothing right now.') +
     col('right','Only the right covered','the left side of the room is quiet', groups.right, 'Nothing right now.') +
     col('both','Both sides covered','the loudest arguments', groups.both, 'Nothing right now.');
-  document.getElementById('bsGrid').addEventListener('click', e => { const a=e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean); });
+  document.getElementById('bsGrid').addEventListener('click', e => { const a=e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean, a); });
 </script>
 </body>
 </html>

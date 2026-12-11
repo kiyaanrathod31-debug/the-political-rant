@@ -165,7 +165,7 @@
         <div>
           <h2 class="sec" style="margin-bottom:8px">Your reading <span class="mark">diet</span></h2>
           <p class="eyebrow" style="margin-bottom:18px">Stays on your device. Nobody sees it, not even us.</p>
-          <div class="card-plain"><div id="dietBox"></div><button class="btn btn-sm" style="margin-top:16px" id="resetDiet">Reset</button></div>
+          <div class="card-plain"><div id="dietBox"></div><button class="btn btn-sm" style="margin-top:16px" id="resetDiet">Reset</button> <a class="btn btn-sm" style="margin-top:16px" href="profile.html">See your full reading profile →</a></div>
         </div>
         <div class="scrap note tilt-l">
           <p class="eyebrow" style="color:#6b675d;margin-bottom:8px">A note from the desk</p>
@@ -227,7 +227,7 @@
       ${PR.leanBadge(s.lean)}
     </a>`).join('');
   document.getElementById('fresh').addEventListener('click', e => {
-    const a = e.target.closest('a[data-lean]'); if(a && !e.target.closest('[data-leantip]')) PR.recordRead(a.dataset.lean);
+    const a = e.target.closest('a[data-lean]'); if(a && !e.target.closest('[data-leantip]')) PR.recordRead(a.dataset.lean, a);
   });
 
   // diet
