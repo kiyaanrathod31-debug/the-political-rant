@@ -16,7 +16,7 @@ const TRACKER = {
     WB:{n:"West Bengal",s:"ratified",d:"10 Dec",note:"The 14th state, which crossed the threshold."},
     GA:{n:"Goa",s:"scheduled",d:"11 Dec",note:"Was scheduled for 11 Dec. We could not find the result yet."}, HR:{n:"Haryana",s:"ratified",d:"11 Dec",note:"49 for, 38 against. Congress and INLD MLA Arjun Chautala voted no."}, NL:{n:"Nagaland",s:"scheduled",d:"12 Dec",note:"Assembly discussion scheduled for 12 Dec."},
     RJ:{n:"Rajasthan",s:"ratified",d:"11 Dec",note:"Voice vote after more than nine hours of debate."}, SK:{n:"Sikkim",s:"ratified",d:"11 Dec",note:"Adopted unanimously in the 32-member House."},
-    TR:{n:"Tripura",s:"ratified",d:"11 Dec",note:"Resolution moved by CM Manik Saha."}, UP:{n:"Uttar Pradesh",s:"scheduled",d:"11 Dec",note:"Was scheduled for 11 Dec. We could not find the result yet."},
+    TR:{n:"Tripura",s:"ratified",d:"11 Dec",note:"Resolution moved by CM Manik Saha."}, UP:{n:"Uttar Pradesh",s:"scheduled",d:"12 Dec",note:"Session opened 11 Dec; Speaker said bills would be discussed and voted on day two (12 Dec). No result found yet."},
     KL:{n:"Kerala",s:"rejected",d:"",note:"Assembly rejected the resolution. Backed by both the UDF and the LDF."},
     TN:{n:"Tamil Nadu",s:"undecided",d:"",note:"No special session proposed. TVK government has not announced a stand, DMK backed the Bills after two written assurances."},
     HP:{n:"Himachal Pradesh",s:"unknown"}, JH:{n:"Jharkhand",s:"unknown"}, KA:{n:"Karnataka",s:"unknown"}, PB:{n:"Punjab",s:"unknown"}, TG:{n:"Telangana",s:"unknown"}
