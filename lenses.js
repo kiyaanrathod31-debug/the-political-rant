@@ -132,5 +132,27 @@ const LENSES = [
     {kind:"actor", voice:"Some Sikh groups", source:"Al Jazeera", line:"Groups including the World Sikh Organization of Canada objected to the rally and say the community faces intimidation from Indian agents.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"actor", voice:"Indian government", source:"Al Jazeera", line:"Denies involvement and calls the allegations 'absurd and baseless'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"}
   ]
+ },
+ {
+  id: "tmc-convoy",
+  title: "The attack on Abhishek Banerjee's convoy",
+  date: "2026-12-12",
+  summary: "On 12 December Trinamool MP Abhishek Banerjee's convoy was attacked at Joka, near Kolkata, as he travelled to answer a police summons. Police later stopped Mamata Banerjee's convoy on its way there. The facts are still developing.",
+  agree: [
+    "The convoy was attacked in the Joka area on 12 December.",
+    "Banerjee was heading to the Diamond Harbour police superintendent's office in a case about health camps.",
+    "A woman was reported injured, with protesters alleging a convoy vehicle hit her."
+  ],
+  split: [
+    {q: "Who was behind it?", a: "Banerjee and the Trinamool blame the BJP. The BJP denies any role, and protesters quoted by OpIndia linked their anger to violence during Trinamool's rule."},
+    {q: "What do the headlines put first?", a: "Scroll's carries the Trinamool's allegation that the BJP 'planted hooligans'. ThePrint's later report leads with the two arrests after the woman's injury. OpIndia's pairs the Trinamool's blame with the protesters' account of the woman being hit."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'Bengal: Abhishek Banerjee’s convoy attacked near Kolkata, TMC alleges BJP ‘planted hooligans’'.", url:"https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans"},
+    {kind:"outlet", lean:"center", source:"ThePrint", line:"Reports the arrest of a convoy driver and a security team member, and a police case against at least 20 unidentified people.", url:"https://theprint.in/india/two-arrested-after-woman-injured-in-abhishek-banerjees-convoy-police-book-20-unidentified-persons/3125064/"},
+    {kind:"outlet", lean:"right", source:"OpIndia", line:"Reports Banerjee's allegation against BJP workers alongside protesters' allegation that his convoy hit a woman.", url:"https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/"},
+    {kind:"actor", voice:"Mamata Banerjee", source:"Free Press Journal", line:"Called the police stopping her convoy an illegal detention and said she would go to court.", url:"https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee"},
+    {kind:"actor", voice:"West Bengal government", source:"Free Press Journal", line:"Chief Minister Suvendu Adhikari said a case would be filed against Mamata Banerjee for blocking the road.", url:"https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee"}
+  ]
  }
 ];
