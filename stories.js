@@ -5,14 +5,64 @@
 
 const STORIES = [
   {
-    headline: "UP Assembly takes up the delimitation resolution amid Samajwadi Party protests",
-    blurb: "Chief Minister Yogi Adityanath placed the resolution to ratify the 132nd Amendment before the Assembly on December 12, according to Amar Ujala's live coverage (in Hindi). SP MLAs entered the well, demanding a debate on recruitment exam irregularities first, and SP's Shivpal Singh Yadav said the party opposes delimitation as currently framed and wants 50% representation for women. Adityanath called SP's ideology anti-women. No vote result had been reported as of 12:07 pm IST.",
-    source: "Amar Ujala",
-    url: "https://www.amarujala.com/live/lucknow/up-legislature-session-132nd-constitutional-amendment-to-be-ratified-today-cm-yogi-to-move-the-motion-in-sup-2026-12-12",
+    headline: "President Murmu gives assent to the delimitation and women's quota laws",
+    blurb: "President Droupadi Murmu gave assent on December 12 to the delimitation law and two related bills, and the Centre issued the gazette the same day, IANS reports. Every state and UT gets 50% more Lok Sabha seats, state shares stay fixed until 2051, and the government expects the 33% women's quota to apply at the 2029 Lok Sabha election. A Delimitation Commission is to be notified later this month.",
+    source: "IANS",
+    url: "https://ianslive.in/president-murmu-clears-womens-quota-laws--20261212180548",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "UP Assembly ratifies the delimitation amendment as SP walks out; one SP MLA votes in favour",
+    blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
     category: "states",
     lean: "center",
     date: "2026-12-12",
     topic: "delimitation"
+  },
+  {
+    headline: "BJP youth wing protests outside Congress headquarters over the 'Jinnah' remark",
+    blurb: "The Bharatiya Janata Yuva Morcha protested in New Delhi on December 12 and demanded an apology from Rahul Gandhi over Congress leader Rajendra Pal Gautam's reference to Muhammad Ali Jinnah at the Mathura rally, PTI reports via ThePrint. Congress has called the remark 'most unfortunate' and distanced itself, and Gautam has apologised, calling it a slip of the tongue.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/3124748",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "mathura"
+  },
+  {
+    headline: "Organiser: Modi says India and Canada are giving their trade pact its final shape",
+    blurb: "Speaking to the diaspora in Toronto, Prime Minister Narendra Modi said the Comprehensive Economic Partnership Agreement was being given its final shape and set a target of CAD 70 billion in trade by 2030, Organiser reports. It says the Modi-Carney meeting in Ottawa is expected to announce the conclusion of negotiations, and India's High Commissioner said formal signing could come next year.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/",
+    category: "world",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "modi-canada"
+  },
+  {
+    headline: "Shivakumar says Karnataka will honour Tamil Nadu's water share amid the Mekedatu row",
+    blurb: "Chief Minister DK Shivakumar said in Belagavi on December 12 that Karnataka will honour the court-mandated release of 177 TMC of Cauvery water to Tamil Nadu, National Herald reports. He called the proposed Mekedatu project a balancing reservoir and accused Union Minister HD Kumaraswamy of misleading people about it. Kumaraswamy had said the Chief Minister's remarks strengthened Tamil Nadu's case.",
+    source: "National Herald",
+    url: "https://nationalheraldindia.com/national/karnataka-will-honour-tamil-nadu-water-commitment-says-shivakumar-amid-mekedatu-row",
+    category: "states",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "mekedatu"
+  },
+  {
+    headline: "SBI research expects the rupee at 90-92 a dollar by March-end and no further rate hike this fiscal",
+    blurb: "A report by SBI's Economic Research Department expects the rupee to be in the Rs 90-92 range by the end of FY27 and the RBI to pause rate hikes until then, IANS reports. It projects average consumer inflation of 5.3% for FY27. These are forecasts by the bank's researchers.",
+    source: "IANS",
+    url: "https://ianslive.in/rupee-in-rs-90-92-per-dollar-range-by-fy27-end-no-more-policy-hike-likely-this-fiscal-sbi--20261212092003",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "rupee"
   },
   {
     headline: "Goa Assembly ratifies the delimitation amendment amid opposition protests",
@@ -63,6 +113,26 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "modi-canada"
+  },
+  {
+    headline: "Activists march for the Noida DM's removal after the Allahabad HC quashes a journalist's NSA detention",
+    blurb: "Activists marched in Delhi on December 11 demanding that Noida District Magistrate Medha Roopam resign, National Herald reports. A day earlier the Allahabad High Court had quashed journalist Satyam Verma's detention under the National Security Act, ordered Rs 10 lakh compensation to be recovered from responsible officials, and directed that her NSA powers be withdrawn. In an earlier related case, the Supreme Court has stayed adverse remarks against her.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/noida-protest-medha-roopam-resignation-satyam-verma-akriti-chaudhary-nsa",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "noida-nsa"
+  },
+  {
+    headline: "Supreme Court asks the ASI to inspect the dargah on Thiruparankundram Hill, bars animal sacrifice",
+    blurb: "A bench of Justices Aravind Kumar and Vipul Pancholi directed the Archaeological Survey of India to inspect the Sikandar Badushah Dargah near Madurai and report in a sealed cover, OpIndia reports. The December 10 order also barred animal sacrifice, non-vegetarian food on the route up the hill and flag hoisting at a disputed spot during the dargah's festival, and said allowing the festivities does not recognise any disputed rights.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/supreme-court-sikandar-badushah-dargah-thiruparankundram-hill-asi-report/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "thiruparankundram"
   },
   {
     headline: "BJP youth wing calls nationwide protest over Congress leader's 'Jinnah' mention at Mathura rally",
@@ -332,76 +402,6 @@ const STORIES = [
     category: "states",
     lean: "center",
     date: "2026-12-06",
-    topic: "delimitation"
-  },
-  {
-    headline: "Odisha hooch toll reaches 37 in Balasore; judicial inquiry ordered, BJD and Congress want Excise Minister out",
-    blurb: "The death toll from the Simulia (Balasore) illicit liquor tragedy had reached 37 as of December 6. Chief Minister Mohan Majhi ordered a judicial inquiry by a retired High Court judge, after an earlier CID-CB probe. The BJD and Congress both demand that Excise Minister Prithviraj Harichandan be removed.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/odisha/odisha-hooch-toll-touches-37-1148854",
-    category: "states",
-    lean: "center",
-    date: "2026-12-06",
-    topic: "hooch"
-  },
-  {
-    headline: "Opinion: Countercurrents asks 'Is South India being silenced in Parliament?'",
-    blurb: "Countercurrents carries a piece titled 'Delimitation and the Politics of Power: Is South India Being Silenced in Parliament?'. Read the original for its arguments.",
-    source: "Countercurrents",
-    url: "https://countercurrents.org/2026/12/delimitation-and-the-politics-of-power-is-south-india-being-silenced-in-parliament/",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-05",
-    topic: "delimitation"
-  },
-  {
-    headline: "RBI hikes repo rate by 50 bps to 6%, its first 50 bps hike since September 2022",
-    blurb: "The Reserve Bank of India raised the repo rate by 50 basis points from 5.5% to 6% on December 4. The previous hike, in October, was 25 bps. Deccan Herald reports that inflation is above the 6% upper tolerance band, that the RBI kept a 'calibrated tightening' stance, and that it projects 7.5% GDP growth for FY27.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-04",
-    topic: "rbi"
-  },
-  {
-    headline: "Ladakh hill council polls: Congress ends BJP's two-term rule in Leh, winning 50 of 97 seats decided across eight councils",
-    blurb: "Of the 97 seats decided, Congress won 50, Independents 23 (10 of them Congress-backed), the BJP 20 and the National Conference 4. Polling was on December 4 with 71.85% turnout. In the Leh hill council Congress won 19 of 22 seats. Deccan Herald quotes Rahul Gandhi's post on X welcoming the result.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/congress-ends-bjps-two-term-rule-in-leh-hill-council-independents-lead-in-lahdc-kargil-4244154",
-    category: "states",
-    lean: "center",
-    date: "2026-12-04",
-    topic: "ladakh"
-  },
-  {
-    headline: "Parliament passes the Constitution (132nd Amendment) Bill: Lok Sabha cap raised to 850, 33% women's reservation, states' seat shares frozen till 2051",
-    blurb: "The Lok Sabha passed the amendment 363-166 on December 1 and the Rajya Sabha cleared it on December 3 with 177 votes in favour. It raises the Lok Sabha cap to 850, reserves 33% of seats for women, uses the 2011 Census as the base and freezes each state's share of seats until 2051. Deccan Herald reports that NDA-ruled states are 20 of the total, more than the 14 states needed to ratify, and that a Delimitation Commission follows assent. An earlier version had failed in April by 298-230, short of the 352 votes needed.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/delimitation-bill-centre-fulfils-constitutional-requirement-to-be-sent-to-president-for-assent-4249782",
-    category: "national",
-    lean: "center",
-    date: "2026-12-03",
-    topic: "delimitation"
-  },
-  {
-    headline: "Rohit Pawar quits NCP (SP) posts, calls party's support for the delimitation bill a 'betrayal'",
-    blurb: "NCP (SP) MLA Rohit Pawar resigned from all organisational posts of the party and described its support for the delimitation bill as a betrayal, according to National Herald.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/rohit-pawar-quits-ncp-sp-posts-calls-partys-support-for-delimitation-bill-a-betrayal",
-    category: "national",
-    lean: "left",
-    date: "2026-12-02",
-    topic: "delimitation"
-  },
-  {
-    headline: "Opinion: Delimitation: South India remains a minority forever",
-    blurb: "In Hans India, Dr Madabhushi Sridhar Acharyulu, a former registrar of NALSAR, writes that the debate is no longer only North versus South but about how legislatures expand and how representation is calculated. He says the revised proposal addresses southern concerns after the April bill failed, and that the government must explain its constitutional reasoning and give Parliament time instead of making it a political transaction.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/hans/opinion/news-analysis/delimitation-south-india-remains-a-minority-forever-1147327",
-    category: "opinion",
-    lean: "center",
-    date: "2026-12-01",
     topic: "delimitation"
   }
 ];
