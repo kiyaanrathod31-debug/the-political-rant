@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lenses and Blindspots — The Political Rant</title>
 <meta name="description" content="One story, lined up across left, center, right and government voices. Plus the stories only one side is covering.">
+<link rel="canonical" href="https://thepoliticalrant.com/lenses.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Political Rant">
+<meta property="og:title" content="Lenses and Blindspots — The Political Rant">
+<meta property="og:description" content="One story, lined up across left, center, right and government voices. Plus the stories only one side is covering.">
+<meta property="og:url" content="https://thepoliticalrant.com/lenses.html">
+<meta property="og:image" content="https://thepoliticalrant.com/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lenses and Blindspots — The Political Rant">
+<meta name="twitter:description" content="One story, lined up across left, center, right and government voices. Plus the stories only one side is covering.">
+<meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
@@ -52,6 +65,11 @@
   .split .q b{font-family:var(--display);font-weight:400;font-size:16px;display:block;margin-bottom:4px}
   .split .q p{font-size:14.5px;color:var(--ink-dim)}
   .ai-box{border:2px solid var(--ink);padding:24px;margin-bottom:10px}
+  .lens-block{scroll-margin-top:80px}
+  .lens-index{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .lens-index span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin-right:4px}
+  .lens-index a{font-size:13.5px;color:var(--ink);border:1px solid var(--rule);padding:6px 12px;text-decoration:none;max-width:100%}
+  .lens-index a:hover{border-color:var(--red)}
   .ai-out{margin-top:16px;font-size:15px;white-space:pre-wrap;color:var(--ink);line-height:1.6}
   .ai-out:empty{display:none}
   .caveat{font-family:var(--mono);font-size:11px;color:var(--ink-dim);margin-top:10px;letter-spacing:.02em}
@@ -82,6 +100,7 @@
     <h1>Same story,<br><span class="r">four lenses</span></h1>
     <p class="lead">A headline tells you what happened. The way it's worded tells you who's telling it. Here one event is lined up across the political spectrum, with what everyone agrees on and where they split.</p>
     <div class="jump"><a class="btn btn-sm" href="#lens">The lenses</a><a class="btn btn-sm" href="#blindspots">Blindspots</a></div>
+    <div id="lensIndex" class="lens-index"></div>
   </header>
 
   <section id="lens"></section>
@@ -133,6 +152,7 @@
       <p class="caveat">The AI only sees the summaries above, so treat its comparison as a prompt for you to read the originals.</p>
     </div></article>`; };
   document.getElementById('lens').innerHTML = LENSES.map(renderLens).join('');
+  document.getElementById('lensIndex').innerHTML = LENSES.length > 1 ? '<span>Jump to a story</span>' + LENSES.map(x => `<a href="#lens-${x.id}">${PR.esc(x.title)}</a>`).join('') : '';
 
   document.getElementById('lens').addEventListener('click', e => {
     const a = e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean, a);

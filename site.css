@@ -115,3 +115,6 @@ footer.site .cols a:hover{color:var(--ink)}
 /* AI output notice */
 .ai-note{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--ink-dim);margin-top:8px;line-height:1.5}
 .ai-note::before{content:"AI \2022  ";color:var(--red)}
+
+/* keyboard focus */
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:3px}
