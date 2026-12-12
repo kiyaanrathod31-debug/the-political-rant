@@ -34,7 +34,7 @@ const PR = (() => {
     el.innerHTML = `<div class="wrap"><div class="cols">
       <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
       <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search any story</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
-      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a></div>
+      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
   }
@@ -123,6 +123,22 @@ const PR = (() => {
       const io = new IntersectionObserver(es => es.forEach(x => { if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} }),{threshold:.12});
       document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+
+    // ---- installable app (PWA) ----
+    try{ if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js'); }catch(e){}
+    let deferred = null;
+    const slot = () => document.getElementById('installSlot');
+    const show = html => { const s = slot(); if(s) s.innerHTML = html; };
+    const standalone = window.matchMedia && (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone);
+    if(!standalone){
+      window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; show('<a href="#" id="installBtn">Install the app</a>'); });
+      if(/iphone|ipad|ipod/i.test(navigator.userAgent)) show('<a href="#" id="installBtn">Install the app</a>');
+      document.addEventListener('click', async e => {
+        if(!e.target.closest('#installBtn')) return; e.preventDefault();
+        if(deferred){ deferred.prompt(); await deferred.userChoice; deferred = null; show(''); }
+        else alert('To install: tap the Share button, then "Add to Home Screen".');
+      });
+    }
   }
 
   return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,plain,initCommon};
