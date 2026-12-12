@@ -7,7 +7,7 @@ const LENSES = [
  {
   id: "delimitation",
   title: "The delimitation and women's reservation amendment",
-  date: "2026-12-10",
+  date: "2026-12-12",
   summary: "Parliament passed the Constitution (132nd) Amendment, which expands the Lok Sabha, reserves seats for women and freezes each state's share of seats. States then had to ratify it. Here is how different voices describe the same moment.",
   agree: [
     "Parliament passed it: Lok Sabha 363 to 166 on 1 December, Rajya Sabha with 177 votes in favour on 3 December.",
@@ -28,6 +28,10 @@ const LENSES = [
     {kind:"outlet", lean:"center", source:"DT Next", line:"Headline: 'NDA states sprint; Tamil Nadu says no word from Centre'. Focuses on the state with no official communication yet.", url:"https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre"},
     {kind:"outlet", lean:"right", source:"Organiser", line:"Opinion headline: 'Delimitation and the Renewal of India's Representative Democracy'. It frames the package as renewal.", url:"https://organiser.org/2026/12/09/431298/bharat/delimitation-and-the-renewal-of-indias-representative-democracy/"},
     {kind:"outlet", lean:"right", source:"Swarajya", line:"Headline: the amendment 'moves to next stage as states fast-track assembly sessions for ratification'. A procedural, forward-moving framing.", url:"https://swarajyamag.com/politics/constitutional-amendment-enabling-delimitation-womens-quota-moves-to-next-stage-as-states-fast-track-assembly-sessions-for-ratification"},
+    {kind:"outlet", lean:"left", source:"The Wire", line:"Opinion by Sachin Rao, a self-described Congress worker: argues the amendment is a further step in capturing Indian democracy.", url:"https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy"},
+    {kind:"actor", voice:"Nagaland government", source:"The Morung Express", line:"Chief Minister Neiphiu Rio welcomed the women's quota, but the resolution went to a Select Committee over the state's demand for three Lok Sabha seats.", url:"https://www.morungexpress.com/nagaland-assembly-refers-constitution-amendment-ratification-to-select-committee"},
+    {kind:"actor", voice:"Samajwadi Party", source:"Amar Ujala", line:"Shivpal Singh Yadav said the party opposes delimitation as currently framed and wants 50% representation for women.", url:"https://www.amarujala.com/live/lucknow/up-legislature-session-132nd-constitutional-amendment-to-be-ratified-today-cm-yogi-to-move-the-motion-in-sup-2026-12-12"},
+    {kind:"actor", voice:"Goa government", source:"ThePrint Hindi", line:"Chief Minister Pramod Sawant said the amendment would make women's reservation in Parliament and assemblies possible.", url:"https://hindi.theprint.in/india/goa-assembly-approves-constitution-132nd-amendment-bill/1080324/"},
     {kind:"actor", voice:"The government", source:"India TV, 16 April", line:"Amit Shah said delimitation will benefit southern states and shared a state-wise seat breakdown (the earlier 131st Amendment attempt, which failed 298 to 230).", url:"https://www.indiatvnews.com/news/india/amit-shah-says-delimitation-will-benefit-southern-states-shares-state-wise-seat-breakdown-amid-debate-on-women-reservation-bill-latest-updates-2026-04-16-1037781"},
     {kind:"actor", voice:"Kerala", source:"The Tribune", line:"The Assembly rejected the resolution. The ruling UDF and the opposition LDF both backed rejection.", url:"https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"},
     {kind:"actor", voice:"Opposition in BJP-ruled states", source:"ETV Bharat", line:"In Gujarat AAP opposed and Congress MLAs walked out. In Odisha Congress walked out and the BJD was absent.", url:"https://www.etvbharat.com/en/bharat/10-states-ratify-constitution-amendment-bill-gujarat-holds-special-session-chhattisgarh-passes-it-enn26121001212"},
@@ -79,6 +83,27 @@ const LENSES = [
     {kind:"actor", voice:"Karnataka BJP", source:"ThePrint", line:"R Ashoka called the repeal 'anti-Hindu' and said the BJP would fight it to the end of the session. BY Vijayendra said it diverts attention from farmers' issues, including unpaid drought relief.", url:"https://theprint.in/india/ktaka-bjp-to-oppose-move-to-repeal-anti-conversion-law-calls-it-anti-hindu/3121653/"},
     {kind:"actor", voice:"Karnataka government", source:"Outlook", line:"Priyank Kharge said on 1 December that 'It is not about any community putting pressure.' The government says the public-space provisions apply to all organisations.", url:"https://www.outlookindia.com/national/karnataka-hm-priyank-kharge-to-table-karnataka-bills-on-public-space-use-anti-conversion-law-repeal"},
     {kind:"actor", voice:"Christian groups", source:"ThePrint", line:"Minority groups, particularly Christians, have long demanded repeal, alleging the law is used to target their community.", url:"https://theprint.in/india/bill-to-repeal-bjp-era-anti-conversion-law-tabled-in-karnataka-legislative-assembly/3122017/"}
+  ]
+ },
+ {
+  id: "modi-canada",
+  title: "Modi's visit to Canada",
+  date: "2026-12-12",
+  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December and Ottawa talks to follow. Here is what different reports put up front. We have not yet added a left-leaning outlet.",
+  agree: [
+    "It is the first bilateral visit by an Indian prime minister since 2015.",
+    "A trade agreement is on the agenda for the Ottawa talks with Mark Carney.",
+    "The visit comes against the background of allegations over the 2023 killing of Hardeep Singh Nijjar, which India rejects."
+  ],
+  split: [
+    {q: "What is the story of the visit?", a: "IANS leads on the trade pact and wider cooperation. National Post's report centres on the Toronto rally and notes Modi did not mention the assassination allegations. Al Jazeera leads on how the visit is dividing the diaspora."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"center", source:"IANS", line:"Previews the Ottawa talks: trade pact, energy, defence and a C$70 billion trade target for 2030.", url:"https://ianslive.in/modi-carney-to-hold-trade-talks-in-ottawa-today--20261212095703"},
+    {kind:"outlet", lean:"center", source:"Al Jazeera", line:"Headline: 'Why India's Modi visit to Canada is dividing the diaspora'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
+    {kind:"outlet", lean:"right", source:"National Post", line:"Reports a crowd of about 30,000, Modi's 'new energy' remark, and about 200 protesters across the street.", url:"https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html"},
+    {kind:"actor", voice:"Some Sikh groups", source:"Al Jazeera", line:"Groups including the World Sikh Organization of Canada objected to the rally and say the community faces intimidation from Indian agents.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
+    {kind:"actor", voice:"Indian government", source:"Al Jazeera", line:"Denies involvement and calls the allegations 'absurd and baseless'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"}
   ]
  }
 ];
