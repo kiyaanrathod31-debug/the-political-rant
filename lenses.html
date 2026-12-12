@@ -145,6 +145,7 @@
     const system = `You are a media-literacy assistant for The Political Rant, an Indian political news site. Be strictly neutral between parties. Use plain text only, no markdown, no bullets, no asterisks. Keep it under 170 words.`;
     const msg = `Here is how different voices described the same event: ${lens.title}.\n${list}\n\nIn plain language, explain how the word choices and emphasis differ between these voices, and what a reader should look for in the original articles. Do not say which side is right.`;
     out.textContent = await PR.callWorker([{role:'user',content:msg}], system);
+    PR.aiNote(out);
     this.disabled = false; this.textContent = 'Compare again';
   });
 

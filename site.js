@@ -34,7 +34,7 @@ const PR = (() => {
     el.innerHTML = `<div class="wrap"><div class="cols">
       <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
       <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search any story</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
-      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
+      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
   }
@@ -113,6 +113,14 @@ const PR = (() => {
     }catch(e){ return 'Could not reach the AI. Please check your connection and try again.'; }
   }
 
+  const AI_NOTE_TEXT = 'AI-generated. It can be wrong, miss recent events or misdescribe people and outlets. It is not a source. Check the original reporting.';
+  function aiNote(el){
+    if(!el) return;
+    let n = el.nextElementSibling;
+    if(!n || !n.classList.contains('ai-note')){ n = document.createElement('p'); n.className = 'ai-note'; el.after(n); }
+    n.textContent = AI_NOTE_TEXT;
+  }
+
   function initCommon(){
     document.addEventListener('click', e => {
       const lw = e.target.closest('[data-leantip]');
@@ -141,5 +149,5 @@ const PR = (() => {
     }
   }
 
-  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,plain,initCommon};
+  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,plain,aiNote,AI_NOTE_TEXT,initCommon};
 })();

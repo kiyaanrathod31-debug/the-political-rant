@@ -55,17 +55,20 @@
       <div class="lean-right"><b>Right</b>Tends to be more favourable to the BJP and frame issues through cultural conservative or Hindu nationalist ideas.</div>
       <div class="lean-state-run"><b>State-run</b>Government-funded outlets, whose editorial line is influenced by whoever is in power.</div>
     </div>
-    <p>Labels are assigned by the person who runs this site, based on an outlet's opinion pages, its track record on coverage of the government and opposition, and how it is commonly described by other media analysts. Labels are simplifications. An outlet can be centrist on economics and conservative on social issues, or criticise the government on one topic and back it on another. Where an outlet is hard to place, we say less, not more.</p>
+    <p>A lean label is our editorial opinion about an outlet's general tendency. It is not a statement of fact, and it says nothing about whether any particular story is true. Labels are set by the site's editor, based on an outlet's opinion pages, its track record on coverage of the government and opposition, who funds or owns it where that is public, and how it is commonly described by other media analysts. Labels are simplifications. An outlet can be centrist on economics and conservative on social issues, or criticise the government on one topic and back it on another. Where an outlet is hard to place, we say less, not more.</p>
+    <p><b>Outlets we have labelled so far.</b> The list below is the one the site actually uses. If your outlet is missing it shows as "not yet labelled". If you think a label is wrong, see section 8.</p>
+    <div id="outletList" class="lean-key"></div>
 
     <h2><span>2</span>How stories are shown</h2>
-    <p>There is no algorithm here. Nothing is ranked or personalised by what you click, and no one can pay to be featured. Every story links to the original report on the outlet's own site, and we don't rewrite reporting or host full articles. Stories are listed by date, and the aim is for every major story to appear with perspectives from different outlets where they exist. We don't drop coverage because it is uncomfortable for a party, and the Blindspots page shows where our own feed has only one side of a story. There are no ads.</p>
+    <p>There is no ranking algorithm here. Nothing is ranked or personalised by what you click, and no one can pay to be featured. Every story links to the original report on the outlet's own site, and we don't rewrite reporting or host full articles. Stories are listed by date, and the aim is for every major story to appear with perspectives from different outlets where they exist. We don't drop coverage because it is uncomfortable for a party, and the Blindspots page shows where our own feed has only one side of a story. There are no ads.</p>
+    <p><b>How stories get onto the site.</b> New stories are found and added by an automated, AI-assisted process that runs several times a day. It follows written rules: only add a story from an article it actually opened, link directly to that article, describe only what the outlet reports, and attribute every claim to whoever made it ("X alleges…", "Y says…"). A person does not read each addition before it appears, so mistakes can get through. If you spot one, tell us (section 8) and we will fix it.</p>
     <p><b>Known gaps:</b> the site is currently mostly English-language and national-politics focused. Regional and Indian-language outlets are underrepresented, and we want to fix that.</p>
 
     <h2><span>3</span>How the Lenses comparisons are built</h2>
     <p>The Lenses page lines up how different outlets and political actors described the same event. Each entry quotes or describes a source's own headline or published framing, with a link. "What nobody disputes" lists facts reported consistently across sources. "Where they split" lists points on which sources frame or interpret things differently. Where sources disagree on a number or detail, we say so or avoid stating it.</p>
 
     <h2><span>4</span>How the AI explainer works</h2>
-    <p>The AI explainer and the Politics 101 chatbot are built to stay neutral, use plain language and treat supporters and critics of every party equally. They can still make mistakes, miss recent events, or reflect biases in the data they learned from. Treat their answers as a starting point, not a source, and check the original reporting linked on each story.</p>
+    <p>Every AI answer on the site carries a notice that it is AI-generated and can be wrong. The AI explainer and the Politics 101 chatbot are built to stay neutral, use plain language and treat supporters and critics of every party equally. They can still make mistakes, miss recent events, or reflect biases in the data they learned from. Treat their answers as a starting point, not a source, and check the original reporting linked on each story.</p>
 
     <h2><span>5</span>Trackers</h2>
     <p>Trackers, such as the state-by-state ratification map, are updated from published news reports and are dated. Where we could not confirm something, the tracker says "no word found" or "unconfirmed" instead of guessing.</p>
@@ -73,17 +76,28 @@
     <h2><span>6</span>Search</h2>
     <p>The Search page looks through the stories in our feed and also runs a live news search. It shows only headlines and links to each outlet's own report. Each result is grouped by our lean label for that outlet. Outlets we haven't labelled are shown separately instead of being guessed at, and the page tells you when it finds only one side. Search results are not checked by us, so read the original before trusting a headline. Your search words are sent to our server and to the news search to fetch results; we don't store them or link them to you.</p>
 
-    <h2><span>7</span>Corrections and challenges</h2>
+    <h2><span>7</span>How we word things</h2>
+    <p>We separate what is established from what is claimed. Court orders, official notifications and reported events are stated plainly. Allegations, accusations and opinions are always attributed to the person or outlet making them and are never written as fact. We do not accuse named people of crimes ourselves. Quotes are kept short, credited and linked to the original. We use no outlet photographs and do not copy article text.</p>
+
+    <h2><span>8</span>Corrections, challenges and complaints</h2>
     <div class="box">
       <p>Think a story summary is wrong, a lean label is unfair, or an important story is missing? Email <a href="mailto:thepoliticalrant1@gmail.com">thepoliticalrant1@gmail.com</a> with the page and what you think should change, ideally with a source.</p>
-      <p>We read every message. Factual errors are fixed as soon as we can verify them, and significant corrections are noted on the page. A lean label challenge is reviewed against the criteria above, and the label changes if the case is made.</p>
+      <p>We read every message and reply within 7 days. Factual errors are fixed as soon as we can verify them, and significant corrections are noted on the page. A lean label challenge is reviewed against the criteria above, and the label changes if the case is made. If you are the person or outlet a story is about and want it looked at urgently, put "Complaint" in the subject line.</p>
+      <p><b>Grievance contact:</b> The Political Rant, editor, <a href="mailto:thepoliticalrant1@gmail.com">thepoliticalrant1@gmail.com</a>.</p>
     </div>
-    <p class="updated">Last updated 12 December 2026.</p>
+    <p class="updated">Last updated 12 December 2026. See also our <a href="privacy.html">privacy policy</a>.</p>
   </article>
 
 </div>
 </div>
 <script src="site.js"></script>
-<script>PR.mountNav('methodology.html'); PR.mountFooter(); PR.initCommon();</script>
+<script>PR.mountNav('methodology.html'); PR.mountFooter(); PR.initCommon();
+(function(){
+  const names = {left:'Left', center:'Center', right:'Right', 'state-run':'State-run'};
+  const tc = t => t.replace(/(^|[\s-])([a-z])/g, (x,p,a)=>p+a.toUpperCase());
+  document.getElementById('outletList').innerHTML = Object.keys(names).map(k =>
+    `<div class="lean-${k}"><b>${names[k]}</b>${[...new Set(PR.LEAN_MAP[k])].map(tc).join(', ')}</div>`).join('');
+})();
+</script>
 </body>
 </html>
