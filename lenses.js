@@ -115,7 +115,7 @@ const LENSES = [
   id: "modi-canada",
   title: "Modi's visit to Canada",
   date: "2026-12-12",
-  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December and Ottawa talks to follow. Here is what different reports put up front. We have not yet added a left-leaning outlet.",
+  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December followed by talks in Ottawa on 12 December. Here is what different reports put up front. We have not yet added a left-leaning outlet.",
   agree: [
     "It is the first bilateral visit by an Indian prime minister since 2015.",
     "A trade agreement is on the agenda for the Ottawa talks with Mark Carney.",
@@ -126,6 +126,7 @@ const LENSES = [
   ],
   voices: [
     {kind:"outlet", lean:"center", source:"IANS", line:"Previews the Ottawa talks: trade pact, energy, defence and a C$70 billion trade target for 2030.", url:"https://ianslive.in/modi-carney-to-hold-trade-talks-in-ottawa-today--20261212095703"},
+    {kind:"outlet", lean:"center", source:"The Tribune", line:"Headline: 'PM Modi invokes 'power to empower' mantra with Canadian PM Carney, calls ties force for global stability'.", url:"https://www.tribuneindia.com/news/bilateral-partnership/pm-modi-invokes-power-to-empower-mantra-with-canadian-pm-carney-calls-ties-force-for-global-stability"},
     {kind:"outlet", lean:"center", source:"Al Jazeera", line:"Headline: 'Why India's Modi visit to Canada is dividing the diaspora'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"outlet", lean:"right", source:"National Post", line:"Reports a crowd of about 30,000, Modi's 'new energy' remark, and about 200 protesters across the street.", url:"https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html"},
     {kind:"outlet", lean:"right", source:"Organiser", line:"Headline says the CEPA 'nears finalisation', with a $70bn trade target and Canada calling New Delhi a trusted partner.", url:"https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/"},
@@ -137,7 +138,7 @@ const LENSES = [
   id: "tmc-convoy",
   title: "The attack on Abhishek Banerjee's convoy",
   date: "2026-12-12",
-  summary: "On 12 December Trinamool MP Abhishek Banerjee's convoy was attacked at Joka, near Kolkata, as he travelled to answer a police summons. Police later stopped Mamata Banerjee's convoy on its way there. The facts are still developing.",
+  summary: "On 12 December Trinamool MP Abhishek Banerjee's convoy was attacked at Joka, near Kolkata, as he travelled to answer a police summons. Police later stopped Mamata Banerjee's convoy on its way there and, Sangbad Pratidin reports, registered a case against her over a road blockade. The facts are still developing.",
   agree: [
     "The convoy was attacked in the Joka area on 12 December.",
     "Banerjee was heading to the Diamond Harbour police superintendent's office in a case about health camps.",
@@ -151,6 +152,8 @@ const LENSES = [
     {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'Bengal: Abhishek Banerjee’s convoy attacked near Kolkata, TMC alleges BJP ‘planted hooligans’'.", url:"https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans"},
     {kind:"outlet", lean:"center", source:"ThePrint", line:"Reports the arrest of a convoy driver and a security team member, and a police case against at least 20 unidentified people.", url:"https://theprint.in/india/two-arrested-after-woman-injured-in-abhishek-banerjees-convoy-police-book-20-unidentified-persons/3125064/"},
     {kind:"outlet", lean:"right", source:"OpIndia", line:"Reports Banerjee's allegation against BJP workers alongside protesters' allegation that his convoy hit a woman.", url:"https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/"},
+    {kind:"outlet", lean:"left", source:"National Herald", line:"Headline: 'Mamata alleges police obstruction, slams BJP after attack on nephew Abhishek's convoy'.", url:"https://www.nationalheraldindia.com/politics/mamata-alleges-police-obstruction-slams-bjp-after-attack-on-nephew-abhisheks-convoy"},
+    {kind:"actor", voice:"Kolkata Police", source:"Sangbad Pratidin", line:"Registered an FIR at New Alipore police station against Mamata Banerjee and others over an alleged unlawful gathering and road blockade, the Bengali daily reports.", url:"https://m.sangbadpratidin.in/article/kolkata/new-alipore-police-file-fir-against-mamata-banerjee-kunal-ghosh/pid/1470950"},
     {kind:"actor", voice:"Mamata Banerjee", source:"Free Press Journal", line:"Called the police stopping her convoy an illegal detention and said she would go to court.", url:"https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee"},
     {kind:"actor", voice:"West Bengal government", source:"Free Press Journal", line:"Chief Minister Suvendu Adhikari said a case would be filed against Mamata Banerjee for blocking the road.", url:"https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee"}
   ]
