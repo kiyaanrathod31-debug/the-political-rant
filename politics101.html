@@ -528,7 +528,7 @@ CRITICAL RULES:
     const box = document.getElementById('messages-' + boxId);
     const div = document.createElement('div');
     div.className = 'msg msg-' + role;
-    div.innerHTML = `<div class="msg-label">${role === 'ai' ? 'AI Explainer' : 'You'}</div><div class="msg-text">${text}</div>`;
+    div.innerHTML = `<div class="msg-label">${role === 'ai' ? 'AI Explainer' : 'You'}</div><div class="msg-text">${text}</div>` + (role === 'ai' ? `<p class="ai-note">${PR.AI_NOTE_TEXT}</p>` : '');
     box.appendChild(div);
     box.scrollTop = box.scrollHeight;
   }

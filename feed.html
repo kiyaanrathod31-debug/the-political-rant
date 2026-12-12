@@ -211,7 +211,7 @@
   function addMsg(id, role, text){
     const box = document.getElementById('messages-'+id), d = document.createElement('div');
     d.className = 'msg msg-'+role;
-    d.innerHTML = `<div class="msg-label">${role==='ai'?'AI Explainer':'You'}</div><div class="msg-text">${PR.esc(text)}</div>`;
+    d.innerHTML = `<div class="msg-label">${role==='ai'?'AI Explainer':'You'}</div><div class="msg-text">${PR.esc(text)}</div>` + (role==='ai' ? `<p class="ai-note">${PR.AI_NOTE_TEXT}</p>` : '');
     box.appendChild(d); box.scrollTop = box.scrollHeight;
   }
   function typing(id,on){
