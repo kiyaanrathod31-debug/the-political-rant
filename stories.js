@@ -1,9 +1,69 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 12 December 2026
+// Last updated: 13 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "PM Modi invokes 'power to empower' mantra with Canadian PM Carney, calls ties force for global stability",
+    blurb: "Opening talks with Mark Carney in Ottawa on December 12 (local time), Prime Minister Narendra Modi said a partnership between the two democracies could add stability to an uncertain world, The Tribune reports, citing ANI. A trade pact was expected to be central, and the two sides may announce an end to negotiations. The report did not yet carry an outcome.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/bilateral-partnership/pm-modi-invokes-power-to-empower-mantra-with-canadian-pm-carney-calls-ties-force-for-global-stability",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
+    headline: "PM Modi in Ottawa: Canadian PM Mark Carney Teases 'Centrepiece Agreements' across trade, defence & Tech",
+    blurb: "Carney welcomed Modi at Parliament Hill and pointed to coming agreements in areas including trade, defence, security and technology, Organiser reports. Both sides are still working to finalise a Comprehensive Economic Partnership Agreement and are targeting USD 50 billion in trade by 2030, up from about USD 21.3 billion in 2025.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/13/432197/world/pm-modi-in-ottawa-canadian-pm-mark-carney-teases-centrepiece-agreements-across-trade-defence-tech/",
+    category: "world",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
+    headline: "বেআইনি জমায়েত! মমতার বিরুদ্ধে এফআইআর, পুলিশের জালে অভিষেকের গাড়ি চালক, নিরাপত্তারক্ষী",
+    blurb: "Bengali daily Sangbad Pratidin reports that New Alipore police registered an FIR against former Chief Minister Mamata Banerjee over an alleged unlawful gathering and road blockade on December 12, also naming Trinamool leaders including Kunal Ghosh and Dola Sen. It says Abhishek Banerjee's car driver and a security guard were arrested over the Joka convoy incident. The allegations have not been tested in court.",
+    source: "Sangbad Pratidin",
+    url: "https://m.sangbadpratidin.in/article/kolkata/new-alipore-police-file-fir-against-mamata-banerjee-kunal-ghosh/pid/1470950",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Telangana confirms one more Nipah case, tally rises to seven",
+    blurb: "Telangana reported a seventh confirmed Nipah case on December 12, in a patient already in institutional quarantine in Karimnagar, Telangana Today reports. Of 307 people tested so far, seven were positive, and 579 contacts remain under surveillance. No deaths were reported that day.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/nipah-tally-rises-to-seven",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "nipah"
+  },
+  {
+    headline: "India-Bangladesh Ganges water sharing treaty expires without renewal",
+    blurb: "The 30-year water-sharing treaty signed on December 12, 1996 has lapsed without a replacement, Business Standard reports, citing ANI. Bangladesh's Water Resources Minister has proposed a joint committee to negotiate a new pact with a guaranteed water allocation. India's foreign ministry has earlier said the Joint Rivers Commission is the platform for such discussions.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-bangladesh-ganges-water-sharing-treaty-expires-without-renewal-126121200243_1.html",
+    category: "world",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "ganga-treaty"
+  },
+  {
+    headline: "Reliance pays Rs 16,371 crore to close KG-D6 dispute",
+    blurb: "Reliance Industries has agreed to pay the government Rs 16,371 crore, in two instalments due in December 2026 and April 2027, to settle a dispute over alleged gas migration from ONGC fields into its KG-D6 block, The Hans India reports. The mediated settlement carries no admission of liability or wrongdoing by Reliance, and the Supreme Court has disposed of the company's petition.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/business/reliance-pays-rs-16371-crore-to-close-kg-d6-dispute-1150727",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "kg-d6"
+  },
   {
     headline: "Two arrested after woman injured in Abhishek Banerjee's convoy; police book 20 unidentified persons",
     blurb: "A driver in the Trinamool MP's convoy and a member of his security team were arrested on December 12 over an accident near Joka that injured a woman, PTI reports via ThePrint. Police also registered a suo motu case against at least 20 unidentified people over the attack on the convoy, according to sources. Banerjee blames the BJP and says the state government did not give him adequate security.",
@@ -343,85 +403,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-11",
     topic: "mathura"
-  },
-  {
-    headline: "OpIndia: Congress UP in-charge paid tribute to Jinnah with Rahul Gandhi on stage",
-    blurb: "OpIndia reports that Rajendra Pal Gautam listed 'Jinnah Ji' among leaders to be saluted at the Mathura rally, and says neither Rahul Gandhi nor other Congress leaders objected at the event. Gautam went on to attack the BJP government over closed schools and mills and over delimitation.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/up-congress-chief-pays-tribute-to-pakistans-founder/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "mathura"
-  },
-  {
-    headline: "Rupee closes 22 paise stronger at 92.51 a dollar on softer crude",
-    blurb: "The rupee ended at 92.51 against the US dollar on December 11, PTI reports via ThePrint. Analysts credited foreign portfolio inflows, Brent crude falling about 4.5% to roughly $86 a barrel and a firmer domestic market. The Sensex rose 765 points to 84,605.19.",
-    source: "ThePrint",
-    url: "https://theprint.in/economy/rupee-rises-22-paise-to-92-51-against-us-dollar-on-softer-crude-oil-prices/3124270/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "rupee"
-  },
-  {
-    headline: "Nagaland refers the delimitation resolution to a Select Committee instead of voting",
-    blurb: "The Nagaland Assembly referred the ratification resolution moved by Chief Minister Neiphiu Rio to a Select Committee, deferring the vote that had been set for December 12, The Morung Express reports. Members wanted more talks with the Centre on the state's demand for three Lok Sabha seats instead of the two proposed; it has one now. Rio welcomed the women's quota and said a Cabinet sub-committee would seek clarity from the Centre. On December 12 the Speaker said the ratification resolution had not been referred to the committee, and the Assembly passed it.",
-    source: "The Morung Express",
-    url: "https://www.morungexpress.com/nagaland-assembly-refers-constitution-amendment-ratification-to-select-committee",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "delimitation"
-  },
-  {
-    headline: "President likely to assent to the delimitation amendment by December 16, sources say",
-    blurb: "A PTI report carried by Nagaland Post quotes sources saying President Droupadi Murmu is likely to assent to the Bill by December 16. The government is then expected to set up a Delimitation Commission this month, headed by a Supreme Court judge, with its work likely to begin by March.",
-    source: "Nagaland Post",
-    url: "https://nagalandpost.com/president-likely-to-assent-to-amendment-bill-in-a-week-sources/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "delimitation"
-  },
-  {
-    headline: "Opinion: The Delimitation Bill and the Domestication of Democracy",
-    blurb: "In The Wire, Sachin Rao, who identifies himself as a Congress Party worker, argues that the amendment is the latest step in an effort to capture Indian democracy. He says he expects the BJP to use the redrawing of seats and the women's quota to its electoral advantage, and calls for resistance through local organising.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "delimitation"
-  },
-  {
-    headline: "Modi tells a Toronto stadium rally 'we can feel a new energy' in India-Canada ties",
-    blurb: "About 30,000 Indo-Canadians attended the Rogers Centre rally on December 11, according to a National Post report republished by Yahoo. Modi credited Prime Minister Mark Carney, who did not attend, for new trade ties and made no mention of the assassination allegations. About 200 Khalistani protesters organised by Sikhs for Justice gathered across the street.",
-    source: "National Post",
-    url: "https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html",
-    category: "world",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "modi-canada"
-  },
-  {
-    headline: "Why Modi's Canada visit is dividing the diaspora",
-    blurb: "Al Jazeera reports that some Sikh groups, including the World Sikh Organization of Canada, objected to the Toronto rally and say the community faces intimidation from Indian agents, citing the 2023 killing of Hardeep Singh Nijjar. India denies involvement and calls the allegations 'absurd and baseless'. Carney said he would skip the rally as it was 'more of a personal event' for Modi.",
-    source: "Al Jazeera",
-    url: "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora",
-    category: "world",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "modi-canada"
-  },
-  {
-    headline: "Sohrabuddin case: Supreme Court questions CBI over 92 witnesses turning hostile, reserves order",
-    blurb: "Hearing a challenge by Sohrabuddin Shaikh's brother to the acquittal of 22 accused, most of them police personnel, a bench led by CJI Surya Kant asked the CBI what it had done to protect witnesses, LiveLaw reports. Of 210 witnesses, 92 turned hostile. Justice Bagchi said a retrial might be futile, and the CJI said the matter needed introspection about the justice system's credibility. The court reserved its order.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "sohrabuddin"
   }
 ];
