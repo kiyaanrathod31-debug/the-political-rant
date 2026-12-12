@@ -508,7 +508,7 @@ CRITICAL RULES:
         body: JSON.stringify({ messages, system: SYSTEM_PROMPT })
       });
       const data = await res.json();
-      if (data.content && data.content[0]) return data.content[0].text;
+      if (data.content && data.content[0]) return PR.plain(data.content[0].text);
       return 'Sorry, something went wrong. Please try again.';
     } catch (err) {
       return 'Could not reach the AI. Please check your connection and try again.';
