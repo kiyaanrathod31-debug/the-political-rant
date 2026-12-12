@@ -5,6 +5,136 @@
 
 const STORIES = [
   {
+    headline: "UP Assembly takes up the delimitation resolution amid Samajwadi Party protests",
+    blurb: "Chief Minister Yogi Adityanath placed the resolution to ratify the 132nd Amendment before the Assembly on December 12, according to Amar Ujala's live coverage (in Hindi). SP MLAs entered the well, demanding a debate on recruitment exam irregularities first, and SP's Shivpal Singh Yadav said the party opposes delimitation as currently framed and wants 50% representation for women. Adityanath called SP's ideology anti-women. No vote result had been reported as of 12:07 pm IST.",
+    source: "Amar Ujala",
+    url: "https://www.amarujala.com/live/lucknow/up-legislature-session-132nd-constitutional-amendment-to-be-ratified-today-cm-yogi-to-move-the-motion-in-sup-2026-12-12",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "Goa Assembly ratifies the delimitation amendment amid opposition protests",
+    blurb: "Goa's Assembly approved the 132nd Amendment late on December 11, ThePrint's Hindi service reports. Chief Minister Pramod Sawant moved the resolution and said it would make women's reservation in Parliament and assemblies possible. Leader of the Opposition Yuri Alemao opposed the planned delimitation, and Goa Forward's Vijay Sardesai said the Centre had pushed the state to approve the bill without enough deliberation.",
+    source: "ThePrint Hindi",
+    url: "https://hindi.theprint.in/india/goa-assembly-approves-constitution-132nd-amendment-bill/1080324/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "Modi and Carney to hold trade talks in Ottawa, with a trade pact on the agenda",
+    blurb: "IANS reports that Prime Ministers Narendra Modi and Mark Carney are due to meet in Ottawa at 1:30 am IST on December 13, aiming to conclude a Comprehensive Economic Partnership Agreement and widen cooperation in energy, defence, security and technology. The two sides want to raise trade to C$70 billion by 2030, and foreign interference in Canada is also on the agenda.",
+    source: "IANS",
+    url: "https://ianslive.in/modi-carney-to-hold-trade-talks-in-ottawa-today--20261212095703",
+    category: "world",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "modi-canada"
+  },
+  {
+    headline: "Nagaland refers the delimitation resolution to a Select Committee instead of voting",
+    blurb: "The Nagaland Assembly referred the ratification resolution moved by Chief Minister Neiphiu Rio to a Select Committee, deferring the vote that had been set for December 12, The Morung Express reports. Members wanted more talks with the Centre on the state's demand for three Lok Sabha seats instead of the two proposed; it has one now. Rio welcomed the women's quota and said a Cabinet sub-committee would seek clarity from the Centre.",
+    source: "The Morung Express",
+    url: "https://www.morungexpress.com/nagaland-assembly-refers-constitution-amendment-ratification-to-select-committee",
+    category: "states",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "delimitation"
+  },
+  {
+    headline: "President likely to assent to the delimitation amendment by December 16, sources say",
+    blurb: "A PTI report carried by Nagaland Post quotes sources saying President Droupadi Murmu is likely to assent to the Bill by December 16. The government is then expected to set up a Delimitation Commission this month, headed by a Supreme Court judge, with its work likely to begin by March.",
+    source: "Nagaland Post",
+    url: "https://nagalandpost.com/president-likely-to-assent-to-amendment-bill-in-a-week-sources/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "delimitation"
+  },
+  {
+    headline: "Opinion: The Delimitation Bill and the Domestication of Democracy",
+    blurb: "In The Wire, Sachin Rao, who identifies himself as a Congress Party worker, argues that the amendment is the latest step in an effort to capture Indian democracy. He says he expects the BJP to use the redrawing of seats and the women's quota to its electoral advantage, and calls for resistance through local organising.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "delimitation"
+  },
+  {
+    headline: "Modi tells a Toronto stadium rally 'we can feel a new energy' in India-Canada ties",
+    blurb: "About 30,000 Indo-Canadians attended the Rogers Centre rally on December 11, according to a National Post report republished by Yahoo. Modi credited Prime Minister Mark Carney, who did not attend, for new trade ties and made no mention of the assassination allegations. About 200 Khalistani protesters organised by Sikhs for Justice gathered across the street.",
+    source: "National Post",
+    url: "https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html",
+    category: "world",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "modi-canada"
+  },
+  {
+    headline: "Why Modi's Canada visit is dividing the diaspora",
+    blurb: "Al Jazeera reports that some Sikh groups, including the World Sikh Organization of Canada, objected to the Toronto rally and say the community faces intimidation from Indian agents, citing the 2023 killing of Hardeep Singh Nijjar. India denies involvement and calls the allegations 'absurd and baseless'. Carney said he would skip the rally as it was 'more of a personal event' for Modi.",
+    source: "Al Jazeera",
+    url: "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora",
+    category: "world",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "modi-canada"
+  },
+  {
+    headline: "Sohrabuddin case: Supreme Court questions CBI over 92 witnesses turning hostile, reserves order",
+    blurb: "Hearing a challenge by Sohrabuddin Shaikh's brother to the acquittal of 22 accused, most of them police personnel, a bench led by CJI Surya Kant asked the CBI what it had done to protect witnesses, LiveLaw reports. Of 210 witnesses, 92 turned hostile. Justice Bagchi said a retrial might be futile, and the CJI said the matter needed introspection about the justice system's credibility. The court reserved its order.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "sohrabuddin"
+  },
+  {
+    headline: "Reliance settles the KG Basin gas migration dispute with the Centre through mediation",
+    blurb: "The Supreme Court was told on December 11 that Reliance Industries and the Centre had reached a full and final settlement, The Statesman reports. The dispute arose from ONGC's 2013 allegation that gas from its fields had migrated into Reliance's KG-D6 block and been extracted. Talks between the Centre and BP's exploration unit are still going on.",
+    source: "The Statesman",
+    url: "https://www.thestatesman.com/india/reliance-industries-settles-decade-old-kg-basin-gas-dispute-with-centre-through-mediation-1503673289.html",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "kg-basin"
+  },
+  {
+    headline: "Supreme Court defers a fresh plea against legal immunity for Election Commissioners",
+    blurb: "A bench led by CJI Surya Kant deferred a new challenge to Section 16 of the 2023 law, which gives the Chief Election Commissioner and Election Commissioners immunity for official acts, until the main matter listed for January is decided, LiveLaw reports. The CJI objected to repeated fresh petitions on the same issue.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-section-16-cec-act-legal-immunity-to-cec-election-commissioners-not-to-be-listed-until-decision-in-main-matter-lok-prahari-562210",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "cec"
+  },
+  {
+    headline: "Delhi court rejects police plea for day-to-day trial steps in the 2020 riots conspiracy case",
+    blurb: "A local court dismissed Delhi Police's application for day-to-day hearings and an early decision on framing charges in the larger conspiracy case, PTI reports via ThePrint. Five of the 18 accused facing charges, including Sharjeel Imam and Devangana Kalita, had opposed the plea. A detailed order is awaited.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/court-dismisses-polices-plea-seeking-day-to-day-trial-in-delhi-riots-larger-conspiracy-case/3123970/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "delhi-riots"
+  },
+  {
+    headline: "Forex reserves slip $802 million to $698.59 billion in the week to December 4",
+    blurb: "India's foreign exchange reserves fell by $802 million to $698.59 billion, UNI reports, citing RBI data. Foreign currency assets dropped by $5.46 billion to $579.59 billion.",
+    source: "UNI",
+    url: "https://www.uniindia.com/business-economy/economy-forex-reserves/274177",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "forex"
+  },
+  {
     headline: "UP Assembly's winter session opens; Yogi Adityanath asks opposition to 'rectify' its vote against the women's quota bill, ratification vote due December 12",
     blurb: "According to a PTI report carried by ThePrint, Uttar Pradesh's special winter session began on December 11 with condolences for deceased MLAs and was then adjourned. Chief Minister Yogi Adityanath urged opposition parties to rectify what he called their error of voting against the bill in Parliament, saying it would raise Parliament and assembly seats by 50% and provide 33% reservation for women. Speaker Satish Mahana said the bills would be discussed on the second day, followed by voting. The House will not meet December 13 to 16, and will reconvene on December 17 and 18 for a vote on account and a supplementary budget.",
     source: "ThePrint",
@@ -16,7 +146,7 @@ const STORIES = [
   },
   {
     headline: "Rajasthan, Haryana, Sikkim and Tripura ratify the delimitation amendment on December 11; Delhi's Assembly also votes, though it does not count",
-    blurb: "Haryana's Assembly ratified the Constitution (132nd) Amendment Bill 49 to 38, with Congress and INLD's Arjun Chautala voting against, according to The Tribune. Rajasthan ratified by voice vote after more than nine hours of debate, Sikkim adopted the resolution unanimously, and Tripura took it up on a motion by CM Manik Saha. Delhi passed a resolution by voice vote, with AAP calling the special session unconstitutional, but as a Union Territory it does not count towards the 14 states needed. Nagaland's Assembly was to discuss it on December 12. By our count at least 18 states have now ratified, and the bill can go to President Droupadi Murmu for assent, after which a Delimitation Commission will be set up.",
+    blurb: "Haryana's Assembly ratified the Constitution (132nd) Amendment Bill 49 to 38, with Congress and INLD's Arjun Chautala voting against, according to The Tribune. Rajasthan ratified by voice vote after more than nine hours of debate, Sikkim adopted the resolution unanimously, and Tripura took it up on a motion by CM Manik Saha. Delhi passed a resolution by voice vote, with AAP calling the special session unconstitutional, but as a Union Territory it does not count towards the 14 states needed. By our count at least 18 states have now ratified, and the bill can go to President Droupadi Murmu for assent, after which a Delimitation Commission will be set up.",
     source: "The Tribune",
     url: "https://www.tribuneindia.com/news/haryana/haryana-assembly-ratifies-womens-reservation-delimitation-bills-49-mlas-vote-in-favour-38-against/",
     category: "states",
@@ -116,7 +246,7 @@ const STORIES = [
   },
   {
     headline: "Why Congress is taking its UP campaign to Krishna's Mathura: a 'soft Hindutva' push, and leverage in its alliance with the SP",
-    blurb: "ThePrint reported before the rally that Congress sees Mathura as a way to answer the BJP's religious messaging, revive its weak western UP unit and press for more seats in its alliance with the Samajwadi Party. It also noted the rally comes a day before Akhilesh Yadav's Ayodhya visit. UP BJP spokesperson Rakesh Tripathi said the Mathura programme was hastily planned and that Congress would not succeed.",
+    blurb: "ThePrint reported before the rally that Congress sees Mathura as a way to answer the BJP's religious messaging, revive its weak western UP unit and press for more seats in its alliance with the Samajwadi Party. UP BJP spokesperson Rakesh Tripathi said the Mathura programme was hastily planned and that Congress would not succeed.",
     source: "ThePrint",
     url: "https://theprint.in/politics/soft-hindutva-hard-politics-why-rahul-gandhi-is-taking-congress-to-krishnas-mathura/3119670/",
     category: "national",
