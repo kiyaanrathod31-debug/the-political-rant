@@ -30,7 +30,7 @@ const LENSES = [
     {kind:"outlet", lean:"right", source:"Organiser", line:"Opinion headline: 'Delimitation and the Renewal of India's Representative Democracy'. It frames the package as renewal.", url:"https://organiser.org/2026/12/09/431298/bharat/delimitation-and-the-renewal-of-indias-representative-democracy/"},
     {kind:"outlet", lean:"right", source:"Swarajya", line:"Headline: the amendment 'moves to next stage as states fast-track assembly sessions for ratification'. A procedural, forward-moving framing.", url:"https://swarajyamag.com/politics/constitutional-amendment-enabling-delimitation-womens-quota-moves-to-next-stage-as-states-fast-track-assembly-sessions-for-ratification"},
     {kind:"outlet", lean:"left", source:"The Wire", line:"Opinion by Sachin Rao, a self-described Congress worker: argues the amendment is a further step in capturing Indian democracy.", url:"https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy"},
-    {kind:"actor", voice:"Nagaland government", source:"The Morung Express", line:"Chief Minister Neiphiu Rio welcomed the women's quota, but the resolution went to a Select Committee over the state's demand for three Lok Sabha seats.", url:"https://www.morungexpress.com/nagaland-assembly-refers-constitution-amendment-ratification-to-select-committee"},
+    {kind:"actor", voice:"Nagaland government", source:"Hans India", line:"Chief Minister Neiphiu Rio moved the resolution and the Assembly ratified it by voice vote on 12 December. A day earlier, members had pressed for three Lok Sabha seats instead of two.", url:"https://www.thehansindia.com/news/national/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote-1150835"},
     {kind:"actor", voice:"Samajwadi Party", source:"Amar Ujala", line:"Shivpal Singh Yadav said the party opposes delimitation as currently framed and wants 50% representation for women.", url:"https://www.amarujala.com/live/lucknow/up-legislature-session-132nd-constitutional-amendment-to-be-ratified-today-cm-yogi-to-move-the-motion-in-sup-2026-12-12"},
     {kind:"actor", voice:"UP government and SP", source:"Deccan Herald", line:"Yogi Adityanath called the Congress and SP 'anti-women'. SP members walked out before the vote, while SP MLA Swami Omvesh backed the resolution.", url:"https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864"},
     {kind:"actor", voice:"Goa government", source:"ThePrint Hindi", line:"Chief Minister Pramod Sawant said the amendment would make women's reservation in Parliament and assemblies possible.", url:"https://hindi.theprint.in/india/goa-assembly-approves-constitution-132nd-amendment-bill/1080324/"},
@@ -38,6 +38,26 @@ const LENSES = [
     {kind:"actor", voice:"Kerala", source:"The Tribune", line:"The Assembly rejected the resolution. The ruling UDF and the opposition LDF both backed rejection.", url:"https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"},
     {kind:"actor", voice:"Opposition in BJP-ruled states", source:"ETV Bharat", line:"In Gujarat AAP opposed and Congress MLAs walked out. In Odisha Congress walked out and the BJD was absent.", url:"https://www.etvbharat.com/en/bharat/10-states-ratify-constitution-amendment-bill-gujarat-holds-special-session-chhattisgarh-passes-it-enn26121001212"},
     {kind:"actor", voice:"Tamil Nadu parties", source:"DT Next", line:"DMK leader MK Stalin said his party backed the Bills after securing two written assurances. The TVK government has not announced a decision.", url:"https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre"}
+  ]
+ },
+ {
+  id: "up-cm-kamal",
+  title: "Uttar Pradesh's CM-Kamal scheme for women",
+  date: "2026-12-12",
+  summary: "On 11 December the UP government announced a cash and loan scheme for three crore women, ahead of Assembly elections expected early next year. Here is how two outlets on different sides reported it.",
+  agree: [
+    "Chief Minister Yogi Adityanath announced the scheme on 11 December.",
+    "It targets three crore women and starts with Rs 10,000.",
+    "Eligible women can get interest-free, collateral-free bank loans of Rs 5 lakh to Rs 10 lakh."
+  ],
+  split: [
+    {q: "How much is on offer?", a: "Scroll's headline says Rs 20,000, counting a second Rs 10,000 for women who go on to receive a business loan. Organiser's headline says Rs 10,000, the first-phase amount."},
+    {q: "Help or burden?", a: "Adityanath said the scheme is meant to promote entrepreneurship. SP chief Akhilesh Yadav, as reported by Scroll, called it a debt trap."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'Ahead of polls, UP announces Rs 20,000 aid scheme for three crore women'. It leads with the election timing and carries the SP's criticism.", url:"https://scroll.in/latest/1097709/ahead-of-polls-up-announces-rs-20000-aid-scheme-for-three-crore-women"},
+    {kind:"outlet", lean:"right", source:"Organiser", line:"Sets out the scheme's benefits and the enrolment drive from 14 to 22 December, along with the government's other claims on welfare for women.", url:"https://organiser.org/2026/12/12/432088/bharat/uttar-pradesh/uttar-pradesh-assembly-polls-2027-cm-yogi-adityanath-announces-cm-kamal-yojana-rs-10000-assistance-for-3-crore-women/"},
+    {kind:"actor", voice:"Samajwadi Party", source:"Scroll", line:"Akhilesh Yadav called it 'a direct imposition of debt on women'. His party has promised women Rs 40,000 a year.", url:"https://scroll.in/latest/1097709/ahead-of-polls-up-announces-rs-20000-aid-scheme-for-three-crore-women"}
   ]
  },
  {

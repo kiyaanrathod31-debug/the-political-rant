@@ -14,7 +14,7 @@ const TRACKER = {
     CG:{n:"Chhattisgarh",s:"ratified",d:"10 Dec",note:"After about 13 hours of debate, 51 for and 36 against."},
     UK:{n:"Uttarakhand",s:"ratified",d:"10 Dec",note:"Voice vote."},
     WB:{n:"West Bengal",s:"ratified",d:"10 Dec",note:"The 14th state, which crossed the threshold."},
-    GA:{n:"Goa",s:"ratified",d:"11 Dec",note:"Approved late on 11 Dec amid opposition protests."}, HR:{n:"Haryana",s:"ratified",d:"11 Dec",note:"49 for, 38 against. Congress and INLD MLA Arjun Chautala voted no."}, NL:{n:"Nagaland",s:"undecided",d:"",note:"Referred to a Select Committee on 11 Dec. Members want talks on a third Lok Sabha seat for the state."},
+    GA:{n:"Goa",s:"ratified",d:"11 Dec",note:"Approved late on 11 Dec amid opposition protests."}, HR:{n:"Haryana",s:"ratified",d:"11 Dec",note:"49 for, 38 against. Congress and INLD MLA Arjun Chautala voted no."}, NL:{n:"Nagaland",s:"ratified",d:"12 Dec",note:"Voice vote. The state still wants three Lok Sabha seats; a Friday referral to a Select Committee was reported differently by different outlets."},
     RJ:{n:"Rajasthan",s:"ratified",d:"11 Dec",note:"Voice vote after more than nine hours of debate."}, SK:{n:"Sikkim",s:"ratified",d:"11 Dec",note:"Adopted unanimously in the 32-member House."},
     TR:{n:"Tripura",s:"ratified",d:"11 Dec",note:"Resolution moved by CM Manik Saha."}, UP:{n:"Uttar Pradesh",s:"ratified",d:"12 Dec",note:"Voice vote after an SP walkout. SP MLA Swami Omvesh voted in favour."},
     KL:{n:"Kerala",s:"rejected",d:"",note:"Assembly rejected the resolution. Backed by both the UDF and the LDF."},
