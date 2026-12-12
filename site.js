@@ -9,7 +9,7 @@ const PR = (() => {
   };
   const NAV = [
     ['index.html','Home'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
-    ['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['profile.html','My reading'],['support.html','Support']
+    ['search.html','Search'],['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['profile.html','My reading'],['support.html','Support']
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const leanLabel = l => ({left:'LEFT',right:'RIGHT',center:'CENTER','state-run':'STATE-RUN'}[l] || String(l).toUpperCase());
@@ -33,10 +33,24 @@ const PR = (() => {
     el.className = 'site';
     el.innerHTML = `<div class="wrap"><div class="cols">
       <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
-      <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
+      <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search any story</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
       <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
+  }
+
+  // ---- rough outlet -> lean map (our own estimate, see methodology) ----
+  const LEAN_MAP = {
+    left: ['the wire','national herald','scroll','newslaundry','countercurrents','the caravan','newsclick','article 14','janata ka reporter','people\'s democracy'],
+    center: ['the hindu','the tribune','tribune india','deccan herald','theprint','hindustan times','the indian express','indian express','the times of india','times of india','livemint','mint','business standard','outlook','dt next','telangana today','the news minute','hans india','the hans india','siasat','etv bharat','oneindia','the economic times','economic times','ndtv','india today','the statesman','free press journal','business today','the new indian express','deccan chronicle','the telegraph','mid-day','pti','press trust of india','reuters','bbc','bbc news','al jazeera'],
+    right: ['organiser','swarajya','opindia','republic world','republic','tfipost','the pioneer'],
+    'state-run': ['dd news','doordarshan','all india radio','air news','newsonair','pib','press information bureau','prasar bharati','sansad tv']
+  };
+  function leanOf(source){
+    const s = (source||'').toLowerCase().replace(/\.(com|in|org|co\.in)$/,'').trim();
+    for(const k of Object.keys(LEAN_MAP)){ if(LEAN_MAP[k].some(n => s === n)) return k; }
+    for(const k of Object.keys(LEAN_MAP)){ if(LEAN_MAP[k].some(n => n.length>5 && (s.startsWith(n+' ')||s.endsWith(' '+n)))) return k; }
+    return null;
   }
 
   // ---- reading diet (stored only in this browser) ----
@@ -59,7 +73,7 @@ const PR = (() => {
     try { const d = getDiet(); d[lean] = (d[lean]||0)+1; localStorage.setItem(DK, JSON.stringify(d)); } catch(e){}
     try {
       if(!a || !a.href) return;
-      const m = metaFor(a.getAttribute('href')) || {title:(a.textContent||'').trim().slice(0,140) || a.hostname, source:a.hostname.replace(/^www\./,''), topic:''};
+      const m = metaFor(a.getAttribute('href')) || {title:(a.dataset.title || a.textContent || '').trim().slice(0,140) || a.hostname, source:a.dataset.source || a.hostname.replace(/^www\./,''), topic:a.dataset.topic||''};
       const log = getLog(); log.push({t:Date.now(), url:a.href, title:m.title, source:m.source, topic:m.topic, lean});
       localStorage.setItem(LK, JSON.stringify(log.slice(-500)));
     } catch(e){}
@@ -105,5 +119,5 @@ const PR = (() => {
     } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
   }
 
-  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,initCommon};
+  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,initCommon};
 })();
