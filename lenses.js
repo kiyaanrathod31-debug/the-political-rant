@@ -8,11 +8,12 @@ const LENSES = [
   id: "delimitation",
   title: "The delimitation and women's reservation amendment",
   date: "2026-12-12",
-  summary: "Parliament passed the Constitution (132nd) Amendment, which expands the Lok Sabha, reserves seats for women and freezes each state's share of seats. States then had to ratify it. Here is how different voices describe the same moment.",
+  summary: "Parliament passed the Constitution (132nd) Amendment, which expands the Lok Sabha, reserves seats for women and freezes each state's share of seats. States ratified it and the President gave assent on 12 December. Here is how different voices describe the same moment.",
   agree: [
     "Parliament passed it: Lok Sabha 363 to 166 on 1 December, Rajya Sabha with 177 votes in favour on 3 December.",
     "The Lok Sabha cap rises to 850 seats, 33% are reserved for women, the 2011 Census is the base, and each state's share is frozen until 2051.",
-    "At least 14 of 28 states had to ratify, and the 14th (West Bengal) did so on 10 December."
+    "At least 14 of 28 states had to ratify, and the 14th (West Bengal) did so on 10 December.",
+    "President Droupadi Murmu gave assent on 12 December."
   ],
   split: [
     {q: "Does the freeze protect the south?", a: "The Home Minister said in April that delimitation would benefit southern states and shared a state-wise seat breakdown. A Hans India opinion piece headlined 'South India remains a minority forever' argues the debate is now about how legislatures expand and how representation is calculated, and says the revised proposal addresses southern concerns."},
@@ -31,6 +32,7 @@ const LENSES = [
     {kind:"outlet", lean:"left", source:"The Wire", line:"Opinion by Sachin Rao, a self-described Congress worker: argues the amendment is a further step in capturing Indian democracy.", url:"https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy"},
     {kind:"actor", voice:"Nagaland government", source:"The Morung Express", line:"Chief Minister Neiphiu Rio welcomed the women's quota, but the resolution went to a Select Committee over the state's demand for three Lok Sabha seats.", url:"https://www.morungexpress.com/nagaland-assembly-refers-constitution-amendment-ratification-to-select-committee"},
     {kind:"actor", voice:"Samajwadi Party", source:"Amar Ujala", line:"Shivpal Singh Yadav said the party opposes delimitation as currently framed and wants 50% representation for women.", url:"https://www.amarujala.com/live/lucknow/up-legislature-session-132nd-constitutional-amendment-to-be-ratified-today-cm-yogi-to-move-the-motion-in-sup-2026-12-12"},
+    {kind:"actor", voice:"UP government and SP", source:"Deccan Herald", line:"Yogi Adityanath called the Congress and SP 'anti-women'. SP members walked out before the vote, while SP MLA Swami Omvesh backed the resolution.", url:"https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864"},
     {kind:"actor", voice:"Goa government", source:"ThePrint Hindi", line:"Chief Minister Pramod Sawant said the amendment would make women's reservation in Parliament and assemblies possible.", url:"https://hindi.theprint.in/india/goa-assembly-approves-constitution-132nd-amendment-bill/1080324/"},
     {kind:"actor", voice:"The government", source:"India TV, 16 April", line:"Amit Shah said delimitation will benefit southern states and shared a state-wise seat breakdown (the earlier 131st Amendment attempt, which failed 298 to 230).", url:"https://www.indiatvnews.com/news/india/amit-shah-says-delimitation-will-benefit-southern-states-shares-state-wise-seat-breakdown-amid-debate-on-women-reservation-bill-latest-updates-2026-04-16-1037781"},
     {kind:"actor", voice:"Kerala", source:"The Tribune", line:"The Assembly rejected the resolution. The ruling UDF and the opposition LDF both backed rejection.", url:"https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"},
@@ -51,7 +53,7 @@ const LENSES = [
   split: [
     {q: "What was the rally about?", a: "National Herald's headline puts jobs, farmers and electoral reforms first. ETV Bharat's headline puts his claim that the BJP used threats and money against opposition parties first. The Tribune's coverage leads with his claim that elections were manipulated."},
     {q: "Is the Mathura choice about faith or politics?", a: "ThePrint's pre-rally piece describes it as a 'soft Hindutva' move and as leverage in Congress's alliance talks with the SP. The BJP's Gaurav Bhatia, per Deccan Herald's headline, called Gandhi a 'Dhongi Hindu' trying to deceive people of UP."},
-    {q: "What did the Jinnah mention mean?", a: "Congress distanced itself from Rajendra Pal Gautam's reference, and Gautam apologised, calling it a slip of the tongue. The BJP's youth wing called nationwide protests and asked Rahul Gandhi to respond. OpIndia stresses that no Congress leader objected at the rally."}
+    {q: "What did the Jinnah mention mean?", a: "Congress distanced itself from Rajendra Pal Gautam's reference, and Gautam apologised, calling it a slip of the tongue. The BJP's youth wing protested outside Congress headquarters and demanded an apology from Rahul Gandhi. OpIndia stresses that no Congress leader objected at the rally."}
   ],
   voices: [
     {kind:"outlet", lean:"left", source:"National Herald", line:"Headline: 'Rahul Gandhi turns focus to jobs, farmers & electoral reforms in Mathura'. Reports his charges as his allegations and includes few rebuttals from the government or BJP.", url:"https://www.nationalheraldindia.com/politics/rahul-gandhi-mathura-rally-vote-chori-delimitation-farmers-jobs-uttar-pradesh-elections"},
@@ -60,7 +62,7 @@ const LENSES = [
     {kind:"outlet", lean:"center", source:"ThePrint", line:"Before the rally: Congress sees Mathura as a way to answer the BJP's religious messaging, revive its western UP unit and press for more seats from the SP.", url:"https://theprint.in/politics/soft-hindutva-hard-politics-why-rahul-gandhi-is-taking-congress-to-krishnas-mathura/3119670/"},
     {kind:"outlet", lean:"right", source:"OpIndia", line:"Reports that Rajendra Pal Gautam paid tribute to 'Jinnah Ji' with Rahul Gandhi on stage, and says no Congress leader objected at the rally.", url:"https://www.opindia.com/news-updates/up-congress-chief-pays-tribute-to-pakistans-founder/"},
     {kind:"actor", voice:"Congress on the Jinnah remark", source:"Deccan Herald", line:"Jairam Ramesh called the reference 'most unfortunate' and said the party distances itself from it. Gautam apologised, calling it a slip of the tongue.", url:"https://www.deccanherald.com/elections/uttar-pradesh/most-unfortunate-congress-distances-itself-from-jinnah-ji-ko-naman-remark-by-party-leader-4250779"},
-    {kind:"actor", voice:"BJP youth wing", source:"ThePrint", line:"Announced nationwide protests outside Congress offices on 12 December and demanded a response from Rahul Gandhi.", url:"https://theprint.in/india/bjym-to-wage-nationwide-protest-against-congress-leaders-jinnah-remark/3124384/"},
+    {kind:"actor", voice:"BJP youth wing", source:"ThePrint", line:"Protested outside Congress headquarters on 12 December and demanded an apology from Rahul Gandhi.", url:"https://theprint.in/india/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/3124748"},
     {kind:"actor", voice:"Rahul Gandhi", source:"ETV Bharat", line:"Alleged that the BJP used threats and inducements during the delimitation vote, said only Congress MPs resisted, and called BJP leaders 'chors' over the Ram temple.", url:"https://www.etvbharat.com/en/bharat/only-congress-mps-resisted-bjp-threats-inducements-during-delimitation-vote-rahul-gandhi-at-mathura-rally-enn26121103957"},
     {kind:"actor", voice:"The BJP", source:"Deccan Herald", line:"Headline: 'Dhongi Hindu' trying to deceive people of UP: BJP's Gaurav Bhatia slams Rahul Gandhi on Congress' Mathura poll rally.", url:"https://www.deccanherald.com/india/dhongi-hindu-trying-to-deceive-people-of-up-bjps-gaurav-bhatia-slams-rahul-gandhi-on-congresss-mathura-poll-rally-4250566"},
     {kind:"actor", voice:"UP BJP", source:"ThePrint", line:"Spokesperson Rakesh Tripathi said the Mathura programme was hastily planned and that Congress would not succeed.", url:"https://theprint.in/politics/soft-hindutva-hard-politics-why-rahul-gandhi-is-taking-congress-to-krishnas-mathura/3119670/"}
@@ -100,12 +102,13 @@ const LENSES = [
     "The visit comes against the background of allegations over the 2023 killing of Hardeep Singh Nijjar, which India rejects."
   ],
   split: [
-    {q: "What is the story of the visit?", a: "IANS leads on the trade pact and wider cooperation. National Post's report centres on the Toronto rally and notes Modi did not mention the assassination allegations. Al Jazeera leads on how the visit is dividing the diaspora."}
+    {q: "What is the story of the visit?", a: "IANS leads on the trade pact and wider cooperation. National Post's report centres on the Toronto rally and notes Modi did not mention the assassination allegations. Al Jazeera leads on how the visit is dividing the diaspora. Organiser leads on the trade pact nearing its final shape."}
   ],
   voices: [
     {kind:"outlet", lean:"center", source:"IANS", line:"Previews the Ottawa talks: trade pact, energy, defence and a C$70 billion trade target for 2030.", url:"https://ianslive.in/modi-carney-to-hold-trade-talks-in-ottawa-today--20261212095703"},
     {kind:"outlet", lean:"center", source:"Al Jazeera", line:"Headline: 'Why India's Modi visit to Canada is dividing the diaspora'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"outlet", lean:"right", source:"National Post", line:"Reports a crowd of about 30,000, Modi's 'new energy' remark, and about 200 protesters across the street.", url:"https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html"},
+    {kind:"outlet", lean:"right", source:"Organiser", line:"Headline says the CEPA 'nears finalisation', with a $70bn trade target and Canada calling New Delhi a trusted partner.", url:"https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/"},
     {kind:"actor", voice:"Some Sikh groups", source:"Al Jazeera", line:"Groups including the World Sikh Organization of Canada objected to the rally and say the community faces intimidation from Indian agents.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"actor", voice:"Indian government", source:"Al Jazeera", line:"Denies involvement and calls the allegations 'absurd and baseless'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"}
   ]
