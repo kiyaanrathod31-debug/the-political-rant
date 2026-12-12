@@ -5,6 +5,76 @@
 
 const STORIES = [
   {
+    headline: "Two arrested after woman injured in Abhishek Banerjee's convoy; police book 20 unidentified persons",
+    blurb: "A driver in the Trinamool MP's convoy and a member of his security team were arrested on December 12 over an accident near Joka that injured a woman, PTI reports via ThePrint. Police also registered a suo motu case against at least 20 unidentified people over the attack on the convoy, according to sources. Banerjee blames the BJP and says the state government did not give him adequate security.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/two-arrested-after-woman-injured-in-abhishek-banerjees-convoy-police-book-20-unidentified-persons/3125064/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Govt allows duty-free raw sugar imports without quantity cap under DGFT certificate route until July 31, 2027",
+    blurb: "Raw sugar can now be imported duty-free without a quantity limit against DGFT registration certificates until July 31, 2027, ANI reports via The Tribune. A separate tariff rate quota allows up to 10 lakh tonnes duty-free until March 31, 2027. The DGFT has yet to publish the application procedure.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/govt-allows-duty-free-raw-sugar-imports-without-quantity-cap-under-dgft-certificate-route-until-july-31-2027",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "sugar-imports"
+  },
+  {
+    headline: "‘It Is An Illegal Detention, I Will Go To The Court’: Mamata Banerjee After Police Stop Her Convoy Following Attack On Abhishek Banerjee",
+    blurb: "Police stopped former Chief Minister Mamata Banerjee's convoy in New Alipore on December 12, the Free Press Journal reports. She called it illegal detention and alleged the police were acting on Chief Minister Suvendu Adhikari's instructions. Adhikari said a case would be filed against her for blocking the road for more than four hours.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "TVK govt runs on astrology, numerology instead of logic, alleges DMK leader Udhayanidhi Stalin",
+    blurb: "Udhayanidhi Stalin, the DMK's Leader of the Opposition, alleged on December 12 that the TVK government relies on astrology, numerology and rituals in running Tamil Nadu, PTI reports via Deccan Herald. He also said he expected the government to fall on its own. The report carries no TVK response.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/tamil-nadu/tvk-govt-runs-on-astrology-numerology-instead-of-logic-alleges-dmk-leader-udhayanidhi-stalin-4251873",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tn-politics"
+  },
+  {
+    headline: "Kolkata: Abhishek Banerjee's convoy attacked in Joka, TMC blames BJP workers; protesters reveal his vehicle hit a woman",
+    blurb: "OpIndia reports that the convoy was attacked while Banerjee was travelling to the Diamond Harbour police chief's office, and that he alleged BJP workers were behind it. Protesters alleged a convoy vehicle hit and seriously injured a woman. BJP MP Sudhanshu Trivedi said the Trinamool should introspect rather than blame others.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Karnataka CM D K Shivakumar questions Centre over beef exports, says India ranks fourth globally",
+    blurb: "Speaking in Belagavi on December 12, Shivakumar asked why the BJP-led Centre has not banned beef exports, PTI reports via Deccan Herald. He alleged that some exporters had donated to the BJP through electoral bonds. The remarks came a day after the state legislature passed a cattle preservation bill that the BJP protested.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-questions-centre-over-beef-exports-says-india-ranks-fourth-globally-4251684",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "karnataka-cattle"
+  },
+  {
+    headline: "From 'Gunda Raj' to Rashtrapati Nishan: Amit Shah cites Bihar's crime decline, credits Nitish and Samrat",
+    blurb: "At a ceremony in Patna on December 12 presenting the President's Police Colour to Bihar Police, Home Minister Amit Shah said serious crime had fallen between 2005 and 2025, The Statesman reports. He said the force had grown from 42,000 to 1.42 lakh personnel and that Bihar was now free of Naxalism.",
+    source: "The Statesman",
+    url: "https://www.thestatesman.com/india/amit-shah-on-bihar-crime-decline-police-reforms-and-presidents-colour-award-1503673704.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "bihar-police"
+  },
+  {
     headline: "Abhishek Banerjee's convoy attacked in Kolkata's Joka; BJP denies role, calls it 'staged drama'",
     blurb: "Trinamool MP Abhishek Banerjee's convoy was hit with bricks, stones and other objects near Joka on December 12 as he headed to a police summons, PTI reports via ThePrint. Banerjee blames BJP workers and calls it an attempt on his life. The BJP denies any role and blames Trinamool infighting. Police had made no arrests at the time of the report.",
     source: "ThePrint",
@@ -225,6 +295,26 @@ const STORIES = [
     topic: "modi-canada"
   },
   {
+    headline: "ECI Says It Can Clear Bengal's Excluded Voter Appeals by December 31, 2028. They May Miss Elections Until Then.",
+    blurb: "The Wire reports that the Election Commission told the Supreme Court, in a note filed on December 10, that it plans to dispose of appeals by voters left off Bengal's revised rolls by the end of 2028. The note, as The Wire reports it, shows about 22.3 lakh appeals pending and does not say what happens to those voters if elections come first.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/eci-says-it-can-clear-bengals-excluded-voter-appeals-by-december-31-2028-they-may-miss-elections-until-then",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "bengal-sir"
+  },
+  {
+    headline: "India, ADB Sign $366.1 Million Loan Agreements For Development Projects In Karnataka, Nagaland And Sikkim",
+    blurb: "The Centre and the Asian Development Bank signed three loans on December 11, Swarajya reports: $183.53 million for higher education in Karnataka, $92.1 million for urban infrastructure in Nagaland and $90.47 million for roads and bridges in Sikkim.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/economy/india-adb-sign-3661-million-loan-agreements-for-development-projects-in-karnataka-nagaland-and-sikkim",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "adb-loans"
+  },
+  {
     headline: "Activists march for the Noida DM's removal after the Allahabad HC quashes a journalist's NSA detention",
     blurb: "Activists marched in Delhi on December 11 demanding that Noida District Magistrate Medha Roopam resign, National Herald reports. A day earlier the Allahabad High Court had quashed journalist Satyam Verma's detention under the National Security Act, ordered Rs 10 lakh compensation to be recovered from responsible officials, and directed that her NSA powers be withdrawn. In an earlier related case, the Supreme Court has stayed adverse remarks against her.",
     source: "National Herald",
@@ -333,95 +423,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-11",
     topic: "sohrabuddin"
-  },
-  {
-    headline: "Reliance settles the KG Basin gas migration dispute with the Centre through mediation",
-    blurb: "The Supreme Court was told on December 11 that Reliance Industries and the Centre had reached a full and final settlement, The Statesman reports. The dispute arose from ONGC's 2013 allegation that gas from its fields had migrated into Reliance's KG-D6 block and been extracted. Talks between the Centre and BP's exploration unit are still going on.",
-    source: "The Statesman",
-    url: "https://www.thestatesman.com/india/reliance-industries-settles-decade-old-kg-basin-gas-dispute-with-centre-through-mediation-1503673289.html",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "kg-basin"
-  },
-  {
-    headline: "Supreme Court defers a fresh plea against legal immunity for Election Commissioners",
-    blurb: "A bench led by CJI Surya Kant deferred a new challenge to Section 16 of the 2023 law, which gives the Chief Election Commissioner and Election Commissioners immunity for official acts, until the main matter listed for January is decided, LiveLaw reports. The CJI objected to repeated fresh petitions on the same issue.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-section-16-cec-act-legal-immunity-to-cec-election-commissioners-not-to-be-listed-until-decision-in-main-matter-lok-prahari-562210",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "cec"
-  },
-  {
-    headline: "Delhi court rejects police plea for day-to-day trial steps in the 2020 riots conspiracy case",
-    blurb: "A local court dismissed Delhi Police's application for day-to-day hearings and an early decision on framing charges in the larger conspiracy case, PTI reports via ThePrint. Five of the 18 accused facing charges, including Sharjeel Imam and Devangana Kalita, had opposed the plea. A detailed order is awaited.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/court-dismisses-polices-plea-seeking-day-to-day-trial-in-delhi-riots-larger-conspiracy-case/3123970/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "delhi-riots"
-  },
-  {
-    headline: "Forex reserves slip $802 million to $698.59 billion in the week to December 4",
-    blurb: "India's foreign exchange reserves fell by $802 million to $698.59 billion, UNI reports, citing RBI data. Foreign currency assets dropped by $5.46 billion to $579.59 billion.",
-    source: "UNI",
-    url: "https://www.uniindia.com/business-economy/economy-forex-reserves/274177",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "forex"
-  },
-  {
-    headline: "UP Assembly's winter session opens; Yogi Adityanath asks opposition to 'rectify' its vote against the women's quota bill, ratification vote due December 12",
-    blurb: "According to a PTI report carried by ThePrint, Uttar Pradesh's special winter session began on December 11 with condolences for deceased MLAs and was then adjourned. Chief Minister Yogi Adityanath urged opposition parties to rectify what he called their error of voting against the bill in Parliament, saying it would raise Parliament and assembly seats by 50% and provide 33% reservation for women. Speaker Satish Mahana said the bills would be discussed on the second day, followed by voting. The House will not meet December 13 to 16, and will reconvene on December 17 and 18 for a vote on account and a supplementary budget.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/rectify-error-of-opposing-womens-quota-in-up-assembly-adityanath-to-opposition-parties/3123821/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "delimitation"
-  },
-  {
-    headline: "Rajasthan, Haryana, Sikkim and Tripura ratify the delimitation amendment on December 11; Delhi's Assembly also votes, though it does not count",
-    blurb: "Haryana's Assembly ratified the Constitution (132nd) Amendment Bill 49 to 38, with Congress and INLD's Arjun Chautala voting against, according to The Tribune. Rajasthan ratified by voice vote after more than nine hours of debate, Sikkim adopted the resolution unanimously, and Tripura took it up on a motion by CM Manik Saha. Delhi passed a resolution by voice vote, with AAP calling the special session unconstitutional, but as a Union Territory it does not count towards the 14 states needed. By our count at least 18 states have now ratified, and the bill can go to President Droupadi Murmu for assent, after which a Delimitation Commission will be set up.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/haryana/haryana-assembly-ratifies-womens-reservation-delimitation-bills-49-mlas-vote-in-favour-38-against/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "delimitation"
-  },
-  {
-    headline: "Rahul Gandhi launches Congress's UP campaign in Mathura: 'not just your votes, your future is being stolen'",
-    blurb: "At the 'Haq Ki Ladai' rally, Rahul Gandhi said the 2014, 2019 and 2024 Lok Sabha elections were manipulated and alleged that opposition MPs were threatened and offered inducements during the delimitation vote, which only Congress resisted. He criticised Chief Election Commissioner Gyanesh Kumar and named Adani and Ambani while saying the BJP was taking people's money and future. The Tribune notes he did not present evidence for the manipulation claims in the reported portion of his speech.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/uttar-pradesh/bjp-will-eat-up-all-parties-but-cannot-touch-congress-says-rahul-gandhi-at-mathura-rally/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "mathura"
-  },
-  {
-    headline: "PM Modi visits Canada on December 11-12, his first bilateral visit there since 2015",
-    blurb: "Prime Minister Narendra Modi is on a visit to Canada on December 11 and 12, the first bilateral visit since 2015.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-visit-since-2015-4242574",
-    category: "world",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "modi-canada"
-  },
-  {
-    headline: "Delimitation amendment clears the 14-state ratification test: West Bengal is the 14th on December 10",
-    blurb: "Bihar, Andhra Pradesh, Madhya Pradesh, Maharashtra, Manipur and Assam ratified the 132nd Amendment on December 7, Meghalaya, Arunachal Pradesh and Mizoram on December 9, and Odisha, Gujarat, Chhattisgarh, Uttarakhand and West Bengal on December 10, meeting the requirement of at least 14 of 28 states. The Tribune reports sources saying as many as 21 states could ratify by December 12, with the bill going to President Droupadi Murmu for assent around December 13. In Gujarat AAP opposed the motion and Congress MLAs walked out, and in Odisha Congress walked out while the BJD held a sit-in.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "delimitation"
   }
 ];
