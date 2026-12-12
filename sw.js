@@ -1,6 +1,6 @@
 // Service worker: keeps the app shell available offline, but always tries the network first
 // for pages and data so news stays fresh.
-const CACHE = 'pr-v3';
+const CACHE = 'pr-v4';
 const SHELL = ['/', '/index.html', '/feed.html', '/lenses.html', '/tracker.html', '/search.html', '/profile.html', '/politics101.html', '/about.html', '/methodology.html', '/privacy.html', '/support.html',
   '/site.css', '/site.js', '/stories.js', '/lenses.js', '/tracker.js', '/icons/icon-192.png', '/icons/logo-mark.svg'];
 

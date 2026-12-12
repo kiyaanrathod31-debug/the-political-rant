@@ -5,6 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Feed — The Political Rant</title>
 <meta name="description" content="Every headline tagged by outlet lean. Search, filter, explain, and share.">
+<link rel="canonical" href="https://thepoliticalrant.com/feed.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Political Rant">
+<meta property="og:title" content="The Feed — The Political Rant">
+<meta property="og:description" content="Every headline tagged by outlet lean. Search, filter, explain, and share.">
+<meta property="og:url" content="https://thepoliticalrant.com/feed.html">
+<meta property="og:image" content="https://thepoliticalrant.com/icons/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Feed — The Political Rant">
+<meta name="twitter:description" content="Every headline tagged by outlet lean. Search, filter, explain, and share.">
+<meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
@@ -28,6 +41,7 @@
   .search:focus{border-color:var(--ink-dim)}
   .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
   .chips::-webkit-scrollbar{display:none}
+  .more-row{text-align:center;padding:30px 0 10px}
   .chip{flex:0 0 auto;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;padding:7px 13px;border:1px solid var(--rule);border-radius:100px;background:transparent;color:var(--ink-dim);cursor:pointer;transition:.15s;white-space:nowrap}
   .chip:hover{border-color:var(--ink-dim);color:var(--ink)}
   .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
@@ -65,7 +79,7 @@
   .quick button:hover{border-color:var(--yellow);color:var(--yellow)}
   .chat-messages{display:flex;flex-direction:column;gap:12px;margin-bottom:14px;max-height:300px;overflow-y:auto}
   .msg{font-size:14px;line-height:1.55}
-  .msg-label{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+  .msg-label{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
   .msg-ai .msg-label{color:var(--red)} .msg-user{text-align:right;color:var(--ink-dim)} .msg-user .msg-label{color:var(--ink-dim)}
   .msg-text{background:#242424;padding:10px 14px;display:inline-block;text-align:left;white-space:pre-wrap}
   .typing{display:inline-flex;gap:4px;padding:10px 14px;background:#242424}
@@ -77,7 +91,7 @@
   .chat-input:focus{border-color:var(--ink-dim)}
   .chat-send{font-family:var(--mono);font-size:11px;text-transform:uppercase;background:var(--ink);color:var(--paper);border:none;padding:10px 14px;cursor:pointer}
   .chat-send:disabled{opacity:.4}
-  .chat-disclaimer{font-family:var(--mono);font-size:10px;color:var(--ink-dim);margin-top:10px}
+  .chat-disclaimer{font-family:var(--mono);font-size:11px;color:var(--ink-dim);margin-top:10px}
   .empty{padding:60px 0;text-align:center;color:var(--ink-dim);font-family:var(--mono);font-size:13px}
   .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:12px;padding:10px 16px;z-index:200;opacity:0;pointer-events:none;transition:opacity .2s}
   .toast.show{opacity:1}
@@ -125,13 +139,14 @@
   function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2200); }
 
   function chips(){
-    document.getElementById('catChips').innerHTML = CATS.map(c => `<button class="chip${c===cat?' active':''}" data-cat="${c}">${c==='all'?'All stories':c}</button>`).join('');
-    document.getElementById('leanChips').innerHTML = LEANS.map(l => `<button class="chip l-${l}${l===lean?' active':''}" data-lean="${l}">${l==='all'?'Any lean':PR.leanLabel(l)}</button>`).join('');
+    document.getElementById('catChips').innerHTML = CATS.map(c => `<button class="chip${c===cat?' active':''}" data-cat="${c}" aria-pressed="${c===cat}">${c==='all'?'All stories':c}</button>`).join('');
+    document.getElementById('leanChips').innerHTML = LEANS.map(l => `<button class="chip l-${l}${l===lean?' active':''}" data-lean="${l}" aria-pressed="${l===lean}">${l==='all'?'Any lean':PR.leanLabel(l)}</button>`).join('');
   }
-  document.getElementById('catChips').onclick = e => { const b=e.target.closest('[data-cat]'); if(b){cat=b.dataset.cat; render();} };
-  document.getElementById('leanChips').onclick = e => { const b=e.target.closest('[data-lean]'); if(b){lean=b.dataset.lean; render();} };
-  document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); document.getElementById('webSearch').href = 'search.html' + (q ? '?q='+encodeURIComponent(q) : ''); render(); };
+  document.getElementById('catChips').onclick = e => { const b=e.target.closest('[data-cat]'); if(b){cat=b.dataset.cat; shown=PAGE; render();} };
+  document.getElementById('leanChips').onclick = e => { const b=e.target.closest('[data-lean]'); if(b){lean=b.dataset.lean; shown=PAGE; render();} };
+  document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); document.getElementById('webSearch').href = 'search.html' + (q ? '?q='+encodeURIComponent(q) : ''); shown = PAGE; render(); };
 
+  const PAGE = 15; let shown = PAGE;
   function visible(){
     return ALL.filter(s => (cat==='all'||s.category===cat) && (lean==='all'||s.lean===lean) &&
       (!q || (s.headline+' '+s.blurb+' '+s.source+' '+s.category).toLowerCase().includes(q)));
@@ -158,7 +173,8 @@
     const list = visible();
     document.getElementById('count').textContent = list.length + ' ' + (list.length===1?'story':'stories');
     if(!list.length){ feedEl.innerHTML = '<div class="empty">Nothing matches. Try clearing a filter.</div>'; return; }
-    feedEl.innerHTML = list.map(s => `
+    const slice = q ? list : list.slice(0, shown);
+    feedEl.innerHTML = slice.map(s => `
       <article class="card" data-id="${s.id}">
         <a class="card-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
           <div class="card-meta"><span class="source-tag">${PR.esc(s.source)}</span>${PR.leanBadge(s.lean)}<span>· ${PR.esc(s.category)}</span><span>· ${PR.fmtDate(s.date)}</span></div>
@@ -183,13 +199,14 @@
           <div class="chat-input-row"><input class="chat-input" id="input-${s.id}" type="text" placeholder="Ask a follow-up question..."><button class="chat-send" id="send-${s.id}" data-send="${s.id}">Send</button></div>
           <div class="chat-disclaimer">AI explanations are a starting point, not a substitute for reading the full article.</div>
         </div></div>
-      </article>`).join('');
+      </article>`).join('') + (slice.length < list.length ? `<div class="more-row"><button class="btn" data-more>Show more stories (${list.length - slice.length} left)</button></div>` : '');
   }
 
   // record reads (links), but not when tapping the lean badge
   feedEl.addEventListener('click', e => {
     const a = e.target.closest('a[data-lean]');
     if(a && !e.target.closest('[data-leantip]')){ PR.recordRead(a.dataset.lean, a); document.getElementById('dietBox').innerHTML = PR.dietHTML(); return; }
+    if(e.target.closest('[data-more]')){ shown += PAGE; render(); return; }
     const vw = e.target.closest('[data-views]'); if(vw){ const id=vw.dataset.views; const p=document.getElementById('views-'+id); const o=p.classList.toggle('open'); vw.classList.toggle('open',o); return; }
     const ask = e.target.closest('[data-ask]'); if(ask){ toggleChat(+ask.dataset.ask); return; }
     const sh = e.target.closest('[data-share]'); if(sh){ shareCard(+sh.dataset.share); return; }
