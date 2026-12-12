@@ -20,19 +20,30 @@ export default {
       const q = (url.searchParams.get('q') || '').trim().slice(0, 120);
       if (q.length < 2) return json({ error: 'Type at least 2 characters.' }, 400);
       try {
-        const feed = 'https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=en-IN&gl=IN&ceid=IN:en';
         const cache = caches.default;
-        const key = new Request(feed);
-        let res = await cache.match(key);
-        if (!res) {
-          res = await fetch(feed, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; PoliticalRantBot/1.0)' } });
-          if (!res.ok) return json({ error: 'News source returned ' + res.status }, 502);
-          res = new Response(res.body, res);
-          res.headers.set('Cache-Control', 'public, max-age=600');
-          ctx.waitUntil(cache.put(key, res.clone()));
+        const key = new Request('https://cache.local/news?q=' + encodeURIComponent(q.toLowerCase()));
+        let hit = await cache.match(key);
+        if (hit) return new Response(hit.body, { status: 200, headers: { 'Content-Type': 'application/json', ...cors } });
+
+        const headers = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'application/rss+xml, application/xml, text/xml, */*', 'Accept-Language': 'en-IN,en;q=0.9' };
+        const sources = [
+          ['google', 'https://news.google.com/rss/search?q=' + encodeURIComponent(q) + '&hl=en-IN&gl=IN&ceid=IN:en'],
+          ['bing', 'https://www.bing.com/news/search?q=' + encodeURIComponent(q) + '&format=rss&setmkt=en-IN&cc=IN'],
+        ];
+        let items = [], lastStatus = 0;
+        for (const [name, feed] of sources) {
+          try {
+            const r = await fetch(feed, { headers });
+            lastStatus = r.status;
+            if (!r.ok) continue;
+            items = parseItems(await r.text(), name);
+            if (items.length) break;
+          } catch (e) { /* try next source */ }
         }
-        const xml = await res.text();
-        return json({ query: q, items: parseItems(xml).slice(0, 40) }, 200, { 'Cache-Control': 'public, max-age=300' });
+        if (!items.length && lastStatus && lastStatus !== 200) return json({ error: 'News sources unavailable (' + lastStatus + ')' }, 502);
+        const body = JSON.stringify({ query: q, items: items.slice(0, 40) });
+        if (items.length) ctx.waitUntil(cache.put(key, new Response(body, { headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=600' } })));
+        return new Response(body, { status: 200, headers: { 'Content-Type': 'application/json', ...cors } });
       } catch (err) {
         return json({ error: err.message }, 500);
       }
@@ -74,16 +85,17 @@ function tag(block, name) {
   const m = block.match(new RegExp('<' + name + '[^>]*>([\\s\\S]*?)</' + name + '>'));
   return m ? decode(m[1]) : '';
 }
-function parseItems(xml) {
+function parseItems(xml, name) {
   const out = [];
   const re = /<item>([\s\S]*?)<\/item>/g;
   let m;
   while ((m = re.exec(xml))) {
     const b = m[1];
     let title = tag(b, 'title');
-    const source = tag(b, 'source');
+    const source = tag(b, name === 'bing' ? 'News:Source' : 'source');
     if (source && title.endsWith(' - ' + source)) title = title.slice(0, -(source.length + 3));
-    const link = tag(b, 'link');
+    let link = tag(b, 'link');
+    if (name === 'bing') { try { const u = new URL(link).searchParams.get('url'); if (u) link = u; } catch (e) {} }
     const pub = tag(b, 'pubDate');
     if (!title || !link) continue;
     out.push({ title, source: source || 'Unknown', link, date: pub ? new Date(pub).toISOString() : '' });
