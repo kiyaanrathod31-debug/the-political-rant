@@ -23,7 +23,7 @@ const PR = (() => {
   function mountNav(active){
     const links = NAV.map(([h,t]) => `<a href="${h}"${h===active?' class="active"':''}>${t}</a>`).join('');
     document.body.insertAdjacentHTML('afterbegin',
-      `<div class="topbar"><div class="wrap"><a class="logo" href="index.html"><i></i>The Political <b>Rant</b></a>
+      `<div class="topbar"><div class="wrap"><a class="logo" href="index.html"><img src="icons/logo-mark.svg" alt="" width="37" height="15">The Political <b>Rant</b></a>
        <button class="menu-btn" id="menuBtn" aria-label="Menu">Menu</button><nav class="navlinks" id="navlinks">${links}</nav></div></div>`);
     document.getElementById('menuBtn').onclick = () => document.getElementById('navlinks').classList.toggle('open');
   }
