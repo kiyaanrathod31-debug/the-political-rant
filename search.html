@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Search any story — The Political Rant</title>
+<meta name="description" content="Search for any news story and see how outlets from the left, center and right are covering it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .sform{display:flex;gap:8px;margin:20px 0 6px}
+  .sform input{flex:1;min-width:0;background:#1a1a1a;border:1px solid var(--rule);color:var(--ink);font-family:var(--mono);font-size:14px;padding:14px 16px;outline:none}
+  .sform input:focus{border-color:var(--ink-dim)}
+  .hints{font-family:var(--mono);font-size:11.5px;color:var(--ink-dim);margin:8px 0 0}
+  .hints button{background:none;border:0;border-bottom:1px solid var(--rule);color:var(--ink);font:inherit;cursor:pointer;margin-right:12px;padding:0 0 1px}
+  .hints button:hover{border-bottom-color:var(--red)}
+  .res{margin-top:34px}
+  .res h2{font-family:var(--display);font-size:20px;text-transform:uppercase;line-height:1.15;margin-bottom:4px}
+  .res .sub{font-size:13.5px;color:var(--ink-dim);margin-bottom:14px;max-width:62ch}
+  .lane{margin-top:18px}
+  .lane h3{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;margin-bottom:6px;display:flex;align-items:center;gap:8px}
+  .lane h3 i{display:inline-block;width:9px;height:9px}
+  .item{display:block;padding:11px 14px;border:1px solid var(--rule);background:var(--paper-raised);margin-bottom:8px;text-decoration:none;color:inherit}
+  .item:hover{border-color:var(--ink-dim)}
+  .item:hover .it{color:var(--red)}
+  .im{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.03em;margin-bottom:4px}
+  .it{font-size:14.5px;line-height:1.4}
+  .more{background:none;border:0;color:var(--ink-dim);font-family:var(--mono);font-size:11.5px;cursor:pointer;border-bottom:1px solid var(--rule);padding:0 0 1px}
+  .warn{border-left:3px solid var(--yellow);background:rgba(232,184,0,.06);padding:12px 16px;font-size:14px;margin:14px 0;color:#d9d6cd}
+  .note{border-left:3px solid var(--red);background:rgba(232,64,31,.06);padding:12px 16px;font-size:13.5px;margin-top:26px;color:#cfccc4}
+  .status{font-family:var(--mono);font-size:12px;color:var(--ink-dim);margin-top:18px}
+  .ai-out{margin-top:14px;white-space:pre-wrap;font-size:14.5px;line-height:1.55}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="wrap narrow">
+
+  <header class="page-head">
+    <p class="eyebrow"><span class="dot">●</span> Search</p>
+    <h1>Find any <span class="r">story</span></h1>
+    <p class="lead">Type a headline or topic. We'll show it with coverage from the left, center and right, so you can see the spread before you pick a side.</p>
+  </header>
+
+  <form class="sform" id="sform">
+    <input id="q" type="search" placeholder="e.g. delimitation bill, repo rate, Ladakh council polls…" autocomplete="off" maxlength="120" aria-label="Search stories">
+    <button class="btn solid" type="submit">Search</button>
+  </form>
+  <p class="hints">Try: <button type="button" data-q="delimitation bill">delimitation bill</button><button type="button" data-q="RBI repo rate">RBI repo rate</button><button type="button" data-q="Karnataka anti-conversion">Karnataka anti-conversion</button></p>
+
+  <div id="out"></div>
+
+  <div class="note"><b>How this works.</b> Results from "our feed" are the stories we've already listed. "Across the web" results are live headlines from a news search; we only show headlines and link to each outlet's own report. Outlet labels are our rough estimate (see <a href="methodology.html" style="border-bottom:1px solid var(--red);text-decoration:none">methodology</a>), and outlets we haven't labelled are shown separately. Your search words are sent to our server and to the news search to fetch results. We don't store them or link them to you.</div>
+
+</div>
+</div>
+<script src="stories.js"></script>
+<script src="lenses.js"></script>
+<script src="site.js"></script>
+<script>
+  PR.mountNav('search.html'); PR.mountFooter(); PR.initCommon();
+  const $ = id => document.getElementById(id);
+  const LANES = [['left','Left'],['center','Center'],['right','Right'],['state-run','State-run'],[null,'Not yet labelled']];
+  let seq = 0;
+
+  const tokens = q => q.toLowerCase().split(/\s+/).filter(w => w.length > 1);
+  const matches = (s, tk) => { const h = (s.headline+' '+s.blurb+' '+s.source+' '+(s.topic||'')).toLowerCase(); return tk.every(w => h.includes(w)); };
+  const fmt = d => { if(!d) return ''; const x = new Date(d); return isNaN(x) ? '' : x.toLocaleDateString('en-IN',{day:'numeric',month:'short'}); };
+
+  function localSection(q){
+    const tk = tokens(q);
+    const hit = STORIES.filter(s => matches(s, tk));
+    if(!hit.length) return `<div class="res"><h2>In our feed</h2><p class="sub">Nothing in our feed matches yet.</p></div>`;
+    const topics = new Set(hit.map(s => s.topic).filter(Boolean));
+    const all = STORIES.filter(s => hit.includes(s) || (s.topic && topics.has(s.topic)));
+    const leans = new Set(all.map(s => s.lean));
+    const lenses = LENSES.filter(l => [...topics].some(t => t === l.id || t.startsWith(l.id)));
+    return `<div class="res"><h2>In our feed</h2>
+      <p class="sub">${all.length} stor${all.length===1?'y':'ies'}${topics.size ? ', including other coverage of the same event' : ''}.${leans.size===1 ? ' All are tagged '+PR.leanLabel([...leans][0]).toLowerCase()+', so this may be a one-sided picture.' : ''}</p>
+      ${all.map(s => `<a class="item" href="${PR.esc(s.url)}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}"><div class="im">${PR.esc(s.source)} ${PR.leanBadge(s.lean)} · ${PR.fmtDate(s.date)}</div><div class="it">${PR.esc(s.headline)}</div></a>`).join('')}
+      ${lenses.map(l => `<p style="margin-top:8px"><a href="lenses.html#lens-${l.id}" style="border-bottom:1px solid var(--red);text-decoration:none;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.04em">See the full lens: ${PR.esc(l.title)} →</a></p>`).join('')}
+    </div>`;
+  }
+
+  function liveSection(items, q){
+    const seen = new Set(), by = new Map(LANES.map(l => [l[0], []]));
+    items.forEach(it => {
+      const k = it.title.toLowerCase().slice(0,60)+'|'+it.source.toLowerCase();
+      if(seen.has(k)) return; seen.add(k);
+      by.get(PR.leanOf(it.source)).push(it);
+    });
+    const labelled = ['left','center','right','state-run'].filter(k => by.get(k).length);
+    let warn = '';
+    if(items.length && labelled.length === 0) warn = `<div class="warn">None of these outlets are on our label list yet, so we can't show you the left–right spread for this search.</div>`;
+    else if(labelled.length === 1) warn = `<div class="warn">Every outlet we could label here is <b>${PR.leanLabel(labelled[0]).toLowerCase()}</b>. That doesn't mean others haven't covered it. Try different search words, or look at the unlabelled list below.</div>`;
+    else if(labelled.length && !labelled.includes('left') && !labelled.includes('right')) warn = `<div class="warn">We found only center-labelled outlets for this search. Try different words to find left or right coverage.</div>`;
+    else if(labelled.length >= 2 && (!labelled.includes('left') || !labelled.includes('right'))) warn = `<div class="warn">We found no ${labelled.includes('left') ? 'right' : 'left'}-labelled coverage in these results, which is a blindspot worth knowing about.</div>`;
+    const lane = ([k,label]) => {
+      const arr = by.get(k); if(!arr.length) return '';
+      const row = it => `<a class="item" href="${PR.esc(it.link)}" target="_blank" rel="noopener noreferrer" ${k?`data-lean="${k}"`:''} data-title="${PR.esc(it.title)}" data-source="${PR.esc(it.source)}"><div class="im">${PR.esc(it.source)}${it.date?' · '+fmt(it.date):''}</div><div class="it">${PR.esc(it.title)}</div></a>`;
+      return `<div class="lane"><h3>${k?`<i class="d-${k}"></i>`:''}${label} (${arr.length})</h3>${arr.slice(0,4).map(row).join('')}${arr.length>4?`<div class="rest" hidden>${arr.slice(4).map(row).join('')}</div><button class="more" type="button">Show ${arr.length-4} more</button>`:''}</div>`;
+    };
+    const total = items.length;
+    return `<div class="res"><h2>Across the web</h2>
+      <p class="sub">${total ? `${total} recent headline${total===1?'':'s'} for "${PR.esc(q)}", grouped by the outlet's lean.` : 'No recent headlines found for these words.'}</p>
+      ${warn}${LANES.map(lane).join('')}
+      ${total>=3 ? `<div style="margin-top:22px"><button class="btn btn-sm solid" id="cmp">Compare how they're framing it (AI)</button><div class="ai-out" id="cmpOut"></div></div>` : ''}
+    </div>`;
+  }
+
+  async function run(q){
+    q = q.trim(); if(q.length < 2) return;
+    const id = ++seq;
+    history.replaceState(null,'','?q='+encodeURIComponent(q));
+    $('out').innerHTML = localSection(q) + `<p class="status" id="st">Searching the web for more coverage…</p>`;
+    let items = null, err = '';
+    try{
+      const r = await fetch(PR.WORKER_URL + '/news?q=' + encodeURIComponent(q));
+      const ct = r.headers.get('content-type') || '';
+      if(!ct.includes('json')) err = 'Live web search isn\'t switched on yet. Showing our feed only.';
+      else { const d = await r.json(); if(d.error) err = 'Live search is unavailable right now ('+d.error+').'; else items = d.items || []; }
+    }catch(e){ err = 'Couldn\'t reach live search. Check your connection. Showing our feed only.'; }
+    if(id !== seq) return;
+    const st = $('st'); 
+    if(err){ st.textContent = err; return; }
+    st.outerHTML = liveSection(items, q);
+    window._items = items;
+  }
+
+  document.addEventListener('click', async e => {
+    const more = e.target.closest('.more'); if(more){ more.previousElementSibling.hidden = false; more.remove(); return; }
+    const hint = e.target.closest('[data-q]'); if(hint){ $('q').value = hint.dataset.q; run(hint.dataset.q); return; }
+    const a = e.target.closest('a[data-lean]'); if(a){ PR.recordRead(a.dataset.lean, a); return; }
+    if(e.target.id === 'cmp'){
+      const b = e.target, out = $('cmpOut'); b.disabled = true; b.textContent = 'Reading the headlines…';
+      const lines = [];
+      ['left','center','right','state-run'].forEach(k => (window._items||[]).filter(i => PR.leanOf(i.source)===k).slice(0,4).forEach(i => lines.push(`[${k}] ${i.source}: ${i.title}`)));
+      const system = 'You help Indian readers compare news framing. You are given only headlines, labelled with the outlet\'s rough political lean. Compare how the headlines frame the story: word choice, what is emphasised, what is missing. Use only the headlines provided. Do not add facts, quotes or details that are not in them. If the headlines do not show a difference, say so. Be neutral, concise (under 150 words), and say you only saw headlines.';
+      out.textContent = await PR.callWorker([{role:'user',content:'Topic: '+$('q').value+'\n\n'+lines.join('\n')}], system);
+      b.disabled = false; b.textContent = 'Compare again';
+    }
+  });
+  $('sform').addEventListener('submit', e => { e.preventDefault(); run($('q').value); });
+  const init = new URLSearchParams(location.search).get('q'); if(init){ $('q').value = init; run(init); }
+</script>
+</body>
+</html>

@@ -90,6 +90,7 @@
 
   <div class="tools-row">
     <input class="search" id="search" type="search" placeholder="Search headlines, outlets, topics…" autocomplete="off">
+    <p style="margin-top:8px;font-family:var(--mono);font-size:11.5px"><a id="webSearch" href="search.html" style="color:var(--ink-dim);border-bottom:1px solid var(--red);text-decoration:none">Can't find it? Search any story across the web →</a></p>
     <div class="chips" id="catChips"></div>
     <div class="chips" id="leanChips"></div>
     <span class="count" id="count"></span>
@@ -120,7 +121,7 @@
   }
   document.getElementById('catChips').onclick = e => { const b=e.target.closest('[data-cat]'); if(b){cat=b.dataset.cat; render();} };
   document.getElementById('leanChips').onclick = e => { const b=e.target.closest('[data-lean]'); if(b){lean=b.dataset.lean; render();} };
-  document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
+  document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); document.getElementById('webSearch').href = 'search.html' + (q ? '?q='+encodeURIComponent(q) : ''); render(); };
 
   function visible(){
     return ALL.filter(s => (cat==='all'||s.category===cat) && (lean==='all'||s.lean===lean) &&
