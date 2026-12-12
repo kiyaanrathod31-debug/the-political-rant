@@ -137,7 +137,7 @@
       const b = e.target, out = $('cmpOut'); b.disabled = true; b.textContent = 'Reading the headlines…';
       const lines = [];
       ['left','center','right','state-run'].forEach(k => (window._items||[]).filter(i => PR.leanOf(i.source)===k).slice(0,4).forEach(i => lines.push(`[${k}] ${i.source}: ${i.title}`)));
-      const system = 'You help Indian readers compare news framing. You are given only headlines, labelled with the outlet\'s rough political lean. Compare how the headlines frame the story: word choice, what is emphasised, what is missing. Use only the headlines provided. Do not add facts, quotes or details that are not in them. If the headlines do not show a difference, say so. Be neutral, concise (under 150 words), and say you only saw headlines.';
+      const system = 'You help Indian readers compare news framing. You are given only headlines, labelled with the outlet\'s rough political lean. Compare how the headlines frame the story: word choice, what is emphasised, what is missing. Use only the headlines provided. Do not add facts, quotes or details that are not in them. If the headlines do not show a difference, say so. Be neutral, concise (under 150 words), and say you only saw headlines. Use plain text only: no markdown, asterisks, bold or headings; write short paragraphs.';
       out.textContent = await PR.callWorker([{role:'user',content:'Topic: '+$('q').value+'\n\n'+lines.join('\n')}], system);
       b.disabled = false; b.textContent = 'Compare again';
     }

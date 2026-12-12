@@ -98,11 +98,17 @@ const PR = (() => {
     return `<div class="diet-bar">${bar}</div><div class="diet-legend">${leg}</div><p style="margin-top:12px;font-size:14px;color:var(--ink-dim)">${note}</p>`;
   }
 
+  // AI replies sometimes contain markdown; show them as clean plain text
+  function plain(t){
+    return String(t||'').replace(/\*\*([^*]+)\*\*/g,'$1').replace(/__([^_]+)__/g,'$1').replace(/(^|[\s(])\*([^*\n]+)\*(?=[\s).,;:!?]|$)/g,'$1$2')
+      .replace(/^\s{0,3}#{1,6}\s+/gm,'').replace(/^\s*[-*]\s+/gm,'• ').replace(/`([^`]+)`/g,'$1').replace(/\n{3,}/g,'\n\n').trim();
+  }
+
   async function callWorker(messages, system){
     try{
       const res = await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages,system})});
       const data = await res.json();
-      if(data.content && data.content[0]) return data.content[0].text;
+      if(data.content && data.content[0]) return plain(data.content[0].text);
       return 'Sorry, something went wrong. Please try again.';
     }catch(e){ return 'Could not reach the AI. Please check your connection and try again.'; }
   }
@@ -119,5 +125,5 @@ const PR = (() => {
     } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
   }
 
-  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,initCommon};
+  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,plain,initCommon};
 })();
