@@ -204,6 +204,10 @@
 <script>
   PR.mountNav('index.html'); PR.mountFooter(); PR.initCommon();
   const stories = PR.sortedStories();
+  // one entry per event: the newest story on each topic, plus how many other reports we have on it
+  const events = (() => { const seen = new Map(), out = [];
+    stories.forEach(s => { const k = s.topic || ('#'+s.url); if(seen.has(k)){ seen.get(k).more++; return; } const e = {...s, more:0}; seen.set(k, e); out.push(e); });
+    return out; })();
 
   // greeting
   const h = new Date().getHours();
@@ -211,7 +215,7 @@
   document.getElementById('greet').innerHTML = `<span style="color:var(--red)">●</span> ${part}, India. Here's what everyone is arguing about.`;
 
   // ticker
-  const tk = stories.slice(0,10).map(s => `<a href="feed.html"><em>${PR.leanLabel(s.lean)}</em>${PR.esc(s.headline)}</a>`).join('');
+  const tk = events.slice(0,10).map(s => `<a href="feed.html"><em>${PR.leanLabel(s.lean)}</em>${PR.esc(s.headline)}</a>`).join('');
   document.getElementById('ticker').innerHTML = tk + tk;
 
   // story of the day
@@ -238,10 +242,10 @@
   setTimeout(() => document.getElementById('mfill').style.width = Math.min(100, ratified/TRACKER.needed*100) + '%', 400);
 
   // fresh
-  document.getElementById('fresh').innerHTML = stories.slice(0,6).map(s => `
+  document.getElementById('fresh').innerHTML = events.slice(0,6).map(s => `
     <a href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
       <span class="when">${PR.fmtDate(s.date)}</span>
-      <div><h4>${PR.esc(s.headline)}</h4><div class="src">${PR.esc(s.source)} · ${PR.esc(s.category)}</div></div>
+      <div><h4>${PR.esc(s.headline)}</h4><div class="src">${PR.esc(s.source)} · ${PR.esc(s.category)}${s.more ? ' · +' + s.more + ' more report' + (s.more===1?'':'s') : ''}</div></div>
       ${PR.leanBadge(s.lean)}
     </a>`).join('');
   document.getElementById('fresh').addEventListener('click', e => {

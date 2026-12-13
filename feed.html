@@ -91,7 +91,12 @@
   .abtn{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;background:transparent;border:1px solid var(--rule);color:var(--ink-dim);padding:6px 12px;cursor:pointer;transition:.15s}
   .abtn:hover,.abtn.open{border-color:var(--red);color:var(--red)}
   .abtn.open{background:rgba(232,64,31,.06)}
-  .views-panel{display:none;border-top:1px dashed var(--rule);padding:14px 18px 16px}
+  .cov{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:0 0 14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-dim)}
+  .cov-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border:1px solid var(--rule);color:var(--ink)}
+  .cov-pill i{width:8px;height:8px;border-radius:50%;background:#8c8a85;display:block}
+  .cov-pill.left i{background:var(--blue)} .cov-pill.right i{background:var(--red)} .cov-pill.state-run i{background:var(--yellow)}
+  .cov-miss{color:var(--ink-dim);border-bottom:1px dotted var(--ink-dim)}
+  .views-panel{display:none;border-top:1px dashed var(--rule);padding:14px 18px 16px;max-height:460px;overflow-y:auto}
   .views-panel.open{display:block}
   .views-panel h4{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin:0 0 10px;font-weight:600}
   .view-item{display:block;padding:10px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit}
@@ -194,7 +199,7 @@
   }
   function chips(){
     const f = {cat,lean,when,q};
-    const cnt = (dim, val) => ALL.filter(s => passes(s, {...f, [dim]:val})).length;
+    const cnt = (dim, val) => groups({...f, [dim]:val}).length;
     document.getElementById('catChips').innerHTML = CATS.map(c => opt('cat', c, c==='all'?'All topics':c, cnt('cat',c), c===cat)).join('');
     document.getElementById('leanChips').innerHTML = LEANS.map(l => opt('lean', l, l==='all'?'Any lean':PR.leanLabel(l), cnt('lean',l), l===lean)).join('');
     document.getElementById('whenChips').innerHTML = WHENS.map(([w,l]) => opt('when', w, l, cnt('when',w), w===when)).join('');
@@ -210,21 +215,37 @@
   document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); document.getElementById('webSearch').href = 'search.html' + (q ? '?q='+encodeURIComponent(q) : ''); shown = PAGE; render(); };
 
   const PAGE = 15; let shown = PAGE;
-  function visible(){
-    return ALL.filter(s => passes(s, {cat,lean,when,q}));
+  // One card per event: stories that share a topic are grouped, and the newest story that matches
+  // the current filters leads the card. The other reports sit under "All reports".
+  function groups(f){
+    const m = new Map();
+    ALL.forEach(s => { if(!passes(s, f)) return; const k = s.topic || ('#'+s.id); if(!m.has(k)) m.set(k, []); m.get(k).push(s); });
+    return [...m.values()].map(arr => ({lead:arr[0], hits:arr.length}));
   }
+  function visible(){ return groups({cat,lean,when,q}); }
 
   // other stories in this feed on the same event (same topic)
   function related(s){
     if(!s.topic) return [];
+    const ord = l => LEANS.indexOf(l);
     return ALL.filter(o => o.id!==s.id && o.topic===s.topic)
-      .sort((a,b) => (b.lean!==s.lean) - (a.lean!==s.lean));
+      .sort((a,b) => (ord(a.lean)-ord(b.lean)) || (b.date>a.date?1:b.date<a.date?-1:0));
+  }
+  function coverage(s){
+    const r = related(s); if(!r.length) return '';
+    const all = [s, ...r], by = {};
+    all.forEach(o => by[o.lean] = (by[o.lean]||0)+1);
+    const pills = LEANS.filter(l => by[l]).map(l => `<span class="cov-pill ${l}"><i></i>${by[l]} ${PR.leanLabel(l)}</span>`).join('');
+    const miss = ['left','right'].filter(l => !by[l]);
+    const missTxt = miss.length ? `<span class="cov-miss" title="That does not mean those outlets ignored it. It means our feed has no story from them on this yet.">No ${miss.map(l=>PR.leanLabel(l).toLowerCase()).join(' or ')} outlet yet</span>` : '';
+    return `<div class="cov"><span>${all.length} reports</span>${pills}${missTxt}</div>`;
   }
   function viewsPanel(s){
     const r = related(s); if(!r.length) return '';
     const leans = new Set([s.lean, ...r.map(o=>o.lean)]);
-    const note = leans.size===1 ? `Every story we have on this is tagged ${PR.leanLabel(s.lean)}, so this feed may be missing other perspectives. It does not mean other outlets ignored it.` : 'These are other stories in our feed on the same event. Read a few before you decide.';
-    return `<div class="views-panel" id="views-${s.id}"><h4>Other coverage of this story</h4>${r.map(o => `
+    const miss = ['left','right'].filter(l => !leans.has(l)).map(l => PR.leanLabel(l).toLowerCase());
+    const note = miss.length ? `Our feed has no ${miss.join(' or ')}-tagged story on this event yet. That does not mean those outlets ignored it, only that we have not added one.` : 'These are the other reports in our feed on the same event. Read a few from different sides before you decide.';
+    return `<div class="views-panel" id="views-${s.id}"><h4>Other reports on this story</h4>${r.map(o => `
       <a class="view-item" href="${o.url}" target="_blank" rel="noopener noreferrer" data-lean="${o.lean}">
         <div class="vm"><span class="source-tag">${PR.esc(o.source)}</span>${PR.leanBadge(o.lean)}<span>· ${PR.fmtDate(o.date)}</span></div>
         <div class="vh">${PR.esc(o.headline)}</div></a>`).join('')}<p class="views-note">${note}</p></div>`;
@@ -232,8 +253,9 @@
 
   function render(){
     chips();
-    const list = visible();
-    document.getElementById('count').textContent = list.length + ' ' + (list.length===1?'story':'stories');
+    const gl = visible(), list = gl.map(g => g.lead);
+    const reports = gl.reduce((n,g) => n + g.hits, 0);
+    document.getElementById('count').textContent = list.length + ' ' + (list.length===1?'story':'stories') + (reports!==list.length ? ' · ' + reports + ' reports' : '');
     if(!list.length){ feedEl.innerHTML = '<div class="empty">Nothing matches. Try clearing a filter.</div>'; return; }
     const slice = q ? list : list.slice(0, shown);
     const perDay = {}; list.forEach(x => perDay[x.date] = (perDay[x.date]||0)+1);
@@ -246,9 +268,10 @@
           <div class="headline">${PR.esc(s.headline)}</div>
           <div class="blurb">${PR.esc(s.blurb)}</div>
         </a>
+        ${coverage(s)}
         <div class="actions">
           <a class="read-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">Read on ${PR.esc(s.source)}</a>
-          ${related(s).length ? `<button class="abtn" id="vbtn-${s.id}" data-views="${s.id}">Other views (${related(s).length}) ▾</button>` : ''}
+          ${related(s).length ? `<button class="abtn" id="vbtn-${s.id}" data-views="${s.id}">All ${related(s).length+1} reports ▾</button>` : ''}
           <button class="abtn" data-share="${s.id}">Share card</button>
           <button class="abtn" id="btn-${s.id}" data-ask="${s.id}">Ask AI ▾</button>
         </div>
