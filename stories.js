@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "CEC Gyanesh Kumar holds first media interaction since SIR, announces postal ballots for displaced voters in Manipur",
+    blurb: "Organiser reports that Chief Election Commissioner Gyanesh Kumar said displaced electors can vote by postal ballot from relief camps in the coming Manipur Assembly election. No schedule or number of phases has been announced; he said parties' request for single-phase polling would be considered. The Assembly's term ends on March 13, 2027.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/13/432257/bharat/cec-gyanesh-kumar-holds-first-media-interaction-since-sir-announces-postal-ballots-for-displaced-voters-in-manipur",
+    category: "states",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "manipur-polls"
+  },
+  {
+    headline: "BSF foils infiltration bid, unearths 150-metre cross-border tunnel in Samba",
+    blurb: "A search on December 13 found a 150-metre tunnel along the International Border in Jammu's Samba district, a day after the BSF stopped a suspected infiltration attempt, The Federal reports, carrying PTI and citing officials. Officials said three to four infiltrators were believed involved and their fate was not known. The BSF had not yet issued an official statement.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/states/north/jammu-and-kashmir/bsf-foils-infiltration-bid-unearths-150-metre-cross-border-tunnel-in-samba-266084",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "samba-tunnel"
+  },
+  {
+    headline: "Rajnath Singh, Adityanath inaugurate military drone technology facility at IIT-Kanpur",
+    blurb: "Defence Minister Rajnath Singh and Chief Minister Yogi Adityanath opened the National Military Drone Technology Hub at IIT-Kanpur on December 13, PTI reports via ThePrint. It carries a proposed investment of Rs 500 crore, with the Army Design Bureau as nodal agency, to develop, test and certify military drones and counter-drone systems.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/rajnath-singh-adityanath-inaugurate-military-drone-technology-facility-at-iit-kanpur/3125318/",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "drone-hub"
+  },
+  {
     headline: "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
     blurb: "Commerce Minister Piyush Goyal is travelling with Prime Minister Narendra Modi on a three-day US visit for the G20 meeting in Miami, PTI reports via Business Standard. A senior US official said there is a good chance of an announcement there that an India-US trade deal is substantially complete. Nothing has been announced yet.",
     source: "Business Standard",
@@ -13,16 +43,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "india-us-trade"
-  },
-  {
-    headline: "Delhi HC set to hold special hearing on wrestler Vinesh Phogat's plea to stay suspension",
-    blurb: "The Delhi High Court agreed to a special hearing on Sunday, December 13, on Vinesh Phogat's plea to stay her six-month suspension by the Wrestling Federation of India, PTI reports via DT Next. Haryana has planned state trials for December 14. Phogat says she was never served the order. The report predates the hearing.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/national/delhi-hc-set-to-hold-special-hearing-on-wrestler-vinesh-phogats-plea-to-stay-suspension",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "vinesh-wfi"
   },
   {
     headline: "MK Stalin Calls Rahul Gandhi A ‘Broken Record’ Over Repeated ‘Betrayal’ Allegations Against DMK",
@@ -111,6 +131,16 @@ const STORIES = [
     url: "https://www.dtnext.in/news/national/delhi-hc-permits-vinesh-phogat-to-participate-in-haryana-state-trials",
     category: "courts",
     lean: "center",
+    date: "2026-12-13",
+    topic: "vinesh-wfi"
+  },
+  {
+    headline: "Delhi HC Says Vinesh Phogat's Suspension Is In Abeyance, Paves Way For Participation In Trials",
+    blurb: "The Wire reports the reasoning behind the December 13 interim order: Justice Neena Bansal Krishna held the wrestling federation's suspension in abeyance, citing an earlier court order of October 29, and observed that Phogat had not been given a hearing. She may take part in the December 14 state trials if otherwise qualified. The case is next listed on December 14.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/law/delhi-hc-vinesh-phogat-suspension-in-abeyance-haryana-selection-trials",
+    category: "courts",
+    lean: "left",
     date: "2026-12-13",
     topic: "vinesh-wfi"
   },
@@ -315,16 +345,6 @@ const STORIES = [
     topic: "thiruvannamalai"
   },
   {
-    headline: "India, Canada seal mega trade pact following Modi Carney talks",
-    blurb: "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement, with formal signing expected next year, PTI reports from Ottawa via ThePrint. The two sides also pledged cooperation on nuclear energy, uranium supply, defence and counter-terrorism. The report says India reportedly raised concerns about pro-Khalistani activities in Canada.",
-    source: "ThePrint",
-    url: "https://theprint.in/world/india-canada-seal-mega-trade-pact-following-modi-carney-talks/3125104/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "modi-canada"
-  },
-  {
     headline: "India, Canada conclude trade pact talks; Ottawa to eliminate duties on almost all imports",
     blurb: "Under the concluded talks, Canada is to remove import duties on 97.77% of its tariff lines and India to cut them on about 84% of its own, some over up to ten years, Deccan Herald reports. Dairy and poultry are kept out on both sides. Signing is expected in 2027, after legal scrutiny and ratification in Canada's parliament.",
     source: "Deccan Herald",
@@ -335,24 +355,34 @@ const STORIES = [
     topic: "modi-canada"
   },
   {
-    headline: "PM Modi invokes 'power to empower' mantra with Canadian PM Carney, calls ties force for global stability",
-    blurb: "Opening talks with Mark Carney in Ottawa on December 12 (local time), Prime Minister Narendra Modi said a partnership between the two democracies could add stability to an uncertain world, The Tribune reports, citing ANI. A trade pact was expected to be central, and the two sides may announce an end to negotiations. The report did not yet carry an outcome.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/bilateral-partnership/pm-modi-invokes-power-to-empower-mantra-with-canadian-pm-carney-calls-ties-force-for-global-stability",
-    category: "world",
+    headline: "Nagaland Assembly withdraws report on compulsory singing of Vande Mataram",
+    blurb: "The Nagaland Assembly on December 12 withdrew a committee report and its recommendations on the singing or playing of Vande Mataram, citing “prevailing circumstances”, PTI reports via ThePrint. The Naga Students' Federation had protested a day earlier. In March the House had opposed compulsory singing and sent the matter to a committee.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/nagaland-assembly-withdraws-report-on-compulsory-singing-of-vande-mataram/3124582/",
+    category: "states",
     lean: "center",
-    date: "2026-12-13",
-    topic: "modi-canada"
+    date: "2026-12-12",
+    topic: "nagaland-vande-mataram"
   },
   {
-    headline: "PM Modi in Ottawa: Canadian PM Mark Carney Teases 'Centrepiece Agreements' across trade, defence & Tech",
-    blurb: "Carney welcomed Modi at Parliament Hill and pointed to coming agreements in areas including trade, defence, security and technology, Organiser reports. Both sides are still working to finalise a Comprehensive Economic Partnership Agreement and are targeting USD 50 billion in trade by 2030, up from about USD 21.3 billion in 2025.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/13/432197/world/pm-modi-in-ottawa-canadian-pm-mark-carney-teases-centrepiece-agreements-across-trade-defence-tech/",
+    headline: "Former NITI Aayog member VK Paul to head 8-member panel reviewing UGC equity rules",
+    blurb: "The University Grants Commission has set up an eight-member committee under V K Paul to review its 2026 equity regulations, The Tribune reports, carrying PTI. It will look at the definition of caste-based discrimination, segregation and the omission of ragging. The Supreme Court stayed the rules in January and wants the panel's report within eight weeks.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/former-niti-aayog-member-vk-paul-to-head-panel-reviewing-ugc-equity-regulations/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "ugc-equity"
+  },
+  {
+    headline: "Trump says trade deal with India “going fine” ahead of PM Modi’s Miami G20 visit",
+    blurb: "President Donald Trump told reporters the trade deal with India is going fine, The Tribune reports, carrying ANI. Senior US officials said there is a strong possibility of announcing that the pact is substantially complete around the December 14-15 summit, with the final sign-off resting with the President.",
+    source: "The Tribune",
+    url: "https://tribuneindia.com/news/usa-news/trump-says-trade-deal-with-india-going-fine-ahead-of-pm-modis-miami-g20-visit",
     category: "world",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "modi-canada"
+    lean: "center",
+    date: "2026-12-12",
+    topic: "india-us-trade"
   },
   {
     headline: "Delimitation and women's quota laws cross final Constitutional hurdle",
@@ -393,16 +423,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-12",
     topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Mamata Banerjee Approaches Calcutta High Court Over 'Police Harassment'",
-    blurb: "A Trinamool leader and advocate wrote to the Calcutta High Court Chief Justice on December 12, asking for the letter to be treated as a petition, ETV Bharat reports. The letter alleges that police stopped Mamata Banerjee's vehicle and held her there for three hours without a written order. The court has not ruled on the claims in the report.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/bharat/mamata-banerjee-approaches-calcutta-high-court-over-police-harassment-enn26121206419",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
   },
   {
     headline: "Telangana confirms one more Nipah case, tally rises to seven",
@@ -453,16 +473,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "sugar-imports"
-  },
-  {
-    headline: "‘It Is An Illegal Detention, I Will Go To The Court’: Mamata Banerjee After Police Stop Her Convoy Following Attack On Abhishek Banerjee",
-    blurb: "Police stopped former Chief Minister Mamata Banerjee's convoy in New Alipore on December 12, the Free Press Journal reports. She called it illegal detention and alleged the police were acting on Chief Minister Suvendu Adhikari's instructions. Adhikari said a case would be filed against her for blocking the road for more than four hours.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
   },
   {
     headline: "Kolkata: Abhishek Banerjee's convoy attacked in Joka, TMC blames BJP workers; protesters reveal his vehicle hit a woman",
@@ -755,6 +765,46 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
+    headline: "Manipur: Persons displaced by ethnic violence can cast votes via postal ballots",
+    blurb: "Scroll reports the postal ballot decision against the background of the conflict: these will be Manipur's first state polls since violence began in May 2023, and about 24,000 displaced people remain in relief camps, according to figures given to the Assembly. Final electoral rolls are due on January 4.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097697/manipur-voters-displaced-by-ethnic-violence-can-cast-votes-through-postal-ballots-ec",
+    category: "states",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "manipur-polls"
+  },
+  {
+    headline: "Internally displaced persons in Manipur to get postal ballot option in assembly polls: CEC",
+    blurb: "Speaking in Imphal, Chief Election Commissioner Gyanesh Kumar said no displaced voter would be left behind, PTI reports via ThePrint. He said police and district officials had assured the Commission that polling would be free of violence.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/internally-displaced-persons-in-manipur-to-get-postal-ballot-option-in-assembly-polls-cec/3123810/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "manipur-polls"
+  },
+  {
+    headline: "Draft paper on AI regulation: Govt body may gather ‘intel’, firms can’t blame AI’s ‘probabilistic nature’",
+    blurb: "A MeitY consultation paper reviewed by ThePrint proposes that the IndiaAI Safety Institute could gather information on AI risks and seek access to systems and logs, and that companies should not escape liability because AI output is probabilistic. It stops short of committing to a new law. The IT Secretary said the paper is being reworked before release.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "ai-regulation"
+  },
+  {
+    headline: "Twist in AAP MLA’s death: After accusing CM Mann of murder, Bhullar’s wife seeks his intervention",
+    blurb: "ThePrint reports that Surinderpal Kaur, widow of AAP MLA Laljit Singh Bhullar, appealed to Chief Minister Bhagwant Mann for justice on December 11, a day after blaming him. She maintains her husband was murdered and sought an FIR against former Congress MLA Harminder Singh Gill and others, over alleged threats. Gill denied any role. Police have said it was suicide.",
+    source: "ThePrint",
+    url: "https://theprint.in/politics/twist-in-aap-mlas-death-after-accusing-mann-of-murder-bhullars-wife-seeks-his-intervention/3124360/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "bhullar-death"
+  },
+  {
     headline: "Karnataka passes bill to repeal BJP’s anti-conversion law",
     blurb: "The Karnataka Legislative Council passed the bill to repeal the 2022 anti-conversion law on December 11, a day after the Assembly, amid opposition protests, Scroll reports. Repeal was a Congress promise in its 2023 manifesto.",
     source: "Scroll",
@@ -845,14 +895,44 @@ const STORIES = [
     topic: "kg-basin"
   },
   {
-    headline: "PM Modi visits Canada on December 11-12, his first bilateral visit there since 2015",
-    blurb: "A preview report by Deccan Herald on Prime Minister Narendra Modi's December 11-12 visit to Canada, described as his first bilateral visit there since 2015.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-visit-since-2015-4242574",
-    category: "world",
+    headline: "Punjab: AAP MLA dies allegedly by suicide in prison",
+    blurb: "Scroll, citing Hindustan Times, reports that former minister Laljit Singh Bhullar was found dead on December 10 in an Amritsar prison. He had been held since March in a case over the death of a warehousing corporation official who had accused him of harassment. The charges had not been decided by a court.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097663/punjab-aap-mla-dies-allegedly-by-suicide-in-prison",
+    category: "states",
+    lean: "left",
+    date: "2026-12-10",
+    topic: "bhullar-death"
+  },
+  {
+    headline: "Laljit Bhullar’s death: Punjab govt orders judicial inquiry by sitting judge",
+    blurb: "The Punjab government ordered a judicial inquiry under an Amritsar judge into Bhullar's death in custody, PTI reports via ThePrint. A senior police officer said the circumstances point to suicide; the family alleges murder. The BJP and the Leader of the Opposition sought other probes, and AAP asked parties not to politicise the death.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/laljit-bhullars-death-punjab-govt-orders-judicial-inquiry-by-sitting-judge/3123321/",
+    category: "states",
     lean: "center",
-    date: "2026-12-11",
-    topic: "modi-canada"
+    date: "2026-12-10",
+    topic: "bhullar-death"
+  },
+  {
+    headline: "US has no plans to announce India trade deal at Miami G20, says Rubio",
+    blurb: "National Herald reports that US Secretary of State Marco Rubio said there were no plans to announce a trade agreement at the Miami summit, though he called the remaining differences surmountable and said they could take a few more weeks. His remarks came before later comments from US officials that an announcement was possible.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/international/us-has-no-plans-to-announce-india-trade-deal-at-miami-g20-marco-rubio-says",
+    category: "world",
+    lean: "left",
+    date: "2026-12-10",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "UGC invites public feedback on 2026 equity regulations amid controversy; December 15 deadline announced",
+    blurb: "Organiser reports that the UGC is taking comments on the stayed equity regulations until December 15 through its feedback portal. It notes that the December 8 notice did not name the review committee's members or terms of reference, and that the 2012 regulations remain in force meanwhile.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/10/431773/bharat/ugc-invites-public-feedback-on-2026-equity-regulations-amid-controversy-december-15-deadline-announced/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-10",
+    topic: "ugc-equity"
   },
   {
     headline: "K’taka Assembly passes bills to repeal anti-conversion law, regulate govt premises, societies amid BJP protest",
@@ -1023,6 +1103,16 @@ const STORIES = [
     lean: "right",
     date: "2026-12-09",
     topic: "delimitation"
+  },
+  {
+    headline: "Karnataka Cabinet clears public premises Bill mandating prior nod for gatherings; BJP alleges move targets RSS",
+    blurb: "Organiser reports on the draft before it reached the Assembly: prior approval for meetings and processions on government and public property, with jail and fines for violations. It says the BJP alleges that an earlier order on the same subject, stayed by the High Court, was aimed at RSS shakhas and route marches.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/08/431405/politics/karnataka-cabinet-clears-public-premises-bill-mandating-prior-nod-for-gatherings-bjp-alleges-move-targets-rss/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-08",
+    topic: "karnataka-bills"
   },
   {
     headline: "SC posts for hearing on January 19 pleas challenging 2023 law on CEC, EC appointments",
