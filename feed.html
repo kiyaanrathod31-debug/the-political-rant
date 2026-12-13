@@ -36,16 +36,46 @@
   .feed-head h1{font-family:var(--display);font-size:clamp(34px,7vw,54px);text-transform:uppercase;line-height:.95}
   .feed-head h1 .r{color:var(--red)}
   .feed-head p{color:var(--ink-dim);max-width:52ch;margin-top:10px;font-size:15px}
-  .tools-row{padding:16px 0;border-bottom:1px solid var(--rule);display:grid;gap:12px}
   .search{width:100%;background:#1a1a1a;border:1px solid var(--rule);color:var(--ink);font-family:var(--mono);font-size:13px;padding:11px 14px;outline:none}
   .search:focus{border-color:var(--ink-dim)}
-  .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
-  .chips::-webkit-scrollbar{display:none}
+  .wrap.feedwrap{max-width:1040px}
+  .feed-layout{display:grid;grid-template-columns:268px minmax(0,1fr);gap:40px;align-items:start;padding-top:22px}
+  .side{position:sticky;top:78px;max-height:calc(100vh - 96px);overflow-y:auto;padding-right:6px;scrollbar-width:thin}
+  .side-search{display:flex;gap:8px}
+  .side-search .search{flex:1;min-width:0}
+  .search{width:100%;background:#1a1a1a;border:1px solid var(--rule);color:var(--ink);font-family:var(--mono);font-size:13px;padding:11px 14px;outline:none}
+  .search:focus{border-color:var(--ink-dim)}
+  .filter-btn{display:none;white-space:nowrap}
+  .web-link{margin:10px 0 4px;font-family:var(--mono);font-size:11.5px;line-height:1.5}
+  .web-link a{color:var(--ink-dim);border-bottom:1px solid var(--red);text-decoration:none}
+  .side h4{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-dim);margin:18px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--rule);font-weight:600}
+  .flist{display:flex;flex-direction:column}
+  .fopt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:transparent;border:0;border-left:3px solid transparent;color:var(--ink-dim);font-family:var(--body);font-size:14px;padding:5px 10px;cursor:pointer;transition:.12s}
+  .fopt:hover{color:var(--ink);background:rgba(255,255,255,.04)}
+  .fopt.active{color:var(--ink);font-weight:600;border-left-color:var(--red);background:rgba(232,64,31,.08)}
+  .fopt .nm{flex:1;text-transform:capitalize}
+  .fopt .ct{font-family:var(--mono);font-size:11px;color:var(--ink-dim)}
+  .fopt .sw{width:9px;height:9px;border-radius:50%;flex:none;background:var(--ink-dim)}
+  .fopt[data-lean=left] .sw{background:var(--blue)} .fopt[data-lean=right] .sw{background:var(--red)} .fopt[data-lean=state-run] .sw{background:var(--yellow)} .fopt[data-lean=center] .sw{background:#8c8a85}
+  .fopt[data-lean=all] .sw{display:none}
+  .fopt.zero{opacity:.45}
+  .clear-btn{margin-top:18px;width:100%}
+  .feed-top{display:flex;justify-content:space-between;align-items:center;padding:0 0 4px;min-height:22px}
+  .day{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);padding:22px 0 8px;border-bottom:2px solid var(--ink)}
+  .day span{color:var(--ink-dim)}
   .more-row{text-align:center;padding:30px 0 10px}
-  .chip{flex:0 0 auto;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;padding:7px 13px;border:1px solid var(--rule);border-radius:100px;background:transparent;color:var(--ink-dim);cursor:pointer;transition:.15s;white-space:nowrap}
-  .chip:hover{border-color:var(--ink-dim);color:var(--ink)}
-  .chip.active{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
-  .chip.l-left.active{background:var(--blue);border-color:var(--blue)} .chip.l-right.active{background:var(--red);border-color:var(--red);color:#fff} .chip.l-state-run.active{background:var(--yellow);border-color:var(--yellow)}
+  @media (max-width:900px){
+    .feed-layout{grid-template-columns:1fr;gap:6px}
+    .side{position:static;max-height:none;overflow:visible;padding:0}
+    .filter-btn{display:inline-block}
+    .side-filters{display:none;padding-bottom:6px}
+    .side-filters.open{display:block}
+    .flist{flex-direction:row;flex-wrap:wrap;gap:6px}
+    .fopt{width:auto;border:1px solid var(--rule);border-left-width:1px;border-radius:100px;padding:6px 12px;font-size:13px}
+    .fopt.active{border-color:var(--red);border-left-color:var(--red)}
+    .fopt .sw{width:8px;height:8px}
+    .side h4{margin-top:16px}
+  }
   .count{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em}
 
   .card{border-bottom:1px solid var(--rule);padding:24px 0 0}
@@ -95,31 +125,42 @@
   .empty{padding:60px 0;text-align:center;color:var(--ink-dim);font-family:var(--mono);font-size:13px}
   .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:12px;padding:10px 16px;z-index:200;opacity:0;pointer-events:none;transition:opacity .2s}
   .toast.show{opacity:1}
-  .diet-strip{margin:18px 0 0;padding:14px 16px;border:1px dashed var(--rule)}
+  .diet-strip{margin:22px 0 0;padding:14px 16px;border:1px dashed var(--rule)}
   .diet-strip summary{cursor:pointer;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-dim)}
   .diet-strip[open] summary{margin-bottom:14px}
 </style>
 </head>
 <body>
 <div class="page">
-<div class="wrap narrow">
+<div class="wrap feedwrap">
 
   <header class="feed-head">
     <p class="eyebrow"><span class="dot">●</span> The feed · every story links to its source</p>
     <h1 style="margin-top:10px">Headlines, <span class="r">tagged</span></h1>
     <p>Search, filter by outlet lean, ask the AI to explain anything, or turn a story into a shareable card. <a href="methodology.html" style="color:var(--ink);border-bottom:1px solid var(--red);text-decoration:none">How are outlets labelled?</a></p>
-    <details class="diet-strip"><summary>Your reading diet ▾</summary><div id="dietBox"></div></details>
   </header>
 
-  <div class="tools-row">
-    <input class="search" id="search" type="search" placeholder="Search headlines, outlets, topics…" autocomplete="off">
-    <p style="margin-top:8px;font-family:var(--mono);font-size:11.5px"><a id="webSearch" href="search.html" style="color:var(--ink-dim);border-bottom:1px solid var(--red);text-decoration:none">Can't find it? Search any story across the web →</a></p>
-    <div class="chips" id="catChips"></div>
-    <div class="chips" id="leanChips"></div>
-    <span class="count" id="count"></span>
-  </div>
+  <div class="feed-layout">
+    <aside class="side" id="side" aria-label="Filters">
+      <div class="side-search">
+        <input class="search" id="search" type="search" placeholder="Search headlines…" autocomplete="off">
+        <button class="abtn filter-btn" id="filterBtn" aria-expanded="false" aria-controls="sideFilters">Filters ▾</button>
+      </div>
+      <div class="side-filters" id="sideFilters">
+        <p class="web-link"><a id="webSearch" href="search.html">Can't find it? Search any story across the web →</a></p>
+        <h4>Topic</h4><div class="flist" id="catChips"></div>
+        <h4>Outlet lean</h4><div class="flist" id="leanChips"></div>
+        <h4>When</h4><div class="flist" id="whenChips"></div>
+        <button class="abtn clear-btn" id="clearF" type="button">Clear all filters</button>
+        <details class="diet-strip"><summary>Your reading diet ▾</summary><div id="dietBox"></div></details>
+      </div>
+    </aside>
 
-  <main id="feed"></main>
+    <section class="feed-main">
+      <div class="feed-top"><span class="count" id="count"></span></div>
+      <main id="feed"></main>
+    </section>
+  </div>
 </div>
 </div>
 <div class="toast" id="toast"></div>
@@ -138,18 +179,38 @@
 
   function toast(msg){ const t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2200); }
 
+  let when = "any";
+  const NEWEST = ALL.length ? ALL.reduce((m,x)=> x.date>m ? x.date : m, ALL[0].date) : '';
+  const dayDiff = d => Math.round((new Date(NEWEST+'T00:00:00') - new Date(d+'T00:00:00'))/864e5);
+  const WHENS = [['any','Any time'],['latest','Latest day'],['3','Last 3 days'],['7','Last 7 days']];
+  function passes(s, f){
+    return (f.cat==='all'||s.category===f.cat) && (f.lean==='all'||s.lean===f.lean) &&
+      (f.when==='any' || (f.when==='latest' ? s.date===NEWEST : dayDiff(s.date) < +f.when)) &&
+      (!f.q || (s.headline+' '+s.blurb+' '+s.source+' '+s.category).toLowerCase().includes(f.q));
+  }
+  function opt(attr, val, label, n, active, extra){
+    return `<button class="fopt${active?' active':''}${n===0&&!active?' zero':''}" data-${attr}="${val}" aria-pressed="${active}"><span class="sw"></span><span class="nm">${label}</span><span class="ct">${n}</span></button>`;
+  }
   function chips(){
-    document.getElementById('catChips').innerHTML = CATS.map(c => `<button class="chip${c===cat?' active':''}" data-cat="${c}" aria-pressed="${c===cat}">${c==='all'?'All stories':c}</button>`).join('');
-    document.getElementById('leanChips').innerHTML = LEANS.map(l => `<button class="chip l-${l}${l===lean?' active':''}" data-lean="${l}" aria-pressed="${l===lean}">${l==='all'?'Any lean':PR.leanLabel(l)}</button>`).join('');
+    const f = {cat,lean,when,q};
+    const cnt = (dim, val) => ALL.filter(s => passes(s, {...f, [dim]:val})).length;
+    document.getElementById('catChips').innerHTML = CATS.map(c => opt('cat', c, c==='all'?'All topics':c, cnt('cat',c), c===cat)).join('');
+    document.getElementById('leanChips').innerHTML = LEANS.map(l => opt('lean', l, l==='all'?'Any lean':PR.leanLabel(l), cnt('lean',l), l===lean)).join('');
+    document.getElementById('whenChips').innerHTML = WHENS.map(([w,l]) => opt('when', w, l, cnt('when',w), w===when)).join('');
+    const n = (cat!=='all')+(lean!=='all')+(when!=='any')+(q?1:0);
+    document.getElementById('filterBtn').textContent = 'Filters' + (n ? ' ('+n+')' : '') + (document.getElementById('sideFilters').classList.contains('open') ? ' ▴' : ' ▾');
+    document.getElementById('clearF').style.display = n ? '' : 'none';
   }
   document.getElementById('catChips').onclick = e => { const b=e.target.closest('[data-cat]'); if(b){cat=b.dataset.cat; shown=PAGE; render();} };
   document.getElementById('leanChips').onclick = e => { const b=e.target.closest('[data-lean]'); if(b){lean=b.dataset.lean; shown=PAGE; render();} };
+  document.getElementById('whenChips').onclick = e => { const b=e.target.closest('[data-when]'); if(b){when=b.dataset.when; shown=PAGE; render();} };
+  document.getElementById('clearF').onclick = () => { cat='all'; lean='all'; when='any'; q=''; document.getElementById('search').value=''; document.getElementById('webSearch').href='search.html'; shown=PAGE; render(); };
+  document.getElementById('filterBtn').onclick = () => { const p=document.getElementById('sideFilters'); const o=p.classList.toggle('open'); document.getElementById('filterBtn').setAttribute('aria-expanded',o); chips(); };
   document.getElementById('search').oninput = e => { q = e.target.value.trim().toLowerCase(); document.getElementById('webSearch').href = 'search.html' + (q ? '?q='+encodeURIComponent(q) : ''); shown = PAGE; render(); };
 
   const PAGE = 15; let shown = PAGE;
   function visible(){
-    return ALL.filter(s => (cat==='all'||s.category===cat) && (lean==='all'||s.lean===lean) &&
-      (!q || (s.headline+' '+s.blurb+' '+s.source+' '+s.category).toLowerCase().includes(q)));
+    return ALL.filter(s => passes(s, {cat,lean,when,q}));
   }
 
   // other stories in this feed on the same event (same topic)
@@ -174,7 +235,10 @@
     document.getElementById('count').textContent = list.length + ' ' + (list.length===1?'story':'stories');
     if(!list.length){ feedEl.innerHTML = '<div class="empty">Nothing matches. Try clearing a filter.</div>'; return; }
     const slice = q ? list : list.slice(0, shown);
-    feedEl.innerHTML = slice.map(s => `
+    const perDay = {}; list.forEach(x => perDay[x.date] = (perDay[x.date]||0)+1);
+    let lastDay = '';
+    const dayHead = d => { if(d===lastDay) return ''; lastDay = d; return `<div class="day">${new Date(d+'T00:00:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'})}<span>${perDay[d]} ${perDay[d]===1?'story':'stories'}</span></div>`; };
+    feedEl.innerHTML = slice.map(s => dayHead(s.date) + `
       <article class="card" data-id="${s.id}">
         <a class="card-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
           <div class="card-meta"><span class="source-tag">${PR.esc(s.source)}</span>${PR.leanBadge(s.lean)}<span>· ${PR.esc(s.category)}</span><span>· ${PR.fmtDate(s.date)}</span></div>
