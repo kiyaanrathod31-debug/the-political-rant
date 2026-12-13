@@ -114,11 +114,11 @@ const LENSES = [
  {
   id: "modi-canada",
   title: "Modi's visit to Canada",
-  date: "2026-12-12",
-  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December followed by talks in Ottawa on 12 December. Here is what different reports put up front. We have not yet added a left-leaning outlet.",
+  date: "2026-12-13",
+  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December followed by talks in Ottawa on 12 December, where the two sides concluded trade pact negotiations. Here is what different reports put up front. We have not yet added a left-leaning outlet.",
   agree: [
     "It is the first bilateral visit by an Indian prime minister since 2015.",
-    "A trade agreement is on the agenda for the Ottawa talks with Mark Carney.",
+    "India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement in Ottawa; signing is still to come.",
     "The visit comes against the background of allegations over the 2023 killing of Hardeep Singh Nijjar, which India rejects."
   ],
   split: [
@@ -130,6 +130,9 @@ const LENSES = [
     {kind:"outlet", lean:"center", source:"Al Jazeera", line:"Headline: 'Why India's Modi visit to Canada is dividing the diaspora'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"outlet", lean:"right", source:"National Post", line:"Reports a crowd of about 30,000, Modi's 'new energy' remark, and about 200 protesters across the street.", url:"https://ca.news.yahoo.com/energy-modi-praises-closer-canada-025048360.html"},
     {kind:"outlet", lean:"right", source:"Organiser", line:"Headline says the CEPA 'nears finalisation', with a $70bn trade target and Canada calling New Delhi a trusted partner.", url:"https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/"},
+    {kind:"outlet", lean:"center", source:"ThePrint", line:"Headline: 'India, Canada seal mega trade pact following Modi Carney talks'. Also reports pledges on defence and counter-terrorism.", url:"https://theprint.in/world/india-canada-seal-mega-trade-pact-following-modi-carney-talks/3125104/"},
+    {kind:"outlet", lean:"center", source:"Deccan Herald", line:"Headline: 'India, Canada conclude trade pact talks; Ottawa to eliminate duties on almost all imports'. Sets out the tariff terms.", url:"https://www.deccanherald.com/india/india-canada-conclude-trade-pact-talks-ottawa-to-eliminate-duties-on-almost-all-imports-4252298"},
+    {kind:"actor", voice:"Canadian government", source:"Prime Minister of Canada", line:"Announced the conclusion of negotiations, along with a joint security task force and a defence cooperation arrangement.", url:"https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"},
     {kind:"actor", voice:"Some Sikh groups", source:"Al Jazeera", line:"Groups including the World Sikh Organization of Canada objected to the rally and say the community faces intimidation from Indian agents.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"actor", voice:"Indian government", source:"Al Jazeera", line:"Denies involvement and calls the allegations 'absurd and baseless'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"}
   ]
@@ -154,8 +157,9 @@ const LENSES = [
     {kind:"outlet", lean:"right", source:"OpIndia", line:"Reports Banerjee's allegation against BJP workers alongside protesters' allegation that his convoy hit a woman.", url:"https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/"},
     {kind:"outlet", lean:"left", source:"National Herald", line:"Headline: 'Mamata alleges police obstruction, slams BJP after attack on nephew Abhishek's convoy'.", url:"https://www.nationalheraldindia.com/politics/mamata-alleges-police-obstruction-slams-bjp-after-attack-on-nephew-abhisheks-convoy"},
     {kind:"actor", voice:"Kolkata Police", source:"Sangbad Pratidin", line:"Registered an FIR at New Alipore police station against Mamata Banerjee and others over an alleged unlawful gathering and road blockade, the Bengali daily reports.", url:"https://m.sangbadpratidin.in/article/kolkata/new-alipore-police-file-fir-against-mamata-banerjee-kunal-ghosh/pid/1470950"},
+    {kind:"actor", voice:"Trinamool Congress", source:"ETV Bharat", line:"A party leader's letter to the Calcutta High Court Chief Justice alleges police unlawfully stopped Mamata Banerjee's vehicle.", url:"https://www.etvbharat.com/en/bharat/mamata-banerjee-approaches-calcutta-high-court-over-police-harassment-enn26121206419"},
     {kind:"actor", voice:"Mamata Banerjee", source:"Free Press Journal", line:"Called the police stopping her convoy an illegal detention and said she would go to court.", url:"https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee"},
-    {kind:"actor", voice:"West Bengal government", source:"Free Press Journal", line:"Chief Minister Suvendu Adhikari said a case would be filed against Mamata Banerjee for blocking the road.", url:"https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee"}
+    {kind:"actor", voice:"West Bengal government", source:"Hans India", line:"Chief Minister Suvendu Adhikari rejected Trinamool's allegations and said charges would be filed against Mamata Banerjee for obstructing traffic.", url:"https://www.thehansindia.com/kolkata/bengal-cm-warns-of-legal-action-against-mamata-banerjee-over-diamond-harbour-incident-lead-1150938"}
   ]
  }
 ];

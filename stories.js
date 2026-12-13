@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "India, Canada seal mega trade pact following Modi Carney talks",
+    blurb: "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement, with formal signing expected next year, PTI reports from Ottawa via ThePrint. The two sides also pledged cooperation on nuclear energy, uranium supply, defence and counter-terrorism. The report says India reportedly raised concerns about pro-Khalistani activities in Canada.",
+    source: "ThePrint",
+    url: "https://theprint.in/world/india-canada-seal-mega-trade-pact-following-modi-carney-talks/3125104/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
+    headline: "India, Canada conclude trade pact talks; Ottawa to eliminate duties on almost all imports",
+    blurb: "Under the concluded talks, Canada is to remove import duties on 97.77% of its tariff lines and India to cut them on about 84% of its own, some over up to ten years, Deccan Herald reports. Dairy and poultry are kept out on both sides. Signing is expected in 2027, after legal scrutiny and ratification in Canada's parliament.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/india-canada-conclude-trade-pact-talks-ottawa-to-eliminate-duties-on-almost-all-imports-4252298",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
     headline: "PM Modi invokes 'power to empower' mantra with Canadian PM Carney, calls ties force for global stability",
     blurb: "Opening talks with Mark Carney in Ottawa on December 12 (local time), Prime Minister Narendra Modi said a partnership between the two democracies could add stability to an uncertain world, The Tribune reports, citing ANI. A trade pact was expected to be central, and the two sides may announce an end to negotiations. The report did not yet carry an outcome.",
     source: "The Tribune",
@@ -30,6 +50,26 @@ const STORIES = [
     source: "Sangbad Pratidin",
     url: "https://m.sangbadpratidin.in/article/kolkata/new-alipore-police-file-fir-against-mamata-banerjee-kunal-ghosh/pid/1470950",
     category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Bengal CM warns of legal action against Mamata Banerjee over Diamond Harbour incident (Lead)",
+    blurb: "Chief Minister Suvendu Adhikari rejected Trinamool's allegations over the attack on Abhishek Banerjee's convoy on December 12, IANS reports via The Hans India. He said charges would be filed against Mamata Banerjee for obstructing traffic, and that Abhishek Banerjee is entitled only to X-category security.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/kolkata/bengal-cm-warns-of-legal-action-against-mamata-banerjee-over-diamond-harbour-incident-lead-1150938",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Mamata Banerjee Approaches Calcutta High Court Over 'Police Harassment'",
+    blurb: "A Trinamool leader and advocate wrote to the Calcutta High Court Chief Justice on December 12, asking for the letter to be treated as a petition, ETV Bharat reports. The letter alleges that police stopped Mamata Banerjee's vehicle and held her there for three hours without a written order. The court has not ruled on the claims in the report.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/mamata-banerjee-approaches-calcutta-high-court-over-police-harassment-enn26121206419",
+    category: "courts",
     lean: "center",
     date: "2026-12-12",
     topic: "tmc-convoy"
@@ -363,45 +403,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-11",
     topic: "bengal-sir"
-  },
-  {
-    headline: "India, ADB Sign $366.1 Million Loan Agreements For Development Projects In Karnataka, Nagaland And Sikkim",
-    blurb: "The Centre and the Asian Development Bank signed three loans on December 11, Swarajya reports: $183.53 million for higher education in Karnataka, $92.1 million for urban infrastructure in Nagaland and $90.47 million for roads and bridges in Sikkim.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/economy/india-adb-sign-3661-million-loan-agreements-for-development-projects-in-karnataka-nagaland-and-sikkim",
-    category: "economy",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "adb-loans"
-  },
-  {
-    headline: "Activists march for the Noida DM's removal after the Allahabad HC quashes a journalist's NSA detention",
-    blurb: "Activists marched in Delhi on December 11 demanding that Noida District Magistrate Medha Roopam resign, National Herald reports. A day earlier the Allahabad High Court had quashed journalist Satyam Verma's detention under the National Security Act, ordered Rs 10 lakh compensation to be recovered from responsible officials, and directed that her NSA powers be withdrawn. In an earlier related case, the Supreme Court has stayed adverse remarks against her.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/noida-protest-medha-roopam-resignation-satyam-verma-akriti-chaudhary-nsa",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "noida-nsa"
-  },
-  {
-    headline: "Supreme Court asks the ASI to inspect the dargah on Thiruparankundram Hill, bars animal sacrifice",
-    blurb: "A bench of Justices Aravind Kumar and Vipul Pancholi directed the Archaeological Survey of India to inspect the Sikandar Badushah Dargah near Madurai and report in a sealed cover, OpIndia reports. The December 10 order also barred animal sacrifice, non-vegetarian food on the route up the hill and flag hoisting at a disputed spot during the dargah's festival, and said allowing the festivities does not recognise any disputed rights.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/2026/12/supreme-court-sikandar-badushah-dargah-thiruparankundram-hill-asi-report/",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "thiruparankundram"
-  },
-  {
-    headline: "BJP youth wing calls nationwide protest over Congress leader's 'Jinnah' mention at Mathura rally",
-    blurb: "The Bharatiya Janata Yuva Morcha announced protests outside Congress offices on December 12 and wants a response from Rahul Gandhi, PTI reports via ThePrint. Congress UP in-charge Rajendra Pal Gautam had named Muhammad Ali Jinnah alongside Mahatma Gandhi and Jawaharlal Nehru. Congress called the remark 'most unfortunate' and distanced itself, and Gautam apologised, calling it a slip of the tongue.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/bjym-to-wage-nationwide-protest-against-congress-leaders-jinnah-remark/3124384/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "mathura"
   }
 ];
