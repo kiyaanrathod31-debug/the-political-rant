@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+    blurb: "Commerce Minister Piyush Goyal is travelling with Prime Minister Narendra Modi on a three-day US visit for the G20 meeting in Miami, PTI reports via Business Standard. A senior US official said there is a good chance of an announcement there that an India-US trade deal is substantially complete. Nothing has been announced yet.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "Delhi HC set to hold special hearing on wrestler Vinesh Phogat's plea to stay suspension",
+    blurb: "The Delhi High Court agreed to a special hearing on Sunday, December 13, on Vinesh Phogat's plea to stay her six-month suspension by the Wrestling Federation of India, PTI reports via DT Next. Haryana has planned state trials for December 14. Phogat says she was never served the order. The report predates the hearing.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/national/delhi-hc-set-to-hold-special-hearing-on-wrestler-vinesh-phogats-plea-to-stay-suspension",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "vinesh-wfi"
+  },
+  {
     headline: "MK Stalin Calls Rahul Gandhi A ‘Broken Record’ Over Repeated ‘Betrayal’ Allegations Against DMK",
     blurb: "DMK president MK Stalin called Rahul Gandhi a \"broken record\" on December 13 for accusing his party of betrayal over the delimitation law, The Hans India reports. Stalin defended the DMK's support and asked Gandhi to find out where the TVK stands. The report says Congress had not immediately responded.",
     source: "Hans India",
@@ -335,6 +355,316 @@ const STORIES = [
     topic: "modi-canada"
   },
   {
+    headline: "Delimitation and women's quota laws cross final Constitutional hurdle",
+    blurb: "President Droupadi Murmu gave assent on December 12 to the constitutional amendment, the Delimitation Act and a Union Territories law, The Federal reports. The government is next expected to set up a Delimitation Commission to redraw constituencies, with public objections invited before its report.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/news/delimitation-and-womens-quota-laws-cross-final-constitutional-hurdle-265987",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "Gujarat Deputy CM speaks to Akal Takht Jathedar, offers apology over gurdwara demolition",
+    blurb: "Gujarat Deputy Chief Minister Harsh Sanghavi expressed regret for the government over the demolition of a gurdwara in Visnagar and acknowledged a serious administrative mistake, The Tribune reports. The acting Akal Takht Jathedar sought strict action against the officials responsible. Land has been allotted for a new gurdwara.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/punjab/gujarat-deputy-cm-speaks-to-akal-takht-jathedar-offers-apology-over-gurdwara-demolition/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "Gujarat civic official suspended for gurdwara demolition apologises to Sikh community",
+    blurb: "The suspended Visnagar chief officer apologised on December 12 and said the administration did not know the Guru Granth Sahib was inside the structure, PTI reports via ThePrint. Local Sikhs allege the scripture was not handled with due respect. A state minister rejected Congress's claim that the government's response was driven by the coming Punjab elections.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/gujarat-civic-official-suspended-for-gurdwara-demolition-apologises-to-sikh-community/3125051",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "Gujarat suspends officer, allots land for gurdwara as demolition sparks outrage",
+    blurb: "National Herald reports that the Visnagar municipality razed the gurdwara on December 8 during an anti-encroachment drive. AAP and the Akali Dal (Waris Punjab De) allege the Guru Granth Sahib was inside at the time; the BJP says the scripture was safe and denies sacrilege.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/gujarat-gurdwara-demolition-row-visnagar-officer-suspended",
+    category: "states",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "Mamata Banerjee Approaches Calcutta High Court Over 'Police Harassment'",
+    blurb: "A Trinamool leader and advocate wrote to the Calcutta High Court Chief Justice on December 12, asking for the letter to be treated as a petition, ETV Bharat reports. The letter alleges that police stopped Mamata Banerjee's vehicle and held her there for three hours without a written order. The court has not ruled on the claims in the report.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/mamata-banerjee-approaches-calcutta-high-court-over-police-harassment-enn26121206419",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Telangana confirms one more Nipah case, tally rises to seven",
+    blurb: "Telangana reported a seventh confirmed Nipah case on December 12, in a patient already in institutional quarantine in Karimnagar, Telangana Today reports. Of 307 people tested so far, seven were positive, and 579 contacts remain under surveillance. No deaths were reported that day.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/nipah-tally-rises-to-seven",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "nipah"
+  },
+  {
+    headline: "India-Bangladesh Ganges water sharing treaty expires without renewal",
+    blurb: "The 30-year water-sharing treaty signed on December 12, 1996 has lapsed without a replacement, Business Standard reports, citing ANI. Bangladesh's Water Resources Minister has proposed a joint committee to negotiate a new pact with a guaranteed water allocation. India's foreign ministry has earlier said the Joint Rivers Commission is the platform for such discussions.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-bangladesh-ganges-water-sharing-treaty-expires-without-renewal-126121200243_1.html",
+    category: "world",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "ganga-treaty"
+  },
+  {
+    headline: "Reliance pays Rs 16,371 crore to close KG-D6 dispute",
+    blurb: "Reliance Industries has agreed to pay the government Rs 16,371 crore, in two instalments due in December 2026 and April 2027, to settle a dispute over alleged gas migration from ONGC fields into its KG-D6 block, The Hans India reports. The mediated settlement carries no admission of liability or wrongdoing by Reliance, and the Supreme Court has disposed of the company's petition.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/business/reliance-pays-rs-16371-crore-to-close-kg-d6-dispute-1150727",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "kg-d6"
+  },
+  {
+    headline: "Two arrested after woman injured in Abhishek Banerjee's convoy; police book 20 unidentified persons",
+    blurb: "A driver in the Trinamool MP's convoy and a member of his security team were arrested on December 12 over an accident near Joka that injured a woman, PTI reports via ThePrint. Police also registered a suo motu case against at least 20 unidentified people over the attack on the convoy, according to sources. Banerjee blames the BJP and says the state government did not give him adequate security.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/two-arrested-after-woman-injured-in-abhishek-banerjees-convoy-police-book-20-unidentified-persons/3125064/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Govt allows duty-free raw sugar imports without quantity cap under DGFT certificate route until July 31, 2027",
+    blurb: "Raw sugar can now be imported duty-free without a quantity limit against DGFT registration certificates until July 31, 2027, ANI reports via The Tribune. A separate tariff rate quota allows up to 10 lakh tonnes duty-free until March 31, 2027. The DGFT has yet to publish the application procedure.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/govt-allows-duty-free-raw-sugar-imports-without-quantity-cap-under-dgft-certificate-route-until-july-31-2027",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "sugar-imports"
+  },
+  {
+    headline: "‘It Is An Illegal Detention, I Will Go To The Court’: Mamata Banerjee After Police Stop Her Convoy Following Attack On Abhishek Banerjee",
+    blurb: "Police stopped former Chief Minister Mamata Banerjee's convoy in New Alipore on December 12, the Free Press Journal reports. She called it illegal detention and alleged the police were acting on Chief Minister Suvendu Adhikari's instructions. Adhikari said a case would be filed against her for blocking the road for more than four hours.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Kolkata: Abhishek Banerjee's convoy attacked in Joka, TMC blames BJP workers; protesters reveal his vehicle hit a woman",
+    blurb: "OpIndia reports that the convoy was attacked while Banerjee was travelling to the Diamond Harbour police chief's office, and that he alleged BJP workers were behind it. Protesters alleged a convoy vehicle hit and seriously injured a woman. BJP MP Sudhanshu Trivedi said the Trinamool should introspect rather than blame others.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Abhishek Banerjee's convoy attacked in Kolkata's Joka; BJP denies role, calls it 'staged drama'",
+    blurb: "Trinamool MP Abhishek Banerjee's convoy was hit with bricks, stones and other objects near Joka on December 12 as he headed to a police summons, PTI reports via ThePrint. Banerjee blames BJP workers and calls it an attempt on his life. The BJP denies any role and blames Trinamool infighting. Police had made no arrests at the time of the report.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/abhishek-banerjees-convoy-attacked-in-kolkatas-joka-bjp-denies-role-calls-it-staged-drama/3124916/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Abhishek Banerjee's convoy attacked near Kolkata, TMC alleges BJP 'planted hooligans'",
+    blurb: "Scroll reports that vehicles in the Trinamool leader's convoy were pelted and struck on December 12, and that Banerjee was not injured. The TMC alleges the BJP placed attackers along his route and that police looked away. Scroll's report, as we read it, did not yet carry a BJP response.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans",
+    category: "states",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Nagaland Assembly ratifies 132nd Amendment Bill by voice vote",
+    blurb: "The Nagaland Assembly ratified the delimitation amendment on December 12 on a resolution moved by Chief Minister Neiphiu Rio, PTI reports via The Hans India. A day earlier the House had sent a matter to a Select Committee over the state's demand for three Lok Sabha seats. Accounts of exactly what was referred on Friday differ.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/news/national/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote-1150835",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "Days After Sule's Support For Delimitation Bill, Maharashtra BJP-Led Govt Sanctions Rs 9.22 Crore For Her Constituency",
+    blurb: "The Wire, citing a Hindustan Times report, says the Maharashtra government sanctioned Rs 9.22 crore for works in Baramati days after NCP (SP) MPs, including Supriya Sule, voted for the delimitation bill. Sule thanked the government. Rahul Gandhi has said she told him she was threatened into voting for it, which Sule denied in the House.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/after-sules-support-for-delimitation-billbjp-led-govt-sanctions-rs-9-22-crore-for-her-constituency",
+    category: "national",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "Stalin defends DMK's support to revised Delimitation Bill, says TN welfare foremost",
+    blurb: "DMK president MK Stalin said in Chennai on December 12 that Tamil Nadu's interest came first in backing the revised bill, PTI reports via The Hans India. He argued it takes the state from 39 to 59 Lok Sabha seats and keeps its 7.18% share, and said INDIA bloc leaders had offered him no alternative plan.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/news/cities/chennai/stalin-defends-dmks-support-to-revised-delimitation-bill-says-tn-welfare-foremost-1150890",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "TVK govt runs on astrology, numerology instead of logic, alleges DMK leader Udhayanidhi Stalin",
+    blurb: "Udhayanidhi Stalin, the DMK's Leader of the Opposition, alleged on December 12 that the TVK government relies on astrology, numerology and rituals in running Tamil Nadu, PTI reports via Deccan Herald. He also said he expected the government to fall on its own. The report carries no TVK response.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/tamil-nadu/tvk-govt-runs-on-astrology-numerology-instead-of-logic-alleges-dmk-leader-udhayanidhi-stalin-4251873",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tn-politics"
+  },
+  {
+    headline: "Karnataka CM D K Shivakumar questions Centre over beef exports, says India ranks fourth globally",
+    blurb: "Speaking in Belagavi on December 12, Shivakumar asked why the BJP-led Centre has not banned beef exports, PTI reports via Deccan Herald. He alleged that some exporters had donated to the BJP through electoral bonds. The remarks came a day after the state legislature passed a cattle preservation bill that the BJP protested.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-questions-centre-over-beef-exports-says-india-ranks-fourth-globally-4251684",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "karnataka-cattle"
+  },
+  {
+    headline: "Rahul Gandhi Holds Massive Roadshow In Jaipur After Congress' Panchayat Poll Victory, Party Eyes 2028 Assembly Elections",
+    blurb: "Rahul Gandhi led a roadshow of about two kilometres from Jaipur airport on December 12 and then addressed a training camp for Congress national secretaries, the Free Press Journal reports. State Congress leaders framed the event as building momentum for the 2028 Assembly polls.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/rahul-gandhi-holds-massive-roadshow-in-jaipur-after-congress-panchayat-poll-victory-party-eyes-2028-assembly-elections",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "rajasthan-congress"
+  },
+  {
+    headline: "Ahead of polls, UP announces Rs 20,000 aid scheme for three crore women",
+    blurb: "The UP government announced the CM-Kamal scheme on December 11, with a first instalment of Rs 10,000 due before December 25 and a further Rs 10,000 for those who go on to take a business loan, Scroll reports. SP chief Akhilesh Yadav called it a debt trap. Scroll puts the estimated cost at Rs 60,000 crore.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097709/ahead-of-polls-up-announces-rs-20000-aid-scheme-for-three-crore-women",
+    category: "states",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "Uttar Pradesh Assembly Polls 2027: CM Yogi Adityanath announces CM KAMAL Yojana, Rs 10,000 assistance for 3 crore women",
+    blurb: "Chief Minister Yogi Adityanath announced the scheme in the Assembly on December 11, Organiser reports. It offers Rs 10,000 in initial help to three crore women in the first phase and interest-free, collateral-free loans of Rs 5 lakh to Rs 10 lakh for eligible women. Enrolment runs from December 14 to 22.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/12/432088/bharat/uttar-pradesh/uttar-pradesh-assembly-polls-2027-cm-yogi-adityanath-announces-cm-kamal-yojana-rs-10000-assistance-for-3-crore-women/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "Eye on 48.4% women voters, Punjab CM Bhagwant Mann plans major pre-poll announcement",
+    blurb: "Chief Minister Bhagwant Mann said on December 12 that his government will make a major announcement for women on Monday, The Tribune reports. It did not say what it will be. The paper's sources say another cash transfer is unlikely, and it places the move in the run-up to the 2027 Assembly elections.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/punjab/48-4-of-punjabs-voters-are-women-cm-mann-to-announce-major-initiative-for-daughters-sisters-and-mothers-ahead-of-elections/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "punjab-women"
+  },
+  {
+    headline: "Custodial death of Ex-Punjab Minister Laljit Singh Bhullar: BJP demands CBI probe",
+    blurb: "The BJP has asked for a CBI inquiry into the death of former Punjab minister and AAP MLA Laljit Singh Bhullar in Amritsar Central Jail, where he was in judicial custody, Organiser reports. BJP spokesperson Gaurav Bhatia called the circumstances suspicious. The Punjab government has ordered a judicial inquiry by a sitting judge, the report says, citing ANI.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/12/432062/politics/custodial-death-of-ex-punjab-minister-laljit-singh-bhullar-bjp-demands-cbi-probe/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "bhullar-death"
+  },
+  {
+    headline: "Social media visibility should not become career ambition, says CJI Surya Kant",
+    blurb: "Chief Justice of India Surya Kant, speaking virtually at the NUJS convocation in Kolkata, cautioned young professionals against making online popularity a career goal, PTI reports via ThePrint. He said a large following cannot replace preparation before a court.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/social-media-visibility-should-not-become-career-ambition-says-cji-surya-kant/3124729/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "cji"
+  },
+  {
+    headline: "SP MLA votes in favour as Uttar Pradesh Assembly ratifies delimitation bill amid Opposition protests",
+    blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "BJP youth wing protests outside Congress headquarters over the 'Jinnah' remark",
+    blurb: "The Bharatiya Janata Yuva Morcha protested in New Delhi on December 12 and demanded an apology from Rahul Gandhi over Congress leader Rajendra Pal Gautam's reference to Muhammad Ali Jinnah at the Mathura rally, PTI reports via ThePrint. Congress has called the remark 'most unfortunate' and distanced itself, and Gautam has apologised, calling it a slip of the tongue.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/3124748",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "mathura"
+  },
+  {
+    headline: "India-Canada CEPA Nears Finalisation: PM Modi sets $70bn trade target as Ottawa signals New Delhi as \"trusted partner\"",
+    blurb: "Speaking to the diaspora in Toronto, Prime Minister Narendra Modi said the Comprehensive Economic Partnership Agreement was being given its final shape and set a target of CAD 70 billion in trade by 2030, Organiser reports. It says the Modi-Carney meeting in Ottawa is expected to announce the conclusion of negotiations, and India's High Commissioner said formal signing could come next year.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/",
+    category: "world",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "modi-canada"
+  },
+  {
+    headline: "Karnataka will honour Tamil Nadu water commitment, says Shivakumar amid Mekedatu row",
+    blurb: "Chief Minister DK Shivakumar said in Belagavi on December 12 that Karnataka will honour the court-mandated release of 177 TMC of Cauvery water to Tamil Nadu, National Herald reports. He called the proposed Mekedatu project a balancing reservoir and accused Union Minister HD Kumaraswamy of misleading people about it. Kumaraswamy had said the Chief Minister's remarks strengthened Tamil Nadu's case.",
+    source: "National Herald",
+    url: "https://nationalheraldindia.com/national/karnataka-will-honour-tamil-nadu-water-commitment-says-shivakumar-amid-mekedatu-row",
+    category: "states",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "mekedatu"
+  },
+  {
+    headline: "Rupee in Rs 90-92 per dollar range by FY27 end, no more policy hike likely this fiscal: SBI",
+    blurb: "A report by SBI's Economic Research Department expects the rupee to be in the Rs 90-92 range by the end of FY27 and the RBI to pause rate hikes until then, IANS reports. It projects average consumer inflation of 5.3% for FY27. These are forecasts by the bank's researchers.",
+    source: "IANS",
+    url: "https://ianslive.in/rupee-in-rs-90-92-per-dollar-range-by-fy27-end-no-more-policy-hike-likely-this-fiscal-sbi--20261212092003",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "rupee"
+  },
+  {
+    headline: "DMK to hold statewide public meetings today to explain delimitation vote",
+    blurb: "The DMK planned public meetings in district headquarters and major towns on December 12 and 13, News Today reports. Party chief MK Stalin told cadres the DMK backed the amendment only after the Centre accepted a uniform 50% seat increase and kept Tamil Nadu's 7.18% share, taking the state from 39 to 59 Lok Sabha seats. The meetings are meant to answer criticism from Congress and the ruling TVK.",
+    source: "News Today",
+    url: "https://newstodaynet.com/2026/12/12/dmk-to-hold-statewide-public-meetings-today-to-explain-delimitation-vote/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
     headline: "Cal HC declines urgent intervention over Mamata Banerjee remaining stranded: Lawyer",
     blurb: "The Calcutta High Court Chief Justice declined on December 12 to step in urgently over police stopping Mamata Banerjee's convoy, and his office asked the Trinamool to raise the matter in court on December 14, PTI reports via The Hans India, citing a party lawyer.",
     source: "Hans India",
@@ -425,6 +755,166 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
+    headline: "Karnataka passes bill to repeal BJP’s anti-conversion law",
+    blurb: "The Karnataka Legislative Council passed the bill to repeal the 2022 anti-conversion law on December 11, a day after the Assembly, amid opposition protests, Scroll reports. Repeal was a Congress promise in its 2023 manifesto.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097702/karnataka-passes-bill-to-repeal-bjps-anti-conversion-law",
+    category: "states",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "karnataka-bills"
+  },
+  {
+    headline: "No-Confidence Motion Against Mohan Yadav Govt Defeated By Voice Vote Amid Uproar In MP Assembly",
+    blurb: "The Congress motion against the Mohan Yadav government was defeated by voice vote, IANS reports via Ommcom News. The opposition alleged irregularities in several areas and said a full debate was avoided; the Chief Minister said the government had nothing to hide and asked for documentary evidence.",
+    source: "Ommcom News",
+    url: "https://ommcomnews.com/india-news/no-confidence-motion-against-mohan-yadav-govt-defeated-by-voice-vote-amid-uproar-in-mp-assembly/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "mp-noconfidence"
+  },
+  {
+    headline: "Rahul Gandhi launches UP election campaign from Mathura; accuses BJP of ‘loot’ and ‘vote chori’",
+    blurb: "Opening Congress's Uttar Pradesh campaign, Rahul Gandhi alleged that elections are being stolen and that the BJP was trying to steal seats through delimitation, National Herald reports. These are his allegations; the report does not independently verify them.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/rahul-gandhi-launches-up-election-campaign-from-mathura-accuses-bjp-of-loot-and-vote-chori",
+    category: "national",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "mathura"
+  },
+  {
+    headline: "ECI Says It Can Clear Bengal's Excluded Voter Appeals by December 31, 2028. They May Miss Elections Until Then.",
+    blurb: "The Wire reports that the Election Commission told the Supreme Court, in a note filed on December 10, that it plans to dispose of appeals by voters left off Bengal's revised rolls by the end of 2028. The note, as The Wire reports it, shows about 22.3 lakh appeals pending and does not say what happens to those voters if elections come first.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/eci-says-it-can-clear-bengals-excluded-voter-appeals-by-december-31-2028-they-may-miss-elections-until-then",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "bengal-sir"
+  },
+  {
+    headline: "India, ADB Sign $366.1 Million Loan Agreements For Development Projects In Karnataka, Nagaland And Sikkim",
+    blurb: "The Centre and the Asian Development Bank signed three loans on December 11, Swarajya reports: $183.53 million for higher education in Karnataka, $92.1 million for urban infrastructure in Nagaland and $90.47 million for roads and bridges in Sikkim.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/economy/india-adb-sign-3661-million-loan-agreements-for-development-projects-in-karnataka-nagaland-and-sikkim",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "adb-loans"
+  },
+  {
+    headline: "Opinion: The Delimitation Bill and the Domestication of Democracy",
+    blurb: "In The Wire, Sachin Rao, who identifies himself as a Congress Party worker, argues that the amendment is the latest step in an effort to capture Indian democracy. He says he expects the BJP to use the redrawing of seats and the women's quota to its electoral advantage, and calls for resistance through local organising.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-11",
+    topic: "delimitation"
+  },
+  {
+    headline: "Why Modi's Canada visit is dividing the diaspora",
+    blurb: "Al Jazeera reports that some Sikh groups, including the World Sikh Organization of Canada, objected to the Toronto rally and say the community faces intimidation from Indian agents, citing the 2023 killing of Hardeep Singh Nijjar. India denies involvement and calls the allegations 'absurd and baseless'. Carney said he would skip the rally as it was 'more of a personal event' for Modi.",
+    source: "Al Jazeera",
+    url: "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora",
+    category: "world",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "modi-canada"
+  },
+  {
+    headline: "Sohrabuddin case: Supreme Court questions CBI over 92 witnesses turning hostile, reserves order",
+    blurb: "Hearing a challenge by Sohrabuddin Shaikh's brother to the acquittal of 22 accused, most of them police personnel, a bench led by CJI Surya Kant asked the CBI what it had done to protect witnesses, LiveLaw reports. Of 210 witnesses, 92 turned hostile. Justice Bagchi said a retrial might be futile, and the CJI said the matter needed introspection about the justice system's credibility. The court reserved its order.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "sohrabuddin"
+  },
+  {
+    headline: "Reliance settles the KG Basin gas migration dispute with the Centre through mediation",
+    blurb: "The Supreme Court was told on December 11 that Reliance Industries and the Centre had reached a full and final settlement, The Statesman reports. The dispute arose from ONGC's 2013 allegation that gas from its fields had migrated into Reliance's KG-D6 block and been extracted. Talks between the Centre and BP's exploration unit are still going on.",
+    source: "The Statesman",
+    url: "https://www.thestatesman.com/india/reliance-industries-settles-decade-old-kg-basin-gas-dispute-with-centre-through-mediation-1503673289.html",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "kg-basin"
+  },
+  {
+    headline: "PM Modi visits Canada on December 11-12, his first bilateral visit there since 2015",
+    blurb: "A preview report by Deccan Herald on Prime Minister Narendra Modi's December 11-12 visit to Canada, described as his first bilateral visit there since 2015.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-visit-since-2015-4242574",
+    category: "world",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "modi-canada"
+  },
+  {
+    headline: "K’taka Assembly passes bills to repeal anti-conversion law, regulate govt premises, societies amid BJP protest",
+    blurb: "The Karnataka Assembly passed three bills on December 10, PTI reports via ThePrint: repeal of the anti-conversion law, prior permission for larger gatherings on government property, and new rules for societies. Opposition members alleged the premises bill targets RSS route marches, which the government denied.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/ktaka-assembly-passes-bills-to-repeal-anti-conversion-law-regulate-govt-premises-societies-amid-bjp-protest/3123407/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "karnataka-bills"
+  },
+  {
+    headline: "Allahabad HC quashes preventive detention of journalist Satyam Verma under NSA",
+    blurb: "The Allahabad High Court quashed journalist Satyam Verma's detention under the National Security Act and ordered Rs 10 lakh in compensation, to be recovered from the officials responsible, PTI reports via ThePrint. The bench sharply criticised the role of the Noida District Magistrate, who was the detaining authority.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/allahabad-hc-quashes-preventive-detention-of-journalist-satyam-verma-under-nsa/3123117/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "noida-nsa"
+  },
+  {
+    headline: "SpiceJet extends suspension of scheduled flights till December 17 amid financial crisis",
+    blurb: "SpiceJet extended the suspension of its scheduled flights to December 17, ANI reports via The Tribune, citing sources. Civil Aviation Minister Ram Mohan Naidu said the government wants the airline to get back on its feet and that affected passengers should get refunds if they ask.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/health/spicejet-extends-suspension-of-scheduled-flights-till-december-17-amid-financial-crisis/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "spicejet"
+  },
+  {
+    headline: "Maharashtra passes bill to enhance punishment for paper leaks in competitive exams",
+    blurb: "The Maharashtra Assembly unanimously passed an amendment on December 10 raising the maximum jail term for exam paper leaks to 10 years and the maximum fine to Rs 10 crore, The Pioneer reports. It still needs the Legislative Council's approval.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/maharashtra-passes-bill-to-enhance-punishment-for-paper-leaks-in-competitive-exams",
+    category: "states",
+    lean: "right",
+    date: "2026-12-10",
+    topic: "maha-exam"
+  },
+  {
+    headline: "PM-DevINE 2.0: Union Cabinet approves Rs 30,000 crore package for Northeast development",
+    blurb: "The Union Cabinet approved continuing Northeast development schemes for 2026-27 to 2030-31, Organiser reports: Rs 20,000 crore initially, with about Rs 10,000 crore more that may be sanctioned later depending on spending.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/10/431688/bharat/pm-devine-2-0-union-cabinet-approves-rs-30000-crore-package-for-northeast-development/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-10",
+    topic: "cabinet-dec9"
+  },
+  {
+    headline: "Supreme Court Reiterates EWS Quota Must Be Carved Out Of Unreserved Category, Cannot Extend To SC/ST/OBC Beneficiaries",
+    blurb: "Swarajya reports that the court said groups already covered by SC, ST and OBC reservations cannot also draw on the EWS quota, and returned the matter to the Patna High Court for fresh consideration.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/legal/supreme-court-reiterates-ews-quota-must-be-carved-out-of-unreserved-category-cannot-extend-to-scstobc-beneficiaries",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-10",
+    topic: "ews-quota"
+  },
+  {
     headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
     blurb: "The West Bengal Assembly passed a resolution on December 10 proposing \"Paschimbanga\" as the state's name in all languages, Siasat reports (PTI). Both Trinamool Congress factions, the Congress, the ISF and Left members backed it. Chief Minister Suvendu Adhikari accused the previous TMC government of erasing the state's history and said he expects the Centre to approve the change this time. Members from the BJP, CPI(M) and TMC invoked different historical figures in the debate. The report notes the Assembly's approval alone does not change the state's constitutional name.",
     source: "Siasat",
@@ -473,5 +963,105 @@ const STORIES = [
     lean: "center",
     date: "2026-12-10",
     topic: "paschim-banga"
+  },
+  {
+    headline: "Cabinet approves Rs 8,873 crore Sagarmala 2.0 scheme to add 160 MTPA port capacity",
+    blurb: "The Union Cabinet approved a 10-year, Rs 8,872.85 crore second phase of the Sagarmala port programme, ANI reports via The Tribune. The government expects it to add about 160 million tonnes a year of port capacity.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/cabinet-approves-rs-8873-crore-sagarmala-2-0-scheme-to-add-160-mtpa-port-capacity",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-09",
+    topic: "cabinet-dec9"
+  },
+  {
+    headline: "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India’s heritage landscape",
+    blurb: "The Cabinet approved a policy to bring private partners into heritage sites and raise the number of ticketed monuments from 144 to 500 in phases, News On AIR reports. The government is targeting about Rs 10,000 crore of private investment over three years.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/cabinet-approves-national-policy-for-heritage-public-private-partnerships-to-transform-indias-heritage-landscape/",
+    category: "national",
+    lean: "state-run",
+    date: "2026-12-09",
+    topic: "cabinet-dec9"
+  },
+  {
+    headline: "EWS quota must be carved out from 50% General Category, not SC/ST/OBC quota: Supreme Court",
+    blurb: "The Supreme Court held that the 10% quota for economically weaker sections must come out of the general category share, not the SC, ST or OBC quotas, The Tribune reports. A bench of Justices Manmohan and Vijay Bishnoi sent a Bihar case back to the Patna High Court.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/ews-quota-must-be-carved-out-of-50-general-category-not-sc-st-obc-quota-sc",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-09",
+    topic: "ews-quota"
+  },
+  {
+    headline: "Supreme Court Says 10% EWS Quota Must Be Drawn From General Category: Here’s Why This Matters",
+    blurb: "The Wire explains the December 3 order, which rejected the Bihar government's reading of the 2022 EWS judgment. It also notes that challenges to the Rs 8 lakh EWS income limit are still pending.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/law/ews-quota-general-category-supreme-court",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-09",
+    topic: "ews-quota"
+  },
+  {
+    headline: "Who Is Pavan Kapoor? India's New Foreign Secretary To Succeed Vikram Misri On December 30",
+    blurb: "The government appointed Deputy National Security Adviser Pavan Kapoor as the next Foreign Secretary, the Free Press Journal reports. He replaces Vikram Misri on December 30 and previously served as ambassador to Russia, Israel and the UAE.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/who-is-pavan-kapoor-indias-new-foreign-secretary-to-succeed-vikram-misri-on-december-30",
+    category: "world",
+    lean: "center",
+    date: "2026-12-09",
+    topic: "foreign-secretary"
+  },
+  {
+    headline: "Opinion: Delimitation and the Renewal of India's Representative Democracy",
+    blurb: "Organiser, the RSS-linked weekly, carries an opinion piece titled 'Delimitation and the Renewal of India's Representative Democracy', framing the package as a renewal of representative democracy.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/09/431298/bharat/delimitation-and-the-renewal-of-indias-representative-democracy/",
+    category: "opinion",
+    lean: "right",
+    date: "2026-12-09",
+    topic: "delimitation"
+  },
+  {
+    headline: "SC posts for hearing on January 19 pleas challenging 2023 law on CEC, EC appointments",
+    blurb: "A five-judge Constitution Bench will hear challenges to the 2023 law on January 19, 2027, DT Next reports. The law leaves the Chief Justice of India out of the panel that selects the Chief Election Commissioner and Election Commissioners.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/national/sc-posts-for-hearing-on-january-19-pleas-challenging-2023-law-on-cec-ec-appointments",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-08",
+    topic: "cec"
+  },
+  {
+    headline: "Odisha hooch tragedy: Death toll climbs to 42",
+    blurb: "Police put the Balasore-area illicit liquor death toll at 42, while the state's information department counted 36 confirmed by post-mortem, National Herald reports. Figures may have changed since. The opposition BJD and Congress are protesting, and the BJD wants the Excise Minister removed.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/odisha-hooch-tragedy-death-toll-climbs-to-41",
+    category: "states",
+    lean: "left",
+    date: "2026-12-07",
+    topic: "hooch"
+  },
+  {
+    headline: "Congress emerges as single largest party in LAHDC elections, wins 50 seats",
+    blurb: "With counting complete for 97 seats across eight Ladakh hill councils, Congress won 50, independents 23, the BJP 20 and the National Conference 4, News On AIR reports.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/congress-emerges-as-single-largest-party-in-lahdc-elections-wins-50-seats/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-06",
+    topic: "ladakh-councils"
+  },
+  {
+    headline: "RBI hikes repo rate by 50 basis points; home loan EMIs may rise",
+    blurb: "The Reserve Bank raised the repo rate from 5.5% to 6% on December 4, its biggest increase since September 2022, Deccan Herald reports. Retail inflation was 6.09% in October, above the RBI's upper limit of 6%, and higher loan costs are expected.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/business/rbi-hikes-repo-rate-by-50-bps-home-loan-emis-may-rise-4241880",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-04",
+    topic: "rbi"
   }
 ];
