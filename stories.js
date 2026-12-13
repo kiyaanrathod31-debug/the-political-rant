@@ -423,5 +423,55 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "tmc-convoy"
+  },
+  {
+    headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
+    blurb: "The West Bengal Assembly passed a resolution on December 10 proposing \"Paschimbanga\" as the state's name in all languages, Siasat reports (PTI). Both Trinamool Congress factions, the Congress, the ISF and Left members backed it. Chief Minister Suvendu Adhikari accused the previous TMC government of erasing the state's history and said he expects the Centre to approve the change this time. Members from the BJP, CPI(M) and TMC invoked different historical figures in the debate. The report notes the Assembly's approval alone does not change the state's constitutional name.",
+    source: "Siasat",
+    url: "https://www.siasat.com/bengal-assembly-unanimously-backs-renaming-state-as-paschimbanga-3597993/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "paschim-banga"
+  },
+  {
+    headline: "West Bengal assembly passes resolution to rename state to Paschimbanga",
+    blurb: "The Week reports that the Mamata Banerjee faction of the TMC backed the December 10 resolution, a change from its earlier preference for \"Bangla\" or \"Bengal\", proposals the Centre did not approve. During the debate TMC MLA Kunal Ghosh raised \"Joy Bangla\" slogans while BJP members chanted \"Jai Paschim Banga\". Chief Minister Suvendu Adhikari recounted the 1947 Partition in his speech. The resolution now goes to the central government for final approval under the Constitution.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/10/west-bengal-name-change-resolution-paschim-banga.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "paschim-banga"
+  },
+  {
+    headline: "West Bengal Assembly Passes Resolution To Rename State As 'Paschimbanga', Centre's Approval Awaited",
+    blurb: "Free Press Journal reports the resolution passed by voice vote on December 10, with the BJP and opposition parties backing it. Chief Minister Suvendu Adhikari said the Centre would approve the change because Bengal has a \"double-engine\" government. He also asked the Speaker to retrieve a record of the Assembly's June 20, 1947 resolution on dividing Bengal, which he said is missing. The report says the proposal now awaits the Centre's approval.",
+    source: "Free Press Journal",
+    url: "https://freepressjournal.in/india/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-centres-approval-awaited",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "paschim-banga"
+  },
+  {
+    headline: "West Bengal Assembly unanimously adopts resolution to rename state as ‘Paschim Banga’ in all languages",
+    blurb: "Newsonair reports the Assembly unanimously adopted the resolution on December 10, moved by Parliamentary Affairs Minister Shankar Ghosh. Chief Minister Suvendu Adhikari said the unanimous support reflected the sentiments of the people and that the name represents the state's history, culture and identity. He also highlighted the role of Dr Syama Prasad Mookerjee in the formation of West Bengal. The resolution will be sent to the Centre for necessary legal action.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-10",
+    topic: "paschim-banga"
+  },
+  {
+    headline: "West Bengal to Be Renamed Paschimbanga, Assembly Passes Resolution",
+    blurb: "Deccan Chronicle reports the West Bengal Assembly unanimously passed a resolution on December 10 to use \"Paschimbanga\" in all languages, in place of \"West Bengal\" in English and \"Pashchimi Bangal\" in Hindi. It was moved by Shankar Ghosh under Rule 169 and passed after a discussion in the House. The article says the proposal will now go to the Centre for consideration and the necessary constitutional process, so the name has not yet changed.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/amp/nation/west-bengal-to-be-renamed-paschimbanga-assembly-passes-resolution-2012600",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "paschim-banga"
   }
 ];
