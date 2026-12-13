@@ -287,7 +287,11 @@
     const was = panel.classList.contains('open');
     document.querySelectorAll('.chat-panel').forEach(p=>p.classList.remove('open'));
     document.querySelectorAll('.abtn.open').forEach(b=>b.classList.remove('open'));
-    if(!was){ panel.classList.add('open'); btn.classList.add('open'); if(!chat[id]){ chat[id]=[]; send(id,"Briefly explain this story to me in 3-4 plain sentences.", true); } }
+    if(!was){
+      panel.classList.add('open'); btn.classList.add('open');
+      const st = ALL.find(x => x.id===id);
+      if(st && PR.recordAI({lean:st.lean, url:st.url, title:st.headline, source:st.source, topic:st.topic||''})) document.getElementById('dietBox').innerHTML = PR.dietHTML();
+      if(!chat[id]){ chat[id]=[]; send(id,"Briefly explain this story to me in 3-4 plain sentences.", true); } }
   }
 
   function addMsg(id, role, text){

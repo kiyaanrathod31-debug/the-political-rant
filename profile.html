@@ -82,7 +82,7 @@
 
   <section class="blk2">
     <h2>Your reading diet</h2>
-    <p class="sub">The political lean of the outlets you've opened stories from.</p>
+    <p class="sub">The political lean of the outlets you've read: stories you opened, plus stories you asked the AI about.</p>
     <div class="two">
       <div class="panel"><h3>All time</h3><div id="dietAll"></div></div>
       <div class="panel"><h3>Last 7 days</h3><div id="dietWeek"></div><div style="margin-top:18px"><div class="weekbars" id="weekbars"></div><div class="weeklabels" id="weeklabels"></div></div></div>
@@ -162,16 +162,16 @@
     const total = Math.max(totalDiet, log.length);
     const outlets = new Set(log.map(e => e.source)).size;
     const streak = streakOf(log);
-    $('stats').innerHTML = [[total,'Stories opened'],[week.length,'This week'],[streak,'Day streak'],[outlets,'Outlets read']]
+    $('stats').innerHTML = [[total,'Stories read'],[week.length,'This week'],[streak,'Day streak'],[outlets,'Outlets read']]
       .map(([n,l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
 
     $('dietAll').innerHTML = dietFrom(diet, 'Nothing yet. Open a story from the feed and this fills in.');
     const wc = {}; week.forEach(e => wc[e.lean] = (wc[e.lean]||0)+1);
-    $('dietWeek').innerHTML = dietFrom(wc, 'Nothing opened in the last 7 days.');
+    $('dietWeek').innerHTML = dietFrom(wc, 'Nothing read in the last 7 days.');
     const bars = [], labels = [];
     for(let i=6;i>=0;i--){ const d = new Date(); d.setDate(d.getDate()-i); const k = dayKey(d); bars.push(log.filter(e=>dayKey(e.t)===k).length); labels.push(['S','M','T','W','T','F','S'][d.getDay()]); }
     const mx = Math.max(1,...bars);
-    $('weekbars').innerHTML = bars.map(n => `<div title="${n} opened" style="height:${n/mx*100}%"></div>`).join('');
+    $('weekbars').innerHTML = bars.map(n => `<div title="${n} read" style="height:${n/mx*100}%"></div>`).join('');
     $('weeklabels').innerHTML = labels.map(l => `<span>${l}</span>`).join('');
 
     // perspective check, by topic (only topics where our feed has 2+ leans)
@@ -199,8 +199,8 @@
     const leanSet = new Set(log.map(e => e.lean));
     const days = new Set(log.map(e => dayKey(e.t))).size;
     const B = [
-      ['First page','Opened your first story.', total>=1],
-      ['Ten down','Opened 10 stories.', total>=10],
+      ['First page','Read your first story.', total>=1],
+      ['Ten down','Read 10 stories.', total>=10],
       ['Crossed the aisle','Read both a left and a right outlet.', leanSet.has('left') && leanSet.has('right')],
       ['The whole room','Read left, center and right.', ['left','center','right'].every(k => leanSet.has(k) || (diet[k]||0)>0)],
       ['Both sides of one story','Read two leans on the same event.', both.length>=1],
@@ -211,8 +211,8 @@
 
     // history
     const recent = log.slice(-15).reverse();
-    $('hist').innerHTML = recent.length ? recent.map(e => `<li><a href="${PR.esc(e.url)}" target="_blank" rel="noopener noreferrer"><div class="hm"><span>${PR.esc(e.source)}</span>${PR.leanBadge(e.lean)}<span>· ${new Date(e.t).toLocaleDateString('en-IN',{day:'numeric',month:'short'})}</span></div><div class="ht">${PR.esc(e.title)}</div></a></li>`).join('')
-      : `<li class="empty">Nothing yet. Stories you open from the feed, lenses and home page show up here. Reading you did before this page existed counts toward your diet but has no list entry.</li>`;
+    $('hist').innerHTML = recent.length ? recent.map(e => `<li><a href="${PR.esc(e.url)}" target="_blank" rel="noopener noreferrer"><div class="hm"><span>${PR.esc(e.source)}</span>${PR.leanBadge(e.lean)}<span>· ${new Date(e.t).toLocaleDateString('en-IN',{day:'numeric',month:'short'})}</span>${e.via==='ai'?'<span>· asked AI</span>':''}</div><div class="ht">${PR.esc(e.title)}</div></a></li>`).join('')
+      : `<li class="empty">Nothing yet. Stories you open from the feed, lenses and home page, or ask the AI about, show up here. Reading you did before this page existed counts toward your diet but has no list entry.</li>`;
   }
 
   $('nameSave').onclick = () => { PR.setName($('nameIn').value.trim()); render(); };

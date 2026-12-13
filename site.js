@@ -69,7 +69,35 @@ const PR = (() => {
     }catch(e){}
     return null;
   }
+  // A story counts once per visit (browser session), whether it was opened or asked about with the AI.
+  const SK = 'pr_counted_v1';
+  function firstCount(url){
+    try{
+      const k = new URL(url, location.href).href, l = JSON.parse(sessionStorage.getItem(SK) || '[]');
+      if(l.includes(k)) return false;
+      l.push(k); sessionStorage.setItem(SK, JSON.stringify(l.slice(-300)));
+    }catch(e){}
+    return true;
+  }
+  // Reading a story's summary with the AI counts too: items = [{lean,url,title,source,topic}]
+  // With {perLean:true} (compare buttons that summarise many outlets at once) at most one story per lean counts.
+  function recordAI(items, opts){
+    let n = 0; const got = new Set();
+    (Array.isArray(items) ? items : [items]).forEach(it => {
+      if(!it || !it.lean || !it.url) return;
+      if(opts && opts.perLean){ if(got.has(it.lean)) return; got.add(it.lean); }
+      if(!firstCount(it.url)) return;
+      try { const d = getDiet(); d[it.lean] = (d[it.lean]||0)+1; localStorage.setItem(DK, JSON.stringify(d)); } catch(e){}
+      try {
+        const log = getLog(); log.push({t:Date.now(), url:it.url, title:String(it.title||'').slice(0,140), source:it.source||'', topic:it.topic||'', lean:it.lean, via:'ai'});
+        localStorage.setItem(LK, JSON.stringify(log.slice(-500)));
+      } catch(e){}
+      n++;
+    });
+    return n;
+  }
   function recordRead(lean, a){
+    if(a && a.href && !firstCount(a.href)) return;
     try { const d = getDiet(); d[lean] = (d[lean]||0)+1; localStorage.setItem(DK, JSON.stringify(d)); } catch(e){}
     try {
       if(!a || !a.href) return;
@@ -150,5 +178,5 @@ const PR = (() => {
     }
   }
 
-  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,plain,aiNote,AI_NOTE_TEXT,initCommon};
+  return {WORKER_URL,LEAN_TIPS,esc,leanLabel,fmtDate,sortedStories,leanBadge,mountNav,mountFooter,LEAN_MAP,leanOf,getDiet,getLog,clearLog,getName,setName,recordRead,resetDiet,dietHTML,callWorker,plain,aiNote,AI_NOTE_TEXT,initCommon,recordAI};
 })();
