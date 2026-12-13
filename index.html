@@ -37,6 +37,8 @@
   .hero .greet{margin-bottom:16px}
   .hero .sub{font-size:18px;color:var(--ink-dim);max-width:44ch;margin:22px 0 26px}
   .hero .sub b{color:var(--ink);font-weight:600}
+  .startnote{margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--ink-dim)}
+  .startnote a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
   .cta{display:flex;gap:12px;flex-wrap:wrap}
   .aside-note{position:absolute;font-family:var(--hand);font-size:16px;font-weight:600;color:var(--yellow);transform:rotate(-4deg);line-height:1;letter-spacing:.02em}
   .today{padding:26px 24px 64px}
@@ -129,6 +131,7 @@
           <a class="btn solid" href="feed.html">Read today's feed →</a>
           <a class="btn" href="lenses.html">One story, four lenses</a>
         </div>
+        <p class="startnote">New here? <a href="start.html">Start here: a 10-minute guide</a> or <a href="#" data-tour>take the quick tour</a>.</p>
       </div>
       <div style="position:relative">
         <span class="aside-note" style="top:-34px;left:-26px">Fresh tonight ↓</span>
@@ -197,6 +200,7 @@
 <script src="stories.js"></script>
 <script src="tracker.js"></script>
 <script src="site.js"></script>
+<script src="guide.js"></script>
 <script>
   PR.mountNav('index.html'); PR.mountFooter(); PR.initCommon();
   const stories = PR.sortedStories();

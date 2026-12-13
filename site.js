@@ -8,7 +8,7 @@ const PR = (() => {
     "state-run": "Government-funded outlet. Its editorial line is directly influenced by whoever is currently in power."
   };
   const NAV = [
-    ['index.html','Home'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
+    ['index.html','Home'],['start.html','Start here'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
     ['search.html','Search'],['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['profile.html','My reading'],['support.html','Support']
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -33,8 +33,8 @@ const PR = (() => {
     el.className = 'site';
     el.innerHTML = `<div class="wrap"><div class="cols">
       <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
-      <div><h4>Read</h4><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search any story</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
-      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
+      <div><h4>Read</h4><a href="start.html">Start here</a><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search any story</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
+      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="#" data-tour>Take the quick tour</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
   }
@@ -122,6 +122,7 @@ const PR = (() => {
   }
 
   function initCommon(){
+    try{ if(typeof PR !== 'undefined' && PR.guideInit) PR.guideInit(); }catch(e){}
     document.addEventListener('click', e => {
       const lw = e.target.closest('[data-leantip]');
       document.querySelectorAll('.lean-wrap.active').forEach(w => { if(w!==lw) w.classList.remove('active'); });
