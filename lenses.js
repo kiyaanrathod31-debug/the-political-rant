@@ -118,14 +118,14 @@ const LENSES = [
   id: "modi-canada",
   title: "Modi's visit to Canada",
   date: "2026-12-13",
-  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December followed by talks in Ottawa on 12 December, where the two sides concluded trade pact negotiations. Here is what different reports put up front. We have not yet added a left-leaning outlet.",
+  summary: "Narendra Modi is making the first bilateral visit to Canada by an Indian prime minister since 2015, with a Toronto rally on 11 December followed by talks in Ottawa on 12 December, where the two sides concluded trade pact negotiations. Here is what different reports put up front.",
   agree: [
     "It is the first bilateral visit by an Indian prime minister since 2015.",
     "India and Canada concluded negotiations on a Comprehensive Economic Partnership Agreement in Ottawa; signing is still to come.",
     "The visit comes against the background of allegations over the 2023 killing of Hardeep Singh Nijjar, which India rejects."
   ],
   split: [
-    {q: "What is the story of the visit?", a: "IANS leads on the trade pact and wider cooperation. National Post's report centres on the Toronto rally and notes Modi did not mention the assassination allegations. Al Jazeera leads on how the visit is dividing the diaspora. Organiser leads on the trade pact nearing its final shape."}
+    {q: "What is the story of the visit?", a: "IANS leads on the trade pact and wider cooperation. National Post's report centres on the Toronto rally and notes Modi did not mention the assassination allegations. Al Jazeera leads on how the visit is dividing the diaspora. Organiser leads on the trade pact nearing its final shape. The Wire leads on the deal and a security task force, and notes neither prime minister explicitly mentioned the security allegations in public statements."}
   ],
   voices: [
     {kind:"outlet", lean:"center", source:"IANS", line:"Previews the Ottawa talks: trade pact, energy, defence and a C$70 billion trade target for 2030.", url:"https://ianslive.in/modi-carney-to-hold-trade-talks-in-ottawa-today--20261212095703"},
@@ -135,6 +135,7 @@ const LENSES = [
     {kind:"outlet", lean:"right", source:"Organiser", line:"Headline says the CEPA 'nears finalisation', with a $70bn trade target and Canada calling New Delhi a trusted partner.", url:"https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/"},
     {kind:"outlet", lean:"center", source:"ThePrint", line:"Headline: 'India, Canada seal mega trade pact following Modi Carney talks'. Also reports pledges on defence and counter-terrorism.", url:"https://theprint.in/world/india-canada-seal-mega-trade-pact-following-modi-carney-talks/3125104/"},
     {kind:"outlet", lean:"center", source:"Deccan Herald", line:"Headline: 'India, Canada conclude trade pact talks; Ottawa to eliminate duties on almost all imports'. Sets out the tariff terms.", url:"https://www.deccanherald.com/india/india-canada-conclude-trade-pact-talks-ottawa-to-eliminate-duties-on-almost-all-imports-4252298"},
+    {kind:"outlet", lean:"left", source:"The Wire", line:"Headline: 'Modi in Ottawa: India, Canada Finalise Trade Deal, Set Up Joint Security Task Force'.", url:"https://m.thewire.in/article/diplomacy/modi-in-ottawa-india-canada-finalise-trade-deal-set-up-joint-security-task-force"},
     {kind:"actor", voice:"Canadian government", source:"Prime Minister of Canada", line:"Announced the conclusion of negotiations, along with a joint security task force and a defence cooperation arrangement.", url:"https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"},
     {kind:"actor", voice:"Some Sikh groups", source:"Al Jazeera", line:"Groups including the World Sikh Organization of Canada objected to the rally and say the community faces intimidation from Indian agents.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"},
     {kind:"actor", voice:"Indian government", source:"Al Jazeera", line:"Denies involvement and calls the allegations 'absurd and baseless'.", url:"https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"}

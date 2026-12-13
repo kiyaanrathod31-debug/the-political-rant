@@ -5,14 +5,94 @@
 
 const STORIES = [
   {
-    headline: "Delhi HC set to hold special hearing on wrestler Vinesh Phogat's plea to stay suspension",
-    blurb: "The Delhi High Court agreed to a special hearing on Sunday, December 13, on Vinesh Phogat's plea to stay her six-month suspension by the Wrestling Federation of India, PTI reports via DT Next. Haryana has planned state trials for December 14. Phogat says she was never served the order. The report predates the hearing.",
+    headline: "Delhi HC permits Vinesh Phogat to participate in Haryana state trials",
+    blurb: "The Delhi High Court on December 13 allowed Vinesh Phogat to take part in the weigh-in for the Haryana state trials on December 14, DT Next reports. The interim relief came while she challenges her six-month suspension by the Wrestling Federation of India. A copy of the order was awaited.",
     source: "DT Next",
-    url: "https://www.dtnext.in/news/national/delhi-hc-set-to-hold-special-hearing-on-wrestler-vinesh-phogats-plea-to-stay-suspension",
+    url: "https://www.dtnext.in/news/national/delhi-hc-permits-vinesh-phogat-to-participate-in-haryana-state-trials",
     category: "courts",
     lean: "center",
     date: "2026-12-13",
     topic: "vinesh-wfi"
+  },
+  {
+    headline: "Mamata dismisses CM's claim that her house's on port land, shows documents to media",
+    blurb: "Former Chief Minister Mamata Banerjee rejected Chief Minister Suvendu Adhikari's claim that her Kalighat home stands on Port Trust land and showed documents to reporters, PTI reports via ThePrint. Adhikari had on December 12 asked for the property papers to be examined. The dispute is unresolved.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/mamata-dismisses-cms-claim-that-her-houses-on-port-land-shows-documents-to-media/3125319/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "kalighat-land"
+  },
+  {
+    headline: "‘Jinnah glorifiers must be punished’: Amit Shah targets Rahul Gandhi over remark by Congress leader in UP rally",
+    blurb: "At a rally in Darbhanga on December 12, Home Minister Amit Shah attacked Rahul Gandhi and the Congress over a UP Congress leader's reference to Muhammad Ali Jinnah, Organiser reports. The leader, Rajendra Pal Gautam, has apologised, calling it a slip of the tongue, and the Congress has disowned the remark.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/13/432216/bharat/jinnah-glorifiers-must-be-punished-amit-shah-targets-rahul-gandhi-over-remark-by-congress-leader-in-up-rally/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "jinnah-remark"
+  },
+  {
+    headline: "Rahul Gandhi and Akhilesh Yadav to meet: Congress-SP alliance talks reach crucial stage over seat-sharing",
+    blurb: "Seat-sharing for the 2027 Uttar Pradesh election is still open between the Congress and the Samajwadi Party, The Week reports. It says the Congress has lowered its ask from 181 to about 120 seats, against an SP offer it puts at 26, though figures differ. Akhilesh Yadav has told party leaders the two will contest together.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/13/rahul-gandhi-and-akhilesh-yadav-to-meet-congress-sp-alliance-talks-reach-crucial-stage-over-seat-sharing.html",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "sp-congress-up"
+  },
+  {
+    headline: "India's inflation likely rose to 6.3% in November on elevated food prices",
+    blurb: "Economists polled by Reuters expect retail inflation of 6.30% for November, up from 6.09% in October, Business Today reports. That would be above the Reserve Bank's 6% upper tolerance limit for a second month. These are forecasts; the official figure is due on December 14.",
+    source: "Business Today",
+    url: "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "cpi-inflation"
+  },
+  {
+    headline: "Bangladesh Minister claims Ganges Treaty valid until Dec 31, despite crossing 30 years",
+    blurb: "Bangladesh's junior water resources minister, Forhad Hossain Azad, claims the 1996 treaty stays in effect until December 31 although its 30-year term ended on December 12, ANI reports via The Tribune. Other reports describe it as lapsed. India has said the Joint Rivers Commission is the platform for talks.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/world/bangladesh-minister-claims-ganges-treaty-valid-until-dec-31-despite-crossing-30-years",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "ganga-treaty"
+  },
+  {
+    headline: "Ganga water treaty lapses without renewal, Bangladesh begs for talk with India: Here is what happened",
+    blurb: "OpIndia reports that the 30-year treaty lapsed on December 12 without a successor. It quotes Bangladesh's water resources minister as saying there had been no new development since a December 4 letter from India, and former diplomat Veena Sikri as saying India will not be rushed into negotiations.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/ganga-water-treaty-lapses-without-renewal-bangladesh-begs-for-talk-with-india-here-is-what-happened/",
+    category: "world",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "ganga-treaty"
+  },
+  {
+    headline: "Modi in Ottawa: India, Canada Finalise Trade Deal, Set Up Joint Security Task Force",
+    blurb: "The Wire reports that India and Canada concluded trade pact talks, set a C$70 billion trade target for 2030 and created a joint task force on transnational crime and terrorism. It notes that neither prime minister explicitly mentioned the security allegations, including the Nijjar case, in public statements.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/diplomacy/modi-in-ottawa-india-canada-finalise-trade-deal-set-up-joint-security-task-force",
+    category: "world",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
+    headline: "People Against SIR Condemns Delhi Police For Summoning Three Activists a Day After Reassuring Them",
+    blurb: "The group People Against SIR-Delhi says police sent fresh notices to three activists on December 12, less than a day after telling them they would not be summoned again, The Wire reports. The notices relate to a December 10 protest against the voter roll revision. The group calls the move arbitrary.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/rights/people-against-sir-condemns-delhi-police-for-summoning-three-activists-a-day-after-reassuring-them",
+    category: "national",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "sir-protest"
   },
   {
     headline: "Vice President, Lok Sabha speaker, Union ministers offer floral tributes to victims of 2001 Parliament attack",
@@ -333,75 +413,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "tmc-convoy"
-  },
-  {
-    headline: "Kolkata: Abhishek Banerjee's convoy attacked in Joka, TMC blames BJP workers; protesters reveal his vehicle hit a woman",
-    blurb: "OpIndia reports that the convoy was attacked while Banerjee was travelling to the Diamond Harbour police chief's office, and that he alleged BJP workers were behind it. Protesters alleged a convoy vehicle hit and seriously injured a woman. BJP MP Sudhanshu Trivedi said the Trinamool should introspect rather than blame others.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Abhishek Banerjee's convoy attacked in Kolkata's Joka; BJP denies role, calls it 'staged drama'",
-    blurb: "Trinamool MP Abhishek Banerjee's convoy was hit with bricks, stones and other objects near Joka on December 12 as he headed to a police summons, PTI reports via ThePrint. Banerjee blames BJP workers and calls it an attempt on his life. The BJP denies any role and blames Trinamool infighting. Police had made no arrests at the time of the report.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/abhishek-banerjees-convoy-attacked-in-kolkatas-joka-bjp-denies-role-calls-it-staged-drama/3124916/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Abhishek Banerjee's convoy attacked near Kolkata, TMC alleges BJP 'planted hooligans'",
-    blurb: "Scroll reports that vehicles in the Trinamool leader's convoy were pelted and struck on December 12, and that Banerjee was not injured. The TMC alleges the BJP placed attackers along his route and that police looked away. Scroll's report, as we read it, did not yet carry a BJP response.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Nagaland Assembly ratifies 132nd Amendment Bill by voice vote",
-    blurb: "The Nagaland Assembly ratified the delimitation amendment on December 12 on a resolution moved by Chief Minister Neiphiu Rio, PTI reports via The Hans India. A day earlier the House had sent a matter to a Select Committee over the state's demand for three Lok Sabha seats. Accounts of exactly what was referred on Friday differ.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/national/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote-1150835",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "Days After Sule's Support For Delimitation Bill, Maharashtra BJP-Led Govt Sanctions Rs 9.22 Crore For Her Constituency",
-    blurb: "The Wire, citing a Hindustan Times report, says the Maharashtra government sanctioned Rs 9.22 crore for works in Baramati days after NCP (SP) MPs, including Supriya Sule, voted for the delimitation bill. Sule thanked the government. Rahul Gandhi has said she told him she was threatened into voting for it, which Sule denied in the House.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/after-sules-support-for-delimitation-billbjp-led-govt-sanctions-rs-9-22-crore-for-her-constituency",
-    category: "national",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "Stalin defends DMK's support to revised Delimitation Bill, says TN welfare foremost",
-    blurb: "DMK president MK Stalin said in Chennai on December 12 that Tamil Nadu's interest came first in backing the revised bill, PTI reports via The Hans India. He argued it takes the state from 39 to 59 Lok Sabha seats and keeps its 7.18% share, and said INDIA bloc leaders had offered him no alternative plan.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/cities/chennai/stalin-defends-dmks-support-to-revised-delimitation-bill-says-tn-welfare-foremost-1150890",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "President Murmu gives assent to Delimitation Bills linked to women's reservation",
-    blurb: "President Droupadi Murmu gave assent on December 12 to the delimitation law and two related bills, and the Centre issued the gazette the same day, IANS reports. Every state and UT gets 50% more Lok Sabha seats, state shares stay fixed until 2051, and the government expects the 33% women's quota to apply at the 2029 Lok Sabha election. A Delimitation Commission is to be notified later this month.",
-    source: "IANS",
-    url: "https://ianslive.in/president-murmu-clears-womens-quota-laws--20261212180548",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
   }
 ];
