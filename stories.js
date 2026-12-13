@@ -5,6 +5,76 @@
 
 const STORIES = [
   {
+    headline: "India, Canada sign four agreements to deepen defence, skills cooperation",
+    blurb: "India and Canada signed four documents in Ottawa on December 12, covering protection of classified information, defence cooperation, skill development and talent and innovation, PTI reports via ThePrint. External Affairs Minister S Jaishankar announced them after meeting his Canadian counterpart and the Canadian defence minister.",
+    source: "ThePrint",
+    url: "https://theprint.in/world/india-canada-sign-four-agreements-to-deepen-defence-skills-cooperation/3125110/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
+    headline: "BJP tried to woo me on delimitation bill, but I refused: Cong MP Kalyan Kale",
+    blurb: "Congress MP Kalyan Kale alleged that he and a party colleague were offered inducements by the BJP to vote for the delimitation bill in the Lok Sabha, and that both refused, PTI reports via ThePrint. He also criticised the NCP (SP) for backing it. The report carries no BJP response.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/bjp-tried-to-woo-me-on-delimitation-bill-but-i-refused-cong-mp-kalyan-kale/3125127/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
+    headline: "Ramachandra Guha: If a regime is deeply unpopular, gerrymandering can't help",
+    blurb: "In an opinion column for Scroll, historian Ramachandra Guha argues that the new delimitation law threatens Indian democracy because it could enable gerrymandering. He also argues that public discontent can still defeat it, and that opposition parties should plan for 2027 and 2029 on that basis.",
+    source: "Scroll",
+    url: "https://scroll.in/article/1097717/ramachandra-guha-if-a-regime-is-deeply-unpopular-gerrymandering-cant-help",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
+    headline: "Keralam: LDF and UDF betrayed women by opposing Women's Reservation Bill, says BJP leader R Sreelekha",
+    blurb: "BJP state vice president R Sreelekha, speaking in Thiruvananthapuram on December 11, said both the LDF and the UDF had betrayed women through the Kerala Assembly's resolution against the bills, Organiser reports. She also called the Congress's gerrymandering charge hypocritical.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/13/432176/bharat/keralam-ldf-and-udf-betrayed-women-by-opposing-womens-reservation-bill-says-bjp-leader-r-sreelekha/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
+    headline: "Haryana ratifies Delimitation Bill linked to women’s quota",
+    blurb: "The Haryana Assembly ratified the amendment on December 11 by 49 votes to 38 after about seven hours of debate, The Hans India reports. Chief Minister Nayab Singh Saini said the Assembly could grow from 90 to 135 seats. Congress members voted against, and there were warnings of possible gerrymandering.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/news/cities/new-delhi/haryana-ratifies-delimitation-bill-linked-to-womens-quota-1151017",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
+    headline: "Judge says speech rights not selective, bars DMK MLA Markandayan's arrest before Dec 15",
+    blurb: "The Madras High Court on December 12 barred police from arresting DMK MLA G V Markandayan before December 15 while it hears his anticipatory bail plea, DT Next reports. The case concerns remarks he is alleged to have made about MDMK leader Durai Vaiko. Markandayan says he meant no threat.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/judge-says-speech-rights-not-selective-bars-dmk-mla-markandayans-arrest-before-dec-15",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "dmk-markandayan"
+  },
+  {
+    headline: "Tamil Nadu: Madras HC orders removal of encroachments from sacred Thiruvannamalai hill and Girivalam path",
+    blurb: "A Madras High Court Division Bench has directed authorities to remove encroachments from Arunachala Hill and the Girivalam path, Organiser reports. Eligible homeless poor families are to be given house sites or tenements before removal. The order is dated November 30, and compliance is to be reported on January 6, 2027.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/13/432193/bharat/tamil-nadu-madras-hc-orders-removal-of-encroachments-from-sacred-thiruvannamalai-hill-and-girivalam-path/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "thiruvannamalai"
+  },
+  {
     headline: "India, Canada seal mega trade pact following Modi Carney talks",
     blurb: "India and Canada have concluded negotiations on a Comprehensive Economic Partnership Agreement, with formal signing expected next year, PTI reports from Ottawa via ThePrint. The two sides also pledged cooperation on nuclear energy, uranium supply, defence and counter-terrorism. The report says India reportedly raised concerns about pro-Khalistani activities in Canada.",
     source: "ThePrint",
@@ -43,6 +113,46 @@ const STORIES = [
     lean: "right",
     date: "2026-12-13",
     topic: "modi-canada"
+  },
+  {
+    headline: "Delhi riots conspiracy case: Supreme Court special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
+    blurb: "The Supreme Court has set up a three-judge bench headed by Justice M M Sundresh to hear the two accused's bail pleas on December 16, Deccan Herald reports. It follows a question over two of the court's earlier rulings on bail under the anti-terror law UAPA. Both have been in custody for nearly six years without a conviction.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/delhi-riots-conspiracy-case-supreme-court-special-bench-to-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-december-16-4252108",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delhi-riots-bail"
+  },
+  {
+    headline: "MP UCC Bill Receives Presidential Nod, May Come Into Force On Jan 1",
+    blurb: "President Droupadi Murmu has assented to Madhya Pradesh's Uniform Civil Code Bill, Chief Minister Mohan Yadav announced, Deccan Chronicle reports. An official says it may take effect on January 1, 2027, after notification. The bill bans polygamy and requires marriages, divorces and live-in relationships to be registered.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/mp-ucc-bill-receives-presidential-nod-may-come-into-force-on-jan-1-2013314",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "mp-ucc"
+  },
+  {
+    headline: "'Sold Out to BJP': Rohini Acharya Demands RJD Expel Sister Misa Bharti, 3 Other MPs Over Cross-Voting",
+    blurb: "Rohini Acharya demanded action against all four RJD Lok Sabha MPs over the delimitation votes, accusing them of surrendering to the BJP, Outlook reports. Three, including Misa Bharti, are reported to have voted for the bills and were sent show-cause notices. The report carries no reply from the MPs to her demand.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/sold-out-to-bjp-rohini-acharya-demands-rjd-expel-sister-misa-bharti-3-other-mps-over-cross-voting",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "delimitation"
+  },
+  {
+    headline: "When the mountain spoke up, said no",
+    blurb: "In a National Herald opinion piece on the first elections to Ladakh's eight new Hill Development Councils, the writer notes that the Congress won 50 seats and the BJP 20, and argues that changes to voter rolls and ward boundaries did not save the BJP. The piece calls for local consent rather than central control.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/ladakh-hill-council-elections-congress-victory-delimitation-gerrymandering",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "ladakh-councils"
   },
   {
     headline: "বেআইনি জমায়েত! মমতার বিরুদ্ধে এফআইআর, পুলিশের জালে অভিষেকের গাড়ি চালক, নিরাপত্তারক্ষী",
@@ -293,115 +403,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "delimitation"
-  },
-  {
-    headline: "UP Assembly ratifies the delimitation amendment as SP walks out; one SP MLA votes in favour",
-    blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "BJP youth wing protests outside Congress headquarters over the 'Jinnah' remark",
-    blurb: "The Bharatiya Janata Yuva Morcha protested in New Delhi on December 12 and demanded an apology from Rahul Gandhi over Congress leader Rajendra Pal Gautam's reference to Muhammad Ali Jinnah at the Mathura rally, PTI reports via ThePrint. Congress has called the remark 'most unfortunate' and distanced itself, and Gautam has apologised, calling it a slip of the tongue.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/3124748",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "mathura"
-  },
-  {
-    headline: "India-Canada CEPA Nears Finalisation: PM Modi sets $70bn trade target as Ottawa signals New Delhi as \"trusted partner\"",
-    blurb: "Speaking to the diaspora in Toronto, Prime Minister Narendra Modi said the Comprehensive Economic Partnership Agreement was being given its final shape and set a target of CAD 70 billion in trade by 2030, Organiser reports. It says the Modi-Carney meeting in Ottawa is expected to announce the conclusion of negotiations, and India's High Commissioner said formal signing could come next year.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/",
-    category: "world",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "modi-canada"
-  },
-  {
-    headline: "Karnataka will honour Tamil Nadu water commitment, says Shivakumar amid Mekedatu row",
-    blurb: "Chief Minister DK Shivakumar said in Belagavi on December 12 that Karnataka will honour the court-mandated release of 177 TMC of Cauvery water to Tamil Nadu, National Herald reports. He called the proposed Mekedatu project a balancing reservoir and accused Union Minister HD Kumaraswamy of misleading people about it. Kumaraswamy had said the Chief Minister's remarks strengthened Tamil Nadu's case.",
-    source: "National Herald",
-    url: "https://nationalheraldindia.com/national/karnataka-will-honour-tamil-nadu-water-commitment-says-shivakumar-amid-mekedatu-row",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "mekedatu"
-  },
-  {
-    headline: "Rupee in Rs 90-92 per dollar range by FY27 end, no more policy hike likely this fiscal: SBI",
-    blurb: "A report by SBI's Economic Research Department expects the rupee to be in the Rs 90-92 range by the end of FY27 and the RBI to pause rate hikes until then, IANS reports. It projects average consumer inflation of 5.3% for FY27. These are forecasts by the bank's researchers.",
-    source: "IANS",
-    url: "https://ianslive.in/rupee-in-rs-90-92-per-dollar-range-by-fy27-end-no-more-policy-hike-likely-this-fiscal-sbi--20261212092003",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "rupee"
-  },
-  {
-    headline: "Goa Assembly ratifies the delimitation amendment amid opposition protests",
-    blurb: "Goa's Assembly approved the 132nd Amendment late on December 11, ThePrint's Hindi service reports. Chief Minister Pramod Sawant moved the resolution and said it would make women's reservation in Parliament and assemblies possible. Leader of the Opposition Yuri Alemao opposed the planned delimitation, and Goa Forward's Vijay Sardesai said the Centre had pushed the state to approve the bill without enough deliberation.",
-    source: "ThePrint Hindi",
-    url: "https://hindi.theprint.in/india/goa-assembly-approves-constitution-132nd-amendment-bill/1080324/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "Rahul Gandhi heads to Jaipur for a roadshow and party training camp; Priyanka's visit is called off",
-    blurb: "Priyanka Gandhi Vadra's visit on December 12 was cancelled at the last minute with no reason given, leaving Rahul Gandhi to travel alone, IANS reports via The Hans India. He was due to hold an open-jeep roadshow from Jaipur airport and then attend a training camp for Congress national secretaries. Congress general secretary KC Venugopal predicted the party would win the coming Uttar Pradesh and Punjab elections.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/national/priyankas-jaipur-visit-cancelled-at-last-minute-lop-rahul-gandhi-to-hold-roadshow-alone-1150820",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "rajasthan-congress"
-  },
-  {
-    headline: "Madhya Pradesh Congress MLAs protest outside Lok Bhavan after being stopped from meeting the Governor",
-    blurb: "Congress MLAs held a sit-in in Bhopal on December 12, saying barricades stopped them from meeting Governor Mangubhai Patel to seek a special session on their no-confidence motion, PTI reports via Deccan Herald. The motion against the Mohan Yadav government was declared defeated by voice vote on Thursday night. Marshals evicted the MLAs from their protest inside the Assembly on Friday evening.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/madhya-pradesh/congress-mlas-barred-from-meeting-mp-governor-stage-protest-outside-lok-bhavan-4251626",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "mp-noconfidence"
-  },
-  {
-    headline: "DMK to hold statewide public meetings today to explain delimitation vote",
-    blurb: "The DMK planned public meetings in district headquarters and major towns on December 12 and 13, News Today reports. Party chief MK Stalin told cadres the DMK backed the amendment only after the Centre accepted a uniform 50% seat increase and kept Tamil Nadu's 7.18% share, taking the state from 39 to 59 Lok Sabha seats. The meetings are meant to answer criticism from Congress and the ruling TVK.",
-    source: "News Today",
-    url: "https://newstodaynet.com/2026/12/12/dmk-to-hold-statewide-public-meetings-today-to-explain-delimitation-vote/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "Modi and Carney to hold trade talks in Ottawa, with a trade pact on the agenda",
-    blurb: "IANS reports that Prime Ministers Narendra Modi and Mark Carney are due to meet in Ottawa at 1:30 am IST on December 13, aiming to conclude a Comprehensive Economic Partnership Agreement and widen cooperation in energy, defence, security and technology. The two sides want to raise trade to C$70 billion by 2030, and foreign interference in Canada is also on the agenda.",
-    source: "IANS",
-    url: "https://ianslive.in/modi-carney-to-hold-trade-talks-in-ottawa-today--20261212095703",
-    category: "world",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "modi-canada"
-  },
-  {
-    headline: "ECI Says It Can Clear Bengal's Excluded Voter Appeals by December 31, 2028. They May Miss Elections Until Then.",
-    blurb: "The Wire reports that the Election Commission told the Supreme Court, in a note filed on December 10, that it plans to dispose of appeals by voters left off Bengal's revised rolls by the end of 2028. The note, as The Wire reports it, shows about 22.3 lakh appeals pending and does not say what happens to those voters if elections come first.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/eci-says-it-can-clear-bengals-excluded-voter-appeals-by-december-31-2028-they-may-miss-elections-until-then",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "bengal-sir"
   }
 ];
