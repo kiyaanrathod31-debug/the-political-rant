@@ -5,6 +5,66 @@
 
 const STORIES = [
   {
+    headline: "Delhi HC set to hold special hearing on wrestler Vinesh Phogat's plea to stay suspension",
+    blurb: "The Delhi High Court agreed to a special hearing on Sunday, December 13, on Vinesh Phogat's plea to stay her six-month suspension by the Wrestling Federation of India, PTI reports via DT Next. Haryana has planned state trials for December 14. Phogat says she was never served the order. The report predates the hearing.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/national/delhi-hc-set-to-hold-special-hearing-on-wrestler-vinesh-phogats-plea-to-stay-suspension",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "vinesh-wfi"
+  },
+  {
+    headline: "Vice President, Lok Sabha speaker, Union ministers offer floral tributes to victims of 2001 Parliament attack",
+    blurb: "Vice President C P Radhakrishnan, Speaker Om Birla, Union ministers and MPs paid tribute at Parliament House on December 13 to those killed in the 2001 attack, PTI reports via Deccan Herald. Prime Minister Narendra Modi, in a social media post, reaffirmed India's resolve to fight terrorism.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/delhi/vice-president-lok-sabha-speaker-union-ministers-offer-floral-tributes-to-victims-of-2001-parliament-attack-4252468",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "parliament-attack"
+  },
+  {
+    headline: "Over 1,000 rescued from snowbound J&K’s Zojila Pass",
+    blurb: "Police, the Border Roads Organisation, disaster responders and the CRPF, with army support, spent about 10 hours moving more than 1,000 stranded people off the Zojila Pass, National Herald reports. Police counted 377 vehicles. An avalanche hit a police vehicle during the operation, and the four people in it escaped.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/over-1000-rescued-from-snowbound-jammu-and-kashmirs-zojila-pass",
+    category: "states",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "zojila-rescue"
+  },
+  {
+    headline: "TN: 603 mills suspend paddy procurement, seek govt help over mounting losses",
+    blurb: "About 603 rice mills in Tamil Nadu have stopped accepting paddy for milling for 10 days, National Herald reports. The millers' association says high-moisture, poor-quality paddy is causing losses. The report says the halt raises fears of raw rice shortages at ration shops, and it carries no government response.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/tamil-nadu-603-mills-suspend-paddy-procurement-seek-govt-help-over-mounting-losses",
+    category: "states",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "tn-paddy"
+  },
+  {
+    headline: "Telangana reports seventh Nipah case; surveillance intensified in Haryana",
+    blurb: "Haryana has stepped up contact tracing after people travelling from Telangana fell ill and died, The News Minute reports. All 19 samples from Haryana tested negative for Nipah, and post-mortems on three of the dead cited a severe lung infection and cardiac arrest. Telangana's confirmed cases stood at seven on December 12.",
+    source: "The News Minute",
+    url: "https://www.thenewsminute.com/telangana/telangana-reports-seventh-nipah-case-surveillance-intensified-in-haryana",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "nipah"
+  },
+  {
+    headline: "India and Canada conclude CEPA negotiations: What India gains, which sectors benefit and how farmers' interests are protected",
+    blurb: "OpIndia's explainer says Canada will scrap duties on about 98% of tariff lines, helping textiles, leather and jewellery exports, while India keeps dairy and other sensitive farm items out of its concessions. The text still needs legal scrutiny and approvals, and both sides aim to sign in 2027.",
+    source: "OpIndia",
+    url: "https://opindia.com/2026/12/india-canada-cepa-trade-deal-tariff-benefits",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "modi-canada"
+  },
+  {
     headline: "India, Canada sign four agreements to deepen defence, skills cooperation",
     blurb: "India and Canada signed four documents in Ottawa on December 12, covering protection of classified information, defence cooperation, skill development and talent and innovation, PTI reports via ThePrint. External Affairs Minister S Jaishankar announced them after meeting his Canadian counterpart and the Canadian defence minister.",
     source: "ThePrint",
@@ -113,6 +173,36 @@ const STORIES = [
     lean: "right",
     date: "2026-12-13",
     topic: "modi-canada"
+  },
+  {
+    headline: "Cal HC declines urgent intervention over Mamata Banerjee remaining stranded: Lawyer",
+    blurb: "The Calcutta High Court Chief Justice declined on December 12 to step in urgently over police stopping Mamata Banerjee's convoy, and his office asked the Trinamool to raise the matter in court on December 14, PTI reports via The Hans India, citing a party lawyer.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/kolkata/cal-hc-declines-urgent-intervention-over-mamata-banerjee-remaining-stranded-lawyer-1150915",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Jinnah is in Congress's DNA: BJP",
+    blurb: "BJP spokesperson Prem Shukla alleged that the Congress has a \"Jinnahist mindset\", after a remark about Muhammad Ali Jinnah by its Uttar Pradesh in-charge Rajendra Pal Gautam at a Mathura rally, PTI reports via ThePrint. Gautam apologised, calling it a slip of the tongue, and the Congress distanced itself from the remark.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/jinnah-is-in-congresss-dna-bjp/3124923/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "jinnah-remark"
+  },
+  {
+    headline: "From India-US trade talks to China's tariff truce: What's at stake as PM Modi, Trump and Xi head to Miami G20",
+    blurb: "Narendra Modi, Donald Trump and Xi Jinping are expected at the G20 summit in Miami on December 14 and 15, The Statesman reports. India-US trade talks are described as close to a conclusion, with no announcement scheduled for Miami. The US-China tariff truce is due to expire on January 10, 2027.",
+    source: "The Statesman",
+    url: "https://www.thestatesman.com/world/g20-summit-2026-in-miami-pm-modi-trump-xi-to-attend-india-us-trade-deal-in-focus-1503673672.html",
+    category: "world",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "g20-miami"
   },
   {
     headline: "Delhi riots conspiracy case: Supreme Court special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
@@ -245,16 +335,6 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
-    headline: "TVK govt runs on astrology, numerology instead of logic, alleges DMK leader Udhayanidhi Stalin",
-    blurb: "Udhayanidhi Stalin, the DMK's Leader of the Opposition, alleged on December 12 that the TVK government relies on astrology, numerology and rituals in running Tamil Nadu, PTI reports via Deccan Herald. He also said he expected the government to fall on its own. The report carries no TVK response.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/tamil-nadu/tvk-govt-runs-on-astrology-numerology-instead-of-logic-alleges-dmk-leader-udhayanidhi-stalin-4251873",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tn-politics"
-  },
-  {
     headline: "Kolkata: Abhishek Banerjee's convoy attacked in Joka, TMC blames BJP workers; protesters reveal his vehicle hit a woman",
     blurb: "OpIndia reports that the convoy was attacked while Banerjee was travelling to the Diamond Harbour police chief's office, and that he alleged BJP workers were behind it. Protesters alleged a convoy vehicle hit and seriously injured a woman. BJP MP Sudhanshu Trivedi said the Trinamool should introspect rather than blame others.",
     source: "OpIndia",
@@ -263,26 +343,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-12",
     topic: "tmc-convoy"
-  },
-  {
-    headline: "Karnataka CM D K Shivakumar questions Centre over beef exports, says India ranks fourth globally",
-    blurb: "Speaking in Belagavi on December 12, Shivakumar asked why the BJP-led Centre has not banned beef exports, PTI reports via Deccan Herald. He alleged that some exporters had donated to the BJP through electoral bonds. The remarks came a day after the state legislature passed a cattle preservation bill that the BJP protested.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-questions-centre-over-beef-exports-says-india-ranks-fourth-globally-4251684",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "karnataka-cattle"
-  },
-  {
-    headline: "From 'Gunda Raj' to Rashtrapati Nishan: Amit Shah cites Bihar's crime decline, credits Nitish and Samrat",
-    blurb: "At a ceremony in Patna on December 12 presenting the President's Police Colour to Bihar Police, Home Minister Amit Shah said serious crime had fallen between 2005 and 2025, The Statesman reports. He said the force had grown from 42,000 to 1.42 lakh personnel and that Bihar was now free of Naxalism.",
-    source: "The Statesman",
-    url: "https://www.thestatesman.com/india/amit-shah-on-bihar-crime-decline-police-reforms-and-presidents-colour-award-1503673704.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "bihar-police"
   },
   {
     headline: "Abhishek Banerjee's convoy attacked in Kolkata's Joka; BJP denies role, calls it 'staged drama'",
@@ -333,66 +393,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "delimitation"
-  },
-  {
-    headline: "Rahul Gandhi Holds Massive Roadshow In Jaipur After Congress' Panchayat Poll Victory, Party Eyes 2028 Assembly Elections",
-    blurb: "Rahul Gandhi led a roadshow of about two kilometres from Jaipur airport on December 12 and then addressed a training camp for Congress national secretaries, the Free Press Journal reports. State Congress leaders framed the event as building momentum for the 2028 Assembly polls.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/india/rahul-gandhi-holds-massive-roadshow-in-jaipur-after-congress-panchayat-poll-victory-party-eyes-2028-assembly-elections",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "rajasthan-congress"
-  },
-  {
-    headline: "Ahead of polls, UP announces Rs 20,000 aid scheme for three crore women",
-    blurb: "The UP government announced the CM-Kamal scheme on December 11, with a first instalment of Rs 10,000 due before December 25 and a further Rs 10,000 for those who go on to take a business loan, Scroll reports. SP chief Akhilesh Yadav called it a debt trap. Scroll puts the estimated cost at Rs 60,000 crore.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097709/ahead-of-polls-up-announces-rs-20000-aid-scheme-for-three-crore-women",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "up-cm-kamal"
-  },
-  {
-    headline: "Uttar Pradesh Assembly Polls 2027: CM Yogi Adityanath announces CM KAMAL Yojana, Rs 10,000 assistance for 3 crore women",
-    blurb: "Chief Minister Yogi Adityanath announced the scheme in the Assembly on December 11, Organiser reports. It offers Rs 10,000 in initial help to three crore women in the first phase and interest-free, collateral-free loans of Rs 5 lakh to Rs 10 lakh for eligible women. Enrolment runs from December 14 to 22.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/12/432088/bharat/uttar-pradesh/uttar-pradesh-assembly-polls-2027-cm-yogi-adityanath-announces-cm-kamal-yojana-rs-10000-assistance-for-3-crore-women/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "up-cm-kamal"
-  },
-  {
-    headline: "Eye on 48.4% women voters, Punjab CM Bhagwant Mann plans major pre-poll announcement",
-    blurb: "Chief Minister Bhagwant Mann said on December 12 that his government will make a major announcement for women on Monday, The Tribune reports. It did not say what it will be. The paper's sources say another cash transfer is unlikely, and it places the move in the run-up to the 2027 Assembly elections.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/punjab/48-4-of-punjabs-voters-are-women-cm-mann-to-announce-major-initiative-for-daughters-sisters-and-mothers-ahead-of-elections/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "punjab-women"
-  },
-  {
-    headline: "Custodial death of Ex-Punjab Minister Laljit Singh Bhullar: BJP demands CBI probe",
-    blurb: "The BJP has asked for a CBI inquiry into the death of former Punjab minister and AAP MLA Laljit Singh Bhullar in Amritsar Central Jail, where he was in judicial custody, Organiser reports. BJP spokesperson Gaurav Bhatia called the circumstances suspicious. The Punjab government has ordered a judicial inquiry by a sitting judge, the report says, citing ANI.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/12/432062/politics/custodial-death-of-ex-punjab-minister-laljit-singh-bhullar-bjp-demands-cbi-probe/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "bhullar-death"
-  },
-  {
-    headline: "Social media visibility should not become career ambition, says CJI Surya Kant",
-    blurb: "Chief Justice of India Surya Kant, speaking virtually at the NUJS convocation in Kolkata, cautioned young professionals against making online popularity a career goal, PTI reports via ThePrint. He said a large following cannot replace preparation before a court.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/social-media-visibility-should-not-become-career-ambition-says-cji-surya-kant/3124729/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "cji"
   },
   {
     headline: "President Murmu gives assent to Delimitation Bills linked to women's reservation",
