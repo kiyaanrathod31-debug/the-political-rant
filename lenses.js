@@ -7,7 +7,7 @@ const LENSES = [
  {
   id: "delimitation",
   title: "The delimitation and women's reservation amendment",
-  date: "2026-12-12",
+  date: "2026-12-13",
   summary: "Parliament passed the Constitution (132nd) Amendment, which expands the Lok Sabha, reserves seats for women and freezes each state's share of seats. States ratified it and the President gave assent on 12 December. Here is how different voices describe the same moment.",
   agree: [
     "Parliament passed it: Lok Sabha 363 to 166 on 1 December, Rajya Sabha with 177 votes in favour on 3 December.",
@@ -18,7 +18,8 @@ const LENSES = [
   split: [
     {q: "Does the freeze protect the south?", a: "The Home Minister said in April that delimitation would benefit southern states and shared a state-wise seat breakdown. A Hans India opinion piece headlined 'South India remains a minority forever' argues the debate is now about how legislatures expand and how representation is calculated, and says the revised proposal addresses southern concerns."},
     {q: "Was the ratification a rush or an orderly next step?", a: "The National Herald's headline says NDA states 'rush' to ratify. Swarajya's says the amendment 'moves to the next stage as states fast-track' sessions. The Wire's says it happened 'amid opposition protests'."},
-    {q: "Where should the states stand?", a: "Kerala rejected it, backed by both the UDF and the LDF. The DMK backed the Bills after two written assurances. Tamil Nadu's TVK government has not announced a stand."}
+    {q: "Where should the states stand?", a: "Kerala rejected it, backed by both the UDF and the LDF. The DMK backed the Bills after two written assurances. Tamil Nadu's TVK government has not announced a stand."},
+    {q: "Did the DMK let Tamil Nadu down?", a: "Rahul Gandhi alleges the DMK's support was a betrayal that weakens the state's political voice. DMK president MK Stalin rejects the charge and defends his party's support."}
   ],
   voices: [
     {kind:"outlet", lean:"left", source:"The Wire", line:"Headline: 'Amid opposition protests, five BJP-ruled states ratify delimitation bill'. It frames the vote as happening over opposition objections.", url:"https://thewire.in/politics/amid-opposition-protests-five-bjp-ruled-states-ratify-delimitation-bill"},
@@ -31,6 +32,8 @@ const LENSES = [
     {kind:"outlet", lean:"right", source:"Swarajya", line:"Headline: the amendment 'moves to next stage as states fast-track assembly sessions for ratification'. A procedural, forward-moving framing.", url:"https://swarajyamag.com/politics/constitutional-amendment-enabling-delimitation-womens-quota-moves-to-next-stage-as-states-fast-track-assembly-sessions-for-ratification"},
     {kind:"outlet", lean:"left", source:"The Wire", line:"Opinion by Sachin Rao, a self-described Congress worker: argues the amendment is a further step in capturing Indian democracy.", url:"https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy"},
     {kind:"outlet", lean:"left", source:"Scroll", line:"Opinion by historian Ramachandra Guha, headlined 'If a regime is deeply unpopular, gerrymandering can't help'. He argues the law threatens democracy but that voters can still defeat it.", url:"https://scroll.in/article/1097717/ramachandra-guha-if-a-regime-is-deeply-unpopular-gerrymandering-cant-help"},
+    {kind:"actor", voice:"Rahul Gandhi", source:"Hans India", line:"In a Tamil daily, he alleged that the DMK's support for the delimitation law betrayed Tamil Nadu.", url:"https://www.thehansindia.com/news/national/i-too-am-a-tamilian-rahul-attacks-dmk-calls-support-for-delimitation-betrayal-1151171"},
+    {kind:"actor", voice:"DMK president MK Stalin", source:"Hans India", line:"Called Gandhi a 'broken record' for repeating the betrayal charge and asked him to find out where the TVK stands.", url:"https://www.thehansindia.com/tamilnadu/mk-stalin-calls-rahul-gandhi-a-broken-record-over-repeated-betrayal-allegations-against-dmk-1151166"},
     {kind:"actor", voice:"BJP in Kerala", source:"Organiser", line:"State vice president R Sreelekha said the LDF and UDF betrayed women by opposing the bills.", url:"https://organiser.org/2026/12/13/432176/bharat/keralam-ldf-and-udf-betrayed-women-by-opposing-womens-reservation-bill-says-bjp-leader-r-sreelekha/"},
     {kind:"actor", voice:"Congress MP Kalyan Kale", source:"ThePrint", line:"Alleged the BJP offered him inducements to vote for the bill and that he refused. The report carries no BJP response.", url:"https://theprint.in/india/bjp-tried-to-woo-me-on-delimitation-bill-but-i-refused-cong-mp-kalyan-kale/3125127/"},
     {kind:"actor", voice:"Nagaland government", source:"Hans India", line:"Chief Minister Neiphiu Rio moved the resolution and the Assembly ratified it by voice vote on 12 December. A day earlier, members had pressed for three Lok Sabha seats instead of two.", url:"https://www.thehansindia.com/news/national/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote-1150835"},

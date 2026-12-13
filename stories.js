@@ -5,6 +5,86 @@
 
 const STORIES = [
   {
+    headline: "MK Stalin Calls Rahul Gandhi A ‘Broken Record’ Over Repeated ‘Betrayal’ Allegations Against DMK",
+    blurb: "DMK president MK Stalin called Rahul Gandhi a \"broken record\" on December 13 for accusing his party of betrayal over the delimitation law, The Hans India reports. Stalin defended the DMK's support and asked Gandhi to find out where the TVK stands. The report says Congress had not immediately responded.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/tamilnadu/mk-stalin-calls-rahul-gandhi-a-broken-record-over-repeated-betrayal-allegations-against-dmk-1151166",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
+    headline: "'I am Tamilian. Not by birth, but by death': Rahul Gandhi",
+    blurb: "In a message posted on X on December 13, Rahul Gandhi linked his bond with Tamil Nadu to his father Rajiv Gandhi's death there, Deccan Herald reports. He opposed the delimitation process and accused the BJP and RSS of trying to weaken the state's rights. The DMK has defended its support for the law.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/i-am-tamilian-not-by-birth-but-by-death-rahul-gandhi-4252612",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
+    headline: "BJP reconstitutes National Executive Committee ahead of 2027 Assembly polls, PM Modi, Advani and Raghav Chadha among members",
+    blurb: "BJP president Nitin Nabin has reconstituted the party's National Executive with 95 members and 35 special invitees, OpIndia reports. Raghav Chadha, who left the Aam Aadmi Party, is among the new entrants. The body is due to meet in Delhi on December 19 and 20.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/bjp-national-executive-committee-2027-assembly-elections-modi-advani-chadha/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "bjp-executive"
+  },
+  {
+    headline: "Sanjay Kumar Jha new JD(U) national president",
+    blurb: "Rajya Sabha MP Sanjay Kumar Jha took over as JD(U) national president on December 13, succeeding Nitish Kumar, at a party meeting in Patna, ANI reports via ThePrint. Bihar Deputy Chief Minister Vijay Kumar Choudhary said Nitish Kumar alone would decide what post his son Nishant Kumar gets.",
+    source: "ThePrint",
+    url: "https://theprint.in/politics/sanjay-kumar-jha-new-jdu-national-president/3125405/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "jdu-president"
+  },
+  {
+    headline: "Tanker carrying 19 Indian sailors hit by projectile in Strait of Hormuz",
+    blurb: "The Marshall Islands-flagged tanker MT Captain Leon was hit by an unidentified projectile in the Strait of Hormuz on December 11, ThePrint reports. Shipping Minister Sarbananda Sonowal said all 19 Indian crew were safe and uninjured. It is not clear who fired it.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/tanker-carrying-19-indian-sailors-hit-by-projectile-in-strait-of-hormuz/3125358/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "hormuz-tanker"
+  },
+  {
+    headline: "Govt proposes JJ Act overhaul, seeks to replace 'juvenile' with 'child'; proposes stricter penalties",
+    blurb: "The Union government has released a draft bill to replace the juvenile justice law, open for public comments until December 21, PTI reports via DT Next. It would use \"child\" in place of \"juvenile\", rename bodies including the Juvenile Justice Board, and raise penalties for several offences.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/national/govt-proposes-jj-act-overhaul-seeks-to-replace-juvenile-with-child-proposes-stricter-penalties",
+    category: "national",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "jj-act-draft"
+  },
+  {
+    headline: "India's New Assault Rifle: Sher in Name, Russian by Design",
+    blurb: "In an analysis for The Wire, Rahul Bedi argues that the AK-203 made near Amethi is an achievement in local manufacturing but not an Indian design. He notes that the government puts indigenous content at 100%, and that Army user trials are still required before series production.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/security/indias-new-assault-rifle-sher-in-name-russian-by-design",
+    category: "defence",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "ak203-rifle"
+  },
+  {
+    headline: "Keralam CM Satheesan distances govt from Nalanda Dialogue, seeks explanation from GIFT, organisers",
+    blurb: "Chief Minister V D Satheesan said on December 13 that his government did not organise the Keralam Nalanda Dialogue and had not permitted its name, or his, to be used, PTI reports via ThePrint. Explanations will be sought from the organisers. Congress MP Shashi Tharoor defended archaeologist K K Muhammed's participation.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/keralam-cm-satheesan-distances-govt-from-nalanda-dialogue-seeks-explanation-from-gift-organisers/3125457/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "nalanda-dialogue"
+  },
+  {
     headline: "Delhi HC permits Vinesh Phogat to participate in Haryana state trials",
     blurb: "The Delhi High Court on December 13 allowed Vinesh Phogat to take part in the weigh-in for the Haryana state trials on December 14, DT Next reports. The interim relief came while she challenges her six-month suspension by the Wrestling Federation of India. A copy of the order was awaited.",
     source: "DT Next",
@@ -339,76 +419,6 @@ const STORIES = [
     blurb: "Chief Minister Suvendu Adhikari rejected Trinamool's allegations over the attack on Abhishek Banerjee's convoy on December 12, IANS reports via The Hans India. He said charges would be filed against Mamata Banerjee for obstructing traffic, and that Abhishek Banerjee is entitled only to X-category security.",
     source: "Hans India",
     url: "https://www.thehansindia.com/kolkata/bengal-cm-warns-of-legal-action-against-mamata-banerjee-over-diamond-harbour-incident-lead-1150938",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Mamata Banerjee Approaches Calcutta High Court Over 'Police Harassment'",
-    blurb: "A Trinamool leader and advocate wrote to the Calcutta High Court Chief Justice on December 12, asking for the letter to be treated as a petition, ETV Bharat reports. The letter alleges that police stopped Mamata Banerjee's vehicle and held her there for three hours without a written order. The court has not ruled on the claims in the report.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/bharat/mamata-banerjee-approaches-calcutta-high-court-over-police-harassment-enn26121206419",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Telangana confirms one more Nipah case, tally rises to seven",
-    blurb: "Telangana reported a seventh confirmed Nipah case on December 12, in a patient already in institutional quarantine in Karimnagar, Telangana Today reports. Of 307 people tested so far, seven were positive, and 579 contacts remain under surveillance. No deaths were reported that day.",
-    source: "Telangana Today",
-    url: "https://telanganatoday.com/nipah-tally-rises-to-seven",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "nipah"
-  },
-  {
-    headline: "India-Bangladesh Ganges water sharing treaty expires without renewal",
-    blurb: "The 30-year water-sharing treaty signed on December 12, 1996 has lapsed without a replacement, Business Standard reports, citing ANI. Bangladesh's Water Resources Minister has proposed a joint committee to negotiate a new pact with a guaranteed water allocation. India's foreign ministry has earlier said the Joint Rivers Commission is the platform for such discussions.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-bangladesh-ganges-water-sharing-treaty-expires-without-renewal-126121200243_1.html",
-    category: "world",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "ganga-treaty"
-  },
-  {
-    headline: "Reliance pays Rs 16,371 crore to close KG-D6 dispute",
-    blurb: "Reliance Industries has agreed to pay the government Rs 16,371 crore, in two instalments due in December 2026 and April 2027, to settle a dispute over alleged gas migration from ONGC fields into its KG-D6 block, The Hans India reports. The mediated settlement carries no admission of liability or wrongdoing by Reliance, and the Supreme Court has disposed of the company's petition.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/business/reliance-pays-rs-16371-crore-to-close-kg-d6-dispute-1150727",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "kg-d6"
-  },
-  {
-    headline: "Two arrested after woman injured in Abhishek Banerjee's convoy; police book 20 unidentified persons",
-    blurb: "A driver in the Trinamool MP's convoy and a member of his security team were arrested on December 12 over an accident near Joka that injured a woman, PTI reports via ThePrint. Police also registered a suo motu case against at least 20 unidentified people over the attack on the convoy, according to sources. Banerjee blames the BJP and says the state government did not give him adequate security.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/two-arrested-after-woman-injured-in-abhishek-banerjees-convoy-police-book-20-unidentified-persons/3125064/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Govt allows duty-free raw sugar imports without quantity cap under DGFT certificate route until July 31, 2027",
-    blurb: "Raw sugar can now be imported duty-free without a quantity limit against DGFT registration certificates until July 31, 2027, ANI reports via The Tribune. A separate tariff rate quota allows up to 10 lakh tonnes duty-free until March 31, 2027. The DGFT has yet to publish the application procedure.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/business/govt-allows-duty-free-raw-sugar-imports-without-quantity-cap-under-dgft-certificate-route-until-july-31-2027",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "sugar-imports"
-  },
-  {
-    headline: "‘It Is An Illegal Detention, I Will Go To The Court’: Mamata Banerjee After Police Stop Her Convoy Following Attack On Abhishek Banerjee",
-    blurb: "Police stopped former Chief Minister Mamata Banerjee's convoy in New Alipore on December 12, the Free Press Journal reports. She called it illegal detention and alleged the police were acting on Chief Minister Suvendu Adhikari's instructions. Adhikari said a case would be filed against her for blocking the road for more than four hours.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/india/it-is-an-illegal-detention-i-will-go-to-the-court-mamata-banerjee-after-police-stop-her-convoy-following-attack-on-abhishek-banerjee",
     category: "states",
     lean: "center",
     date: "2026-12-12",
