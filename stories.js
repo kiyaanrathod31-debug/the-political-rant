@@ -1,9 +1,39 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 13 December 2026
+// Last updated: 14 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "PM Modi arrives in Miami to attend G20 leaders summit; key bilateral talks, US trade deal on cards",
+    blurb: "Prime Minister Narendra Modi has landed in Miami for the two-day G20 summit, The Tribune reports, carrying ANI. The Ministry of External Affairs said he will hold bilateral meetings, including one with US President Donald Trump. US Secretary of State Marco Rubio has indicated that a trade deal announcement might not be ready at the summit.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/g20-summit/pm-modi-arrives-in-miami-to-attend-g20-leaders-summit-key-bilateral-talks-us-trade-deal-on-cards",
+    category: "world",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "g20-miami"
+  },
+  {
+    headline: "Tamil Nadu CM Vijay Returns From Norway After 2026 Nobel Prize Ceremony, Investment Talks",
+    blurb: "Tamil Nadu Chief Minister C Joseph Vijay returned to Chennai on December 13 after a five-day visit to Norway, where he attended the Nobel Peace Prize ceremony, ETV Bharat reports. Government sources said he held consultations on international affairs and investment.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/state/tamil-nadu-cm-vijay-returns-from-norway-after-2026-nobel-prize-ceremony-investment-talks-enn26121304447",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "vijay-norway"
+  },
+  {
+    headline: "Punjab farmers defy police crackdown, press ahead with Chandigarh march; fresh talks on Monday",
+    blurb: "Farmers under the Kisan Mazdoor Morcha kept moving towards Chandigarh on December 13 for a protest planned on December 15, The Statesman reports. The Morcha alleges police raids, detentions and seizure of tractor-trolleys in Punjab. Its demands include a debt waiver and MSP procurement of alternative crops. Another round of government talks was due on Monday.",
+    source: "The Statesman",
+    url: "https://www.thestatesman.com/india/punjab-farmers-defy-police-crackdown-press-ahead-with-chandigarh-march-fresh-talks-on-monday-1503674138.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "punjab-farmers"
+  },
   {
     headline: "CEC Gyanesh Kumar holds first media interaction since SIR, announces postal ballots for displaced voters in Manipur",
     blurb: "Organiser reports that Chief Election Commissioner Gyanesh Kumar said displaced electors can vote by postal ballot from relief camps in the coming Manipur Assembly election. No schedule or number of phases has been announced; he said parties' request for single-phase polling would be considered. The Assembly's term ends on March 13, 2027.",
@@ -355,6 +385,26 @@ const STORIES = [
     topic: "modi-canada"
   },
   {
+    headline: "Prashant Kishor says he is open to forming an alliance with Congress in Bihar",
+    blurb: "Jan Suraaj founder Prashant Kishor said on December 11 that he is open to an alliance with the Congress in Bihar if it first ends ties with the RJD, Scroll reports. He alleged that the RJD has harmed the state. The Congress central leadership had not yet commented on the state unit's break with the RJD.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097716/prashant-kishor-says-he-is-open-to-forming-an-alliance-with-congress-in-bihar",
+    category: "states",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "bihar-congress-rjd"
+  },
+  {
+    headline: "Building 2 nuclear attack subs; not hard to target ports if they aid China in conflict: Navy chief",
+    blurb: "Navy chief Admiral Krishna Swaminathan said the government has approved two nuclear-powered attack submarines, which the Navy is building, ThePrint reports. Speaking at a Delhi think-tank event, he said a country that lets a warring party's forces use its seaports would itself become a belligerent.",
+    source: "ThePrint",
+    url: "https://theprint.in/defence/building-2-nuclear-attack-subs-not-hard-to-target-ports-if-they-aid-china-in-conflict-navy-chief/3124621/",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "navy-submarines"
+  },
+  {
     headline: "Nagaland Assembly withdraws report on compulsory singing of Vande Mataram",
     blurb: "The Nagaland Assembly on December 12 withdrew a committee report and its recommendations on the singing or playing of Vande Mataram, citing “prevailing circumstances”, PTI reports via ThePrint. The Naga Students' Federation had protested a day earlier. In March the House had opposed compulsory singing and sent the matter to a committee.",
     source: "ThePrint",
@@ -452,7 +502,7 @@ const STORIES = [
     category: "economy",
     lean: "center",
     date: "2026-12-12",
-    topic: "kg-d6"
+    topic: "kg-basin"
   },
   {
     headline: "Two arrested after woman injured in Abhishek Banerjee's convoy; police book 20 unidentified persons",
@@ -632,7 +682,7 @@ const STORIES = [
     category: "national",
     lean: "center",
     date: "2026-12-12",
-    topic: "mathura"
+    topic: "jinnah-remark"
   },
   {
     headline: "India-Canada CEPA Nears Finalisation: PM Modi sets $70bn trade target as Ottawa signals New Delhi as \"trusted partner\"",
@@ -765,6 +815,36 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
+    headline: "India, Czech Republic elevate ties to strategic partnership, set 5-year goal to triple bilateral trade",
+    blurb: "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis raised ties to a strategic partnership in Prague and set a goal of tripling annual trade, now over $4 billion, in five years, Deccan Herald reports. Seven agreements were signed, covering areas including nuclear energy and defence.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/india-czech-republic-elevate-ties-to-strategic-partnership-set-5-year-goal-to-triple-bilateral-trade-4250036",
+    category: "world",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "modi-czech"
+  },
+  {
+    headline: "Centre to decide on online NEET format in 10 days, says Pralhad Joshi",
+    blurb: "Education Minister Pralhad Joshi said the Centre will decide within seven to 10 days whether NEET moves online or stays pen-and-paper, Business Standard reports. NEET-UG 2026 was cancelled in May after a paper leak and held again in June. A task force led by Nandan Nilekani is studying exam reforms.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/india-news/centre-to-decide-on-online-neet-format-in-10-days-says-pralhad-joshi-126121101266_1.html",
+    category: "national",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "neet-format"
+  },
+  {
+    headline: "Modi Cabinet Approves UN High Seas Treaty Ratification, Giving India A Greater Say In Governance Of Nearly 65 Per Cent Of World's Oceans",
+    blurb: "Swarajya reports that a UN notification records India's ratification on December 4 and that the treaty takes effect for India on January 3, 2027. It says India's position is that the agreement does not affect its sovereignty or maritime jurisdiction.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/politics/modi-cabinet-approves-un-high-seas-treaty-ratification-giving-india-a-greater-say-in-governance-of-nearly-65-per-cent-of-worlds-oceans",
+    category: "world",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "high-seas-treaty"
+  },
+  {
     headline: "Manipur: Persons displaced by ethnic violence can cast votes via postal ballots",
     blurb: "Scroll reports the postal ballot decision against the background of the conflict: these will be Manipur's first state polls since violence began in May 2023, and about 24,000 displaced people remain in relief camps, according to figures given to the Assembly. Final electoral rolls are due on January 4.",
     source: "Scroll",
@@ -895,6 +975,36 @@ const STORIES = [
     topic: "kg-basin"
   },
   {
+    headline: "Union cabinet approves ratification of UN high seas treaty for conservation of marine biodiversity in international waters",
+    blurb: "The Union Cabinet approved ratification of the High Seas Treaty, known as the BBNJ Agreement, which covers marine life in waters beyond national jurisdiction, Newsonair reports. The Ministry of Earth Sciences will coordinate implementation in India.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/union-cabinet-approves-ratification-of-bbnj-agreement/",
+    category: "world",
+    lean: "state-run",
+    date: "2026-12-10",
+    topic: "high-seas-treaty"
+  },
+  {
+    headline: "Delimitation vote has opened new doors for Congress in Maharashtra & Bihar, Rahul says at CWC meet",
+    blurb: "ThePrint reports that the committee's resolution named no parties. KC Venugopal said the INDIA alliance should go ahead, with its door open to parties strongly opposed to the BJP, and the Congress will set up task forces to monitor the Delimitation Commission.",
+    source: "ThePrint",
+    url: "https://theprint.in/politics/delimitation-vote-has-opened-new-doors-for-congress-in-maharashtra-bihar-rahul-says-at-cwc-meet/3123230/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "india-bloc"
+  },
+  {
+    headline: "CWC censures INDIA bloc allies; Rahul pushes for Congress to go it alone",
+    blurb: "The Congress Working Committee censured opposition MPs who backed the delimitation Bills, and Rahul Gandhi urged the party to build its own strength and partner with parties that share its ideology, National Herald reports. The meeting did not formally end ties with any INDIA bloc partner.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/rahul-gandhi-rethink-india-bloc-alliances-cwc-meeting-delimitation-bills",
+    category: "national",
+    lean: "left",
+    date: "2026-12-10",
+    topic: "india-bloc"
+  },
+  {
     headline: "Punjab: AAP MLA dies allegedly by suicide in prison",
     blurb: "Scroll, citing Hindustan Times, reports that former minister Laljit Singh Bhullar was found dead on December 10 in an Amritsar prison. He had been held since March in a case over the death of a warehousing corporation official who had accused him of harassment. The charges had not been decided by a court.",
     source: "Scroll",
@@ -1015,32 +1125,12 @@ const STORIES = [
     topic: "paschim-banga"
   },
   {
-    headline: "West Bengal Assembly Passes Resolution To Rename State As 'Paschimbanga', Centre's Approval Awaited",
-    blurb: "Free Press Journal reports the resolution passed by voice vote on December 10, with the BJP and opposition parties backing it. Chief Minister Suvendu Adhikari said the Centre would approve the change because Bengal has a \"double-engine\" government. He also asked the Speaker to retrieve a record of the Assembly's June 20, 1947 resolution on dividing Bengal, which he said is missing. The report says the proposal now awaits the Centre's approval.",
-    source: "Free Press Journal",
-    url: "https://freepressjournal.in/india/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga-centres-approval-awaited",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "paschim-banga"
-  },
-  {
     headline: "West Bengal Assembly unanimously adopts resolution to rename state as ‘Paschim Banga’ in all languages",
     blurb: "Newsonair reports the Assembly unanimously adopted the resolution on December 10, moved by Parliamentary Affairs Minister Shankar Ghosh. Chief Minister Suvendu Adhikari said the unanimous support reflected the sentiments of the people and that the name represents the state's history, culture and identity. He also highlighted the role of Dr Syama Prasad Mookerjee in the formation of West Bengal. The resolution will be sent to the Centre for necessary legal action.",
     source: "Newsonair",
     url: "https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/",
     category: "states",
     lean: "state-run",
-    date: "2026-12-10",
-    topic: "paschim-banga"
-  },
-  {
-    headline: "West Bengal to Be Renamed Paschimbanga, Assembly Passes Resolution",
-    blurb: "Deccan Chronicle reports the West Bengal Assembly unanimously passed a resolution on December 10 to use \"Paschimbanga\" in all languages, in place of \"West Bengal\" in English and \"Pashchimi Bangal\" in Hindi. It was moved by Shankar Ghosh under Rule 169 and passed after a discussion in the House. The article says the proposal will now go to the Centre for consideration and the necessary constitutional process, so the name has not yet changed.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/amp/nation/west-bengal-to-be-renamed-paschimbanga-assembly-passes-resolution-2012600",
-    category: "states",
-    lean: "center",
     date: "2026-12-10",
     topic: "paschim-banga"
   },
@@ -1105,6 +1195,26 @@ const STORIES = [
     topic: "delimitation"
   },
   {
+    headline: "Maharashtra Govt Temporarily Halts Shaktipeeth Expressway Land Acquisition Across 90 Km In Sangli And Kolhapur",
+    blurb: "Chief Minister Devendra Fadnavis announced a temporary halt to land acquisition for the Shaktipeeth Expressway on a 90 km stretch after objections from farmers and opposition members, Free Press Journal reports. He said talks would follow the Assembly's winter session and land would not be taken by force.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/mumbai/maharashtra-govt-temporarily-halts-shaktipeeth-expressway-land-acquisition-across-90-km-in-sangli-and-kolhapur",
+    category: "states",
+    lean: "center",
+    date: "2026-12-08",
+    topic: "shaktipeeth-expressway"
+  },
+  {
+    headline: "ED arrests TMC MP in money laundering case, party links it to his vote against delimitation",
+    blurb: "The Enforcement Directorate arrested Trinamool Rajya Sabha MP Mohammad Nadimul Haque on December 7 in a money-laundering case linked to the Urdu newspaper Akhbar-E-Mashriq, Scroll reports. The agency alleges inflated circulation figures and suspect money flows. His counsel and the TMC say the arrest followed his vote against the delimitation Bill. The allegations have not been tested at trial.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097604/ed-arrests-tmc-mp-in-money-laundering-case-party-links-it-to-his-vote-against-delimitation",
+    category: "national",
+    lean: "left",
+    date: "2026-12-08",
+    topic: "nadimul-haque-arrest"
+  },
+  {
     headline: "Karnataka Cabinet clears public premises Bill mandating prior nod for gatherings; BJP alleges move targets RSS",
     blurb: "Organiser reports on the draft before it reached the Assembly: prior approval for meetings and processions on government and public property, with jail and fines for violations. It says the BJP alleges that an earlier order on the same subject, stayed by the High Court, was aimed at RSS shakhas and route marches.",
     source: "Organiser",
@@ -1123,6 +1233,56 @@ const STORIES = [
     lean: "center",
     date: "2026-12-08",
     topic: "cec"
+  },
+  {
+    headline: "After SP Call, RJD Backs Akhilesh Yadav As INDIA Bloc's Face, Congress Hits Back",
+    blurb: "Outlook reports that a Samajwadi Party MP suggested Akhilesh Yadav lead the INDIA bloc and an RJD spokesperson backed the idea. The MP later said he had not sought a change, and Congress MP Imran Masood said Rahul Gandhi's leadership is not up for debate.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/samajwadi-party-rashtriya-janata-dal-akhilesh-yadav-india-bloc-face-congress-rahul-gandhi",
+    category: "national",
+    lean: "center",
+    date: "2026-12-07",
+    topic: "india-bloc"
+  },
+  {
+    headline: "Bihar Congress Ends Nearly 30-Year Tie-Up With RJD After Misa Bharti, Two Other MPs Back Delimitation Bills",
+    blurb: "Swarajya reports that RJD MP Misa Bharti defended her vote as support for the Bill, not the government, citing the long-standing demand for women's reservation. RJD MLAs said the party would not plead with the Congress to stay.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/news-brief/bihar-congress-ends-nearly-30-year-tie-up-with-rjd-after-misa-bharti-two-other-mps-back-delimitation-bills",
+    category: "states",
+    lean: "right",
+    date: "2026-12-07",
+    topic: "bihar-congress-rjd"
+  },
+  {
+    headline: "Bihar Congress chief announces end of alliance with RJD amid cross-voting row",
+    blurb: "The Bihar Congress ended its nearly 30-year alliance with the RJD on December 7 after three RJD Lok Sabha MPs voted for the delimitation amendment, The Federal reports. State Congress chief Rajesh Ram accused the RJD of double standards. The RJD had opposed ratification in the Bihar Assembly.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/states/north/bihar/bihar-congress-chief-end-of-alliance-with-rjd-amid-cross-voting-row-265356",
+    category: "states",
+    lean: "center",
+    date: "2026-12-07",
+    topic: "bihar-congress-rjd"
+  },
+  {
+    headline: "TMC Rajya Sabha MP In ED Net, Party claims BJP Vendetta",
+    blurb: "Deccan Chronicle reports that the ED took Haque into custody saying he was not cooperating. ED sources allege the newspaper claimed a circulation of over 65,000 copies against an actual 6,000 to 6,500 to win government advertising. The TMC calls the arrest political retaliation.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/tmc-rajya-sabha-mp-in-ed-net-party-claims-bjp-vendetta-2011754",
+    category: "national",
+    lean: "center",
+    date: "2026-12-07",
+    topic: "nadimul-haque-arrest"
+  },
+  {
+    headline: "TMC MP Nadimul Haque arrested by ED in Rs 60-crore money laundering case, Derek O’Brien frames action as punishment for voting against Delimitation Bill",
+    blurb: "OpIndia reports the agency's allegations of unaccounted cash and suspected hawala and crypto transfers, and Derek O'Brien's charge that Haque was arrested for his vote. It notes that the probe, including searches on September 7, began months before that vote.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/tmc-mp-nadimul-haque-arrested-by-ed-in-rs-60-crore-money-laundering-case-derek-obrien-frames-action-as-punishment-for-voting-against-delimitation-bill/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-07",
+    topic: "nadimul-haque-arrest"
   },
   {
     headline: "Odisha hooch tragedy: Death toll climbs to 42",
