@@ -5,6 +5,76 @@
 
 const STORIES = [
   {
+    headline: "Rajasthan passes Uniform Civil Code bill",
+    blurb: "The Assembly passed the bill on December 14, Scroll reports. It bans polygamy, requires registration of marriages, divorces and live-in relationships, and gives sons and daughters equal property rights. Scheduled Tribes and communities with constitutionally protected customs are left out.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097740/rajasthan-passes-uniform-civil-code-bill",
+    category: "states",
+    lean: "left",
+    date: "2026-12-14",
+    topic: "rajasthan-ucc"
+  },
+  {
+    headline: "Rajasthan passes Uniform Civil Code Bill, 2026: CM Bhajanlal Sharma pushes one law for all as UCC momentum gathers pace",
+    blurb: "Organiser reports that Chief Minister Bhajanlal Sharma welcomed the passage and credited Prime Minister Modi's leadership. It counts Rajasthan as the fifth state with such legislation, after Gujarat, Assam and Madhya Pradesh among others, and notes West Bengal has opened a public consultation on a proposed code.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/14/432538/bharat/rajasthan/rajasthan-passes-uniform-civil-code-bill-2026-cm-bhajanlal-sharma-pushes-one-law-for-all-as-ucc-momentum-gathers-pace/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-14",
+    topic: "rajasthan-ucc"
+  },
+  {
+    headline: "Rajasthan Assembly Clears UCC Bill Amid Opposition Protest; Here's What The Legislation Proposes",
+    blurb: "The bill passed with Congress absent after its walkout, ETV Bharat reports. Congress said it was rushed without enough consultation and intrudes on personal freedom, questioning the penalties, compulsory live-in registration and the tribal exemption. Some Independent MLAs also raised concerns.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/state/rajasthan-assembly-clears-ucc-bill-amid-opposition-protest-heres-what-the-legislation-proposes-enn26121403315",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "rajasthan-ucc"
+  },
+  {
+    headline: "EC gives both TMC factions 14 days each to exchange documents in party name, symbol dispute",
+    blurb: "At the December 14 hearing, the rebel faction was given 14 days to share its documents and the Mamata Banerjee-led side another 14 to reply, PTI reports via ThePrint. The rebels alleged forged signatures on affidavits; Trinamool sources rejected the allegations. The claims to the party's name and symbol remain undecided.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/ec-gives-both-tmc-factions-14-days-each-to-exchange-documents-in-party-name-symbol-dispute/3126476/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "tmc-symbol"
+  },
+  {
+    headline: "Karnataka to hold two-day special Legislature session on December 21, 22",
+    blurb: "The government has asked for a special session on December 21 and 22 to adopt a resolution on delimitation and the women's reservation law, Vartha Bharati reports. Two bills on state emblems and Karnataka identity, pending from the Belagavi session, will also be taken up.",
+    source: "Vartha Bharati",
+    url: "https://english.varthabharati.in/karnataka/karnataka-to-hold-two-day-special-legislature-session-on-december-21-22-2298585",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "delimitation"
+  },
+  {
+    headline: "Probe into lapses at Chinakuri mine explosion to follow rescue ops: Union Coal Minister",
+    blurb: "Union Coal Minister G Kishan Reddy said an inquiry into possible lapses or human error would follow once rescue work is done, PTI reports via ThePrint. Counts differ: the Chief Minister told the Assembly at least one worker had died and 57 were trapped, while the mine operator ECL's chief put it at two dead and 51 trapped.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/probe-into-lapses-at-chinakuri-mine-explosion-to-follow-rescue-ops-union-coal-minister/3126403/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Vijay’s Norway trip gets frosty reception at home as TN Oppn demands answers on public spending, deals",
+    blurb: "Leader of the Opposition Udhayanidhi Stalin asked why details of the Chief Minister's five-day visit had not been disclosed, and a state BJP leader said it achieved nothing, ThePrint reports. Official sources said talks covered renewable energy, maritime industries and waste management.",
+    source: "ThePrint",
+    url: "https://theprint.in/politics/vijays-norway-trip-gets-frosty-reception-at-home-as-tn-oppn-demands-answers-on-public-spending-deals/3126148/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "vijay-norway"
+  },
+  {
     headline: "India-US Trade Deal: White House Official Says Signing Likely In Miami",
     blurb: "A White House official told ANI the two sides were likely to sign on Monday in Miami, but India's Commerce Secretary said signing would wait on a US Section 301 investigation that could take two to three months, Outlook reports. Accounts differ, and no signing had been confirmed when the report was published.",
     source: "Outlook",
@@ -343,6 +413,16 @@ const STORIES = [
     lean: "left",
     date: "2026-12-14",
     topic: "indigo-outage"
+  },
+  {
+    headline: "Rajasthan Muslim Alliance flags concerns over UCC Bill to CM",
+    blurb: "A day before the vote, the alliance asked for the bill to go to a select committee, PTI reports via Siasat. It objected to the inheritance provisions, penalties for customary divorce and police being sent live-in couples' details, citing privacy and religious-freedom guarantees.",
+    source: "Siasat",
+    url: "https://siasat.com/rajasthan-muslim-alliance-flags-concerns-over-ucc-bill-to-cm-3600407",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "rajasthan-ucc"
   },
   {
     headline: "Upendra Kushwaha's RLM Split: 3 Of 4 MLAs Move EC, Claim Party Name & Symbol",
@@ -875,16 +955,6 @@ const STORIES = [
     topic: "visnagar-gurdwara"
   },
   {
-    headline: "India-Bangladesh Ganges water sharing treaty expires without renewal",
-    blurb: "The 30-year water-sharing treaty signed on December 12, 1996 has lapsed without a replacement, Business Standard reports, citing ANI. Bangladesh's Water Resources Minister has proposed a joint committee to negotiate a new pact with a guaranteed water allocation. India's foreign ministry has earlier said the Joint Rivers Commission is the platform for such discussions.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-bangladesh-ganges-water-sharing-treaty-expires-without-renewal-126121200243_1.html",
-    category: "world",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "ganga-treaty"
-  },
-  {
     headline: "Reliance pays Rs 16,371 crore to close KG-D6 dispute",
     blurb: "Reliance Industries has agreed to pay the government Rs 16,371 crore, in two instalments due in December 2026 and April 2027, to settle a dispute over alleged gas migration from ONGC fields into its KG-D6 block, The Hans India reports. The mediated settlement carries no admission of liability or wrongdoing by Reliance, and the Supreme Court has disposed of the company's petition.",
     source: "Hans India",
@@ -1285,6 +1355,16 @@ const STORIES = [
     topic: "sohrabuddin"
   },
   {
+    headline: "Maharashtra to approve data centres only after addressing public, environmental concerns: Minister",
+    blurb: "Industries Minister Uday Samant told the Legislative Council that Amazon's and Lodha's proposed projects will be cleared only after an expert committee under Anil Kakodkar reports, PTI reports via ThePrint. Thane residents have protested the Amazon project over noise, water and power use; the company says it follows all environmental laws.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/maharashtra-to-approve-data-centres-only-after-addressing-public-environmental-concerns-minister/3122580/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "maharashtra-data-centres"
+  },
+  {
     headline: "European Union Council Clears India-EU Free Trade Agreement For Signing On 16 December Ahead Of PM Modi's Brussels Visit",
     blurb: "Citing India's Commerce Ministry, Swarajya reports that the pact gives preferential access to over 99% of Indian exports by value, while India cuts tariffs on some European goods such as cars and medicines and shields sensitive farm sectors. It still needs the European Parliament's consent after signing.",
     source: "Swarajya",
@@ -1614,64 +1694,4 @@ const STORIES = [
     date: "2026-12-08",
     topic: "cec"
   },
-  {
-    headline: "After SP Call, RJD Backs Akhilesh Yadav As INDIA Bloc's Face, Congress Hits Back",
-    blurb: "Outlook reports that a Samajwadi Party MP suggested Akhilesh Yadav lead the INDIA bloc and an RJD spokesperson backed the idea. The MP later said he had not sought a change, and Congress MP Imran Masood said Rahul Gandhi's leadership is not up for debate.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/samajwadi-party-rashtriya-janata-dal-akhilesh-yadav-india-bloc-face-congress-rahul-gandhi",
-    category: "national",
-    lean: "center",
-    date: "2026-12-07",
-    topic: "india-bloc"
-  },
-  {
-    headline: "Bihar Congress Ends Nearly 30-Year Tie-Up With RJD After Misa Bharti, Two Other MPs Back Delimitation Bills",
-    blurb: "Swarajya reports that RJD MP Misa Bharti defended her vote as support for the Bill, not the government, citing the long-standing demand for women's reservation. RJD MLAs said the party would not plead with the Congress to stay.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/news-brief/bihar-congress-ends-nearly-30-year-tie-up-with-rjd-after-misa-bharti-two-other-mps-back-delimitation-bills",
-    category: "states",
-    lean: "right",
-    date: "2026-12-07",
-    topic: "bihar-congress-rjd"
-  },
-  {
-    headline: "Bihar Congress chief announces end of alliance with RJD amid cross-voting row",
-    blurb: "The Bihar Congress ended its nearly 30-year alliance with the RJD on December 7 after three RJD Lok Sabha MPs voted for the delimitation amendment, The Federal reports. State Congress chief Rajesh Ram accused the RJD of double standards. The RJD had opposed ratification in the Bihar Assembly.",
-    source: "The Federal",
-    url: "https://thefederal.com/category/states/north/bihar/bihar-congress-chief-end-of-alliance-with-rjd-amid-cross-voting-row-265356",
-    category: "states",
-    lean: "center",
-    date: "2026-12-07",
-    topic: "bihar-congress-rjd"
-  },
-  {
-    headline: "TMC Rajya Sabha MP In ED Net, Party claims BJP Vendetta",
-    blurb: "Deccan Chronicle reports that the ED took Haque into custody saying he was not cooperating. ED sources allege the newspaper claimed a circulation of over 65,000 copies against an actual 6,000 to 6,500 to win government advertising. The TMC calls the arrest political retaliation.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/tmc-rajya-sabha-mp-in-ed-net-party-claims-bjp-vendetta-2011754",
-    category: "national",
-    lean: "center",
-    date: "2026-12-07",
-    topic: "nadimul-haque-arrest"
-  },
-  {
-    headline: "TMC MP Nadimul Haque arrested by ED in Rs 60-crore money laundering case, Derek O’Brien frames action as punishment for voting against Delimitation Bill",
-    blurb: "OpIndia reports the agency's allegations of unaccounted cash and suspected hawala and crypto transfers, and Derek O'Brien's charge that Haque was arrested for his vote. It notes that the probe, including searches on September 7, began months before that vote.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/tmc-mp-nadimul-haque-arrested-by-ed-in-rs-60-crore-money-laundering-case-derek-obrien-frames-action-as-punishment-for-voting-against-delimitation-bill/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-07",
-    topic: "nadimul-haque-arrest"
-  },
-  {
-    headline: "Odisha hooch tragedy: Death toll climbs to 42",
-    blurb: "Police put the Balasore-area illicit liquor death toll at 42, while the state's information department counted 36 confirmed by post-mortem, National Herald reports. Figures may have changed since. The opposition BJD and Congress are protesting, and the BJD wants the Excise Minister removed.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/odisha-hooch-tragedy-death-toll-climbs-to-41",
-    category: "states",
-    lean: "left",
-    date: "2026-12-07",
-    topic: "hooch"
-  }
 ];
