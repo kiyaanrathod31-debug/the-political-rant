@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -40,7 +40,10 @@
   .startnote{margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--ink-dim)}
   .startnote a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
   .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .aside-note{position:absolute;font-family:var(--hand);font-size:16px;font-weight:600;color:var(--yellow);transform:rotate(-4deg);line-height:1;letter-spacing:.02em}
+  .note-wrap{position:relative;padding-top:6px}
+  .aside-note{position:absolute;top:-40px;left:-8px;display:flex;align-items:flex-end;gap:2px;font-family:'Crimson Text',Georgia,serif;font-style:italic;font-weight:600;font-size:23px;color:var(--yellow);transform:rotate(-3deg);line-height:1;letter-spacing:0;white-space:nowrap}
+  .today .lean-center{color:#6b675d}
+  .aside-note svg{width:34px;height:30px;margin-bottom:-14px;flex:none}
   .today{padding:26px 24px 64px}
   .today .eyebrow{color:#6b675d}
   .today h3{font-family:var(--display);font-size:22px;line-height:1.15;margin:10px 0 12px}
@@ -120,7 +123,8 @@
     .steps{grid-template-columns:1fr}
     .tools{grid-template-columns:1fr}
     .tool{border-right:0!important;border-bottom:1px solid var(--rule)!important}
-    .aside-note{display:none}
+    .note-wrap{padding-top:40px;margin:6px 0 0}
+    .aside-note{top:4px;left:4px}
     .fresh a{grid-template-columns:1fr}
   }
 </style>
@@ -128,10 +132,16 @@
 <body>
 <div class="page">
   <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow greet" id="greet"></p>
-      <h1 class="home-title">The Political <span class="rant scribble">Rant</span></h1>
-      <p class="sub">India's political news from the left, the right and the middle, side by side. Every story links to its source.</p>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow greet" id="greet"></p>
+        <h1 class="home-title">The Political <span class="rant scribble">Rant</span></h1>
+        <p class="sub">India's political news from the left, the right and the middle, side by side. Every story links to its source.</p>
+      </div>
+      <div class="note-wrap">
+        <span class="aside-note">Fresh tonight<svg viewBox="0 0 34 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6c11-3 20 2 22 16"/><path d="M19 17l6 7 5-8"/></svg></span>
+        <div class="scrap today tilt-r" id="today"></div>
+      </div>
     </div>
   </header>
   <main class="wrap">
@@ -152,6 +162,7 @@
 </div>
 
 <script src="stories.js"></script>
+<script src="lenses.js"></script>
 <script src="tracker.js"></script>
 <script src="site.js"></script>
 <script src="guide.js"></script>
@@ -182,8 +193,20 @@
     <p class="meter-cap">${ratified >= TRACKER.needed ? 'Threshold crossed on 10 Dec, still counting' : 'Still counting'} · updated ${TRACKER.updated}</p>`;
   setTimeout(() => document.getElementById('mfill').style.width = Math.min(100, ratified/TRACKER.needed*100) + '%', 400);
 
+  // tonight's lead: the most-reported of the newest events (the big tracked story has its own section below)
+  const BIG_TOPIC = 'delimitation';
+  const lead = events.slice(0,10).filter(e => e.topic !== BIG_TOPIC).sort((a,b) => b.more - a.more)[0] || events[0];
+  const lens = (typeof LENSES !== 'undefined') && LENSES.find(l => l.id === lead.topic);
+  document.getElementById('today').innerHTML = `
+    <p class="eyebrow">Tonight's lead · ${PR.fmtDate(lead.date)}</p>
+    <h3>${PR.esc(lead.headline)}</h3>
+    <p>${PR.esc(lead.blurb.split('. ')[0].replace(/\.$/,''))}.</p>
+    <div class="meta"><span>${PR.esc(lead.source)}${lead.more ? ' + ' + lead.more + ' more' : ''}</span>${PR.leanBadge(lead.lean)}</div>
+    ${lens ? `<a class="go" href="lenses.html#lens-${lens.id}">See how each side covered it →</a>`
+           : `<a class="go" href="${lead.url}" target="_blank" rel="noopener noreferrer">Read on ${PR.esc(lead.source)} →</a>`}`;
+
   // fresh
-  document.getElementById('fresh').innerHTML = events.slice(0,6).map(s => `
+  document.getElementById('fresh').innerHTML = events.filter(e => e !== lead).slice(0,6).map(s => `
     <a href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
       <span class="when">${PR.fmtDate(s.date)}</span>
       <div><h4>${PR.esc(s.headline)}</h4><div class="src">${PR.esc(s.source)} · ${PR.esc(s.category)}${s.more ? ' · +' + s.more + ' more report' + (s.more===1?'':'s') : ''}</div></div>

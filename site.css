@@ -170,65 +170,86 @@ body.tour-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.tour-ov{animation:none}}
 
 /* ======================================================================
-   Clean, box-free look. Buttons read as links, tags as coloured text,
-   cards are separated by thin rules instead of boxes. Prefixed with
-   "html body" so it wins over each page's own <style> block.
+   Clean look: no outlined boxes. Buttons, tags and filters sit on soft
+   rounded highlights; story cards are split by thin rules like a paper.
+   Prefixed with "html body" so it wins over each page's own <style>.
    ====================================================================== */
+:root{--hl:rgba(255,255,255,.07);--hl-2:rgba(255,255,255,.12);--hl-red:rgba(232,64,31,.17)}
 html body .topbar{border-bottom:1px solid var(--rule)}
 html body .tabbar{border-top:1px solid var(--rule)}
 
-/* buttons -> text links */
-html body .btn,html body .btn-sm,html body .btn.solid{background:none;border:0;border-bottom:1px solid var(--red);padding:4px 0 3px;color:var(--ink);gap:6px;border-radius:0}
-html body .btn.solid{color:var(--red);border-bottom-width:2px;font-weight:600}
-html body .btn:hover,html body .btn.solid:hover{background:none;color:var(--red);border-color:var(--red)}
-html body .cta{gap:22px;align-items:center}
-html body .abtn,html body .quick button,html body .suggestion,html body .tour-btns button,html body .lens-index a,html body .fopt{background:none;border:0;border-radius:0;padding:4px 0;color:var(--ink-dim)}
-html body .abtn:hover,html body .abtn.open,html body .quick button:hover,html body .suggestion:hover,html body .lens-index a:hover,html body .fopt:hover{color:var(--ink);background:none}
-html body .abtn{margin-right:14px}
-html body .fopt.active{color:var(--ink);border-bottom:2px solid var(--red)}
-html body .quick button,html body .suggestion{text-align:left;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px;margin-right:16px}
-html body .tour-btns .tour-next{background:none;color:var(--red);font-weight:600}
+/* nav: active link gets a highlight instead of an underline */
+html body .navlinks a{border:0;padding:6px 12px;border-radius:999px}
+html body .navlinks a:hover{background:var(--hl);color:var(--ink)}
+html body .navlinks a.active{background:var(--hl-red);color:var(--ink)}
+html body .tabbar a.active::before{display:none}
+html body .tabbar a svg{box-sizing:content-box;padding:4px 16px;border-radius:999px;transition:background .15s}
+html body .tabbar a.active svg{background:var(--hl-red)}
 
-/* tags and counts -> dot + coloured text */
-html body .lean-badge,html body .voice-badge,html body .lc,html body .pill,html body .cov-pill,html body .stamp{border:0;border-radius:0;padding:0;background:none}
-html body .lean-badge::before,html body .lc::before,html body .pill::before{content:"● ";font-size:.9em}
-html body .lc{margin-right:10px}
+/* buttons -> rounded highlights */
+html body .btn,html body .btn-sm{background:var(--hl);border:0;border-radius:999px;padding:11px 20px;color:var(--ink);gap:8px;box-shadow:none}
+html body .btn-sm{padding:8px 15px}
+html body .btn:hover{background:var(--hl-2);color:var(--ink)}
+html body .btn.solid{background:var(--red);color:#fff}
+html body .btn.solid:hover{background:#ff5a37;color:#fff}
+html body .cta{gap:10px;align-items:center}
+html body .abtn,html body .quick button,html body .suggestion,html body .tour-btns button,html body .lens-index a{background:var(--hl);border:0;border-radius:999px;padding:6px 13px;color:var(--ink-dim);text-decoration:none;box-shadow:none}
+html body .abtn{margin:0 6px 6px 0}
+html body .quick button,html body .suggestion{margin:0 6px 8px 0;text-align:left}
+html body .abtn:hover,html body .quick button:hover,html body .suggestion:hover,html body .lens-index a:hover,html body .tour-btns button:hover{background:var(--hl-2);color:var(--ink)}
+html body .abtn.open{background:var(--hl-red);color:#ff8a6e}
+html body .tour-btns .tour-next,html body .chat-send{background:var(--red);color:#fff;border:0;border-radius:999px;padding:9px 18px}
+html body .chat-send:hover,html body .tour-btns .tour-next:hover{background:#ff5a37}
+
+/* filters (feed sidebar and phone chips) */
+html body .fopt{border:0;border-radius:10px;background:none}
+html body .fopt:hover{background:var(--hl)}
+html body .fopt.active{background:var(--hl-red);color:var(--ink)}
+@media(max-width:860px){html body .fopt{border:0;border-radius:999px;background:var(--hl)} html body .fopt.active{background:var(--hl-red)}}
+
+/* tags and counts -> tinted pills in the lean's own colour */
+html body .lean-badge,html body .voice-badge,html body .lc,html body .pill,html body .lean-pill{border:0;border-radius:999px;padding:3px 9px;background:color-mix(in srgb,currentColor 17%,transparent)}
+html body .lean-badge::before,html body .lc::before,html body .pill::before,html body .lean-pill::before{content:none}
+html body .lc{margin:0 6px 6px 0}
 html body .lc-left{color:#8fb6ec} html body .lc-right{color:#ff8a6e}
-html body .cov-pill{margin-right:12px}
+html body .cov-pill{border:0;border-radius:999px;background:var(--hl);margin:0 6px 6px 0}
+html body .stamp{border:0;border-radius:999px;background:var(--hl-red);color:#ff8a6e;transform:none;mix-blend-mode:normal;font-family:var(--mono);font-size:10px;letter-spacing:.08em;padding:3px 9px}
 
-/* inputs -> single underline */
-html body .search,html body .chat-input,html body .sform input,html body .name-row input,html body .gsearch input{border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent}
-html body .search:focus,html body .chat-input:focus,html body .sform input:focus,html body .name-row input:focus,html body .gsearch input:focus{border-bottom-color:var(--ink)}
+/* inputs -> soft rounded fields */
+html body .search,html body .chat-input,html body .sform input,html body .name-row input,html body .gsearch input{border:0;border-radius:12px;background:var(--hl);outline:0}
+html body .search:focus,html body .chat-input:focus,html body .sform input:focus,html body .name-row input:focus,html body .gsearch input:focus{box-shadow:0 0 0 2px rgba(232,64,31,.55)}
 
-/* cards and panels -> no box, thin rule on top */
-html body .card-plain,html body .bigstory,html body .lanes,html body .ai-box,html body .bs,html body .lens-card,html body .box,html body .path li,
-html body .party-card,html body .item,html body .gauge,html body .stat,html body .panel,html body .detail,html body .voice,html body .duo .pane,
+/* story cards -> no box, thin rule on top (like a newspaper) */
+html body .card-plain,html body .bigstory,html body .lanes,html body .bs,html body .lens-card,html body .box,html body .path li,
+html body .party-card,html body .item,html body .gauge,html body .stat,html body .detail,html body .voice,html body .duo .pane,
 html body .step,html body .tools,html body .diet-strip,html body .badge{border:0;border-top:1px solid var(--rule);border-radius:0;background:none;box-shadow:none;transform:none}
-html body .lens-card,html body .item,html body .party-card,html body .stat,html body .panel,html body .bs,html body .card-plain,html body .box,html body .ai-box,html body .path li,html body .duo .pane,html body .step{padding-left:0;padding-right:0}
+html body .lens-card,html body .item,html body .party-card,html body .stat,html body .bs,html body .card-plain,html body .box,html body .path li,html body .duo .pane,html body .step{padding-left:0;padding-right:0}
 html body .bigstory .l,html body .bigstory .r{border:0;background:none;padding-left:0;padding-right:0}
 html body .bigstory .r{border-top:1px solid var(--rule)}
 html body .lane{border-right:0}
 html body .step::before{display:none}
 html body .badge.on{border-top-color:var(--yellow)}
-html body .meter{border:0;background:#232323}
-html body .tile{border:0;border-left:3px solid var(--rule);background:#181818}
-html body .tile.ratified{border-left-color:#3aa56d} html body .tile.scheduled{border-left-color:#c9a227}
-html body .tile.rejected{border-left-color:#ff6a47} html body .tile.undecided{border-left-style:dashed} html body .tile.unknown{border-left-style:dotted}
-html body .tile:hover,html body .tile.sel{background:#222}
 
-/* torn-paper pieces -> plain block with a red rule */
-html body .scrap{background:none;color:var(--ink);clip-path:none;border-left:3px solid var(--red);padding:4px 0 4px 18px;transform:none}
-html body .scrap::before{display:none}
-html body .scrap p,html body .scrap li,html body .scrap h3{color:inherit}
-html body .scrap .eyebrow{color:var(--ink-dim)}
-html body .tour{border:0;border-top:3px solid var(--red)}
-/* chat panels, contents boxes, notes */
-html body .chat-box,html body .toc{border:0;border-top:1px solid var(--rule);border-left:3px solid var(--red);background:none;padding-left:18px}
-html body .chat-box{padding-right:0}
-html body .chat-send{background:none;color:var(--red);border:0;border-bottom:2px solid var(--red);padding:6px 2px;font-weight:600}
-html body .chat-input{background:transparent;padding-left:0}
-html body .lean-pill{border:0;border-radius:0;padding:0;background:none}
-html body .lean-pill::before{content:"● "}
-html body .note,html body .warn{background:none}
-html body .chat-box-header{flex-wrap:wrap;padding-left:0}
+/* panels you talk to (AI chat, notes, tour) -> soft rounded panel */
+html body .chat-box,html body .chat-panel,html body .ai-box,html body .panel,html body .toc,html body .note,html body .warn,html body .tour{border:0;border-radius:16px;background:rgba(255,255,255,.045);box-shadow:none}
+html body .chat-box,html body .ai-box,html body .panel,html body .toc,html body .note,html body .warn{padding:20px 22px}
+html body .chat-panel.open{margin:6px 0 14px}
+html body .chat-panel>*:first-child{margin-top:16px}
+html body .note{background:rgba(232,64,31,.08)} html body .warn{background:rgba(232,184,0,.08)}
+html body .msg-text,html body .msg-user .msg-text{border:0;border-radius:14px}
+html body .chat-box-header{flex-wrap:wrap;border:0}
 html body .chat-box-title{flex:1 1 200px}
+
+/* tracker: meter and state tiles as rounded highlights */
+html body .meter{border:0;border-radius:999px;background:var(--hl);overflow:hidden}
+html body .meter span{border-radius:999px}
+html body .tile{border:0;border-radius:10px;background:var(--hl)}
+html body .tile.ratified{background:rgba(58,165,109,.24)} html body .tile.scheduled{background:rgba(201,162,39,.24)}
+html body .tile.rejected{background:rgba(255,106,71,.26)} html body .tile.undecided{background:rgba(255,255,255,.1)}
+html body .tile:hover,html body .tile.sel{box-shadow:0 0 0 2px var(--ink)}
+
+/* torn paper stays only for the home page's lead note */
+html body .scrap:not(.today){background:none;color:var(--ink);clip-path:none;border-left:3px solid var(--red);padding:4px 0 4px 18px;transform:none}
+html body .scrap:not(.today)::before{display:none}
+html body .scrap:not(.today) p,html body .scrap:not(.today) li,html body .scrap:not(.today) h3{color:inherit}
+html body .scrap:not(.today) .eyebrow{color:var(--ink-dim)}
