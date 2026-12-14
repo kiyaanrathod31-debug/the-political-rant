@@ -5,6 +5,66 @@
 
 const STORIES = [
   {
+    headline: "Bengal coal mine blast: Two officials of private firm arrested for negligence, 51 workers feared trapped",
+    blurb: "Police have arrested two officials of the private company operating the Chinakuri colliery over alleged negligence, Vartha Bharati reports; the company's owner had not been arrested. Counts differ: a state minister put the number still trapped at 51, while the Eastern Coalfields chairman said 56 people were inside at the time of the blast.",
+    source: "Vartha Bharati",
+    url: "https://english.varthabharati.in/india/bengal-coal-mine-blast-two-officials-of-private-firm-arrested-for-negligence-51-workers-feared-trapped-2298376",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "IndiGo cancels over 280 flights amid global Microsoft outage, says services stabilising",
+    blurb: "Cancellations crossed 280 on Monday, Deccan Herald reports, though it was unclear how many were due to the outage alone. IndiGo said affected passengers can take a full refund or rebook on the same route at no extra charge, and the Civil Aviation Ministry said it was monitoring the situation.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/indigo-cancels-over-280-flights-amid-global-microsoft-outage-4253179",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "indigo-outage"
+  },
+  {
+    headline: "Trump says trade deal with India 'getting very close' as Modi arrives in Miami for G20 summit",
+    blurb: "US President Donald Trump said on Sunday that the two sides were \"getting very close\" on a trade deal, ThePrint reports, carrying PTI. A senior US official said there was a good chance of announcing \"substantial completion\". No deal has been announced yet.",
+    source: "ThePrint",
+    url: "https://theprint.in/diplomacy/trump-says-trade-deal-with-india-getting-very-close-as-modi-arrives-in-miami-for-g20-summit/3125792/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "PM Modi begins G20 engagements with meetings with global counterparts, tech CEOs",
+    blurb: "Hours after landing in Miami, Modi met German Chancellor Friedrich Merz, British Prime Minister Andy Burnham, Google's Sundar Pichai and Apple's Tim Cook, ThePrint reports, carrying PTI. Talks covered the India-EU trade agreement, the India-UK Vision 2035 and technology, AI and manufacturing ties.",
+    source: "ThePrint",
+    url: "https://theprint.in/world/pm-modi-begins-g20-engagements-with-meetings-with-global-counterparts-tech-ceos/3125736/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "g20-miami"
+  },
+  {
+    headline: "Situation in Udaipur under control day after violence over youth's murder",
+    blurb: "Police said Udaipur was under control on Monday morning, ThePrint reports, carrying PTI. All four adult accused have been arrested and a minor detained; police say one of the accused was shot in the leg after snatching a policeman's pistol. Mobile internet in 12 police station areas was suspended until 5 pm on Monday.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/situation-in-udaipur-under-control-day-after-violence-over-youths-murder/3125744/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "udaipur-violence"
+  },
+  {
+    headline: "Assam Assembly Resumes Winter Session with Heavy Legislative Agenda",
+    blurb: "The Assam Assembly resumed its winter session on 14 December, due to run until 18 December, The Sentinel reports. More than a dozen bills are on the agenda, including a green cess on polluting industries, flood-zone construction curbs and changes affecting autonomous councils, along with a supplementary budget. The opposition is expected to question recent land revenue increases.",
+    source: "The Sentinel",
+    url: "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-assembly-resumes-winter-session-with-heavy-legislative-agenda",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "assam-winter-session"
+  },
+  {
     headline: "Over 160 IndiGo flights cancelled as Microsoft outage disrupts airline systems",
     blurb: "A Microsoft Azure outage disrupted IndiGo's booking and check-in systems, and the airline's website listed 166 cancelled flights as of 7.40 am on Monday, Scroll reports. IndiGo said by 7 am that its systems were running and services were stabilising. The Civil Aviation Ministry asked passengers to check flight status before leaving for the airport.",
     source: "Scroll",
@@ -45,6 +105,16 @@ const STORIES = [
     topic: "g20-miami"
   },
   {
+    headline: "Road rage death sparks protests, market closure in Udaipur city",
+    blurb: "A murder case has been registered over the death of 20-year-old Rahul Gayari, with four people arrested and a minor detained, The Pioneer reports. According to the family's complaint, he was attacked after his autorickshaw allegedly brushed a motorcycle. Protests on 13 December brought shop closures, stone-pelting between two groups and police action.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/page1/road-rage-death-sparks-protests-market-closure-in-udaipur-city",
+    category: "states",
+    lean: "right",
+    date: "2026-12-13",
+    topic: "udaipur-violence"
+  },
+  {
     headline: "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
     blurb: "News On AIR, the public broadcaster's news service, reports that Modi's G20 programme includes speaking at three summit sessions and first-day bilateral meetings with German Chancellor Friedrich Merz, British Prime Minister Andy Burnham and Japanese Prime Minister Sanae Takaichi.",
     source: "Newsonair",
@@ -73,26 +143,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-13",
     topic: "udaipur-violence"
-  },
-  {
-    headline: "Violent protests rock Udaipur city after murder; prohibitory orders clamped, mobile internet suspended",
-    blurb: "ThePrint, carrying PTI, reports arson, stone-pelting and police lathicharge in Udaipur on Sunday after a 20-year-old autorickshaw driver was killed following a road dispute. Police arrested four adults and detained a minor, and mobile internet was suspended in 12 police station areas until Monday evening. Opposition leaders criticised the state government over law and order.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/violent-protests-rock-udaipur-city-after-murder-prohibitory-orders-clamped-mobile-internet-suspended/3125625/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "udaipur-violence"
-  },
-  {
-    headline: "Major Explosion At Chinakuri Colliery In Asansol; Several Workers Seriously Injured",
-    blurb: "Local workers allege that safety rules, including precautions for detecting gas, were ignored at the colliery, where ETV Bharat reports coal extraction is run by a private firm. These claims have not been verified. Preliminary information suggests blasting material may have come into contact with methane; the cause is yet to be established.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/bharat/major-explosion-at-chinakuri-colliery-in-asansol-several-workers-seriously-injured-enn26121305741",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Sri Lanka President Dissanayake to be Republic Day 2027 chief guest",
@@ -153,16 +203,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "drone-hub"
-  },
-  {
-    headline: "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
-    blurb: "Commerce Minister Piyush Goyal is travelling with Prime Minister Narendra Modi on a three-day US visit for the G20 meeting in Miami, PTI reports via Business Standard. A senior US official said there is a good chance of an announcement there that an India-US trade deal is substantially complete. Nothing has been announced yet.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
-    category: "world",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "india-us-trade"
   },
   {
     headline: "MK Stalin Calls Rahul Gandhi A ‘Broken Record’ Over Repeated ‘Betrayal’ Allegations Against DMK",
@@ -475,6 +515,26 @@ const STORIES = [
     topic: "modi-canada"
   },
   {
+    headline: "Rajendra Pal Gautam clarifies Jinnah remark, expresses regret for slip",
+    blurb: "Uttar Pradesh Congress in-charge Rajendra Pal Gautam has apologised for naming Muhammad Ali Jinnah at a Mathura rally, saying he had meant Abdul Ghaffar Khan, The News Mill reports, with ANI inputs. Congress distanced itself from the remark, which Jairam Ramesh called \"most unfortunate\".",
+    source: "The News Mill",
+    url: "https://thenewsmill.com/2026/12/rajendra-pal-gautam-clarifies-jinnah-remark-expresses-regret-for-slip/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "jinnah-remark"
+  },
+  {
+    headline: "BJP, Congress workers clash in Thane over Jinnah remark; police personnel injured",
+    blurb: "BJP and Congress workers clashed outside the Congress office in Thane on 12 December during a BJP protest over the Jinnah remark, The Pioneer reports, with stone-pelting that left several police personnel injured. Police detained workers from both parties; no case had been registered when the report was published.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/bjp-congress-workers-clash-in-thane-over-jinnah-remark-police-personnel-injured",
+    category: "states",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "jinnah-remark"
+  },
+  {
     headline: "Akhilesh Yadav Has Visited the Ram Temple, But Can he Hold the Muslim-Dalit-OBC Coalition together?",
     blurb: "An analysis in The Wire argues that Akhilesh Yadav's first Ram temple visit blunts a BJP line of attack, but that his harder task before the 2027 Uttar Pradesh election is to reassure Muslim voters and widen support among Dalits and non-Yadav OBCs through candidate selection and party posts.",
     source: "The Wire",
@@ -523,16 +583,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "ugc-equity"
-  },
-  {
-    headline: "Trump says trade deal with India “going fine” ahead of PM Modi’s Miami G20 visit",
-    blurb: "President Donald Trump told reporters the trade deal with India is going fine, The Tribune reports, carrying ANI. Senior US officials said there is a strong possibility of announcing that the pact is substantially complete around the December 14-15 summit, with the final sign-off resting with the President.",
-    source: "The Tribune",
-    url: "https://tribuneindia.com/news/usa-news/trump-says-trade-deal-with-india-going-fine-ahead-of-pm-modis-miami-g20-visit",
-    category: "world",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "india-us-trade"
   },
   {
     headline: "Delimitation and women's quota laws cross final Constitutional hurdle",
@@ -833,26 +883,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "tmc-convoy"
-  },
-  {
-    headline: "Jinnah is in Congress's DNA: BJP",
-    blurb: "BJP spokesperson Prem Shukla alleged that the Congress has a \"Jinnahist mindset\", after a remark about Muhammad Ali Jinnah by its Uttar Pradesh in-charge Rajendra Pal Gautam at a Mathura rally, PTI reports via ThePrint. Gautam apologised, calling it a slip of the tongue, and the Congress distanced itself from the remark.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/jinnah-is-in-congresss-dna-bjp/3124923/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "jinnah-remark"
-  },
-  {
-    headline: "From India-US trade talks to China's tariff truce: What's at stake as PM Modi, Trump and Xi head to Miami G20",
-    blurb: "Narendra Modi, Donald Trump and Xi Jinping are expected at the G20 summit in Miami on December 14 and 15, The Statesman reports. India-US trade talks are described as close to a conclusion, with no announcement scheduled for Miami. The US-China tariff truce is due to expire on January 10, 2027.",
-    source: "The Statesman",
-    url: "https://www.thestatesman.com/world/g20-summit-2026-in-miami-pm-modi-trump-xi-to-attend-india-us-trade-deal-in-focus-1503673672.html",
-    category: "world",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "g20-miami"
   },
   {
     headline: "Delhi riots conspiracy case: Supreme Court special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
