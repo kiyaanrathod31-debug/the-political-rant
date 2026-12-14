@@ -1,9 +1,79 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 14 December 2026
+// Last updated: 15 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "India-US ink historic Bilateral trade agreement, potentially unlocks $30 trillion US market for Indian exports",
+    blurb: "Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed the agreement in Miami after Prime Minister Modi met President Trump, ANI reports via The Tribune. It says the deal covers tariff cuts and zero-duty access across many product categories, with sensitive farm items exempted. The report does not reproduce the text, and India's Commerce Secretary had said earlier that legal scrutiny would take two to three months.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/usa-news/india-us-ink-historic-bilateral-trade-agreement-potentially-unlocks-30-trillion-us-market-for-indian-exports",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "Plea in Supreme Court against women quota-linked Constitution amendment, delimitation laws",
+    blurb: "An advocate's petition asks the Supreme Court to strike down the constitutional amendment and the Delimitation Act, arguing that compulsory expansion of legislatures breaches the Constitution's basic structure, Deccan Herald reports. It says it does not oppose women's reservation, only tying it to a 50% rise in seats, and asks that delimitation orders be subject to the outcome.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/plea-in-supreme-court-against-women-quota-linked-constitution-amendment-delimitation-laws-4254340",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "delimitation"
+  },
+  {
+    headline: "PM Modi Proposes DEEP, FAIR, FAST Initiatives at G20, Calls for ‘Growth That Delivers for People’",
+    blurb: "At the Miami summit, Modi proposed a platform to share deregulation reforms, a push for more transparent international credit ratings and a plan for cheaper, faster cross-border remittances, DD India reports. The summit ends on December 15, when the G20 presidency passes to the UK.",
+    source: "DD India",
+    url: "https://ddindia.co.in/2026/12/pm-modi-proposes-deep-fair-fast-initiatives-at-g20-calls-for-growth-that-delivers-for-people",
+    category: "world",
+    lean: "state-run",
+    date: "2026-12-15",
+    topic: "g20-miami"
+  },
+  {
+    headline: "Supreme Court seeks to regulate acid sales like those of guns and controlled drugs",
+    blurb: "A bench led by the Chief Justice proposed that acid sales be taken out of private hands or licensed and recorded, much like arms and restricted drugs, Deccan Herald reports. These were suggestions rather than a binding order on sales; the Centre said it would file an affidavit next week on its measures.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/supreme-court-seeks-to-regulate-acid-sales-like-those-of-guns-and-controlled-drugs-4254155",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "acid-sales"
+  },
+  {
+    headline: "'Useless People, Reeks Of Corruption' : Supreme Court Slams TN Pollution Control Board Over Failure To Regulate Tanneries",
+    blurb: "The Supreme Court ordered the state pollution board to issue closure notices to 198 tanneries in Vellore district until they meet environmental norms, after a report that the Palar river is still polluted, LiveLaw reports. The headline quotes the bench's remarks at the hearing, which are not a finding of corruption against anyone.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/useless-people-reeks-of-corruption-supreme-court-slams-tn-pollution-control-board-over-failure-to-regulate-tanneries-562528",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "tn-tanneries"
+  },
+  {
+    headline: "Census 2027 : Supreme Court Seeks Centre's Response On Plea Seeking Drop-Down Menu For OBC Enumeration",
+    blurb: "The court issued notice, returnable in four weeks, on a petition asking that census enumerators get a list of recognised OBCs to choose from, as they do for Scheduled Castes and Scheduled Tribes, LiveLaw reports.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/census-2027-supreme-court-seeks-centres-response-on-plea-seeking-drop-down-menu-for-obc-enumeration-562524",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "census-obc"
+  },
+  {
+    headline: "Delhi Congress seeks end to construction ban, Rs 10,000 aid for workers hit by restrictions",
+    blurb: "Delhi's Congress unit wants the construction ban under the Winter Action Plan lifted and financial help for affected workers. The Tribune reports the notified restriction runs until January 20, 2027.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/delhi/delhi-congress-seeks-end-to-construction-ban-10000-aid-for-workers-hit-by-restrictions",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "delhi-construction-ban"
+  },
   {
     headline: "Rajasthan passes Uniform Civil Code bill",
     blurb: "The Assembly passed the bill on December 14, Scroll reports. It bans polygamy, requires registration of marriages, divorces and live-in relationships, and gives sons and daughters equal property rights. Scheduled Tribes and communities with constitutionally protected customs are left out.",
@@ -235,16 +305,6 @@ const STORIES = [
     topic: "asansol-mine-blast"
   },
   {
-    headline: "Yogi Adityanath calls Rahul, Akhilesh ‘Chunavi Hindus’ for temple run ahead of UP assembly polls",
-    blurb: "At a BJP meet attended by Home Minister Amit Shah, the UP Chief Minister called Rahul Gandhi and Akhilesh Yadav election-time Hindus over their recent temple visits, Deccan Herald reports, carrying PTI. He also attacked the Congress over a party leader's Jinnah remark, for which the leader has apologised.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/yogi-adityanath-calls-rahul-akhilesh-chunavi-hindus-for-temple-run-ahead-of-up-assembly-polls-4253695",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "jinnah-remark"
-  },
-  {
     headline: "SC asks Centre, states to set up more exclusive courts for NDPS, NIA cases",
     blurb: "A bench led by Chief Justice Surya Kant asked the Centre and states to step up work on special courts and file a fresh status report, ThePrint reports, carrying PTI. The court noted 188 dedicated NDPS courts against a stated need for 468.",
     source: "ThePrint",
@@ -345,16 +405,6 @@ const STORIES = [
     topic: "anand-mohan"
   },
   {
-    headline: "Bengal coal mine blast: Two officials of private firm arrested for negligence, 51 workers feared trapped",
-    blurb: "Police have arrested two officials of the private company operating the Chinakuri colliery over alleged negligence, Vartha Bharati reports; the company's owner had not been arrested. Counts differ: a state minister put the number still trapped at 51, while the Eastern Coalfields chairman said 56 people were inside at the time of the blast.",
-    source: "Vartha Bharati",
-    url: "https://english.varthabharati.in/india/bengal-coal-mine-blast-two-officials-of-private-firm-arrested-for-negligence-51-workers-feared-trapped-2298376",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
-  },
-  {
     headline: "IndiGo cancels over 280 flights amid global Microsoft outage, says services stabilising",
     blurb: "Cancellations crossed 280 on Monday, Deccan Herald reports, though it was unclear how many were due to the outage alone. IndiGo said affected passengers can take a full refund or rebook on the same route at no extra charge, and the Civil Aviation Ministry said it was monitoring the situation.",
     source: "Deccan Herald",
@@ -363,16 +413,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "indigo-outage"
-  },
-  {
-    headline: "Trump says trade deal with India 'getting very close' as Modi arrives in Miami for G20 summit",
-    blurb: "US President Donald Trump said on Sunday that the two sides were \"getting very close\" on a trade deal, ThePrint reports, carrying PTI. A senior US official said there was a good chance of announcing \"substantial completion\". No deal has been announced yet.",
-    source: "ThePrint",
-    url: "https://theprint.in/diplomacy/trump-says-trade-deal-with-india-getting-very-close-as-modi-arrives-in-miami-for-g20-summit/3125792/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "india-us-trade"
   },
   {
     headline: "PM Modi begins G20 engagements with meetings with global counterparts, tech CEOs",
@@ -455,16 +495,6 @@ const STORIES = [
     topic: "udaipur-violence"
   },
   {
-    headline: "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
-    blurb: "News On AIR, the public broadcaster's news service, reports that Modi's G20 programme includes speaking at three summit sessions and first-day bilateral meetings with German Chancellor Friedrich Merz, British Prime Minister Andy Burnham and Japanese Prime Minister Sanae Takaichi.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
-    category: "world",
-    lean: "state-run",
-    date: "2026-12-13",
-    topic: "g20-miami"
-  },
-  {
     headline: "40 arrested, 46 detained over attack on officials in Assam's Nellie",
     blurb: "Police have arrested 40 people and detained 46 others over the 8 December attack on officials discussing land acquisition for a proposed defence park at Nellie in Morigaon district, ThePrint reports, carrying PTI. Several police personnel were injured. The state Cabinet had approved about 6,000 bighas for the park in November.",
     source: "ThePrint",
@@ -493,26 +523,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "republic-day-guest"
-  },
-  {
-    headline: "Tamil Nadu CM Vijay Returns From Norway After 2026 Nobel Prize Ceremony, Investment Talks",
-    blurb: "Tamil Nadu Chief Minister C Joseph Vijay returned to Chennai on December 13 after a five-day visit to Norway, where he attended the Nobel Peace Prize ceremony, ETV Bharat reports. Government sources said he held consultations on international affairs and investment.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/state/tamil-nadu-cm-vijay-returns-from-norway-after-2026-nobel-prize-ceremony-investment-talks-enn26121304447",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "vijay-norway"
-  },
-  {
-    headline: "Punjab farmers defy police crackdown, press ahead with Chandigarh march; fresh talks on Monday",
-    blurb: "Farmers under the Kisan Mazdoor Morcha kept moving towards Chandigarh on December 13 for a protest planned on December 15, The Statesman reports. The Morcha alleges police raids, detentions and seizure of tractor-trolleys in Punjab. Its demands include a debt waiver and MSP procurement of alternative crops. Another round of government talks was due on Monday.",
-    source: "The Statesman",
-    url: "https://www.thestatesman.com/india/punjab-farmers-defy-police-crackdown-press-ahead-with-chandigarh-march-fresh-talks-on-monday-1503674138.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "punjab-farmers"
   },
   {
     headline: "CEC Gyanesh Kumar holds first media interaction since SIR, announces postal ballots for displaced voters in Manipur",
@@ -715,16 +725,6 @@ const STORIES = [
     topic: "sir-protest"
   },
   {
-    headline: "Vice President, Lok Sabha speaker, Union ministers offer floral tributes to victims of 2001 Parliament attack",
-    blurb: "Vice President C P Radhakrishnan, Speaker Om Birla, Union ministers and MPs paid tribute at Parliament House on December 13 to those killed in the 2001 attack, PTI reports via Deccan Herald. Prime Minister Narendra Modi, in a social media post, reaffirmed India's resolve to fight terrorism.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/delhi/vice-president-lok-sabha-speaker-union-ministers-offer-floral-tributes-to-victims-of-2001-parliament-attack-4252468",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "parliament-attack"
-  },
-  {
     headline: "Over 1,000 rescued from snowbound J&K’s Zojila Pass",
     blurb: "Police, the Border Roads Organisation, disaster responders and the CRPF, with army support, spent about 10 hours moving more than 1,000 stranded people off the Zojila Pass, National Herald reports. Police counted 377 vehicles. An avalanche hit a police vehicle during the operation, and the four people in it escaped.",
     source: "National Herald",
@@ -773,16 +773,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "modi-canada"
-  },
-  {
-    headline: "BJP tried to woo me on delimitation bill, but I refused: Cong MP Kalyan Kale",
-    blurb: "Congress MP Kalyan Kale alleged that he and a party colleague were offered inducements by the BJP to vote for the delimitation bill in the Lok Sabha, and that both refused, PTI reports via ThePrint. He also criticised the NCP (SP) for backing it. The report carries no BJP response.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/bjp-tried-to-woo-me-on-delimitation-bill-but-i-refused-cong-mp-kalyan-kale/3125127/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "delimitation"
   },
   {
     headline: "Ramachandra Guha: If a regime is deeply unpopular, gerrymandering can't help",
@@ -929,16 +919,6 @@ const STORIES = [
     blurb: "Gujarat Deputy Chief Minister Harsh Sanghavi expressed regret for the government over the demolition of a gurdwara in Visnagar and acknowledged a serious administrative mistake, The Tribune reports. The acting Akal Takht Jathedar sought strict action against the officials responsible. Land has been allotted for a new gurdwara.",
     source: "The Tribune",
     url: "https://www.tribuneindia.com/news/punjab/gujarat-deputy-cm-speaks-to-akal-takht-jathedar-offers-apology-over-gurdwara-demolition/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Gujarat civic official suspended for gurdwara demolition apologises to Sikh community",
-    blurb: "The suspended Visnagar chief officer apologised on December 12 and said the administration did not know the Guru Granth Sahib was inside the structure, PTI reports via ThePrint. Local Sikhs allege the scripture was not handled with due respect. A state minister rejected Congress's claim that the government's response was driven by the coming Punjab elections.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/gujarat-civic-official-suspended-for-gurdwara-demolition-apologises-to-sikh-community/3125051",
     category: "states",
     lean: "center",
     date: "2026-12-12",
@@ -1095,16 +1075,6 @@ const STORIES = [
     topic: "bhullar-death"
   },
   {
-    headline: "Social media visibility should not become career ambition, says CJI Surya Kant",
-    blurb: "Chief Justice of India Surya Kant, speaking virtually at the NUJS convocation in Kolkata, cautioned young professionals against making online popularity a career goal, PTI reports via ThePrint. He said a large following cannot replace preparation before a court.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/social-media-visibility-should-not-become-career-ambition-says-cji-surya-kant/3124729/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "cji"
-  },
-  {
     headline: "SP MLA votes in favour as Uttar Pradesh Assembly ratifies delimitation bill amid Opposition protests",
     blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
     source: "Deccan Herald",
@@ -1125,16 +1095,6 @@ const STORIES = [
     topic: "mekedatu"
   },
   {
-    headline: "Rupee in Rs 90-92 per dollar range by FY27 end, no more policy hike likely this fiscal: SBI",
-    blurb: "A report by SBI's Economic Research Department expects the rupee to be in the Rs 90-92 range by the end of FY27 and the RBI to pause rate hikes until then, IANS reports. It projects average consumer inflation of 5.3% for FY27. These are forecasts by the bank's researchers.",
-    source: "IANS",
-    url: "https://ianslive.in/rupee-in-rs-90-92-per-dollar-range-by-fy27-end-no-more-policy-hike-likely-this-fiscal-sbi--20261212092003",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "rupee"
-  },
-  {
     headline: "Delhi riots conspiracy case: Supreme Court special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
     blurb: "The Supreme Court has set up a three-judge bench headed by Justice M M Sundresh to hear the two accused's bail pleas on December 16, Deccan Herald reports. It follows a question over two of the court's earlier rulings on bail under the anti-terror law UAPA. Both have been in custody for nearly six years without a conviction.",
     source: "Deccan Herald",
@@ -1153,16 +1113,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "mp-ucc"
-  },
-  {
-    headline: "'Sold Out to BJP': Rohini Acharya Demands RJD Expel Sister Misa Bharti, 3 Other MPs Over Cross-Voting",
-    blurb: "Rohini Acharya demanded action against all four RJD Lok Sabha MPs over the delimitation votes, accusing them of surrendering to the BJP, Outlook reports. Three, including Misa Bharti, are reported to have voted for the bills and were sent show-cause notices. The report carries no reply from the MPs to her demand.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/sold-out-to-bjp-rohini-acharya-demands-rjd-expel-sister-misa-bharti-3-other-mps-over-cross-voting",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
   },
   {
     headline: "When the mountain spoke up, said no",
@@ -1313,16 +1263,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-11",
     topic: "bengal-sir"
-  },
-  {
-    headline: "India, ADB Sign $366.1 Million Loan Agreements For Development Projects In Karnataka, Nagaland And Sikkim",
-    blurb: "The Centre and the Asian Development Bank signed three loans on December 11, Swarajya reports: $183.53 million for higher education in Karnataka, $92.1 million for urban infrastructure in Nagaland and $90.47 million for roads and bridges in Sikkim.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/economy/india-adb-sign-3661-million-loan-agreements-for-development-projects-in-karnataka-nagaland-and-sikkim",
-    category: "economy",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "adb-loans"
   },
   {
     headline: "Opinion: The Delimitation Bill and the Domestication of Democracy",
@@ -1485,16 +1425,6 @@ const STORIES = [
     topic: "noida-nsa"
   },
   {
-    headline: "SpiceJet extends suspension of scheduled flights till December 17 amid financial crisis",
-    blurb: "SpiceJet extended the suspension of its scheduled flights to December 17, ANI reports via The Tribune, citing sources. Civil Aviation Minister Ram Mohan Naidu said the government wants the airline to get back on its feet and that affected passengers should get refunds if they ask.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/health/spicejet-extends-suspension-of-scheduled-flights-till-december-17-amid-financial-crisis/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "spicejet"
-  },
-  {
     headline: "Maharashtra passes bill to enhance punishment for paper leaks in competitive exams",
     blurb: "The Maharashtra Assembly unanimously passed an amendment on December 10 raising the maximum jail term for exam paper leaks to 10 years and the maximum fine to Rs 10 crore, The Pioneer reports. It still needs the Legislative Council's approval.",
     source: "The Pioneer",
@@ -1545,14 +1475,14 @@ const STORIES = [
     topic: "paschim-banga"
   },
   {
-    headline: "Telangana summit gets Rs 9.70 lakh cr investments, 3 lakh jobs",
-    blurb: "Telangana's three-day global investment summit closed on 9 December with what the state government says are commitments and project launches worth Rs 9.70 lakh crore, Siasat reports. Chief Minister A Revanth Reddy said they would create 3 lakh jobs. These are announced commitments, not money already invested.",
-    source: "Siasat",
-    url: "https://siasat.com/telangana-summit-gets-rs-9-70-lakh-cr-investments-3-lakh-jobs-3597176",
-    category: "economy",
+    headline: "FCRA Bill Faces Mounting Opposition As JPC Seeks More Time, Experts Flag Constitutional Concerns",
+    blurb: "The parliamentary committee studying the foreign-funding amendment decided to seek an extension, PTI reports via The Daily Jagran. Christian groups, a former Supreme Court judge and DMK members raised objections. The opposition alleges the Bill targets minorities; the government says it is not religion-specific.",
+    source: "The Daily Jagran",
+    url: "https://www.thedailyjagran.com/india/news/fcra-bill-faces-mounting-opposition-as-jpc-seeks-more-time-experts-flag-constitutional-concerns-10339302",
+    category: "national",
     lean: "center",
     date: "2026-12-09",
-    topic: "telangana-summit"
+    topic: "fcra-bill"
   },
   {
     headline: "Muslim mob attacks officials and police over land for defence park project in Assam",
@@ -1605,24 +1535,14 @@ const STORIES = [
     topic: "ews-quota"
   },
   {
-    headline: "Who Is Pavan Kapoor? India's New Foreign Secretary To Succeed Vikram Misri On December 30",
-    blurb: "The government appointed Deputy National Security Adviser Pavan Kapoor as the next Foreign Secretary, the Free Press Journal reports. He replaces Vikram Misri on December 30 and previously served as ambassador to Russia, Israel and the UAE.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/india/who-is-pavan-kapoor-indias-new-foreign-secretary-to-succeed-vikram-misri-on-december-30",
-    category: "world",
+    headline: "FCRA Bill to be discussed in Parliament during Winter Session: Arjun Ram Meghwal",
+    blurb: "A day before the committee decided to seek more time, the Law Minister said the Bill would be discussed in the session starting December 21, based on the committee's report, Deccan Herald reports. It would let a designated authority take custody of foreign-funded assets when an organisation's registration is cancelled, surrendered or lapses.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/fcra-bill-to-be-discussed-in-parliament-during-winter-session-arjun-ram-meghwal-4247120",
+    category: "national",
     lean: "center",
-    date: "2026-12-09",
-    topic: "foreign-secretary"
-  },
-  {
-    headline: "Opinion: Delimitation and the Renewal of India's Representative Democracy",
-    blurb: "Organiser, the RSS-linked weekly, carries an opinion piece titled 'Delimitation and the Renewal of India's Representative Democracy', framing the package as a renewal of representative democracy.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/09/431298/bharat/delimitation-and-the-renewal-of-indias-representative-democracy/",
-    category: "opinion",
-    lean: "right",
-    date: "2026-12-09",
-    topic: "delimitation"
+    date: "2026-12-08",
+    topic: "fcra-bill"
   },
   {
     headline: "New Year shocker for Delhiites: steep rise in liquor prices from April 2027",
@@ -1655,16 +1575,6 @@ const STORIES = [
     topic: "akhilesh-ayodhya"
   },
   {
-    headline: "Maharashtra Govt Temporarily Halts Shaktipeeth Expressway Land Acquisition Across 90 Km In Sangli And Kolhapur",
-    blurb: "Chief Minister Devendra Fadnavis announced a temporary halt to land acquisition for the Shaktipeeth Expressway on a 90 km stretch after objections from farmers and opposition members, Free Press Journal reports. He said talks would follow the Assembly's winter session and land would not be taken by force.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/mumbai/maharashtra-govt-temporarily-halts-shaktipeeth-expressway-land-acquisition-across-90-km-in-sangli-and-kolhapur",
-    category: "states",
-    lean: "center",
-    date: "2026-12-08",
-    topic: "shaktipeeth-expressway"
-  },
-  {
     headline: "ED arrests TMC MP in money laundering case, party links it to his vote against delimitation",
     blurb: "The Enforcement Directorate arrested Trinamool Rajya Sabha MP Mohammad Nadimul Haque on December 7 in a money-laundering case linked to the Urdu newspaper Akhbar-E-Mashriq, Scroll reports. The agency alleges inflated circulation figures and suspect money flows. His counsel and the TMC say the arrest followed his vote against the delimitation Bill. The allegations have not been tested at trial.",
     source: "Scroll",
@@ -1683,15 +1593,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-08",
     topic: "karnataka-bills"
-  },
-  {
-    headline: "SC posts for hearing on January 19 pleas challenging 2023 law on CEC, EC appointments",
-    blurb: "A five-judge Constitution Bench will hear challenges to the 2023 law on January 19, 2027, DT Next reports. The law leaves the Chief Justice of India out of the panel that selects the Chief Election Commissioner and Election Commissioners.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/national/sc-posts-for-hearing-on-january-19-pleas-challenging-2023-law-on-cec-ec-appointments",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-08",
-    topic: "cec"
-  },
+  }
 ];
