@@ -5,6 +5,86 @@
 
 const STORIES = [
   {
+    headline: "India-US Trade Deal: White House Official Says Signing Likely In Miami",
+    blurb: "A White House official told ANI the two sides were likely to sign on Monday in Miami, but India's Commerce Secretary said signing would wait on a US Section 301 investigation that could take two to three months, Outlook reports. Accounts differ, and no signing had been confirmed when the report was published.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/international/india-us-trade-deal-signing-330-pm-miami-narendra-modi-donald-trump-g20-summit",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "Congress steps up campaign against delimitation; to launch nationwide stir",
+    blurb: "Congress announced a task force to track how the Delimitation Act is implemented and press conferences in 56 cities, National Herald reports. Jairam Ramesh alleged the coming Delimitation Commission would be a \"rubber-stamp\" body; the party argues the exercise should have followed the 2031 Census.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/congress-nationwide-campaign-against-delimitation-act",
+    category: "national",
+    lean: "left",
+    date: "2026-12-14",
+    topic: "delimitation"
+  },
+  {
+    headline: "Shah, Yogi set the tone for UP assembly polls; target Congress-SP over appeasement politics, delimitation",
+    blurb: "Opening a two-day election-strategy visit, Home Minister Amit Shah told a rally in Agra that \"Jinnah will never again be glorified in Uttar Pradesh\" and accused the Congress and SP of opposing the delimitation amendment, The Week reports. Chief Minister Yogi Adityanath also addressed BJP events.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/14/shah-yogi-set-the-tone-for-up-assembly-polls-target-congress-sp-over-appeasement-politics-delimitation.html",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "jinnah-remark"
+  },
+  {
+    headline: "SP-Congress alliance to contest all 403 UP Assembly seats together: Shivpal Yadav",
+    blurb: "Samajwadi Party leader Shivpal Singh Yadav said the two parties will fight all 403 seats as an alliance, with their national leaderships still discussing how to divide them, ThePrint reports, carrying PTI.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sp-congress-alliance-to-contest-all-403-up-assembly-seats-together-shivpal-yadav/3126315",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "sp-congress-up"
+  },
+  {
+    headline: "Chinakuri blast: CM Adhikari meets families of miners; assures 'everything will be normal'",
+    blurb: "By Monday evening The Week put the number feared trapped at 53, with methane and a collapsed wall slowing rescuers. It says police have arrested two people, including a director of the firm contracted to run the mine, and are looking for five others. Counts have differed between reports.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/14/chinakuri-blast-cm-adhikari-meets-families-of-miners-assures-everything-will-be-normal.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Take down websites hosting materials on suicide methods, SC orders Centre",
+    blurb: "The Supreme Court asked the Centre to ensure that five websites allegedly facilitating discussions on suicide methods are taken down within two days, The Tribune reports. The matter arose from concerns raised by a national task force on student suicides.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/take-down-websites-hosting-materials-on-suicide-methods-sc-orders-centre/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "suicide-websites"
+  },
+  {
+    headline: "Haryana: All 16 Nipah test reports negative in Sirsa; one patient's report awaited",
+    blurb: "Sirsa's Chief Medical Officer said all 16 samples sent to the National Institute of Virology tested negative for Nipah, according to an ANI report carried by WebIndia123. A post-mortem report for one person who died is still pending.",
+    source: "WebIndia123",
+    url: "https://news.webindia123.com/news/Articles/Health/20261214/4532505.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "nipah"
+  },
+  {
+    headline: "Rupee closes at 9-month high, emerges as best-performing Asian currency",
+    blurb: "The rupee closed at 92.19 to the dollar, its strongest since March, Business Standard reports. Analysts it cites credit softer commodity prices, expected dollar inflows and the RBI's recent rate hike, though the record November trade deficit trimmed the day's gains.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "rupee"
+  },
+  {
     headline: "India's retail inflation at 6.17%, breaches RBI’s upper limit for second straight month in November",
     blurb: "Official data put November retail inflation at 6.17%, above the Reserve Bank's 6% upper tolerance limit for a second month, The Tribune reports, carrying ANI. Rural inflation, at 6.74%, ran well ahead of urban inflation at 5.46%.",
     source: "The Tribune",
@@ -645,16 +725,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "Haryana ratifies Delimitation Bill linked to women’s quota",
-    blurb: "The Haryana Assembly ratified the amendment on December 11 by 49 votes to 38 after about seven hours of debate, The Hans India reports. Chief Minister Nayab Singh Saini said the Assembly could grow from 90 to 135 seats. Congress members voted against, and there were warnings of possible gerrymandering.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/cities/new-delhi/haryana-ratifies-delimitation-bill-linked-to-womens-quota-1151017",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "delimitation"
-  },
-  {
     headline: "Judge says speech rights not selective, bars DMK MLA Markandayan's arrest before Dec 15",
     blurb: "The Madras High Court on December 12 barred police from arresting DMK MLA G V Markandayan before December 15 while it hears his anticipatory bail plea, DT Next reports. The case concerns remarks he is alleged to have made about MDMK leader Durai Vaiko. Markandayan says he meant no threat.",
     source: "DT Next",
@@ -683,6 +753,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "modi-canada"
+  },
+  {
+    headline: "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
+    blurb: "European Commission President Ursula von der Leyen confirmed the pact will be signed when she meets Prime Minister Modi, expected on 16 December in Brussels, DD India reports, citing ANI. It aims to cut or remove tariffs on more than 90% of goods.",
+    source: "DD India",
+    url: "https://ddindia.co.in/2026/12/eu-india-to-sign-free-trade-agreement-next-week-von-der-leyen-confirms/",
+    category: "world",
+    lean: "state-run",
+    date: "2026-12-12",
+    topic: "india-eu-fta"
   },
   {
     headline: "Rajendra Pal Gautam clarifies Jinnah remark, expresses regret for slip",
@@ -793,16 +873,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-12",
     topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Telangana confirms one more Nipah case, tally rises to seven",
-    blurb: "Telangana reported a seventh confirmed Nipah case on December 12, in a patient already in institutional quarantine in Karimnagar, Telangana Today reports. Of 307 people tested so far, seven were positive, and 579 contacts remain under surveillance. No deaths were reported that day.",
-    source: "Telangana Today",
-    url: "https://telanganatoday.com/nipah-tally-rises-to-seven",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "nipah"
   },
   {
     headline: "India-Bangladesh Ganges water sharing treaty expires without renewal",
@@ -1215,6 +1285,36 @@ const STORIES = [
     topic: "sohrabuddin"
   },
   {
+    headline: "European Union Council Clears India-EU Free Trade Agreement For Signing On 16 December Ahead Of PM Modi's Brussels Visit",
+    blurb: "Citing India's Commerce Ministry, Swarajya reports that the pact gives preferential access to over 99% of Indian exports by value, while India cuts tariffs on some European goods such as cars and medicines and shields sensitive farm sectors. It still needs the European Parliament's consent after signing.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/world/european-union-council-clears-india-eu-free-trade-agreement-for-signing-on-16-december-ahead-of-pm-modis-brussels-visit",
+    category: "world",
+    lean: "right",
+    date: "2026-12-10",
+    topic: "india-eu-fta"
+  },
+  {
+    headline: "EU-India trade pact: Brussels approves historic aggrement, set to be signed on December 16",
+    blurb: "The EU Council has authorised signing and provisional application of the agreement, Business Today reports. Two-way trade is about 180 billion euros a year, and EU exporters are expected to save around 4 billion euros a year in tariffs.",
+    source: "Business Today",
+    url: "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
+    category: "world",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "india-eu-fta"
+  },
+  {
+    headline: "Delhi Cabinet Clears New Excise Policy: How Much More Will You Pay For Liquor?",
+    blurb: "The policy, effective 1 April 2027, could raise liquor prices by up to 20-25% and bring in an estimated Rs 1,000-1,200 crore more a year, Outlook reports. It also sets higher duties on Indian-made spirits and requires billing and barcode scanning for every sale.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/delhi-cabinet-clears-new-excise-policy-how-much-more-will-you-pay-for-liquor",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "delhi-excise"
+  },
+  {
     headline: "Union cabinet approves ratification of UN high seas treaty for conservation of marine biodiversity in international waters",
     blurb: "The Union Cabinet approved ratification of the High Seas Treaty, known as the BBNJ Agreement, which covers marine life in waters beyond national jurisdiction, Newsonair reports. The Ministry of Earth Sciences will coordinate implementation in India.",
     source: "Newsonair",
@@ -1345,16 +1445,6 @@ const STORIES = [
     topic: "ews-quota"
   },
   {
-    headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
-    blurb: "The West Bengal Assembly passed a resolution on December 10 proposing \"Paschimbanga\" as the state's name in all languages, Siasat reports (PTI). Both Trinamool Congress factions, the Congress, the ISF and Left members backed it. Chief Minister Suvendu Adhikari accused the previous TMC government of erasing the state's history and said he expects the Centre to approve the change this time. Members from the BJP, CPI(M) and TMC invoked different historical figures in the debate. The report notes the Assembly's approval alone does not change the state's constitutional name.",
-    source: "Siasat",
-    url: "https://www.siasat.com/bengal-assembly-unanimously-backs-renaming-state-as-paschimbanga-3597993/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "paschim-banga"
-  },
-  {
     headline: "West Bengal assembly passes resolution to rename state to Paschimbanga",
     blurb: "The Week reports that the Mamata Banerjee faction of the TMC backed the December 10 resolution, a change from its earlier preference for \"Bangla\" or \"Bengal\", proposals the Centre did not approve. During the debate TMC MLA Kunal Ghosh raised \"Joy Bangla\" slogans while BJP members chanted \"Jai Paschim Banga\". Chief Minister Suvendu Adhikari recounted the 1947 Partition in his speech. The resolution now goes to the central government for final approval under the Constitution.",
     source: "The Week",
@@ -1453,6 +1543,16 @@ const STORIES = [
     lean: "right",
     date: "2026-12-09",
     topic: "delimitation"
+  },
+  {
+    headline: "New Year shocker for Delhiites: steep rise in liquor prices from April 2027",
+    blurb: "National Herald reports that a single government corporation will replace the four that now run retail liquor sales, and that 75 shops near religious and educational institutions are to be shut.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/new-year-shocker-for-delhiites-steep-rise-in-liquor-prices-from-april-2027",
+    category: "states",
+    lean: "left",
+    date: "2026-12-08",
+    topic: "delhi-excise"
   },
   {
     headline: "Ayodhya: Akhilesh Yadav faces black flag protest; Ram Bhaktas demand apology for 1990 karsevaks firing by Mulayam Singh",
