@@ -5,6 +5,76 @@
 
 const STORIES = [
   {
+    headline: "India's wholesale inflation eases to 11.92% in November: Why fuel and power remain a concern",
+    blurb: "Wholesale price inflation eased to 11.92% in November from 12.29% in October, according to Commerce Ministry data reported by Business Today. Fuel and power inflation slowed but stayed high at 31.22%. The figures are provisional.",
+    source: "Business Today",
+    url: "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "wpi-inflation"
+  },
+  {
+    headline: "Effigies of Udhayanidhi found hanging in Chennai, DMK-Congress tensions escalate",
+    blurb: "The Pioneer reports that over 118 DMK workers were detained during protests after the effigies appeared. Congress rejected allegations against its workers, and Tamil Nadu minister P Viswanathan alleged that DMK cadres staged the incident. MP Manickam Tagore alleged that Udhayanidhi Stalin's supporters attacked his effigy in Pollachi.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/effigies-of-udhayanidhi-found-hanging-in-chennai-dmk-congress-tensions-escalate",
+    category: "states",
+    lean: "right",
+    date: "2026-12-14",
+    topic: "dmk-effigy-row"
+  },
+  {
+    headline: "Udhayanidhi effigies found hanging across Chennai, DMK cadres protest",
+    blurb: "Effigies of Leader of the Opposition Udhayanidhi Stalin appeared at several Chennai spots on 13 December, The News Minute reports. The DMK filed a complaint and cases were registered at three police stations, with no one named at the time of the report. Udhayanidhi asked cadres to stop protesting against Congress, saying its workers were unlikely to be responsible.",
+    source: "The News Minute",
+    url: "https://www.thenewsminute.com/tamil-nadu/udhayanidhi-effigies-found-hanging-across-chennai-dmk-cadres-protest",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "dmk-effigy-row"
+  },
+  {
+    headline: "Amritsar: Farmers allege use of force, say were stopped, detained",
+    blurb: "Police barricaded roads in the Majha region and stopped groups of farmers heading to Chandigarh for a 15 December protest, The Tribune reports. Farmer leader Sarwan Singh Pandher alleges that hundreds were detained and villages raided. The demands include a legal MSP guarantee for five crops and debt relief.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/amritsar/amritsar-farmers-allege-use-of-force-say-were-stopped-detained/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "punjab-farmers"
+  },
+  {
+    headline: "Jinnah row: Pappu Yadav slams BJP’s 'negative' politics, says farmers and youth need answers on development",
+    blurb: "Purnia's Independent MP Pappu Yadav accused the BJP of dwelling on a Congress leader's Jinnah reference while Uttar Pradesh has more pressing issues, The Statesman reports. BJP president Nitin Nabin has accused the Congress of moral decline over the remark.",
+    source: "The Statesman",
+    url: "https://thestatesman.com/india/jinnah-row-pappu-yadav-slams-bjps-negative-politics-says-farmers-and-youth-need-answers-on-development-1503674178.html",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "jinnah-remark"
+  },
+  {
+    headline: "SC sets aside order denying bail to suspended Punjab DIG Bhullar, asks HC to reconsider plea",
+    blurb: "The Supreme Court sent suspended DIG Harcharan Singh Bhullar's bail plea back to the Punjab and Haryana High Court, noting that four key prosecution witnesses have now been examined, ThePrint reports, carrying PTI. The court expressed no view on the merits of the CBI's bribery case against him.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sc-sets-aside-order-denying-bail-to-suspended-punjab-dig-bhullar-asks-hc-to-reconsider-plea/3125916/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "dig-bhullar-bail"
+  },
+  {
+    headline: "SC refuses ex-MP Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
+    blurb: "Former Bihar MP Anand Mohan sought eight more weeks, citing his mother's health, and the Supreme Court told him to surrender first, ThePrint reports, carrying PTI. The court had on 26 November quashed the Bihar government's remission of his life sentence in the 1994 killing of IAS officer G Krishnaiah.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sc-refuses-ex-mp-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/3125908/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "anand-mohan"
+  },
+  {
     headline: "Bengal coal mine blast: Two officials of private firm arrested for negligence, 51 workers feared trapped",
     blurb: "Police have arrested two officials of the private company operating the Chinakuri colliery over alleged negligence, Vartha Bharati reports; the company's owner had not been arrested. Counts differ: a state minister put the number still trapped at 51, while the Eastern Coalfields chairman said 56 people were inside at the time of the blast.",
     source: "Vartha Bharati",
@@ -95,14 +165,14 @@ const STORIES = [
     topic: "asansol-mine-blast"
   },
   {
-    headline: "PM Modi arrives in Miami to attend G20 leaders summit; key bilateral talks, US trade deal on cards",
-    blurb: "Prime Minister Narendra Modi has landed in Miami for the two-day G20 summit, The Tribune reports, carrying ANI. The Ministry of External Affairs said he will hold bilateral meetings, including one with US President Donald Trump. US Secretary of State Marco Rubio has indicated that a trade deal announcement might not be ready at the summit.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/g20-summit/pm-modi-arrives-in-miami-to-attend-g20-leaders-summit-key-bilateral-talks-us-trade-deal-on-cards",
-    category: "world",
+    headline: "'Annapurna Bhandar' aid to reach women from Dec 14, 'Bharosa' scheme to start in Jan: Suvendu",
+    blurb: "Chief Minister Suvendu Adhikari said on 13 December that Annapurna payments would reach accounts from Monday and that a Bharosa scheme for unemployed youth would start in January, with Rs 2,000 for graduates and Rs 1,500 for non-graduates, ThePrint reports, carrying PTI.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/annapurna-bhandar-aid-to-reach-women-from-dec-14-bharosa-scheme-to-start-in-jan-suvendu/3125545/",
+    category: "states",
     lean: "center",
-    date: "2026-12-14",
-    topic: "g20-miami"
+    date: "2026-12-13",
+    topic: "bengal-bharosa"
   },
   {
     headline: "Road rage death sparks protests, market closure in Udaipur city",
@@ -655,16 +725,6 @@ const STORIES = [
     topic: "kg-basin"
   },
   {
-    headline: "Two arrested after woman injured in Abhishek Banerjee's convoy; police book 20 unidentified persons",
-    blurb: "A driver in the Trinamool MP's convoy and a member of his security team were arrested on December 12 over an accident near Joka that injured a woman, PTI reports via ThePrint. Police also registered a suo motu case against at least 20 unidentified people over the attack on the convoy, according to sources. Banerjee blames the BJP and says the state government did not give him adequate security.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/two-arrested-after-woman-injured-in-abhishek-banerjees-convoy-police-book-20-unidentified-persons/3125064/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
     headline: "Govt allows duty-free raw sugar imports without quantity cap under DGFT certificate route until July 31, 2027",
     blurb: "Raw sugar can now be imported duty-free without a quantity limit against DGFT registration certificates until July 31, 2027, ANI reports via The Tribune. A separate tariff rate quota allows up to 10 lakh tonnes duty-free until March 31, 2027. The DGFT has yet to publish the application procedure.",
     source: "The Tribune",
@@ -825,16 +885,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "BJP youth wing protests outside Congress headquarters over the 'Jinnah' remark",
-    blurb: "The Bharatiya Janata Yuva Morcha protested in New Delhi on December 12 and demanded an apology from Rahul Gandhi over Congress leader Rajendra Pal Gautam's reference to Muhammad Ali Jinnah at the Mathura rally, PTI reports via ThePrint. Congress has called the remark 'most unfortunate' and distanced itself, and Gautam has apologised, calling it a slip of the tongue.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/bjp-youth-wing-stages-protest-outside-congress-headquarters-over-jinnah-remark/3124748",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "jinnah-remark"
-  },
-  {
     headline: "India-Canada CEPA Nears Finalisation: PM Modi sets $70bn trade target as Ottawa signals New Delhi as \"trusted partner\"",
     blurb: "Speaking to the diaspora in Toronto, Prime Minister Narendra Modi said the Comprehensive Economic Partnership Agreement was being given its final shape and set a target of CAD 70 billion in trade by 2030, Organiser reports. It says the Modi-Carney meeting in Ottawa is expected to announce the conclusion of negotiations, and India's High Commissioner said formal signing could come next year.",
     source: "Organiser",
@@ -863,16 +913,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "rupee"
-  },
-  {
-    headline: "DMK to hold statewide public meetings today to explain delimitation vote",
-    blurb: "The DMK planned public meetings in district headquarters and major towns on December 12 and 13, News Today reports. Party chief MK Stalin told cadres the DMK backed the amendment only after the Centre accepted a uniform 50% seat increase and kept Tamil Nadu's 7.18% share, taking the state from 39 to 59 Lok Sabha seats. The meetings are meant to answer criticism from Congress and the ruling TVK.",
-    source: "News Today",
-    url: "https://newstodaynet.com/2026/12/12/dmk-to-hold-statewide-public-meetings-today-to-explain-delimitation-vote/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
   },
   {
     headline: "Cal HC declines urgent intervention over Mamata Banerjee remaining stranded: Lawyer",
@@ -1105,16 +1145,6 @@ const STORIES = [
     topic: "sohrabuddin"
   },
   {
-    headline: "Reliance settles the KG Basin gas migration dispute with the Centre through mediation",
-    blurb: "The Supreme Court was told on December 11 that Reliance Industries and the Centre had reached a full and final settlement, The Statesman reports. The dispute arose from ONGC's 2013 allegation that gas from its fields had migrated into Reliance's KG-D6 block and been extracted. Talks between the Centre and BP's exploration unit are still going on.",
-    source: "The Statesman",
-    url: "https://www.thestatesman.com/india/reliance-industries-settles-decade-old-kg-basin-gas-dispute-with-centre-through-mediation-1503673289.html",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "kg-basin"
-  },
-  {
     headline: "Union cabinet approves ratification of UN high seas treaty for conservation of marine biodiversity in international waters",
     blurb: "The Union Cabinet approved ratification of the High Seas Treaty, known as the BBNJ Agreement, which covers marine life in waters beyond national jurisdiction, Newsonair reports. The Ministry of Earth Sciences will coordinate implementation in India.",
     source: "Newsonair",
@@ -1273,6 +1303,16 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-10",
     topic: "paschim-banga"
+  },
+  {
+    headline: "Telangana summit gets Rs 9.70 lakh cr investments, 3 lakh jobs",
+    blurb: "Telangana's three-day global investment summit closed on 9 December with what the state government says are commitments and project launches worth Rs 9.70 lakh crore, Siasat reports. Chief Minister A Revanth Reddy said they would create 3 lakh jobs. These are announced commitments, not money already invested.",
+    source: "Siasat",
+    url: "https://siasat.com/telangana-summit-gets-rs-9-70-lakh-cr-investments-3-lakh-jobs-3597176",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-09",
+    topic: "telangana-summit"
   },
   {
     headline: "Muslim mob attacks officials and police over land for defence park project in Assam",
@@ -1463,25 +1503,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-07",
     topic: "hooch"
-  },
-  {
-    headline: "Congress emerges as single largest party in LAHDC elections, wins 50 seats",
-    blurb: "With counting complete for 97 seats across eight Ladakh hill councils, Congress won 50, independents 23, the BJP 20 and the National Conference 4, News On AIR reports.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/congress-emerges-as-single-largest-party-in-lahdc-elections-wins-50-seats/",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-06",
-    topic: "ladakh-councils"
-  },
-  {
-    headline: "RBI hikes repo rate by 50 basis points; home loan EMIs may rise",
-    blurb: "The Reserve Bank raised the repo rate from 5.5% to 6% on December 4, its biggest increase since September 2022, Deccan Herald reports. Retail inflation was 6.09% in October, above the RBI's upper limit of 6%, and higher loan costs are expected.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/business/rbi-hikes-repo-rate-by-50-bps-home-loan-emis-may-rise-4241880",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-04",
-    topic: "rbi"
   }
 ];
