@@ -7,10 +7,18 @@ const PR = (() => {
     center: "Mainstream/centrist outlet. Does not firmly align with either side, though individual journalists within it can vary widely.",
     "state-run": "Government-funded outlet. Its editorial line is directly influenced by whoever is currently in power."
   };
+  const ICONS = {
+    today:'<path d="M4 5h13v14H6.5A2.5 2.5 0 0 1 4 16.5z"/><path d="M17 8h3v9.5a1.5 1.5 0 0 1-3 0"/><path d="M7 9h7M7 12h7M7 15h4"/>',
+    compare:'<path d="M4 8h14l-3.5-3.5"/><path d="M20 16H6l3.5 3.5"/>',
+    learn:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v14H6.5A2.5 2.5 0 0 0 4 19.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
+    search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>'
+  };
+  // Four main sections. Everything else lives in the footer.
   const NAV = [
-    ['index.html','Home'],['start.html','Start here'],['feed.html','Feed'],['lenses.html','Lenses'],['tracker.html','Tracker'],
-    ['search.html','Search'],['politics101.html','Politics 101'],['about.html','About'],['methodology.html','Methodology'],['profile.html','My reading'],['support.html','Support']
+    ['index.html','Today','today'],['lenses.html','Compare','compare'],['politics101.html','Learn','learn'],['search.html','Search','search']
   ];
+  // pages that belong under one of the four tabs
+  const NAV_PARENT = {'feed.html':'index.html','tracker.html':'lenses.html','start.html':'politics101.html'};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const leanLabel = l => ({left:'LEFT',right:'RIGHT',center:'CENTER','state-run':'STATE-RUN'}[l] || String(l).toUpperCase());
   const fmtDate = d => new Date(d + 'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
@@ -21,11 +29,15 @@ const PR = (() => {
   }
 
   function mountNav(active){
-    const links = NAV.map(([h,t]) => `<a href="${h}"${h===active?' class="active"':''}>${t}</a>`).join('');
+    const cur = NAV_PARENT[active] || active;
+    const icon = k => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[k]}</svg>`;
+    const top = NAV.map(([h,t]) => `<a href="${h}"${h===cur?' class="active" aria-current="page"':''}>${t}</a>`).join('');
+    const tabs = NAV.map(([h,t,k]) => `<a href="${h}"${h===cur?' class="active" aria-current="page"':''}>${icon(k)}<span>${t}</span></a>`).join('');
     document.body.insertAdjacentHTML('afterbegin',
       `<div class="topbar"><div class="wrap"><a class="logo" href="index.html"><img src="icons/logo-mark.svg" alt="" width="37" height="15">The Political <b>Rant</b></a>
-       <button class="menu-btn" id="menuBtn" aria-label="Menu">Menu</button><nav class="navlinks" id="navlinks">${links}</nav></div></div>`);
-    document.getElementById('menuBtn').onclick = () => document.getElementById('navlinks').classList.toggle('open');
+       <nav class="navlinks" aria-label="Main">${top}</nav></div></div>`);
+    document.body.insertAdjacentHTML('beforeend', `<nav class="tabbar" aria-label="Main">${tabs}</nav>`);
+    document.body.classList.add('has-tabbar');
   }
 
   function mountFooter(){
@@ -33,8 +45,8 @@ const PR = (() => {
     el.className = 'site';
     el.innerHTML = `<div class="wrap"><div class="cols">
       <div><h4>What "unfiltered" means here</h4>Every story links to its original source. We don't rewrite reporting or pick a winner between outlets, we show the spread so you can judge the framing yourself. Lean tags are a rough estimate of an outlet's general tendency, not a fact-check of a specific story.<br><br>No ads. No algorithms. Just different views. It's also a place to learn how politics works.</div>
-      <div><h4>Read</h4><a href="start.html">Start here</a><a href="feed.html">The feed</a><a href="lenses.html">Same story, four lenses</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search any story</a><a href="tracker.html">Trackers</a><a href="profile.html">My reading</a></div>
-      <div><h4>The project</h4><a href="politics101.html">Politics 101</a><a href="#" data-tour>Take the quick tour</a><a href="about.html">About us</a><a href="methodology.html">Methodology and corrections</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
+      <div><h4>Read</h4><a href="feed.html">Every story</a><a href="lenses.html">Compare the coverage</a><a href="lenses.html#blindspots">Blindspots</a><a href="tracker.html">Trackers</a><a href="search.html">Search</a><a href="profile.html">My reading</a></div>
+      <div><h4>The project</h4><a href="start.html">Start here</a><a href="politics101.html">Politics 101</a><a href="#" data-tour>Take the quick tour</a><a href="about.html">About us</a><a href="methodology.html">How we label outlets</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact us</a><a href="support.html">Support us</a><span id="installSlot"></span></div>
     </div></div>`;
     document.querySelector('.page').appendChild(el);
   }
