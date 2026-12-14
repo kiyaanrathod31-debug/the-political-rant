@@ -89,20 +89,31 @@
     .lanes{grid-template-columns:1fr} .lane{border-right:0;border-bottom:1px solid var(--rule)}
     .voices,.two,.bs-grid{grid-template-columns:1fr}
   }
+  [hidden]{display:none!important}
+  .lens-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:6px 0 10px}
+  .lens-card{display:block;border:1px solid var(--rule);background:var(--paper-raised);padding:20px 22px 18px;text-decoration:none;transition:border-color .15s}
+  .lens-card:hover{border-color:var(--ink)}
+  .lens-card h3{font-family:var(--display);font-size:21px;line-height:1.15;margin:8px 0 8px;color:var(--ink)}
+  .lens-card p{font-size:14.5px;color:var(--ink-dim);margin-bottom:12px}
+  .lens-card .lcs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .lc{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule);padding:3px 7px;color:var(--ink-dim)}
+  .lc-left{border-color:#3d7ed1;color:#8fb6ec}.lc-right{border-color:var(--red);color:#ff8a6e}
+  .lens-card .go{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);border-bottom:2px solid var(--red)}
+  .back{display:inline-block;margin:26px 0 18px;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
+  @media(max-width:860px){.lens-list{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="page">
 <div class="wrap">
 
-  <header class="head">
+  <header class="head" id="lensHead">
     <p class="eyebrow"><span class="dot">●</span> Compare the coverage</p>
     <h1>Same story,<br><span class="r">four lenses</span></h1>
-    <p class="lead">A headline tells you what happened. The way it's worded tells you who's telling it. Here one event is lined up across the political spectrum, with what everyone agrees on and where they split.</p>
-    <div class="jump"><a class="btn btn-sm" href="#lens">The lenses</a><a class="btn btn-sm" href="#blindspots">Blindspots</a></div>
-    <div id="lensIndex" class="lens-index"></div>
+    <p class="lead">Pick a story to see how left, center, right and state-run outlets each reported it.</p>
   </header>
 
+  <div id="lensList" class="lens-list"></div>
   <section id="lens"></section>
 
   <section class="blk" id="blindspots">
@@ -152,14 +163,39 @@
       <div class="ai-out"></div>
       <p class="caveat">The AI only sees the summaries above, so treat its comparison as a prompt for you to read the originals.</p>
     </div></article>`; };
-  document.getElementById('lens').innerHTML = LENSES.map(renderLens).join('');
-  document.getElementById('lensIndex').innerHTML = LENSES.length > 1 ? '<span>Jump to a story</span>' + LENSES.map(x => `<a href="#lens-${x.id}">${PR.esc(x.title)}</a>`).join('') : '';
+  // ---- list first, one comparison at a time ----
+  const count = (lens, k) => lens.voices.filter(v => v.kind==='outlet' && v.lean===k).length;
+  const chips = lens => ['left','center','right','state-run'].map(k => { const n = count(lens,k); return n ? `<span class="lc lc-${k}">${n} ${PR.leanLabel(k).toLowerCase()}</span>` : ''; }).join('');
+  document.getElementById('lensList').innerHTML = LENSES.map(l => `
+    <a class="lens-card" href="#lens-${l.id}">
+      <span class="eyebrow">${PR.fmtDate(l.date)}</span>
+      <h3>${PR.esc(l.title)}</h3>
+      <p>${PR.esc((l.summary||'').split('. ')[0])}.</p>
+      <span class="lcs">${chips(l)}</span>
+      <span class="go">Compare →</span>
+    </a>`).join('');
+  const listEls = ['lensHead','lensList','blindspots'].map(id => document.getElementById(id));
+  function show(){
+    const id = location.hash.startsWith('#lens-') ? location.hash.slice(6) : null;
+    const i = id ? LENSES.findIndex(l => l.id === id) : -1;
+    const lensEl = document.getElementById('lens');
+    if(i >= 0){
+      listEls.forEach(el => el.hidden = true);
+      lensEl.innerHTML = `<a class="back" href="lenses.html">← All comparisons</a>` + renderLens(LENSES[i], i);
+      lensEl.hidden = false; bindAI(); window.scrollTo(0,0);
+    } else {
+      listEls.forEach(el => el.hidden = false);
+      lensEl.innerHTML = ''; lensEl.hidden = true;
+      if(location.hash === '#blindspots') document.getElementById('blindspots').scrollIntoView();
+    }
+  }
+  window.addEventListener('hashchange', show);
 
   document.getElementById('lens').addEventListener('click', e => {
     const a = e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean, a);
   });
 
-  document.querySelectorAll('.aiBtn').forEach(btn => btn.onclick = async function(){
+  function bindAI(){ document.querySelectorAll('.aiBtn').forEach(btn => btn.onclick = async function(){
     const lens = LENSES[+this.closest('.lens-block').dataset.i];
     const out = this.parentElement.querySelector('.ai-out'); this.disabled = true; out.textContent = 'Reading all the voices…';
     PR.recordAI(lens.voices.filter(v => v.kind==='outlet' && v.lean && v.url).map(v => ({lean:v.lean, url:v.url, title:v.source+': '+(v.line||''), source:v.source, topic:lens.id})), {perLean:true});
@@ -169,7 +205,7 @@
     out.textContent = await PR.callWorker([{role:'user',content:msg}], system);
     PR.aiNote(out);
     this.disabled = false; this.textContent = 'Compare again';
-  });
+  }); }
 
   // ---- blindspots ----
   const byTopic = {};
@@ -187,6 +223,7 @@
     col('right','Only the right covered','the left side of the room is quiet', groups.right, 'Nothing right now.') +
     col('both','Both sides covered','the loudest arguments', groups.both, 'Nothing right now.');
   document.getElementById('bsGrid').addEventListener('click', e => { const a=e.target.closest('a[data-lean]'); if(a) PR.recordRead(a.dataset.lean, a); });
+  show();
 </script>
 <!-- Cloudflare Web Analytics -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ba3ca65bb7c0495792e05fe989eb6983"}'></script>

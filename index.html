@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -40,7 +40,10 @@
   .startnote{margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.03em;color:var(--ink-dim)}
   .startnote a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
   .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .aside-note{position:absolute;font-family:var(--hand);font-size:16px;font-weight:600;color:var(--yellow);transform:rotate(-4deg);line-height:1;letter-spacing:.02em}
+  .note-wrap{position:relative;padding-top:6px}
+  .aside-note{position:absolute;top:-40px;left:-8px;display:flex;align-items:flex-end;gap:2px;font-family:'Crimson Text',Georgia,serif;font-style:italic;font-weight:600;font-size:23px;color:var(--yellow);transform:rotate(-3deg);line-height:1;letter-spacing:0;white-space:nowrap}
+  .today .lean-center{color:#6b675d}
+  .aside-note svg{width:34px;height:30px;margin-bottom:-14px;flex:none}
   .today{padding:26px 24px 64px}
   .today .eyebrow{color:#6b675d}
   .today h3{font-family:var(--display);font-size:22px;line-height:1.15;margin:10px 0 12px}
@@ -105,99 +108,62 @@
   .note p{font-size:15.5px;margin-bottom:12px;color:#2c2a26}
   .note .sign{font-family:var(--hand);font-size:17px;font-weight:600;color:var(--red);display:inline-block;margin-top:6px}
 
+  .hero{padding:40px 0 10px}
+  .home-title{font-family:var(--display);font-size:clamp(44px,8vw,96px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+  .topnews{padding-top:26px}
+  .topnews .fresh{margin:14px 0 26px}
+  .fresh a{grid-template-columns:90px 1fr auto}
   @media(max-width:860px){
+    .hero{padding:26px 0 0}
+    .hero .sub{font-size:16.5px;margin:14px 0 6px}
+    .fresh a{grid-template-columns:1fr auto;gap:10px}
+    .fresh .when{grid-column:1/-1;margin-bottom:-6px}
     .hero-grid,.bigstory,.two,.duo{grid-template-columns:1fr}
     .bigstory .l{border-right:0;border-bottom:2px solid var(--ink)}
     .steps{grid-template-columns:1fr}
     .tools{grid-template-columns:1fr}
     .tool{border-right:0!important;border-bottom:1px solid var(--rule)!important}
-    .aside-note{display:none}
+    .hero-grid{gap:0}
+    .note-wrap{padding-top:40px;margin:18px 0 0}
+    .aside-note{top:4px;left:4px}
     .fresh a{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body>
 <div class="page">
-
-  <div class="ticker" aria-label="Latest headlines"><div class="ticker-track" id="ticker"></div></div>
-
   <header class="hero">
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow greet" id="greet"></p>
-        <h1 class="big">The<br>Political<br><span class="rant scribble">Rant</span></h1>
-        <p class="sub">India's politics, <b>from every side of the room.</b> Read the left, the right and the middle side by side, with no algorithm deciding what you see, and learn how politics works while you do.</p>
-        <div class="cta">
-          <a class="btn solid" href="feed.html">Read today's feed →</a>
-          <a class="btn" href="lenses.html">One story, four lenses</a>
-        </div>
-        <p class="startnote">New here? <a href="start.html">Start here: a 10-minute guide</a> or <a href="#" data-tour>take the quick tour</a>.</p>
+        <h1 class="home-title">The Political <span class="rant scribble">Rant</span></h1>
+        <p class="sub">India's political news from the left, the right and the middle, side by side. Every story links to its source.</p>
       </div>
-      <div style="position:relative">
-        <span class="aside-note" style="top:-34px;left:-26px">Fresh tonight ↓</span>
+      <div class="note-wrap">
+        <span class="aside-note">Fresh tonight<svg viewBox="0 0 34 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6c11-3 20 2 22 16"/><path d="M19 17l6 7 5-8"/></svg></span>
         <div class="scrap today tilt-r" id="today"></div>
       </div>
     </div>
   </header>
-
   <main class="wrap">
+    <section class="topnews">
+      <h2 class="sec">The <span class="mark">latest</span></h2>
+      <div class="fresh" id="fresh"></div>
+      <a class="btn solid" id="allBtn" href="feed.html">See every story →</a>
+    </section>
 
     <section class="blk reveal">
-      <div class="sec-head"><h2 class="sec">The big one <span class="mark">right now</span></h2><span class="hand">Tracked state by state →</span></div>
+      <h2 class="sec" style="margin-bottom:22px">The big one <span class="mark">right now</span></h2>
       <div class="bigstory">
         <div class="l" id="bigL"></div>
         <div class="r" id="bigR"></div>
       </div>
     </section>
-
-    <section class="blk reveal">
-      <div class="sec-head"><h2 class="sec">How this works</h2><span class="hand">No algorithms. Just different views.</span></div>
-      <div class="steps">
-        <div class="step"><div class="no">1</div><h3>Read every side</h3><p>Every headline is tagged left, right, center or state-run, so you always know whose voice you're hearing.</p></div>
-        <div class="step"><div class="no">2</div><h3>Put them side by side</h3><p>The Lenses page lines up one story across outlets and shows what everyone agrees on and where they split.</p></div>
-        <div class="step"><div class="no">3</div><h3>Learn as you read</h3><p>Lost on a term like Article 368? Every story has an AI explainer, and Politics 101 teaches the basics from scratch.</p></div>
-      </div>
-      <p style="margin-top:18px;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase"><a href="methodology.html" style="border-bottom:1px solid var(--red);text-decoration:none">How we label outlets, build comparisons and fix mistakes →</a></p>
-    </section>
-
-    <section class="blk reveal">
-      <div class="sec-head"><h2 class="sec">What's in the room</h2></div>
-      <div class="tools">
-        <a class="tool" href="lenses.html"><span class="tag">New · 01</span><span class="arrow">→</span><h3>Same story, four lenses</h3><p>One event, the left, center, right and government voices lined up next to each other.</p><span class="stamp new">new</span></a>
-        <a class="tool" href="lenses.html#blindspots"><span class="tag">New · 02</span><span class="arrow">→</span><h3>Blindspots</h3><p>Stories only one side of the spectrum is covering in our feed.</p><span class="stamp new">new</span></a>
-        <a class="tool" href="tracker.html"><span class="tag">New · 03</span><span class="arrow">→</span><h3>Trackers</h3><p>The delimitation ratification map, the Parliament countdown and court dates to watch.</p><span class="stamp new">new</span></a>
-        <a class="tool" href="feed.html"><span class="tag">Daily</span><span class="arrow">→</span><h3>The feed</h3><p>Search it, filter by outlet lean, share any story as a card, explain it like you're 15.</p></a>
-        <a class="tool" href="politics101.html"><span class="tag">Learn</span><span class="arrow">→</span><h3>Politics 101</h3><p>How the system works, in plain language, with a chatbot that answers your follow-ups.</p></a>
-        <a class="tool" href="#diet"><span class="tag">New · 04</span><span class="arrow">↓</span><h3>Your reading diet</h3><p>A private bar that shows how left, right and center your reading really is.</p><span class="stamp new">new</span></a>
-      </div>
-    </section>
-
-    <section class="blk reveal">
-      <div class="sec-head"><h2 class="sec">Fresh off the desk</h2><a class="btn btn-sm" href="feed.html">All stories →</a></div>
-      <div class="fresh" id="fresh"></div>
-    </section>
-
-    <section class="blk reveal" id="diet">
-      <div class="two">
-        <div>
-          <h2 class="sec" style="margin-bottom:8px">Your reading <span class="mark">diet</span></h2>
-          <p class="eyebrow" style="margin-bottom:18px">Stays on your device. Nobody sees it, not even us.</p>
-          <div class="card-plain"><div id="dietBox"></div><button class="btn btn-sm" style="margin-top:16px" id="resetDiet">Reset</button> <a class="btn btn-sm" style="margin-top:16px" href="profile.html">See your full reading profile →</a></div>
-        </div>
-        <div class="scrap note tilt-l">
-          <p class="eyebrow" style="color:#6b675d;margin-bottom:8px">A note from the desk</p>
-          <h3>Why this exists</h3>
-          <p>I got tired of seeing one version of every story. A headline reads one way on one channel and the opposite on another, and both feel true by the time they reach the family WhatsApp group.</p>
-          <p>So this is my attempt: show everything, tag who said it, put it side by side, and let people decide. No ads, no algorithms, no one paying for a nicer headline, just different views. It's also meant to be a place where you learn how politics works while you follow the news. If I get something wrong, tell me.</p>
-          <span class="sign">— The person behind the Rant</span>
-        </div>
-      </div>
-    </section>
-
   </main>
 </div>
 
 <script src="stories.js"></script>
+<script src="lenses.js"></script>
 <script src="tracker.js"></script>
 <script src="site.js"></script>
 <script src="guide.js"></script>
@@ -214,19 +180,6 @@
   const part = h < 5 ? 'Late night' : h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
   document.getElementById('greet').innerHTML = `<span style="color:var(--red)">●</span> ${part}, India. Here's what everyone is arguing about.`;
 
-  // ticker
-  const tk = events.slice(0,10).map(s => `<a href="feed.html"><em>${PR.leanLabel(s.lean)}</em>${PR.esc(s.headline)}</a>`).join('');
-  document.getElementById('ticker').innerHTML = tk + tk;
-
-  // story of the day
-  const lead = stories.find(s => /^Delimitation amendment clears/.test(s.headline)) || stories[0];
-  document.getElementById('today').innerHTML = `
-    <p class="eyebrow">Tonight's lead · ${PR.fmtDate(lead.date)}</p>
-    <h3>${PR.esc(lead.headline)}</h3>
-    <p>${PR.esc(lead.blurb.split('. ')[0])}.</p>
-    <div class="meta"><span>${PR.esc(lead.source)}</span>${PR.leanBadge(lead.lean)}</div>
-    <a class="go" href="lenses.html">See it from four sides →</a>`;
-
   // big story + meter
   const ratified = Object.values(TRACKER.states).filter(x => x.s==='ratified').length;
   document.getElementById('bigL').innerHTML = `
@@ -241,8 +194,20 @@
     <p class="meter-cap">${ratified >= TRACKER.needed ? 'Threshold crossed on 10 Dec, still counting' : 'Still counting'} · updated ${TRACKER.updated}</p>`;
   setTimeout(() => document.getElementById('mfill').style.width = Math.min(100, ratified/TRACKER.needed*100) + '%', 400);
 
+  // tonight's lead: the most-reported of the newest events (the big tracked story has its own section below)
+  const BIG_TOPIC = 'delimitation';
+  const lead = events.slice(0,10).filter(e => e.topic !== BIG_TOPIC).sort((a,b) => b.more - a.more)[0] || events[0];
+  const lens = (typeof LENSES !== 'undefined') && LENSES.find(l => l.id === lead.topic);
+  document.getElementById('today').innerHTML = `
+    <p class="eyebrow">Tonight's lead · ${PR.fmtDate(lead.date)}</p>
+    <h3>${PR.esc(lead.headline)}</h3>
+    <p>${PR.esc(lead.blurb.split('. ')[0].replace(/\.$/,''))}.</p>
+    <div class="meta"><span>${PR.esc(lead.source)}${lead.more ? ' + ' + lead.more + ' more' : ''}</span>${PR.leanBadge(lead.lean)}</div>
+    ${lens ? `<a class="go" href="lenses.html#lens-${lens.id}">See how each side covered it →</a>`
+           : `<a class="go" href="${lead.url}" target="_blank" rel="noopener noreferrer">Read on ${PR.esc(lead.source)} →</a>`}`;
+
   // fresh
-  document.getElementById('fresh').innerHTML = events.slice(0,6).map(s => `
+  document.getElementById('fresh').innerHTML = events.filter(e => e !== lead).slice(0,6).map(s => `
     <a href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
       <span class="when">${PR.fmtDate(s.date)}</span>
       <div><h4>${PR.esc(s.headline)}</h4><div class="src">${PR.esc(s.source)} · ${PR.esc(s.category)}${s.more ? ' · +' + s.more + ' more report' + (s.more===1?'':'s') : ''}</div></div>
@@ -252,10 +217,6 @@
     const a = e.target.closest('a[data-lean]'); if(a && !e.target.closest('[data-leantip]')) PR.recordRead(a.dataset.lean, a);
   });
 
-  // diet
-  const dietBox = document.getElementById('dietBox');
-  dietBox.innerHTML = PR.dietHTML();
-  document.getElementById('resetDiet').onclick = () => { PR.resetDiet(); dietBox.innerHTML = PR.dietHTML(); };
 </script>
 <!-- Cloudflare Web Analytics -->
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ba3ca65bb7c0495792e05fe989eb6983"}'></script>
