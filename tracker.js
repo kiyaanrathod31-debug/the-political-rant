@@ -2,7 +2,7 @@
 // TRACKER DATA — edit by hand as things change
 // ============================================================
 const TRACKER = {
-  updated: "12 Dec 2026",
+  updated: "14 Dec 2026",
   needed: 14,
   states: {
     // status: ratified | scheduled | rejected | undecided | unknown
@@ -19,7 +19,7 @@ const TRACKER = {
     TR:{n:"Tripura",s:"ratified",d:"11 Dec",note:"Resolution moved by CM Manik Saha."}, UP:{n:"Uttar Pradesh",s:"ratified",d:"12 Dec",note:"Voice vote after an SP walkout. SP MLA Swami Omvesh voted in favour."},
     KL:{n:"Kerala",s:"rejected",d:"",note:"Assembly rejected the resolution. Backed by both the UDF and the LDF."},
     TN:{n:"Tamil Nadu",s:"undecided",d:"",note:"No special session proposed. TVK government has not announced a stand, DMK backed the Bills after two written assurances."},
-    HP:{n:"Himachal Pradesh",s:"unknown"}, JH:{n:"Jharkhand",s:"unknown"}, KA:{n:"Karnataka",s:"unknown"}, PB:{n:"Punjab",s:"unknown"}, TG:{n:"Telangana",s:"unknown"}
+    HP:{n:"Himachal Pradesh",s:"unknown"}, JH:{n:"Jharkhand",s:"unknown"}, KA:{n:"Karnataka",s:"scheduled",d:"21 Dec",note:"Special session on 21 and 22 December to take up a resolution on delimitation. CM Shivakumar has said the state opposes delimitation as it would hurt southern states, but supports women's reservation."}, PB:{n:"Punjab",s:"unknown"}, TG:{n:"Telangana",s:"unknown"}
   },
   // tile-grid positions [col,row]
   grid:{HP:[3,0],UK:[4,0],PB:[2,1],HR:[3,1],UP:[4,1],BR:[5,1],SK:[6,1],AR:[8,1],
@@ -28,6 +28,7 @@ const TRACKER = {
         GA:[2,4],KA:[3,4],TG:[4,4],AP:[5,4],TR:[7,4],MZ:[8,4],KL:[3,5],TN:[4,5]},
   assent: "President Droupadi Murmu gave assent on 12 December and the Centre issued the gazette notification the same day, IANS reports. A Delimitation Commission is expected to be notified later this month. Delhi also voted to ratify on 11 Dec, but as a Union Territory it does not count.",
   watch: [
+    {title:"Karnataka special session on delimitation", date:"2026-12-21", end:"2026-12-22", note:"Both Houses meet in Bengaluru."},
     {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Runs 21 to 30 December."},
     {title:"Supreme Court: CEC and Election Commissioners appointment law", date:"2027-01-19", note:"A five-judge bench is hearing the challenge to the 2023 law."},
     {title:"Foreign Secretary changes", date:"2026-12-30", note:"Pavan Kapoor takes over from Vikram Misri."}

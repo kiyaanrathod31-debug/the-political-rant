@@ -5,9 +5,30 @@
 // ============================================================
 const LENSES = [
  {
+  id: "rajasthan-ucc",
+  title: "Rajasthan's Uniform Civil Code bill",
+  date: "2026-12-14",
+  summary: "On 14 December the Rajasthan Assembly passed a Uniform Civil Code bill covering marriage, divorce, inheritance and live-in relationships, after Congress walked out. Here is how different voices described it.",
+  agree: [
+    "The Assembly passed the bill on 14 December and Congress was not present for the vote.",
+    "It covers marriage, divorce, inheritance and live-in relationships, which must be registered.",
+    "Scheduled Tribes are exempted."
+  ],
+  split: [
+    {q: "A common law, or an intrusion?", a: "Organiser's headline presents it as a push for 'one law for all'. Congress, as ETV Bharat reports, calls it interference with personal freedom that was rushed without enough consultation."},
+    {q: "What about privacy and religious practice?", a: "The Rajasthan Muslim Alliance objected to live-in details going to police and to penalties for customary divorce, citing constitutional guarantees."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'Rajasthan passes Uniform Civil Code bill'. Reports the main provisions and the Congress walkout over a separate law-and-order demand.", url:"https://scroll.in/latest/1097740/rajasthan-passes-uniform-civil-code-bill"},
+    {kind:"outlet", lean:"right", source:"Organiser", line:"Headline: 'Rajasthan passes Uniform Civil Code Bill, 2026: CM Bhajanlal Sharma pushes one law for all as UCC momentum gathers pace'.", url:"https://organiser.org/2026/12/14/432538/bharat/rajasthan/rajasthan-passes-uniform-civil-code-bill-2026-cm-bhajanlal-sharma-pushes-one-law-for-all-as-ucc-momentum-gathers-pace/"},
+    {kind:"actor", voice:"Congress", source:"ETV Bharat", line:"Boycotted the vote and questioned compulsory live-in registration, the penalties and the exclusion of tribal communities.", url:"https://www.etvbharat.com/en/state/rajasthan-assembly-clears-ucc-bill-amid-opposition-protest-heres-what-the-legislation-proposes-enn26121403315"},
+    {kind:"actor", voice:"Rajasthan Muslim Alliance", source:"Siasat", line:"Asked on 13 December for the bill to be sent to a select committee for wider consultation.", url:"https://siasat.com/rajasthan-muslim-alliance-flags-concerns-over-ucc-bill-to-cm-3600407"}
+  ]
+ },
+ {
   id: "delimitation",
   title: "The delimitation and women's reservation amendment",
-  date: "2026-12-13",
+  date: "2026-12-14",
   summary: "Parliament passed the Constitution (132nd) Amendment, which expands the Lok Sabha, reserves seats for women and freezes each state's share of seats. States ratified it and the President gave assent on 12 December. Here is how different voices describe the same moment.",
   agree: [
     "Parliament passed it: Lok Sabha 363 to 166 on 1 December, Rajya Sabha with 177 votes in favour on 3 December.",
@@ -43,6 +64,7 @@ const LENSES = [
     {kind:"actor", voice:"The government", source:"India TV, 16 April", line:"Amit Shah said delimitation will benefit southern states and shared a state-wise seat breakdown (the earlier 131st Amendment attempt, which failed 298 to 230).", url:"https://www.indiatvnews.com/news/india/amit-shah-says-delimitation-will-benefit-southern-states-shares-state-wise-seat-breakdown-amid-debate-on-women-reservation-bill-latest-updates-2026-04-16-1037781"},
     {kind:"actor", voice:"Kerala", source:"The Tribune", line:"The Assembly rejected the resolution. The ruling UDF and the opposition LDF both backed rejection.", url:"https://www.tribuneindia.com/news/india/delimitation-bill-clears-14-state-ratification-test/"},
     {kind:"actor", voice:"Opposition in BJP-ruled states", source:"ETV Bharat", line:"In Gujarat AAP opposed and Congress MLAs walked out. In Odisha Congress walked out and the BJD was absent.", url:"https://www.etvbharat.com/en/bharat/10-states-ratify-constitution-amendment-bill-gujarat-holds-special-session-chhattisgarh-passes-it-enn26121001212"},
+    {kind:"actor", voice:"Karnataka government", source:"Sahil Online, 12 December", line:"CM DK Shivakumar said the state opposes delimitation because it would hurt southern states but supports women's reservation, and announced a special session.", url:"https://sahilonline.org/karnataka-to-hold-special-legislature-session-on-delimitation-bill-cm-shivakumar"},
     {kind:"actor", voice:"Tamil Nadu parties", source:"DT Next", line:"DMK leader MK Stalin said his party backed the Bills after securing two written assurances. The TVK government has not announced a decision.", url:"https://www.dtnext.in/news/tamilnadu/delimitation-bill-nda-states-sprint-tamil-nadu-says-no-word-from-centre"}
   ]
  },
