@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Over 160 IndiGo flights cancelled as Microsoft outage disrupts airline systems",
+    blurb: "A Microsoft Azure outage disrupted IndiGo's booking and check-in systems, and the airline's website listed 166 cancelled flights as of 7.40 am on Monday, Scroll reports. IndiGo said by 7 am that its systems were running and services were stabilising. The Civil Aviation Ministry asked passengers to check flight status before leaving for the airport.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097726/over-160-indigo-flights-cancelled-as-microsoft-outage-disrupts-airline-systems",
+    category: "national",
+    lean: "left",
+    date: "2026-12-14",
+    topic: "indigo-outage"
+  },
+  {
+    headline: "Two dead, 48 trapped as families keep vigil outside Bengal colliery",
+    blurb: "Two of five workers brought out on Sunday night from the Chinakuri No 3 colliery near Asansol died and 48 remained trapped, National Herald reports. Damage to the ventilation fan held rescuers back until it was restored on Monday morning, after which teams pushed further into the mine. Families were waiting outside for news.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/two-dead-48-trapped-as-families-keep-vigil-outside-bengal-colliery",
+    category: "states",
+    lean: "left",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
     headline: "Suvendu takes stock of rescue operation at Bengal coal mine, directs round-the-clock efforts",
     blurb: "After a blast at Eastern Coalfields' Chinakuri No 3 colliery near Asansol on Sunday evening, ThePrint reports, carrying PTI, preliminary figures showed one worker dead, about 48 feared trapped and four rescued with burn injuries. Chief Minister Suvendu Adhikari directed that rescue work continue overnight, and NDRF teams have joined. The situation inside the mine remained unclear and the figures may change.",
     source: "ThePrint",
@@ -23,6 +43,46 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "g20-miami"
+  },
+  {
+    headline: "PM Modi to arrive in Miami tonight on third leg of four-nation tour",
+    blurb: "News On AIR, the public broadcaster's news service, reports that Modi's G20 programme includes speaking at three summit sessions and first-day bilateral meetings with German Chancellor Friedrich Merz, British Prime Minister Andy Burnham and Japanese Prime Minister Sanae Takaichi.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/pm-modi-to-arrive-in-miami-tonight-on-third-leg-of-four-nation-tour/",
+    category: "world",
+    lean: "state-run",
+    date: "2026-12-13",
+    topic: "g20-miami"
+  },
+  {
+    headline: "40 arrested, 46 detained over attack on officials in Assam's Nellie",
+    blurb: "Police have arrested 40 people and detained 46 others over the 8 December attack on officials discussing land acquisition for a proposed defence park at Nellie in Morigaon district, ThePrint reports, carrying PTI. Several police personnel were injured. The state Cabinet had approved about 6,000 bighas for the park in November.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/40-arrested-46-detained-over-attack-on-officials-in-assams-nellie/3125665/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "nellie-defence-park"
+  },
+  {
+    headline: "Udaipur tense after youth's road rage murder, prohibitory orders imposed",
+    blurb: "Alongside the curbs on gatherings, National Herald reports that shops linked to the Waqf Board were reportedly set on fire and that there were reports of a Muslim man being assaulted and an elderly man attacked during the protests, in which Hindu organisations took part. The victim's family had refused to accept the body, seeking demolition of the accused's houses, compensation and a government job.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/udaipur-violence-youth-murder-road-rage-protests",
+    category: "states",
+    lean: "left",
+    date: "2026-12-13",
+    topic: "udaipur-violence"
+  },
+  {
+    headline: "Violent protests rock Udaipur city after murder; prohibitory orders clamped, mobile internet suspended",
+    blurb: "ThePrint, carrying PTI, reports arson, stone-pelting and police lathicharge in Udaipur on Sunday after a 20-year-old autorickshaw driver was killed following a road dispute. Police arrested four adults and detained a minor, and mobile internet was suspended in 12 police station areas until Monday evening. Opposition leaders criticised the state government over law and order.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/violent-protests-rock-udaipur-city-after-murder-prohibitory-orders-clamped-mobile-internet-suspended/3125625/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "udaipur-violence"
   },
   {
     headline: "Major Explosion At Chinakuri Colliery In Asansol; Several Workers Seriously Injured",
@@ -413,6 +473,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "modi-canada"
+  },
+  {
+    headline: "Akhilesh Yadav Has Visited the Ram Temple, But Can he Hold the Muslim-Dalit-OBC Coalition together?",
+    blurb: "An analysis in The Wire argues that Akhilesh Yadav's first Ram temple visit blunts a BJP line of attack, but that his harder task before the 2027 Uttar Pradesh election is to reassure Muslim voters and widen support among Dalits and non-Yadav OBCs through candidate selection and party posts.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/akhilesh-yadav-has-visited-the-ram-temple-but-can-he-hold-the-muslim-dalit-obc-coalition-together",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "akhilesh-ayodhya"
   },
   {
     headline: "Prashant Kishor says he is open to forming an alliance with Congress in Bihar",
@@ -845,6 +915,16 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
+    headline: "Congress backs Nellie eviction; demands compensation for affected Indian citizens",
+    blurb: "A Congress delegation that visited Nellie said it does not object to removing encroachments from government land but wants fair compensation and rehabilitation for affected Indian citizens, The Assam Tribune reports. A delegation member alleged a possible third-party role in the violence and sought an inquiry. Residents have said ancestral farmland is being taken without adequate consultation.",
+    source: "The Assam Tribune",
+    url: "https://assamtribune.com/assam/congress-backs-nellie-eviction-demands-compensation-for-affected-indian-citizens-1623836",
+    category: "states",
+    lean: "center",
+    date: "2026-12-11",
+    topic: "nellie-defence-park"
+  },
+  {
     headline: "India, Czech Republic elevate ties to strategic partnership, set 5-year goal to triple bilateral trade",
     blurb: "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis raised ties to a strategic partnership in Prague and set a goal of tripling annual trade, now over $4 billion, in five years, Deccan Herald reports. Seven agreements were signed, covering areas including nuclear energy and defence.",
     source: "Deccan Herald",
@@ -1165,6 +1245,16 @@ const STORIES = [
     topic: "paschim-banga"
   },
   {
+    headline: "Muslim mob attacks officials and police over land for defence park project in Assam",
+    blurb: "OpIndia reports that at least ten police and civil staff were injured and government vehicles damaged, and that police said preliminary findings suggest the attack was planned. Residents told officials they have lived there for decades without land titles and do not want to move; the local minister said alternative land had been identified.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/assam-nellie-defence-park-muslim-mob-attack-officials-police/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-09",
+    topic: "nellie-defence-park"
+  },
+  {
     headline: "Cabinet approves Rs 8,873 crore Sagarmala 2.0 scheme to add 160 MTPA port capacity",
     blurb: "The Union Cabinet approved a 10-year, Rs 8,872.85 crore second phase of the Sagarmala port programme, ANI reports via The Tribune. The government expects it to add about 160 million tonnes a year of port capacity.",
     source: "The Tribune",
@@ -1223,6 +1313,26 @@ const STORIES = [
     lean: "right",
     date: "2026-12-09",
     topic: "delimitation"
+  },
+  {
+    headline: "Ayodhya: Akhilesh Yadav faces black flag protest; Ram Bhaktas demand apology for 1990 karsevaks firing by Mulayam Singh",
+    blurb: "Organiser reports black-flag protests by seers and temple supporters during the visit, with demands that Akhilesh Yadav apologise for the 1990 police firing on kar sevaks under his father's government. It reports scuffles with police, stone-throwing and damaged cars, and frames the visit as a move ahead of the 2027 election.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/08/431488/bharat/ayodhya-akhilesh-yadav-faces-black-flag-protest-ram-bhaktas-demand-apology-for-1990-karsevaks-firing-by-mulayam-singh/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-08",
+    topic: "akhilesh-ayodhya"
+  },
+  {
+    headline: "BJP slams Akhilesh Yadav's Ayodhya visit, says SP-Congress driven by electoral compulsions",
+    blurb: "After the SP chief and MP Dimple Yadav prayed at the Ram temple and Hanumangarhi, BJP MP Sudhanshu Trivedi alleged the visit was driven by politics rather than faith, Deccan Herald reports, carrying PTI. He also criticised Rahul Gandhi's planned visit to Mathura.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/uttar-pradesh/bjp-slams-akhilesh-yadavs-ayodhya-visit-says-sp-congress-driven-by-electoral-compulsions-4246336",
+    category: "states",
+    lean: "center",
+    date: "2026-12-08",
+    topic: "akhilesh-ayodhya"
   },
   {
     headline: "Maharashtra Govt Temporarily Halts Shaktipeeth Expressway Land Acquisition Across 90 Km In Sangli And Kolhapur",
