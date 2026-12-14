@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Suvendu takes stock of rescue operation at Bengal coal mine, directs round-the-clock efforts",
+    blurb: "After a blast at Eastern Coalfields' Chinakuri No 3 colliery near Asansol on Sunday evening, ThePrint reports, carrying PTI, preliminary figures showed one worker dead, about 48 feared trapped and four rescued with burn injuries. Chief Minister Suvendu Adhikari directed that rescue work continue overnight, and NDRF teams have joined. The situation inside the mine remained unclear and the figures may change.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/suvendu-takes-stock-of-rescue-operation-at-bengal-coal-mine-directs-round-the-clock-efforts/3125686/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
     headline: "PM Modi arrives in Miami to attend G20 leaders summit; key bilateral talks, US trade deal on cards",
     blurb: "Prime Minister Narendra Modi has landed in Miami for the two-day G20 summit, The Tribune reports, carrying ANI. The Ministry of External Affairs said he will hold bilateral meetings, including one with US President Donald Trump. US Secretary of State Marco Rubio has indicated that a trade deal announcement might not be ready at the summit.",
     source: "The Tribune",
@@ -13,6 +23,26 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "g20-miami"
+  },
+  {
+    headline: "Major Explosion At Chinakuri Colliery In Asansol; Several Workers Seriously Injured",
+    blurb: "Local workers allege that safety rules, including precautions for detecting gas, were ignored at the colliery, where ETV Bharat reports coal extraction is run by a private firm. These claims have not been verified. Preliminary information suggests blasting material may have come into contact with methane; the cause is yet to be established.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/major-explosion-at-chinakuri-colliery-in-asansol-several-workers-seriously-injured-enn26121305741",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Sri Lanka President Dissanayake to be Republic Day 2027 chief guest",
+    blurb: "Sri Lankan President Anura Kumara Dissanayake has accepted an invitation to be chief guest at India's Republic Day on 26 January 2027, The Week reports, citing a Sunday Times (Sri Lanka) report that relied on sources. It would be the first time since 2014 that a leader from India's immediate neighbourhood has been invited for the role, the report says.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/13/sri-lanka-president-dissanayake-to-be-republic-day-2027-chief-guest.html",
+    category: "world",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "republic-day-guest"
   },
   {
     headline: "Tamil Nadu CM Vijay Returns From Norway After 2026 Nobel Prize Ceremony, Investment Talks",
