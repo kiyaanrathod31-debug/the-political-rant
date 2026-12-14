@@ -5,6 +5,136 @@
 
 const STORIES = [
   {
+    headline: "India's retail inflation at 6.17%, breaches RBI’s upper limit for second straight month in November",
+    blurb: "Official data put November retail inflation at 6.17%, above the Reserve Bank's 6% upper tolerance limit for a second month, The Tribune reports, carrying ANI. Rural inflation, at 6.74%, ran well ahead of urban inflation at 5.46%.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "cpi-inflation"
+  },
+  {
+    headline: "India's retail inflation rises to 6.17% in November, food inflation at 9.04%",
+    blurb: "Food inflation edged up to 9.04% from 8.94% in October, DD News reports from Statistics Ministry data. Onion prices were up about 118% on a year earlier, garlic about 66% and sugar about 33%, while tomatoes and potatoes were cheaper.",
+    source: "DD News",
+    url: "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-14",
+    topic: "cpi-inflation"
+  },
+  {
+    headline: "India's exports up 11 percent to USD 42.08 billion in November",
+    blurb: "Goods exports rose 11.2% from a year earlier, but imports jumped 45.64% to $91.71 billion, widening the trade deficit to $49.63 billion, DD News reports. The Commerce Secretary attributed the import rise to more crude oil, gold and electronics.",
+    source: "DD News",
+    url: "https://ddnews.gov.in/en/indias-exports-up-11-percent-to-usd-42-08-billion-in-november/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-14",
+    topic: "trade-deficit"
+  },
+  {
+    headline: "'Show restraint, maturity': Calcutta HC tells Abhishek Banerjee over judiciary remarks",
+    blurb: "Hearing a suo motu contempt case over the Trinamool MP's alleged derogatory remarks about the judiciary, a bench led by Chief Justice Ravindra V Ghuge asked him to show restraint, The Tribune reports, carrying PTI. It will examine material submitted by the state government; the next hearing is on January 18.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/show-restraint-maturity-calcutta-hc-tells-abhishek-banerjee-over-judiciary-remarks/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "abhishek-contempt"
+  },
+  {
+    headline: "Calcutta HC asks Abhishek Banerjee to show restraint in remarks on judiciary",
+    blurb: "National Herald reports that the bench asked how Banerjee could criticise the court while seeking relief from it. His lawyers said he had not received the show-cause notice and that the exact remarks should be heard before contempt proceedings go further.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/calcutta-high-court-asks-abhishek-banerjee-to-show-restraint-in-remarks-on-judiciary",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-14",
+    topic: "abhishek-contempt"
+  },
+  {
+    headline: "'We don't see any urgency': Supreme Court on Abhishek Banerjee's plea for security, asks why he cannot approach High Court",
+    blurb: "The Supreme Court agreed to examine Banerjee's plea but did not list it for Tuesday, Deccan Herald reports. His counsel said his security had been cut from Z+ to the X category and that he was attacked twice last weekend.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/we-dont-see-any-urgency-supreme-court-on-abhishek-banerjees-plea-for-security-asks-why-he-cannot-approach-high-court-4253383",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Bengal mine blast: Anger over police action amidst slow rescue, CM at site",
+    blurb: "Police used a lathicharge and detained several people as relatives confronted them over the pace of the Chinakuri rescue, National Herald reports; police say protesters threw bricks and vandalised a help desk. Counts of the trapped differ, with the Chief Minister telling the Assembly 57.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/bengal-chinakuri-coal-mine-blast-asansol-kulti-lathicharge-workers-trapped",
+    category: "states",
+    lean: "left",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Families spend sleepless night outside Bengal colliery as 48 workers remain trapped underground",
+    blurb: "In an early Monday report, The Pioneer, with PTI inputs, said 82 workers were on duty when the blast hit and relatives waited overnight for word of those below. A damaged ventilation fan had limited how far rescuers could go on Sunday night.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/chinakuri-colliery-48-workers-trapped-rescue-operation",
+    category: "states",
+    lean: "right",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Yogi Adityanath calls Rahul, Akhilesh ‘Chunavi Hindus’ for temple run ahead of UP assembly polls",
+    blurb: "At a BJP meet attended by Home Minister Amit Shah, the UP Chief Minister called Rahul Gandhi and Akhilesh Yadav election-time Hindus over their recent temple visits, Deccan Herald reports, carrying PTI. He also attacked the Congress over a party leader's Jinnah remark, for which the leader has apologised.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/yogi-adityanath-calls-rahul-akhilesh-chunavi-hindus-for-temple-run-ahead-of-up-assembly-polls-4253695",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "jinnah-remark"
+  },
+  {
+    headline: "SC asks Centre, states to set up more exclusive courts for NDPS, NIA cases",
+    blurb: "A bench led by Chief Justice Surya Kant asked the Centre and states to step up work on special courts and file a fresh status report, ThePrint reports, carrying PTI. The court noted 188 dedicated NDPS courts against a stated need for 468.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sc-asks-centre-states-to-set-up-more-exclusive-courts-for-ndps-nia-cases/3126077/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "special-courts"
+  },
+  {
+    headline: "PSU Bank Stocks Fall Up To 5 Per Cent After Supreme Court Pension Ruling Raises Liability Concerns",
+    blurb: "The Supreme Court has ruled that banks covered by a 1993 settlement must revise eligible retirees' pensions to match the RBI scheme, with arrears from March 2019, Outlook Money reports. Banks have three months to calculate and pay, and public-sector bank shares fell on December 14.",
+    source: "Outlook Money",
+    url: "https://www.outlookmoney.com/invest/psu-bank-stocks-fall-upto-5-per-cent-after-supreme-court-pension-ruling-raises-liability-concerns",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "bank-pension"
+  },
+  {
+    headline: "FM Sitharaman chairs pre-Budget consultations with states, UTs for Union Budget 2027-28",
+    blurb: "Chief Ministers of nine states and UTs and three Deputy Chief Ministers joined finance ministers in New Delhi to put their fiscal priorities to Nirmala Sitharaman before the 2027-28 Budget is drafted, The Tribune reports, carrying ANI.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/budget-preparation/fm-sitharaman-chairs-pre-budget-consultations-with-states-uts-for-union-budget-2027-28",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "pre-budget"
+  },
+  {
+    headline: "DGCA asks airlines to prepare for IT system outages",
+    blurb: "After the disruption to flights, the aviation regulator told airlines to keep manual or offline fallbacks for check-in and boarding, The Hans India reports. Significant IT outages affecting flights must be reported to the DGCA within two hours, with a root-cause report within seven days.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/news/cities/new-delhi/dgca-asks-airlines-to-prepare-for-it-system-outages-1151289",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "indigo-outage"
+  },
+  {
     headline: "India's wholesale inflation eases to 11.92% in November: Why fuel and power remain a concern",
     blurb: "Wholesale price inflation eased to 11.92% in November from 12.29% in October, according to Commerce Ministry data reported by Business Today. Fuel and power inflation slowed but stayed high at 31.22%. The figures are provisional.",
     source: "Business Today",
@@ -43,16 +173,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "punjab-farmers"
-  },
-  {
-    headline: "Jinnah row: Pappu Yadav slams BJP’s 'negative' politics, says farmers and youth need answers on development",
-    blurb: "Purnia's Independent MP Pappu Yadav accused the BJP of dwelling on a Congress leader's Jinnah reference while Uttar Pradesh has more pressing issues, The Statesman reports. BJP president Nitin Nabin has accused the Congress of moral decline over the remark.",
-    source: "The Statesman",
-    url: "https://thestatesman.com/india/jinnah-row-pappu-yadav-slams-bjps-negative-politics-says-farmers-and-youth-need-answers-on-development-1503674178.html",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "jinnah-remark"
   },
   {
     headline: "SC sets aside order denying bail to suspended Punjab DIG Bhullar, asks HC to reconsider plea",
@@ -145,24 +265,14 @@ const STORIES = [
     topic: "indigo-outage"
   },
   {
-    headline: "Two dead, 48 trapped as families keep vigil outside Bengal colliery",
-    blurb: "Two of five workers brought out on Sunday night from the Chinakuri No 3 colliery near Asansol died and 48 remained trapped, National Herald reports. Damage to the ventilation fan held rescuers back until it was restored on Monday morning, after which teams pushed further into the mine. Families were waiting outside for news.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/two-dead-48-trapped-as-families-keep-vigil-outside-bengal-colliery",
-    category: "states",
-    lean: "left",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "Suvendu takes stock of rescue operation at Bengal coal mine, directs round-the-clock efforts",
-    blurb: "After a blast at Eastern Coalfields' Chinakuri No 3 colliery near Asansol on Sunday evening, ThePrint reports, carrying PTI, preliminary figures showed one worker dead, about 48 feared trapped and four rescued with burn injuries. Chief Minister Suvendu Adhikari directed that rescue work continue overnight, and NDRF teams have joined. The situation inside the mine remained unclear and the figures may change.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/suvendu-takes-stock-of-rescue-operation-at-bengal-coal-mine-directs-round-the-clock-efforts/3125686/",
+    headline: "Upendra Kushwaha's RLM Split: 3 Of 4 MLAs Move EC, Claim Party Name & Symbol",
+    blurb: "Three of the Rashtriya Lok Morcha's four Bihar MLAs have asked the Election Commission to recognise their claim to the party, and they accuse its chief Upendra Kushwaha of nepotism, Outlook reports. Kushwaha says the trouble began when he rejected their proposal to merge the party.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/upendra-kushwaha-rlm-split-rebel-mlas-election-commission-party-symbol",
     category: "states",
     lean: "center",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
+    date: "2026-12-13",
+    topic: "rlm-split"
   },
   {
     headline: "'Annapurna Bhandar' aid to reach women from Dec 14, 'Bharosa' scheme to start in Jan: Suvendu",
@@ -403,16 +513,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "sp-congress-up"
-  },
-  {
-    headline: "India's inflation likely rose to 6.3% in November on elevated food prices",
-    blurb: "Economists polled by Reuters expect retail inflation of 6.30% for November, up from 6.09% in October, Business Today reports. That would be above the Reserve Bank's 6% upper tolerance limit for a second month. These are forecasts; the official figure is due on December 14.",
-    source: "Business Today",
-    url: "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "cpi-inflation"
   },
   {
     headline: "Bangladesh Minister claims Ganges Treaty valid until Dec 31, despite crossing 30 years",
@@ -785,16 +885,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "Stalin defends DMK's support to revised Delimitation Bill, says TN welfare foremost",
-    blurb: "DMK president MK Stalin said in Chennai on December 12 that Tamil Nadu's interest came first in backing the revised bill, PTI reports via The Hans India. He argued it takes the state from 39 to 59 Lok Sabha seats and keeps its 7.18% share, and said INDIA bloc leaders had offered him no alternative plan.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/cities/chennai/stalin-defends-dmks-support-to-revised-delimitation-bill-says-tn-welfare-foremost-1150890",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
     headline: "TVK govt runs on astrology, numerology instead of logic, alleges DMK leader Udhayanidhi Stalin",
     blurb: "Udhayanidhi Stalin, the DMK's Leader of the Opposition, alleged on December 12 that the TVK government relies on astrology, numerology and rituals in running Tamil Nadu, PTI reports via Deccan Herald. He also said he expected the government to fall on its own. The report carries no TVK response.",
     source: "Deccan Herald",
@@ -885,16 +975,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "India-Canada CEPA Nears Finalisation: PM Modi sets $70bn trade target as Ottawa signals New Delhi as \"trusted partner\"",
-    blurb: "Speaking to the diaspora in Toronto, Prime Minister Narendra Modi said the Comprehensive Economic Partnership Agreement was being given its final shape and set a target of CAD 70 billion in trade by 2030, Organiser reports. It says the Modi-Carney meeting in Ottawa is expected to announce the conclusion of negotiations, and India's High Commissioner said formal signing could come next year.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/12/432110/world/india-canada-cepa-nears-finalisation-pm-modi-sets-70bn-trade-target-as-ottawa-signals-new-delhi-as-trusted-partner/",
-    category: "world",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "modi-canada"
-  },
-  {
     headline: "Karnataka will honour Tamil Nadu water commitment, says Shivakumar amid Mekedatu row",
     blurb: "Chief Minister DK Shivakumar said in Belagavi on December 12 that Karnataka will honour the court-mandated release of 177 TMC of Cauvery water to Tamil Nadu, National Herald reports. He called the proposed Mekedatu project a balancing reservoir and accused Union Minister HD Kumaraswamy of misleading people about it. Kumaraswamy had said the Chief Minister's remarks strengthened Tamil Nadu's case.",
     source: "National Herald",
@@ -913,16 +993,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "rupee"
-  },
-  {
-    headline: "Cal HC declines urgent intervention over Mamata Banerjee remaining stranded: Lawyer",
-    blurb: "The Calcutta High Court Chief Justice declined on December 12 to step in urgently over police stopping Mamata Banerjee's convoy, and his office asked the Trinamool to raise the matter in court on December 14, PTI reports via The Hans India, citing a party lawyer.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/kolkata/cal-hc-declines-urgent-intervention-over-mamata-banerjee-remaining-stranded-lawyer-1150915",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
   },
   {
     headline: "Delhi riots conspiracy case: Supreme Court special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
