@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Karnataka Congress Govt faces BJP fire: Ashoka moves Governor to block 4 controversial bills, warns of statewide revolt",
+    blurb: "Organiser reports that Leader of Opposition R. Ashoka led a BJP delegation to Governor Sudha Yadav on December 15 and asked her to withhold assent from four bills passed in the Belagavi session: the anti-conversion repeal, cattle-law amendments, the government premises bill and the societies registration amendment. The BJP alleges constitutional violations and says two of the bills target the RSS, and it announced a statewide agitation. The article carries no response from the state government or the Governor.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/15/432680/bharat/karnataka/karnataka-congress-govt-faces-bjp-fire-ashoka-moves-governor-to-block-4-controversial-bills-warns-of-statewide-revolt/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "karnataka-bills"
+  },
+  {
+    headline: "Nagaland constitutes 13-member interim council for Frontier Nagaland Territorial Authority",
+    blurb: "A PTI report carried by ThePrint says the Nagaland government notified a 13-member interim council on December 12 to oversee the Frontier Nagaland Territorial Authority until it is formally constituted under the FNTA Act, 2026. Members were nominated on the recommendation of the Eastern Nagaland People's Organisation after consulting tribal councils, and the council can run for at most a year. The report names no chairperson and carries no reactions.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/nagaland-constitutes-13-member-interim-council-for-frontier-nagaland-territorial-authority/3124984/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "nagaland-fnta"
+  },
+  {
     headline: "SC registers contempt case against TN DGP, 13 officials over Tiruparankundram Deepam row",
     blurb: "DT Next, citing LiveLaw, reports that the Supreme Court registered a suo motu civil contempt case on December 12 against Tamil Nadu DGP Mahesh Kumar Aggarwal and 13 other officials over the November 20 order on lighting the lamp at the Deepathoon. Chief Secretary Sai Kumar is not among those named. The lamp was lit on November 28 under two retired judges acting as receivers; a bench was to hear the matter on December 15. The report carries no response from the state.",
     source: "DT Next",
