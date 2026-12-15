@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Supreme Court to hear challenge to 50 pc Lok Sabha seat hike on Jan 6",
+    blurb: "Siasat reports that senior advocate Vikas Singh mentioned the petition against the 107th Constitutional Amendment and Section 10 of the Delimitation Act on December 15 and sought an early hearing. Justice Joymalya Bagchi is quoted as saying the court is \"not the third chamber of the Parliament\" and that judicial review of a constitutional amendment is \"very limited\". CJI Surya Kant said the matter could be listed after the winter break, on January 6, 2027. The petitioner is advocate Priyanka Dwivedi, who says she does not oppose women's reservation but objects to linking it with the seat increase.",
+    source: "Siasat",
+    url: "https://www.siasat.com/supreme-court-to-hear-challenge-to-50-pc-lok-sabha-seat-hike-on-jan-6-3601642/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "delimitation"
+  },
+  {
     headline: "Karnataka Congress Govt faces BJP fire: Ashoka moves Governor to block 4 controversial bills, warns of statewide revolt",
     blurb: "Organiser reports that Leader of Opposition R. Ashoka led a BJP delegation to Governor Sudha Yadav on December 15 and asked her to withhold assent from four bills passed in the Belagavi session: the anti-conversion repeal, cattle-law amendments, the government premises bill and the societies registration amendment. The BJP alleges constitutional violations and says two of the bills target the RSS, and it announced a statewide agitation. The article carries no response from the state government or the Governor.",
     source: "Organiser",
