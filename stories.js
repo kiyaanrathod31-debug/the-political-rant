@@ -5,12 +5,32 @@
 
 const STORIES = [
   {
-    headline: "\"When I'm finished with US, I'm going to run against him\": Trump shares lighthearted banter with PM Modi",
-    blurb: "At the Miami summit on Monday, President Trump said that if Modi runs in India's 2029 general election he endorses him, and joked about running against him, ANI reports via The Tribune. Modi replied by recalling their past rallies together.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/usa-news/when-im-finished-with-us-im-going-to-run-against-him-trump-shares-lighthearted-banter-with-pm-modi",
-    category: "world",
+    headline: "Amit Shah to chair meeting on Mahanadi water dispute between Odisha, Chhattisgarh Dec 16",
+    blurb: "Home Minister Amit Shah is to meet the two Chief Ministers in Delhi on December 16, OrissaPost reports, ahead of a tribunal hearing on December 21. Odisha alleges that Chhattisgarh's upstream barrages block the river's flow; Chhattisgarh says it takes only its share.",
+    source: "OrissaPost",
+    url: "https://www.orissapost.com/amit-shah-to-chair-meeting-on-mahanadi-water-dispute-between-odisha-chhattisgarh-dec-16/",
+    category: "states",
     lean: "center",
+    date: "2026-12-15",
+    topic: "mahanadi-dispute"
+  },
+  {
+    headline: "High on intent, opaque in content, heavily in favour of US on extent: Cong on trade deal",
+    blurb: "Congress communications chief Jairam Ramesh criticised the interim deal on December 15, PTI reports via ThePrint. He said India's concessions have not been made public, asked whether the farm import duty cuts of February 2026 still stand, predicted US imports would at least double in five years and warned of risks to digital sovereignty.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/high-on-intent-opaque-in-content-heavily-in-favour-of-us-on-extent-cong-on-trade-deal/3126777/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "India, United States sign trade deal",
+    blurb: "Scroll reports that the interim deal signed in Miami aims for $500 billion in two-way trade by 2030, and that India says dairy, poultry and genetically modified foods are safeguarded. Some tariff details were not announced, and the deal takes effect only after a final text is signed and both countries finish their legal processes.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal",
+    category: "economy",
+    lean: "left",
     date: "2026-12-15",
     topic: "india-us-trade"
   },
@@ -55,14 +75,24 @@ const STORIES = [
     topic: "g20-miami"
   },
   {
-    headline: "West Bengal coal mine blast: Rescue teams try to pull out trapped workers",
-    blurb: "In a late Monday update, Business Standard reports that rescuers had extended ventilation to the 21st level of the Chinakuri No. 3 mine and were still trying to reach the deepest levels. The Chief Minister put the toll at at least one dead with 57 feared trapped; other reports give different counts.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/india-news/west-bengal-chinakuri-coal-mine-explosion-workers-feared-trapped-rescue-operation-126121400178_1.html",
+    headline: "Maharashtra govt positive on farmers' demands after tractor march: Rohit Pawar",
+    blurb: "NCP (SP) MLA Rohit Pawar said the state government responded positively to several demands, including on drought relief, after a tractor march from Shegaon to Nagpur, PTI reports via ThePrint. He said the deadline to register for a Rs 5,000 advance was extended to December 30, and he expects the Chief Minister's response before the session ends.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/maharashtra-govt-positive-on-farmers-demands-after-tractor-march-rohit-pawar/3126487/",
     category: "states",
     lean: "center",
     date: "2026-12-14",
-    topic: "asansol-mine-blast"
+    topic: "maharashtra-farmers"
+  },
+  {
+    headline: "'Stop delaying Bengaluru civic polls': Supreme Court seeks undertaking from Karnataka SEC to conduct polls by February",
+    blurb: "The Supreme Court set February 15, 2027 as the outer limit for elections to Bengaluru's five city corporations and asked the State Election Commission to file a schedule by December 16, Deccan Herald reports. The commission had sought more time, citing problems with electoral rolls after the SIR exercise.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/bengaluru/stop-delaying-bengaluru-civic-polls-supreme-court-seeks-undertaking-from-karnataka-sec-to-conduct-polls-by-february-4253468",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "bengaluru-civic-polls"
   },
   {
     headline: "India’s latest coal tragedy: Why do its miners keep getting trapped?",
@@ -595,16 +625,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "'I am Tamilian. Not by birth, but by death': Rahul Gandhi",
-    blurb: "In a message posted on X on December 13, Rahul Gandhi linked his bond with Tamil Nadu to his father Rajiv Gandhi's death there, Deccan Herald reports. He opposed the delimitation process and accused the BJP and RSS of trying to weaken the state's rights. The DMK has defended its support for the law.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/i-am-tamilian-not-by-birth-but-by-death-rahul-gandhi-4252612",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "delimitation"
-  },
-  {
     headline: "BJP reconstitutes National Executive Committee ahead of 2027 Assembly polls, PM Modi, Advani and Raghav Chadha among members",
     blurb: "BJP president Nitin Nabin has reconstituted the party's National Executive with 95 members and 35 special invitees, OpIndia reports. Raghav Chadha, who left the Aam Aadmi Party, is among the new entrants. The body is due to meet in Delhi on December 19 and 20.",
     source: "OpIndia",
@@ -853,6 +873,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "modi-canada"
+  },
+  {
+    headline: "Cong sends Surjewala to Bihar, alliance with RJD under review",
+    blurb: "The Congress has named Randeep Surjewala as observer for Bihar, with a state unit meeting on December 15 to discuss the future of the RJD alliance, The Tribune reports, citing sources. The strain follows votes by three RJD Lok Sabha MPs for the delimitation-linked amendment.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/cong-sends-surjewala-to-bihar-alliance-with-rjd-under-review",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "bihar-congress-rjd"
   },
   {
     headline: "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
@@ -1413,16 +1443,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-10",
     topic: "bhullar-death"
-  },
-  {
-    headline: "US has no plans to announce India trade deal at Miami G20, says Rubio",
-    blurb: "National Herald reports that US Secretary of State Marco Rubio said there were no plans to announce a trade agreement at the Miami summit, though he called the remaining differences surmountable and said they could take a few more weeks. His remarks came before later comments from US officials that an announcement was possible.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/international/us-has-no-plans-to-announce-india-trade-deal-at-miami-g20-marco-rubio-says",
-    category: "world",
-    lean: "left",
-    date: "2026-12-10",
-    topic: "india-us-trade"
   },
   {
     headline: "UGC invites public feedback on 2026 equity regulations amid controversy; December 15 deadline announced",
