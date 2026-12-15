@@ -1,9 +1,129 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 15 December 2026
+// Last updated: 16 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Chinakuri mine blast: Toll rises to five; Army, Australian teams to join rescue operations",
+    blurb: "A PTI report in ThePrint says NDRF teams recovered four more bodies, taking the toll from the West Bengal colliery blast to five. Chief Minister Suvendu Adhikari said the Army would be deployed and an Australian specialist team was expected on Wednesday. The number still trapped is unclear: his earlier figure differs from the one given by ECL officials and a state minister.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/chinakuri-mine-blast-toll-rises-to-five-army-australian-teams-to-join-rescue-operations/3127590/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Bihar Congress 'unanimously resolves' to snap ties with RJD over support for delimitation bill",
+    blurb: "PTI, via ThePrint, reports that the Bihar Congress resolved to end its nearly three-decade alliance with the RJD because the RJD backed the delimitation bill in the Lok Sabha. State chief Rajesh Kumar Ram said the recommendation now goes to the party high command, so it is not yet final. Three of the RJD's four Lok Sabha MPs backed the bill. The report carries no response from the RJD.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/bihar-congress-unanimously-resolves-to-snap-ties-with-rjd-over-support-for-delimitation-bill/3127448/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "bihar-congress-rjd"
+  },
+  {
+    headline: "'How can a man who stays drunk rid Punjab of drugs?': Rahul targets Bhagwant Mann",
+    blurb: "National Herald reports that at Congress's rally in Phagwara, Rahul Gandhi made personal allegations about Chief Minister Bhagwant Mann's drinking and alleged that Arvind Kejriwal runs the Punjab government by remote control. He also criticised AAP on jobs and financial aid for women. These are Gandhi's allegations, and the report carries no reply from AAP or Mann.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/rahul-targets-bhagwant-mann-over-drugs-alleges-kejriwal-runs-punjab-govt-remotely",
+    category: "states",
+    lean: "left",
+    date: "2026-12-15",
+    topic: "punjab-rahul-rally"
+  },
+  {
+    headline: "PM Modi Going To Open Doors For American Farmers: Rahul On India-US Trade Deal",
+    blurb: "A PTI report in ETV Bharat focuses on the national issues in Gandhi's Phagwara speech: he claimed the trade deal would open the door to American farmers, described the delimitation law as redrawing India's political map, and said no Congress MP had backed it while some from other opposition parties did.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/rahul-gandhi-addressing-at-the-congress-insaaf-rally-at-punjab-phagwara-enn26121505108",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "punjab-rahul-rally"
+  },
+  {
+    headline: "Rahul Gandhi's Phagwara Rally 'Complete Flop', Says BJP; Hits Out At Congress Over 1984 Anti-Sikh Riots",
+    blurb: "Ommcom News reports BJP leader Tarun Chugh's response: he called the rally a \"complete flop\" and attacked Congress over the 1984 anti-Sikh violence and Operation Blue Star, alleging that party workers had used voter lists to identify Sikh families. These are Chugh's claims.",
+    source: "Ommcom News",
+    url: "https://ommcomnews.com/india-news/rahul-gandhis-phagwara-rally-complete-flop-says-bjp-hits-out-at-congress-over-1984-anti-sikh-riots/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "punjab-rahul-rally"
+  },
+  {
+    headline: "India-US Trade Deal: Farmers protected, American market opens for agriculture, marine exports—How India sealed big win!",
+    blurb: "Organiser presents the interim deal as a gain for Indian farm and seafood exporters, listing dairy, poultry, cereals, GM foods and fuel ethanol among items kept out of import concessions and basmati rice, spices and marine products among those gaining access. It relies mainly on statements by ministers Piyush Goyal and Shivraj Singh Chouhan, who say farmers' interests are protected.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/15/432725/world/india-us-trade-deal-farmers-protected-american-market-opens-for-agriculture-marine-exports-how-india-sealed-big-win/",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "Rahul Gandhi’s five questions on India-US trade deal ignore basic facts in his hurry to downplay Modi govt's achievement",
+    blurb: "In an OpIndia piece answering Rahul Gandhi's questions, the writer argues that farm exclusions were already public and the official release mentions no data localisation rollback or Boeing order. It notes that India's release says it \"intends\" to buy $500 billion of US goods while the US Trade Representative used \"committed\", and that legal text is still to be finalised.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/rahul-gandhi-posts-5-questions-to-modi-govt-over-india-us-trade-deal-fact-check/",
+    category: "opinion",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "No Coercive Action Against Gender-Affirming Care Doctors: SC, Sets Two-Day Hearing on 2026 Trans Law",
+    blurb: "The Wire reports that a bench led by CJI Surya Kant gave interim protection from coercive action to medical practitioners providing consensual gender-affirming care while challenges to the 2026 amendment on transgender persons are pending. Petitioners argue its penalties are vague and have led hospitals to turn patients away. A two-day final hearing will follow.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/law/sc-shields-doctors-gender-affirming-care-two-day-hearing-2026-trans-law",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-15",
+    topic: "trans-amendment-case"
+  },
+  {
+    headline: "Transgender Amendment Act challenge: Supreme Court protects doctors offering consensual gender-affirming care",
+    blurb: "Bar and Bench adds that the court also flagged non-compliance with its August 17 order on benefits linked to transgender identity cards, with the card portal reportedly still down, and that the CJI warned this could lead to contempt petitions. The Union has three weeks to file its counter-affidavits.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/litigation/transgender-amendment-act-challenge-supreme-court-protects-doctors-offering-consensual-gender-affirming-care",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "trans-amendment-case"
+  },
+  {
+    headline: "Air India crash: Supreme Court directs Centre to submit probe report in sealed cover",
+    blurb: "Bar and Bench reports that the court wants the investigation report on the June 2025 Ahmedabad crash filed in a sealed cover, and will read it before deciding whether it should be made public. Solicitor General Tushar Mehta said the probe is at its final stage. Petitioners seeking an independent inquiry complained of delay, and the Centre opposes a parallel investigation.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/air-india-crash-supreme-court-directs-centre-to-submit-probe-report-in-sealed-cover",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "air-india-171-probe"
+  },
+  {
+    headline: "Supreme Court asks Centre to submit Air India crash probe report in sealed cover",
+    blurb: "The Pioneer reports that the request for confidentiality came from the counsel for the late pilot's father, who cited earlier leaks, and that the Solicitor General sought three more weeks. It notes the preliminary report found the fuel-control switches moved to cutoff after take-off but did not establish why.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/law-justice/supreme-court-asks-centre-to-submit-air-india-crash-probe-report-in-sealed-cover",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "air-india-171-probe"
+  },
+  {
+    headline: "SpiceJet Extends Flight Suspension Until December 31 Amid Deepening Liquidity Crisis And Regulatory Setbacks",
+    blurb: "Free Press Journal reports the airline's third extension of its halt on scheduled flights. It says fewer than six aircraft are available, the Securities Appellate Tribunal dismissed SpiceJet's challenge to a share-trading suspension, and, according to sources, staff have not been paid for six months.",
+    source: "Free Press Journal",
+    url: "https://freepressjournal.in/business/spicejet-extends-flight-suspension-until-december-31-amid-deepening-liquidity-crisis-and-regulatory-setbacks",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "spicejet-halt"
+  },
   {
     headline: "Supreme Court to hear challenge to 50 pc Lok Sabha seat hike on Jan 6",
     blurb: "Siasat reports that senior advocate Vikas Singh mentioned the petition against the 107th Constitutional Amendment and Section 10 of the Delimitation Act on December 15 and sought an early hearing. Justice Joymalya Bagchi is quoted as saying the court is \"not the third chamber of the Parliament\" and that judicial review of a constitutional amendment is \"very limited\". CJI Surya Kant said the matter could be listed after the winter break, on January 6, 2027. The petitioner is advocate Priyanka Dwivedi, who says she does not oppose women's reservation but objects to linking it with the seat increase.",
@@ -23,16 +143,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-15",
     topic: "karnataka-bills"
-  },
-  {
-    headline: "Nagaland constitutes 13-member interim council for Frontier Nagaland Territorial Authority",
-    blurb: "A PTI report carried by ThePrint says the Nagaland government notified a 13-member interim council on December 12 to oversee the Frontier Nagaland Territorial Authority until it is formally constituted under the FNTA Act, 2026. Members were nominated on the recommendation of the Eastern Nagaland People's Organisation after consulting tribal councils, and the council can run for at most a year. The report names no chairperson and carries no reactions.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/nagaland-constitutes-13-member-interim-council-for-frontier-nagaland-territorial-authority/3124984/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "nagaland-fnta"
   },
   {
     headline: "SC registers contempt case against TN DGP, 13 officials over Tiruparankundram Deepam row",
@@ -93,26 +203,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-15",
     topic: "india-us-trade"
-  },
-  {
-    headline: "India-US ink historic Bilateral trade agreement, potentially unlocks $30 trillion US market for Indian exports",
-    blurb: "Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed in Miami after Prime Minister Modi met President Trump, ANI reports via The Tribune, whose headline calls it a bilateral trade agreement. PTI separately reports that what was signed is a joint statement on an interim first phase, with the final text still to come. The ANI report says the deal covers tariff cuts and zero-duty access across many product categories, with sensitive farm items exempted.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/usa-news/india-us-ink-historic-bilateral-trade-agreement-potentially-unlocks-30-trillion-us-market-for-indian-exports",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "india-us-trade"
-  },
-  {
-    headline: "Plea in Supreme Court against women quota-linked Constitution amendment, delimitation laws",
-    blurb: "An advocate's petition asks the Supreme Court to strike down the constitutional amendment and the Delimitation Act, arguing that compulsory expansion of legislatures breaches the Constitution's basic structure, Deccan Herald reports. It says it does not oppose women's reservation, only tying it to a 50% rise in seats, and asks that delimitation orders be subject to the outcome.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/plea-in-supreme-court-against-women-quota-linked-constitution-amendment-delimitation-laws-4254340",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "delimitation"
   },
   {
     headline: "PM Modi Proposes DEEP, FAIR, FAST Initiatives at G20, Calls for ‘Growth That Delivers for People’",
@@ -925,6 +1015,16 @@ const STORIES = [
     topic: "modi-canada"
   },
   {
+    headline: "Nagaland constitutes 13-member interim council for Frontier Nagaland Territorial Authority",
+    blurb: "A PTI report carried by ThePrint says the Nagaland government notified a 13-member interim council on December 12 to oversee the Frontier Nagaland Territorial Authority until it is formally constituted under the FNTA Act, 2026. Members were nominated on the recommendation of the Eastern Nagaland People's Organisation after consulting tribal councils, and the council can run for at most a year. The report names no chairperson and carries no reactions.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/nagaland-constitutes-13-member-interim-council-for-frontier-nagaland-territorial-authority/3124984/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "nagaland-fnta"
+  },
+  {
     headline: "Cong sends Surjewala to Bihar, alliance with RJD under review",
     blurb: "The Congress has named Randeep Surjewala as observer for Bihar, with a state unit meeting on December 15 to discuss the future of the RJD alliance, The Tribune reports, citing sources. The strain follows votes by three RJD Lok Sabha MPs for the delimitation-linked amendment.",
     source: "The Tribune",
@@ -1405,6 +1505,26 @@ const STORIES = [
     topic: "sohrabuddin"
   },
   {
+    headline: "Government is working to ensure that SpiceJet resumes its operations: Civil Aviation Minister Ram Mohan Naidu",
+    blurb: "News On AIR reports the minister saying the government wants SpiceJet flying again and is drafting a plan meant to treat affected stakeholders fairly. He said the DGCA had given the airline time to overhaul operations and the government was awaiting its plan to restore services.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/government-is-working-to-ensure-that-spicejet-resumes-its-operations-civil-aviation-minister-ram-mohan-naidu/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-10",
+    topic: "spicejet-halt"
+  },
+  {
+    headline: "BSE halts SpiceJet share trading after delayed results, airline moves tribunal",
+    blurb: "National Herald reports that the BSE suspended trading in SpiceJet shares over delayed financial results and that the airline appealed. It puts the loss for the year to March 2026 at about Rs 1,810 crore and describes a cash squeeze, grounded aircraft and delayed payments to employees, vendors and lessors.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/business/bse-halts-spicejet-share-trading-after-delayed-results-airline-moves-tribunal",
+    category: "economy",
+    lean: "left",
+    date: "2026-12-10",
+    topic: "spicejet-halt"
+  },
+  {
     headline: "Maharashtra to approve data centres only after addressing public, environmental concerns: Minister",
     blurb: "Industries Minister Uday Samant told the Legislative Council that Amazon's and Lodha's proposed projects will be cleared only after an expert committee under Anil Kakodkar reports, PTI reports via ThePrint. Thane residents have protested the Amazon project over noise, water and power use; the company says it follows all environmental laws.",
     source: "ThePrint",
@@ -1653,65 +1773,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-08",
     topic: "maratha-quota"
-  },
-  {
-    headline: "FCRA Bill to be discussed in Parliament during Winter Session: Arjun Ram Meghwal",
-    blurb: "A day before the committee decided to seek more time, the Law Minister said the Bill would be discussed in the session starting December 21, based on the committee's report, Deccan Herald reports. It would let a designated authority take custody of foreign-funded assets when an organisation's registration is cancelled, surrendered or lapses.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/fcra-bill-to-be-discussed-in-parliament-during-winter-session-arjun-ram-meghwal-4247120",
-    category: "national",
-    lean: "center",
-    date: "2026-12-08",
-    topic: "fcra-bill"
-  },
-  {
-    headline: "New Year shocker for Delhiites: steep rise in liquor prices from April 2027",
-    blurb: "National Herald reports that a single government corporation will replace the four that now run retail liquor sales, and that 75 shops near religious and educational institutions are to be shut.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/new-year-shocker-for-delhiites-steep-rise-in-liquor-prices-from-april-2027",
-    category: "states",
-    lean: "left",
-    date: "2026-12-08",
-    topic: "delhi-excise"
-  },
-  {
-    headline: "Ayodhya: Akhilesh Yadav faces black flag protest; Ram Bhaktas demand apology for 1990 karsevaks firing by Mulayam Singh",
-    blurb: "Organiser reports black-flag protests by seers and temple supporters during the visit, with demands that Akhilesh Yadav apologise for the 1990 police firing on kar sevaks under his father's government. It reports scuffles with police, stone-throwing and damaged cars, and frames the visit as a move ahead of the 2027 election.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/08/431488/bharat/ayodhya-akhilesh-yadav-faces-black-flag-protest-ram-bhaktas-demand-apology-for-1990-karsevaks-firing-by-mulayam-singh/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-08",
-    topic: "akhilesh-ayodhya"
-  },
-  {
-    headline: "BJP slams Akhilesh Yadav's Ayodhya visit, says SP-Congress driven by electoral compulsions",
-    blurb: "After the SP chief and MP Dimple Yadav prayed at the Ram temple and Hanumangarhi, BJP MP Sudhanshu Trivedi alleged the visit was driven by politics rather than faith, Deccan Herald reports, carrying PTI. He also criticised Rahul Gandhi's planned visit to Mathura.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/uttar-pradesh/bjp-slams-akhilesh-yadavs-ayodhya-visit-says-sp-congress-driven-by-electoral-compulsions-4246336",
-    category: "states",
-    lean: "center",
-    date: "2026-12-08",
-    topic: "akhilesh-ayodhya"
-  },
-  {
-    headline: "ED arrests TMC MP in money laundering case, party links it to his vote against delimitation",
-    blurb: "The Enforcement Directorate arrested Trinamool Rajya Sabha MP Mohammad Nadimul Haque on December 7 in a money-laundering case linked to the Urdu newspaper Akhbar-E-Mashriq, Scroll reports. The agency alleges inflated circulation figures and suspect money flows. His counsel and the TMC say the arrest followed his vote against the delimitation Bill. The allegations have not been tested at trial.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097604/ed-arrests-tmc-mp-in-money-laundering-case-party-links-it-to-his-vote-against-delimitation",
-    category: "national",
-    lean: "left",
-    date: "2026-12-08",
-    topic: "nadimul-haque-arrest"
-  },
-  {
-    headline: "Karnataka Cabinet clears public premises Bill mandating prior nod for gatherings; BJP alleges move targets RSS",
-    blurb: "Organiser reports on the draft before it reached the Assembly: prior approval for meetings and processions on government and public property, with jail and fines for violations. It says the BJP alleges that an earlier order on the same subject, stayed by the High Court, was aimed at RSS shakhas and route marches.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/08/431405/politics/karnataka-cabinet-clears-public-premises-bill-mandating-prior-nod-for-gatherings-bjp-alleges-move-targets-rss/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-08",
-    topic: "karnataka-bills"
   }
 ];
