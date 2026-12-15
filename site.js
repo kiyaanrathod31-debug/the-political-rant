@@ -20,7 +20,7 @@ const PR = (() => {
   // pages that belong under one of the four tabs
   const NAV_PARENT = {'feed.html':'index.html','tracker.html':'lenses.html','start.html':'politics101.html'};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const leanLabel = l => ({left:'LEFT',right:'RIGHT',center:'CENTER','state-run':'STATE-RUN'}[l] || String(l).toUpperCase());
+  const leanLabel = l => ({left:'Left',right:'Right',center:'Center','state-run':'State-run'}[l] || String(l));
   const fmtDate = d => new Date(d + 'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
   const sortedStories = () => [...STORIES].sort((a,b) => new Date(b.date) - new Date(a.date));
 

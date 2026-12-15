@@ -232,7 +232,7 @@
     });
     const home = /^\/(index\.html)?$/.test(location.pathname);
     let returning = false; try{ returning = PR.getLog().length > 0; }catch(e){}
-    if(home && !seen() && !returning && !/[?&]notour/.test(location.search)) setTimeout(startTour, 1400);
+    // The tour opens only when someone asks for it (links with data-tour), never on its own.
   }
 
   PR.GLOSSARY = G; PR.glossify = glossify; PR.startTour = startTour; PR.guideInit = init;

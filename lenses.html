@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -49,6 +49,14 @@
   .vc .src{font-family:var(--mono);font-size:11.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
   .vc p{font-size:14px;color:var(--ink-dim);margin:8px 0 10px}
   .vc a{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
+  .more-vc>summary,.people>summary{cursor:pointer;list-style:none;font-size:13.5px;color:var(--ink-dim);padding:10px 16px}
+  .more-vc>summary::-webkit-details-marker,.people>summary::-webkit-details-marker{display:none}
+  .more-vc>summary::after,.people>summary::after{content:" ▾";font-size:11px}
+  .more-vc[open]>summary::after,.people[open]>summary::after{content:" ▴"}
+  .more-vc>summary:hover,.people>summary:hover{color:var(--ink)}
+  .people{margin:-10px 0 30px;border-top:1px solid var(--rule)}
+  .people>summary{padding:14px 0;font-size:14.5px;color:var(--ink)}
+  .people[open] .voices{margin-top:6px}
   .vc.empty{color:var(--ink-dim);font-size:13px;font-style:italic}
   .voices{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-bottom:34px}
   .voice{border:1px dashed var(--ink-dim);padding:18px}
@@ -94,7 +102,8 @@
   .lens-card{display:block;border:1px solid var(--rule);background:var(--paper-raised);padding:20px 22px 18px;text-decoration:none;transition:border-color .15s}
   .lens-card:hover{border-color:var(--ink)}
   .lens-card h3{font-family:var(--display);font-size:21px;line-height:1.15;margin:8px 0 8px;color:var(--ink)}
-  .lens-card p{font-size:14.5px;color:var(--ink-dim);margin-bottom:12px}
+  .lens-card p{font-size:14.5px;color:var(--ink-dim);margin-bottom:12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .bs .more-vc>summary{padding:10px 0}
   .lens-card .lcs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
   .lc{font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule);padding:3px 7px;color:var(--ink-dim)}
   .lc-left{border-color:#3d7ed1;color:#8fb6ec}.lc-right{border-color:var(--red);color:#ff8a6e}
@@ -136,8 +145,9 @@
 
   const lane = (lens, key, label) => {
     const items = lens.voices.filter(v => v.kind==='outlet' && v.lean===key);
-    const body = items.length ? items.map(v => `<div class="vc"><div class="src">${PR.esc(v.source)}</div><p>${PR.esc(v.line)}</p><a href="${v.url}" target="_blank" rel="noopener noreferrer" data-lean="${key}">Read it →</a></div>`).join('')
-      : `<div class="vc empty">We haven't added a ${label.toLowerCase()} source for this story yet.</div>`;
+    const vc = v => `<div class="vc"><div class="src">${PR.esc(v.source)}</div><p>${PR.esc(v.line)}</p><a href="${v.url}" target="_blank" rel="noopener noreferrer" data-lean="${key}">Read it →</a></div>`;
+    const body = !items.length ? `<div class="vc empty">We haven't added a ${label.toLowerCase()} source for this story yet.</div>`
+      : vc(items[0]) + (items.length > 1 ? `<details class="more-vc"><summary>${items.length-1} more ${label.toLowerCase()} ${items.length===2?'outlet':'outlets'}</summary>${items.slice(1).map(vc).join('')}</details>` : '');
     return `<div class="lane ${key}"><h3>${label}</h3>${body}</div>`;
   };
 
@@ -148,8 +158,8 @@
 
     <div class="lanes">${lane(lens,'left','Left')}${lane(lens,'center','Center')}${lane(lens,'right','Right')}${lane(lens,'state-run','State-run')}</div>
 
-    <h3 class="hand" style="margin-bottom:14px">And the people in the story</h3>
-    <div class="voices">${actors.map(v => `<div class="voice"><h4>${PR.esc(v.voice)}</h4><p>${PR.esc(v.line)}</p><div class="src">${PR.esc(v.source)} · <a href="${v.url}" target="_blank" rel="noopener noreferrer">source →</a></div></div>`).join('')}</div>
+    <details class="people"><summary>What the people in the story said (${actors.length})</summary>
+    <div class="voices">${actors.map(v => `<div class="voice"><h4>${PR.esc(v.voice)}</h4><p>${PR.esc(v.line)}</p><div class="src">${PR.esc(v.source)} · <a href="${v.url}" target="_blank" rel="noopener noreferrer">source →</a></div></div>`).join('')}</div></details>
 
     <div class="two">
       <div class="scrap agree tilt-l"><p class="eyebrow">What nobody disputes</p><h3>Agreed ground</h3><ul>${lens.agree.map(a => `<li>${PR.esc(a)}</li>`).join('')}</ul></div>
@@ -157,9 +167,7 @@
     </div>
 
     <div class="ai-box">
-      <p class="eyebrow">Want a second opinion on the framing?</p>
-      <h3 style="font-family:var(--display);font-size:20px;text-transform:uppercase;margin:6px 0 12px">Ask the AI to compare these voices</h3>
-      <button class="btn solid btn-sm aiBtn">Compare the framing</button>
+      <button class="btn btn-sm aiBtn">Ask the AI to compare the framing</button>
       <div class="ai-out"></div>
       <p class="caveat">The AI only sees the summaries above, so treat its comparison as a prompt for you to read the originals.</p>
     </div></article>`; };
@@ -216,8 +224,9 @@
     const top = arr.slice().sort((a,b)=>new Date(b.date)-new Date(a.date))[0];
     if(hasL && !hasR) groups.left.push(top); else if(hasR && !hasL) groups.right.push(top); else if(hasL && hasR) groups.both.push(top);
   });
+  const bsItems = arr => arr.map(s => `<a href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}"><b>${PR.esc(s.headline)}</b><small>${PR.esc(s.source)} · ${PR.fmtDate(s.date)}</small></a>`).join('');
   const col = (key, title, sub, arr, note) => `<div class="bs ${key}"><h3>${title}</h3><div class="sub">${sub}</div>${
-    arr.length ? arr.map(s => `<a href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}"><b>${PR.esc(s.headline)}</b><small>${PR.esc(s.source)} · ${PR.fmtDate(s.date)}</small></a>`).join('') : `<div class="none">${note}</div>`}</div>`;
+    arr.length ? bsItems(arr.slice(0,4)) + (arr.length > 4 ? `<details class="more-vc"><summary>${arr.length-4} more</summary>${bsItems(arr.slice(4))}</details>` : '') : `<div class="none">${note}</div>`}</div>`;
   document.getElementById('bsGrid').innerHTML =
     col('left','Only the left covered','the right side of the room is quiet', groups.left, 'Nothing right now.') +
     col('right','Only the right covered','the left side of the room is quiet', groups.right, 'Nothing right now.') +
