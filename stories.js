@@ -5,8 +5,28 @@
 
 const STORIES = [
   {
+    headline: "\"When I'm finished with US, I'm going to run against him\": Trump shares lighthearted banter with PM Modi",
+    blurb: "At the Miami summit on Monday, President Trump said that if Modi runs in India's 2029 general election he endorses him, and joked about running against him, ANI reports via The Tribune. Modi replied by recalling their past rallies together.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/usa-news/when-im-finished-with-us-im-going-to-run-against-him-trump-shares-lighthearted-banter-with-pm-modi",
+    category: "world",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "India-US interim trade deal: An explainer",
+    blurb: "PTI, via ThePrint, says Goyal and Greer signed a joint statement announcing the substantial conclusion of talks on an interim first phase. It takes effect only after the final text is signed and legal steps are done, which an official said could take two to three months. A proposed 25% US duty could fall to 17%, though rates are not final. India is giving no duty benefits on sensitive farm and dairy goods, and states an intention to buy $500 billion of US products over five years, subject to conditions.",
+    source: "ThePrint",
+    url: "https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "india-us-trade"
+  },
+  {
     headline: "India-US ink historic Bilateral trade agreement, potentially unlocks $30 trillion US market for Indian exports",
-    blurb: "Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed the agreement in Miami after Prime Minister Modi met President Trump, ANI reports via The Tribune. It says the deal covers tariff cuts and zero-duty access across many product categories, with sensitive farm items exempted. The report does not reproduce the text, and India's Commerce Secretary had said earlier that legal scrutiny would take two to three months.",
+    blurb: "Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed in Miami after Prime Minister Modi met President Trump, ANI reports via The Tribune, whose headline calls it a bilateral trade agreement. PTI separately reports that what was signed is a joint statement on an interim first phase, with the final text still to come. The ANI report says the deal covers tariff cuts and zero-duty access across many product categories, with sensitive farm items exempted.",
     source: "The Tribune",
     url: "https://www.tribuneindia.com/news/usa-news/india-us-ink-historic-bilateral-trade-agreement-potentially-unlocks-30-trillion-us-market-for-indian-exports",
     category: "economy",
@@ -33,6 +53,26 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-15",
     topic: "g20-miami"
+  },
+  {
+    headline: "West Bengal coal mine blast: Rescue teams try to pull out trapped workers",
+    blurb: "In a late Monday update, Business Standard reports that rescuers had extended ventilation to the 21st level of the Chinakuri No. 3 mine and were still trying to reach the deepest levels. The Chief Minister put the toll at at least one dead with 57 feared trapped; other reports give different counts.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/india-news/west-bengal-chinakuri-coal-mine-explosion-workers-feared-trapped-rescue-operation-126121400178_1.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+    blurb: "An explainer setting the Chinakuri blast against India's mine safety record. Al Jazeera reports 54 coal mine deaths last year, the most since 2016, and says contract workers, who face inadequate safety training, made up 53% of coal mine deaths in 2025. Officials' preliminary view is that methane had built up.",
+    source: "Al Jazeera",
+    url: "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "asansol-mine-blast"
   },
   {
     headline: "Supreme Court seeks to regulate acid sales like those of guns and controlled drugs",
@@ -143,16 +183,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "vijay-norway"
-  },
-  {
-    headline: "India-US Trade Deal: White House Official Says Signing Likely In Miami",
-    blurb: "A White House official told ANI the two sides were likely to sign on Monday in Miami, but India's Commerce Secretary said signing would wait on a US Section 301 investigation that could take two to three months, Outlook reports. Accounts differ, and no signing had been confirmed when the report was published.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/international/india-us-trade-deal-signing-330-pm-miami-narendra-modi-donald-trump-g20-summit",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "india-us-trade"
   },
   {
     headline: "Congress steps up campaign against delimitation; to launch nationwide stir",
@@ -1475,6 +1505,16 @@ const STORIES = [
     topic: "paschim-banga"
   },
   {
+    headline: "Cabinet clears anti-doping Bill, proposes up to 5 years in jail for traffickers",
+    blurb: "The Union Cabinet approved a proposed amendment making the supply of banned substances to athletes a crime, with up to five years in jail, a fine of up to Rs 2 lakh, or both, Deccan Herald reports. Athletes' own violations stay under the existing framework. It is expected to be tabled in the Winter Session.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/cabinet-clears-anti-doping-bill-proposes-up-to-5-years-in-jail-for-traffickers-4248426",
+    category: "national",
+    lean: "center",
+    date: "2026-12-09",
+    topic: "cabinet-dec9"
+  },
+  {
     headline: "FCRA Bill Faces Mounting Opposition As JPC Seeks More Time, Experts Flag Constitutional Concerns",
     blurb: "The parliamentary committee studying the foreign-funding amendment decided to seek an extension, PTI reports via The Daily Jagran. Christian groups, a former Supreme Court judge and DMK members raised objections. The opposition alleges the Bill targets minorities; the government says it is not religion-specific.",
     source: "The Daily Jagran",
@@ -1533,6 +1573,16 @@ const STORIES = [
     lean: "left",
     date: "2026-12-09",
     topic: "ews-quota"
+  },
+  {
+    headline: "Maratha reservation protest looms as December 17 deadline nears",
+    blurb: "Quota activist Manoj Jarange Patil announced a fast unto death from December 19 if the Maharashtra government does not meet his demands by December 17, The News Mill reports. He wants 10% reservation in jobs and education for Marathas. Chief Minister Devendra Fadnavis has said the main demands were conceded, though some are before courts.",
+    source: "The News Mill",
+    url: "https://thenewsmill.com/2026/12/maratha-reservation-protest-looms-as-december-17-deadline-nears/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-08",
+    topic: "maratha-quota"
   },
   {
     headline: "FCRA Bill to be discussed in Parliament during Winter Session: Arjun Ram Meghwal",
