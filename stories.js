@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "SC registers contempt case against TN DGP, 13 officials over Tiruparankundram Deepam row",
+    blurb: "DT Next, citing LiveLaw, reports that the Supreme Court registered a suo motu civil contempt case on December 12 against Tamil Nadu DGP Mahesh Kumar Aggarwal and 13 other officials over the November 20 order on lighting the lamp at the Deepathoon. Chief Secretary Sai Kumar is not among those named. The lamp was lit on November 28 under two retired judges acting as receivers; a bench was to hear the matter on December 15. The report carries no response from the state.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/sc-registers-contempt-case-against-tn-dgp-13-officials-over-tiruparankundram-deepam-row",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "deepam-contempt"
+  },
+  {
+    headline: "Deepam row: SC cracks down on Tamil Nadu DGP, other officials",
+    blurb: "OpIndia reports that the Supreme Court began suo motu contempt proceedings against the DGP and 13 officials. It says the TVK-led state government was ordered to allow the lighting at the Deepathoon but that the lamp was lit at a customary mandapam, that an undertaking given to the Madras High Court was not honoured, and that the court found the state's status report blaming temple administration insufficient. Other reports say the lamp was later lit at the Deepathoon on November 28, so accounts of the sequence differ.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/sc-registers-suo-motu-contempt-case-tamil-nadu-dgp/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "deepam-contempt"
+  },
+  {
     headline: "Amit Shah to chair meeting on Mahanadi water dispute between Odisha, Chhattisgarh Dec 16",
     blurb: "Home Minister Amit Shah is to meet the two Chief Ministers in Delhi on December 16, OrissaPost reports, ahead of a tribunal hearing on December 21. Odisha alleges that Chhattisgarh's upstream barrages block the river's flow; Chhattisgarh says it takes only its share.",
     source: "OrissaPost",
