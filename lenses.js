@@ -5,6 +5,28 @@
 // ============================================================
 const LENSES = [
  {
+  id: "india-us-trade",
+  title: "The India-US interim trade deal",
+  date: "2026-12-15",
+  summary: "On 15 December India and the United States announced an interim first phase of a trade deal at the G20 in Miami. The final legal text is still to be signed. Here is how different voices described it.",
+  agree: [
+    "Talks on an interim first phase were announced as substantially concluded, with a final text still to come.",
+    "India says sensitive farm and dairy items are kept out of import concessions.",
+    "The announcement refers to $500 billion of Indian purchases or trade over five years or by 2030; reports word this differently."
+  ],
+  split: [
+    {q: "Who gains on farming?", a: "Organiser presents it as a win for farm and marine exporters, citing ministers. Congress, as ThePrint reports, says it is heavily in favour of the US."},
+    {q: "How firm is the $500 billion?", a: "PTI's explainer says it is a stated intention, subject to conditions. OpIndia notes the US Trade Representative used the word 'committed'."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'India, United States sign trade deal'. Notes that some tariff details were not announced.", url:"https://scroll.in/latest/1097749/india-united-states-sign-trade-deal"},
+    {kind:"outlet", lean:"center", source:"ThePrint", line:"Headline: 'India-US interim trade deal: An explainer'. Sets out what takes effect only after signing.", url:"https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/"},
+    {kind:"outlet", lean:"right", source:"Organiser", line:"Headline says farmers are protected and calls the deal a big win.", url:"https://organiser.org/2026/12/15/432725/world/india-us-trade-deal-farmers-protected-american-market-opens-for-agriculture-marine-exports-how-india-sealed-big-win/"},
+    {kind:"outlet", lean:"right", source:"OpIndia", line:"Argues that Rahul Gandhi's five questions overlook public information.", url:"https://www.opindia.com/2026/12/rahul-gandhi-posts-5-questions-to-modi-govt-over-india-us-trade-deal-fact-check/"},
+    {kind:"actor", voice:"Congress", source:"ThePrint", line:"Criticised the deal as opaque in content and heavily tilted towards the US.", url:"https://theprint.in/india/high-on-intent-opaque-in-content-heavily-in-favour-of-us-on-extent-cong-on-trade-deal/3126777/"}
+  ]
+ },
+ {
   id: "rajasthan-ucc",
   title: "Rajasthan's Uniform Civil Code bill",
   date: "2026-12-14",
