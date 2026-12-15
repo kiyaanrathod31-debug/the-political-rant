@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -117,14 +117,18 @@
   (function(){
     const list = document.getElementById('glist'), q = document.getElementById('gq'), cnt = document.getElementById('gcount');
     const items = [...PR.GLOSSARY].sort((a,b) => a.name.localeCompare(b.name));
+    let all = false;
     function draw(){
       const t = q.value.trim().toLowerCase();
       const hit = items.filter(e => !t || e.name.toLowerCase().includes(t) || e.def.toLowerCase().includes(t));
-      list.innerHTML = hit.length ? hit.map(e => '<dl class="g"><dt>' + PR.esc(e.name) + '</dt><dd>' + PR.esc(e.def) + (e.more ? ' <a href="' + e.more[0] + '">' + PR.esc(e.more[1]) + ' →</a>' : '') + '</dd></dl>').join('') : '<p class="none">No match. Try a shorter word, or ask the AI in <a href="politics101.html">Politics 101</a>.</p>';
+      const shown = (t || all) ? hit : hit.slice(0, 6);
+      list.innerHTML = (hit.length ? shown.map(e => '<dl class="g"><dt>' + PR.esc(e.name) + '</dt><dd>' + PR.esc(e.def) + (e.more ? ' <a href="' + e.more[0] + '">' + PR.esc(e.more[1]) + ' →</a>' : '') + '</dd></dl>').join('') : '<p class="none">No match. Try a shorter word, or ask the AI in <a href="politics101.html">Politics 101</a>.</p>')
+        + (shown.length < hit.length ? '<button class="btn btn-sm" id="gall" type="button">Show all ' + hit.length + ' terms</button>' : '');
       cnt.textContent = hit.length + (hit.length === 1 ? ' term' : ' terms');
     }
     q.addEventListener('input', draw); draw();
-    if(location.hash === '#glossary') document.getElementById('glossary').scrollIntoView();
+    list.addEventListener('click', e => { if(e.target.id === 'gall'){ all = true; draw(); } });
+    if(location.hash === '#glossary'){ all = true; draw(); document.getElementById('glossary').scrollIntoView(); }
   })();
 </script>
 <!-- Cloudflare Web Analytics -->

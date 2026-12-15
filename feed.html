@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://thepoliticalrant.com/icons/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -78,7 +78,16 @@
   }
   .count{font-family:var(--mono);font-size:11px;color:var(--ink-dim);text-transform:uppercase;letter-spacing:.06em}
 
-  .card{border-bottom:1px solid var(--rule);padding:24px 0 0}
+  .card{border-bottom:1px solid var(--rule);padding:20px 0 0}
+  .card .blurb{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card.open .blurb{display:block}
+  .card .extra{display:none;padding-bottom:4px}
+  .card.open .extra{display:block}
+  .extra-meta{font-size:13px;color:var(--ink-dim);margin:0 0 10px;text-transform:capitalize}
+  .more-btn{font-family:var(--body);font-size:13.5px;color:var(--ink-dim);background:none;border:0;padding:6px 2px;cursor:pointer}
+  .more-btn::after{content:" ▾";font-size:11px}
+  .card.open .more-btn::after{content:" ▴"}
+  .more-btn:hover{color:var(--ink)}
   .card-link{display:block;text-decoration:none;padding-bottom:14px}
   .card-link:hover .headline{color:var(--red)}
   .card-meta{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-dim);margin-bottom:10px;flex-wrap:wrap}
@@ -142,7 +151,7 @@
   <header class="feed-head">
     <p class="eyebrow"><span class="dot">●</span> The feed · every story links to its source</p>
     <h1 style="margin-top:10px">Headlines, <span class="r">tagged</span></h1>
-    <p>Search, filter by outlet lean, ask the AI to explain anything, or turn a story into a shareable card. <a href="methodology.html" style="color:var(--ink);border-bottom:1px solid var(--red);text-decoration:none">How are outlets labelled?</a></p>
+    <p>Tap <b>More</b> on any story to see other reports, ask the AI about it or share it. <a href="methodology.html" style="color:var(--ink);border-bottom:1px solid var(--red);text-decoration:none">How we label outlets</a></p>
   </header>
 
   <div class="feed-layout">
@@ -264,16 +273,22 @@
     feedEl.innerHTML = slice.map(s => dayHead(s.date) + `
       <article class="card" data-id="${s.id}">
         <a class="card-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">
-          <div class="card-meta"><span class="source-tag">${PR.esc(s.source)}</span>${PR.leanBadge(s.lean)}<span>· ${PR.esc(s.category)}</span><span>· ${PR.fmtDate(s.date)}</span></div>
+          <div class="card-meta"><span class="source-tag">${PR.esc(s.source)}</span>${PR.leanBadge(s.lean)}</div>
           <div class="headline">${PR.esc(s.headline)}</div>
           <div class="blurb">${PR.esc(s.blurb)}</div>
         </a>
-        ${coverage(s)}
         <div class="actions">
           <a class="read-link" href="${s.url}" target="_blank" rel="noopener noreferrer" data-lean="${s.lean}">Read on ${PR.esc(s.source)}</a>
-          ${related(s).length ? `<button class="abtn" id="vbtn-${s.id}" data-views="${s.id}">All ${related(s).length+1} reports ▾</button>` : ''}
-          <button class="abtn" data-share="${s.id}">Share card</button>
-          <button class="abtn" id="btn-${s.id}" data-ask="${s.id}">Ask AI ▾</button>
+          <button class="more-btn" data-expand="${s.id}" aria-expanded="false">${related(s).length ? (related(s).length+1) + ' reports · ' : ''}<span class="mlab">More</span></button>
+        </div>
+        <div class="extra">
+          <p class="extra-meta">${PR.esc(s.category)} · ${PR.fmtDate(s.date)}</p>
+          ${coverage(s)}
+          <div class="actions">
+            ${related(s).length ? `<button class="abtn" id="vbtn-${s.id}" data-views="${s.id}">All ${related(s).length+1} reports ▾</button>` : ''}
+            <button class="abtn" id="btn-${s.id}" data-ask="${s.id}">Ask AI ▾</button>
+            <button class="abtn" data-share="${s.id}">Share card</button>
+          </div>
         </div>
         ${viewsPanel(s)}
         <div class="chat-panel" id="chat-${s.id}"><div class="chat-inner">
@@ -285,7 +300,6 @@
           </div>
           <div class="chat-messages" id="messages-${s.id}"></div>
           <div class="chat-input-row"><input class="chat-input" id="input-${s.id}" type="text" placeholder="Ask a follow-up question..."><button class="chat-send" id="send-${s.id}" data-send="${s.id}">Send</button></div>
-          <div class="chat-disclaimer">AI explanations are a starting point, not a substitute for reading the full article.</div>
         </div></div>
       </article>`).join('') + (slice.length < list.length ? `<div class="more-row"><button class="btn" data-more>Show more stories (${list.length - slice.length} left)</button></div>` : '');
   }
@@ -295,6 +309,7 @@
     const a = e.target.closest('a[data-lean]');
     if(a && !e.target.closest('[data-leantip]')){ PR.recordRead(a.dataset.lean, a); document.getElementById('dietBox').innerHTML = PR.dietHTML(); return; }
     if(e.target.closest('[data-more]')){ shown += PAGE; render(); return; }
+    const ex = e.target.closest('[data-expand]'); if(ex){ const c=ex.closest('.card'); const o=c.classList.toggle('open'); ex.setAttribute('aria-expanded',o); ex.querySelector('.mlab').textContent = o ? 'Less' : 'More'; if(!o){ c.querySelectorAll('.views-panel.open,.chat-panel.open,.abtn.open').forEach(x=>x.classList.remove('open')); } return; }
     const vw = e.target.closest('[data-views]'); if(vw){ const id=vw.dataset.views; const p=document.getElementById('views-'+id); const o=p.classList.toggle('open'); vw.classList.toggle('open',o); return; }
     const ask = e.target.closest('[data-ask]'); if(ask){ toggleChat(+ask.dataset.ask); return; }
     const sh = e.target.closest('[data-share]'); if(sh){ shareCard(+sh.dataset.share); return; }

@@ -21,7 +21,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Special+Elite&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Crimson+Text:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e0e0e">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -147,6 +147,25 @@
   /* ---------- CONTENT ---------- */
   main{padding:6px 0 60px;}
 
+  html body .toc{background:none;padding:0;border-radius:0;margin-bottom:28px}
+  html body .toc .toc-title{margin-bottom:6px}
+  html body .toc ol{list-style:none;padding:0;counter-reset:t}
+  html body .toc li{margin:0;border-top:1px solid var(--rule);counter-increment:t}
+  html body .toc a{display:flex;gap:14px;align-items:baseline;padding:16px 0;border:0;color:var(--ink);font-family:var(--display);font-size:18px;line-height:1.25;text-decoration:none}
+  html body .toc a::before{content:counter(t,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--red);flex:none}
+  html body .toc a::after{content:"→";margin-left:auto;color:var(--ink-dim)}
+  html body .toc a:hover{color:var(--red)}
+  .back{display:inline-block;margin:6px 0 20px;color:var(--ink-dim);text-decoration:none;font-size:14px}
+  .back:hover{color:var(--ink)}
+  .topic-next{border-top:1px solid var(--rule);padding:18px 0 34px;display:flex;flex-direction:column;gap:6px}
+  .topic-next span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim)}
+  .topic-next a{font-family:var(--display);font-size:19px;color:var(--ink);text-decoration:none}
+  .topic-next a:hover{color:var(--red)}
+  html body .chat-box.folded{padding-top:16px;padding-bottom:16px}
+  html body .chat-box.folded>*:not(.chat-box-header){display:none}
+  html body .chat-box-header{cursor:pointer;margin:0;padding:0;align-items:center}
+  html body .chat-box:not(.folded) .chat-box-header{margin-bottom:16px}
+  .chat-box-toggle{font-size:13px;color:var(--ink-dim);white-space:nowrap}
   .toc{
     border:1px solid var(--rule);
     padding:20px 24px; margin-bottom:40px;
@@ -239,15 +258,15 @@
   <header class="page-head">
     <p class="eyebrow"><span class="dot">●</span> Learn as you read</p>
     <h1>Politics <span class="r">101</span></h1>
-    <p class="lead">How Indian politics works, explained from scratch. Ask the AI anything, or read the basics below.</p>
+    <p class="lead">How Indian politics works, explained from scratch. Pick a topic, or ask the AI.</p>
   </header>
 
   <!-- TOP CHAT BOX -->
   <div class="chat-box" id="chat-top">
     <div class="chat-box-header">
       <span class="chat-box-icon">&#x1F4AC;</span>
-      <span class="chat-box-title">Ask anything about Indian politics</span>
-      <span class="chat-box-subtitle">AI · can make mistakes</span>
+      <span class="chat-box-title">Ask the AI anything about Indian politics</span>
+      <span class="chat-box-toggle" aria-hidden="true">Open ▾</span>
     </div>
     <div class="chat-messages" id="messages-top">
       <div class="msg msg-ai">
@@ -266,13 +285,13 @@
         onkeydown="if(event.key==='Enter') sendPoliticsMsg('top')">
       <button class="chat-send" id="send-top" onclick="sendPoliticsMsg('top')">Ask</button>
     </div>
-    <div class="chat-disclaimer">Answers are a starting point. Always read further for a complete picture.</div>
+    <div class="chat-disclaimer">AI answers can be wrong. Treat them as a starting point and read further.</div>
   </div>
 
   <main>
 
     <div class="toc">
-      <div class="toc-title">On this page</div>
+      <div class="toc-title">Pick a topic</div>
       <ol>
         <li><a href="#left-right">What do left, right, and center mean?</a></li>
         <li><a href="#lean-tags">The lean tags on this site explained</a></li>
@@ -439,7 +458,7 @@
     <div class="chat-box-header">
       <span class="chat-box-icon">&#x1F4AC;</span>
       <span class="chat-box-title">Still have questions? Ask the AI</span>
-      <span class="chat-box-subtitle">AI · can make mistakes</span>
+      <span class="chat-box-toggle" aria-hidden="true">Open ▾</span>
     </div>
     <div class="chat-messages" id="messages-bottom">
       <div class="msg msg-ai">
@@ -458,7 +477,7 @@
         onkeydown="if(event.key==='Enter') sendPoliticsMsg('bottom')">
       <button class="chat-send" id="send-bottom" onclick="sendPoliticsMsg('bottom')">Ask</button>
     </div>
-    <div class="chat-disclaimer">Answers are a starting point. Always read further for a complete picture.</div>
+    <div class="chat-disclaimer">AI answers can be wrong. Treat them as a starting point and read further.</div>
   </div>
 
   <p class="page-note">This page is a factual overview intended to help readers understand the news, not to advocate for any political position.</p>
@@ -469,6 +488,36 @@
 <script src="site.js"></script>
 <script src="guide.js"></script>
 <script>PR.mountNav('politics101.html'); PR.mountFooter(); PR.initCommon();</script>
+<script>
+// One topic at a time: the contents list is the menu, #topic-id opens that topic alone.
+// The AI chat boxes start folded into one bar; tap to open.
+(function(){
+  const main = document.querySelector('main'), secs = [...main.querySelectorAll('.section')];
+  const toc = main.querySelector('.toc'), head = document.querySelector('.page-head');
+  const top = document.getElementById('chat-top'), bot = document.getElementById('chat-bottom');
+  const back = document.createElement('a'); back.className = 'back'; back.href = 'politics101.html'; back.textContent = '← All topics'; back.hidden = true; main.prepend(back);
+  const next = document.createElement('nav'); next.className = 'topic-next'; next.hidden = true; main.append(next);
+  document.querySelectorAll('.chat-box').forEach(b => {
+    b.classList.add('folded');
+    const h = b.querySelector('.chat-box-header'), lab = b.querySelector('.chat-box-toggle');
+    h.setAttribute('role','button'); h.tabIndex = 0; h.setAttribute('aria-expanded','false');
+    const flip = () => { const shut = b.classList.toggle('folded'); h.setAttribute('aria-expanded', !shut); lab.textContent = shut ? 'Open ▾' : 'Close ▴'; if(!shut) b.querySelector('.chat-input').focus({preventScroll:true}); };
+    h.addEventListener('click', flip); h.addEventListener('keydown', e => { if(e.key==='Enter' || e.key===' '){ e.preventDefault(); flip(); } });
+  });
+  function show(){
+    const i = secs.findIndex(x => '#' + x.id === location.hash), one = i >= 0;
+    secs.forEach((x, j) => x.hidden = !(one && j === i));
+    toc.hidden = one; head.hidden = one; back.hidden = !one; top.hidden = one; bot.hidden = !one; next.hidden = !one;
+    if(one){
+      const n = secs[i+1];
+      next.innerHTML = n ? `<span>Next topic</span><a href="#${n.id}">${n.querySelector('h2').textContent} →</a>` : `<span>That's all of them</span><a href="politics101.html">← Back to all topics</a>`;
+      window.scrollTo(0, 0); requestAnimationFrame(() => window.scrollTo(0, 0));
+    }
+  }
+  addEventListener('hashchange', show); show();
+  addEventListener('load', () => { if(location.hash) [0, 60, 200].forEach(t => setTimeout(() => window.scrollTo(0, 0), t)); });
+})();
+</script>
 <script>
   // ── CONFIG — same Worker URL as index.html ────────────────
   const WORKER_URL = 'https://soft-scene-602a.kiyaan-rathod31.workers.dev/';

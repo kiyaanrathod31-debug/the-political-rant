@@ -175,7 +175,7 @@
          '<div><span class="lean-badge lean-state-run">STATE-RUN</span> Government-funded, so shaped by whoever is in power.</div></div>' +
          '<p class="tour-note">These tags are our editorial opinion about an outlet’s general tendency. They are not a fact-check of any one story.</p>'},
       {t:'Compare, don’t just read',
-       h:'<p><b>Compare</b> puts one event side by side across outlets, and <b>Blindspots</b> on the same page shows stories one side covers and the other barely mentions. <b>My reading</b>, linked at the bottom of every page, shows where your own reading leans.</p><p class="tour-note">Your reading profile stays on your device.</p>'},
+       h:'<p><b>Compare</b> puts one event side by side across outlets, and <b>Blindspots</b> on the same page shows stories one side covers and the other barely mentions. <b>Trackers</b> follows big stories state by state, and <b>My reading</b> shows where your own reading leans. Both are in the menu.</p><p class="tour-note">Your reading profile stays on your device.</p>'},
       {t:'Stuck on a word?',
        h:'<p>Words with a dotted underline explain themselves. Try it on <button type="button" class="gl" data-k="delimitation">delimitation</button>: hover, or tap on a phone.</p><p><b>Politics 101</b> teaches the basics from scratch, and the AI explainers can answer questions. The AI can be wrong, so check the original reporting.</p>' +
          (onStart ? '' : '<p><a class="tour-cta" href="start.html">Open the Start here guide →</a></p>')}
@@ -232,7 +232,7 @@
     });
     const home = /^\/(index\.html)?$/.test(location.pathname);
     let returning = false; try{ returning = PR.getLog().length > 0; }catch(e){}
-    if(home && !seen() && !returning && !/[?&]notour/.test(location.search)) setTimeout(startTour, 1400);
+    // The tour opens only when someone asks for it (links with data-tour), never on its own.
   }
 
   PR.GLOSSARY = G; PR.glossify = glossify; PR.startTour = startTour; PR.guideInit = init;

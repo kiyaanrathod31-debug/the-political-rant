@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 
 /* ============================================================
    THE POLITICAL RANT — shared design system (dark grunge)
@@ -253,3 +254,43 @@ html body .scrap:not(.today){background:none;color:var(--ink);clip-path:none;bor
 html body .scrap:not(.today)::before{display:none}
 html body .scrap:not(.today) p,html body .scrap:not(.today) li,html body .scrap:not(.today) h3{color:inherit}
 html body .scrap:not(.today) .eyebrow{color:var(--ink-dim)}
+
+/* ======================================================================
+   Quieter type: Archivo Black for headlines, IBM Plex Sans for everything
+   you read or tap, mono only for dates and small section labels.
+   ====================================================================== */
+:root{--hand:'Crimson Text',Georgia,serif;--type:var(--mono)}
+html body .hand{font-style:italic;font-weight:600;font-size:20px;letter-spacing:0}
+html body .btn,html body .btn-sm,html body .abtn,html body .quick button,html body .suggestion,html body .chat-send,html body .tour-btns button,
+html body .lens-index a,html body .read-link,html body .navlinks a,html body .tabbar a,html body .fopt,html body .aiBtn{font-family:var(--body);text-transform:none;letter-spacing:0}
+html body .btn{font-size:14.5px;font-weight:600}
+html body .btn-sm{font-size:13.5px}
+html body .abtn,html body .quick button,html body .suggestion,html body .lens-index a{font-size:13.5px}
+html body .chat-send{font-size:14px;font-weight:600}
+html body .navlinks a{font-size:14.5px}
+html body .tabbar a{font-size:11.5px;letter-spacing:.01em}
+html body .actions .read-link{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:14px;font-weight:600}
+html body .lean-badge,html body .lc,html body .pill,html body .lean-pill,html body .voice-badge,html body .cov-pill{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:12px;font-weight:600}
+html body .card-meta,html body .view-item .vm,html body .fresh .src,html body .vc .src,html body .voice .src,html body .cov,html body .today .meta{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:13px}
+html body .vc a,html body .voice a,html body .today a.go,html body .lens-card .go{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:600}
+html body .fresh .when,html body .day,html body .count,html body .cov-miss{text-transform:none;letter-spacing:.02em}
+html body .gl{text-decoration-color:rgba(242,239,230,.4);text-decoration-thickness:1px}
+html body .scrap.today .gl{text-decoration-color:rgba(27,26,24,.4)}
+
+/* top bar: menu + search icon; five tabs on phones; compact footer */
+html body .topright{display:flex;align-items:center;gap:10px}
+html body .searchbtn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:999px;color:var(--ink-dim);transition:background .15s}
+html body .searchbtn svg{width:20px;height:20px}
+html body .searchbtn:hover{background:var(--hl);color:var(--ink)}
+html body .searchbtn.active{background:var(--hl-red);color:var(--ink)}
+html body .navlinks{gap:4px}
+html body .navlinks a{padding:7px 12px}
+@media(max-width:860px){html body .tabbar{grid-template-columns:repeat(5,1fr)} html body .tabbar a{padding-left:0;padding-right:0;white-space:nowrap} html body .tabbar a svg{padding:4px 14px}}
+html body footer.site{border-top:1px solid var(--rule);margin-top:64px;padding:26px 0 34px;font-family:var(--body);font-size:13.5px;line-height:1.6}
+html body footer.site .f-about{max-width:60ch;margin:0 0 14px;color:var(--ink-dim)}
+html body footer.site .f-about b{color:var(--ink)}
+html body footer.site .f-links{display:flex;flex-wrap:wrap;gap:6px 18px}
+html body footer.site .f-links a{color:var(--ink-dim);text-decoration:none;display:inline}
+html body footer.site .f-links a:hover{color:var(--ink)}
+html body footer.site .f-links a{border:0;padding:0}
+html body .meter-cap{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:14px}
