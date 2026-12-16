@@ -5,14 +5,74 @@
 
 const STORIES = [
   {
-    headline: "Bengal mine tragedy: Seven more bodies recovered; death toll climbs to 8",
-    blurb: "National Herald reports early on 16 December that the toll from the Chinakuri colliery blast has reached eight and that at least 50 workers are still feared trapped. It says Army personnel have joined the rescue, where toxic gas, poor ventilation and blocked passages are slowing teams.",
+    headline: "Bengal mine blast: Toll mounts to 18, nearly 40 workers still trapped; multi-agency rescue ops on",
+    blurb: "PTI, via ThePrint, puts the Chinakuri toll at 18 late on the morning of 16 December, with eight bodies recovered and about 40 miners still underground more than 63 hours after the blast. The Army has joined the rescue and the Centre has sought help from Australian expert Arnold Dix. A CITU leader alleged the private operator put production ahead of safety.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/bengal-mine-blast-toll-mounts-to-18-nearly-40-workers-still-trapped-multi-agency-rescue-ops-on/3127945/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Punjab Assembly begins special session with obituary references; Cong moves privilege motion against CM; Khaira stopped from entering",
+    blurb: "The Tribune's live coverage says the special sitting on the Visnagar gurdwara demolition opened on 16 December. Chief Minister Bhagwant Mann said the structure was pulled down without prior notice and announced plans for an MLA delegation to Gujarat. Congress moved a privilege motion against Mann, and its debarred MLA Sukhpal Khaira was stopped from entering.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/liveblog/aap-government/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "'Dimagi Naxals' won't succeed: CM Sai after tribals vandalise Chhattisgarh Assembly",
+    blurb: "Deccan Herald reports that Chief Minister Vishnu Deo Sai condemned the violence on 16 December and police banned rallies on four main Raipur roads for two months. Deputy CM Vijay Sharma alleged the Congress instigated the protesters. Leader of the Opposition Charan Das Mahant said the government failed to open talks in time.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/chhattisgarh/dimagi-naxals-wont-succeed-cm-sai-after-tribals-vandalise-chhattisgarh-assembly-4256024",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In Constitution's Preamble",
+    blurb: "A three-judge bench led by Chief Justice Surya Kant declined to entertain a petition against adding \"socialist\" and \"secular\" to the Preamble in 1976, LiveLaw reports. The bench noted that an identical challenge was dismissed in November 2024.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-dismisses-fresh-challenge-to-42nd-amendment-inserting-secular-socialist-in-constitutions-preamble-562779",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "preamble-challenge"
+  },
+  {
+    headline: "Tripura Begins Special Intensive Electoral Roll Revision After 21 Years, Final List Due April 7",
+    blurb: "The Sentinel reports that the revision of rolls for all 60 Assembly seats began on 15 December, the first intensive one since 2005. House-to-house visits start on 26 December, draft rolls are due on 1 February 2027 and final rolls on 7 April. The state has about 28.99 lakh electors.",
+    source: "The Sentinel",
+    url: "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-begins-special-intensive-electoral-roll-revision-after-21-years-final-list-due-april-7",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "tripura-sir"
+  },
+  {
+    headline: "ECI announces 7 January polling for 12 UP Legislative Council seats",
+    blurb: "National Herald reports that the Election Commission has set 7 January 2027 for the biennial election to 12 seats in the Uttar Pradesh Legislative Council, with nominations closing on 28 December. MLAs elect these members, so Assembly strength decides the result.",
     source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/bengal-mine-tragedy-seven-more-bodies-recovered-death-toll-climbs-to-8",
+    url: "https://www.nationalheraldindia.com/politics/election-commission-of-india-announces-7-january-polling-for-12-up-legislative-council-seats",
     category: "states",
     lean: "left",
     date: "2026-12-16",
-    topic: "asansol-mine-blast"
+    topic: "up-mlc-polls"
+  },
+  {
+    headline: "UP moves SC against order quashing journalist Satyam Verma's detention",
+    blurb: "National Herald reports that the Uttar Pradesh government filed an appeal in the Supreme Court on 15 December against the Allahabad High Court ruling that set aside Verma's detention under the National Security Act and ordered Rs 10 lakh compensation. The appeal had not yet been listed for hearing.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/up-moves-supreme-court-against-order-quashing-journalist-satyam-vermas-detention",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "noida-nsa"
   },
   {
     headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
@@ -33,6 +93,46 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "india-eu-fta"
+  },
+  {
+    headline: "Kulti mine blast: Congress claims up to 200 trapped underground, alleges massive cover-up",
+    blurb: "National Herald reports that West Bengal Congress president Shubhankar Sarkar claimed up to 200 people could be missing, far above the government's figure of 57, and alleged that authorities were concealing bodies. The claim is not confirmed. The report also says workers alleged safety violations by the private operator.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/kulti-mine-blast-congress-claims-up-to-200-trapped-underground-alleges-massive-cover-up",
+    category: "states",
+    lean: "left",
+    date: "2026-12-15",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Chhattisgarh govt removes Intelligence chief, Raipur collector, rural SP after Assembly vandalism",
+    blurb: "Deccan Herald reports that the state government moved out its Intelligence chief, the Raipur Collector and the Raipur Rural SP on the night of 15 December, hours after protesters broke into the Assembly complex.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/chhattisgarh/chhattisgarh-govt-removes-intelligence-chief-raipur-collector-rural-sp-after-assembly-vandalism-4255580",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "Chhattisgarh: Police fire tear gas as Adivasi protesters vandalise Assembly",
+    blurb: "Scroll reports that thousands of protesters under the Sarva Adivasi Samaj banner entered the Assembly premises on 15 December and that police used water cannons and tear gas. Their 15-point charter includes restoring 32% Scheduled Tribe reservation, enforcing the PESA and Forest Rights Acts, a separate Census religion code for Adivasis and opposition to a proposed Uniform Civil Code.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097776/chhattisgarh-police-fire-tear-gas-as-adivasi-protesters-vandalise-assembly",
+    category: "states",
+    lean: "left",
+    date: "2026-12-15",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "Tribal protesters breach Chhattisgarh Assembly, vandalise CM and Speaker offices in Raipur",
+    blurb: "The Pioneer reports that protesters broke through barricades while the winter session was on, and that both police and protesters were reportedly injured. It quotes organiser Lalit Nareti acknowledging that organisers struggled to control the crowd.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/tribal-protesters-breach-chhattisgarh-assembly-vandalise-cm-and-speaker-offices-in-raipur",
+    category: "states",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "chhattisgarh-assembly-breach"
   },
   {
     headline: "Karthigai Deepam row: SC raps Tamil Nadu govt, says stone silence can't be tolerated",
@@ -795,6 +895,16 @@ const STORIES = [
     topic: "indigo-outage"
   },
   {
+    headline: "'Deadlines Are Always Pushed': Akhilesh Yadav Responds To Congress's 17 December Ultimatum",
+    blurb: "Oneindia reports that Akhilesh Yadav brushed aside the Congress's 17 December deadline for a UP seat-sharing deal and denied any disagreement. It reports the Congress is seeking 181 of the 403 seats, while SP leader Ram Gopal Yadav said the party had offered 26.",
+    source: "Oneindia",
+    url: "https://www.oneindia.com/india/deadlines-are-always-pushed-akhilesh-yadav-responds-to-congress-17-december-ultimatum-8288227.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "sp-congress-up"
+  },
+  {
     headline: "Rajasthan Muslim Alliance flags concerns over UCC Bill to CM",
     blurb: "A day before the vote, the alliance asked for the bill to go to a select committee, PTI reports via Siasat. It objected to the inheritance provisions, penalties for customary divorce and police being sent live-in couples' details, citing privacy and religious-freedom guarantees.",
     source: "Siasat",
@@ -1145,16 +1255,6 @@ const STORIES = [
     topic: "thiruvannamalai"
   },
   {
-    headline: "India, Canada conclude trade pact talks; Ottawa to eliminate duties on almost all imports",
-    blurb: "Under the concluded talks, Canada is to remove import duties on 97.77% of its tariff lines and India to cut them on about 84% of its own, some over up to ten years, Deccan Herald reports. Dairy and poultry are kept out on both sides. Signing is expected in 2027, after legal scrutiny and ratification in Canada's parliament.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/india-canada-conclude-trade-pact-talks-ottawa-to-eliminate-duties-on-almost-all-imports-4252298",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "modi-canada"
-  },
-  {
     headline: "Nagaland constitutes 13-member interim council for Frontier Nagaland Territorial Authority",
     blurb: "A PTI report carried by ThePrint says the Nagaland government notified a 13-member interim council on December 12 to oversee the Frontier Nagaland Territorial Authority until it is formally constituted under the FNTA Act, 2026. Members were nominated on the recommendation of the Eastern Nagaland People's Organisation after consulting tribal councils, and the council can run for at most a year. The report names no chairperson and carries no reactions.",
     source: "ThePrint",
@@ -1333,26 +1433,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-12",
     topic: "tmc-convoy"
-  },
-  {
-    headline: "Nagaland Assembly ratifies 132nd Amendment Bill by voice vote",
-    blurb: "The Nagaland Assembly ratified the delimitation amendment on December 12 on a resolution moved by Chief Minister Neiphiu Rio, PTI reports via The Hans India. A day earlier the House had sent a matter to a Select Committee over the state's demand for three Lok Sabha seats. Accounts of exactly what was referred on Friday differ.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/national/nagaland-assembly-ratifies-132nd-amendment-bill-by-voice-vote-1150835",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "Days After Sule's Support For Delimitation Bill, Maharashtra BJP-Led Govt Sanctions Rs 9.22 Crore For Her Constituency",
-    blurb: "The Wire, citing a Hindustan Times report, says the Maharashtra government sanctioned Rs 9.22 crore for works in Baramati days after NCP (SP) MPs, including Supriya Sule, voted for the delimitation bill. Sule thanked the government. Rahul Gandhi has said she told him she was threatened into voting for it, which Sule denied in the House.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/after-sules-support-for-delimitation-billbjp-led-govt-sanctions-rs-9-22-crore-for-her-constituency",
-    category: "national",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "delimitation"
   },
   {
     headline: "TVK govt runs on astrology, numerology instead of logic, alleges DMK leader Udhayanidhi Stalin",
