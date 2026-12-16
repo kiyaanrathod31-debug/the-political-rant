@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "Assembly winter session from Dec 21",
+    blurb: "The Hans India reports that Telangana's Assembly is likely to meet from 21 to 24 December and to adopt a resolution opposing delimitation, over concerns about the southern states' share of seats. The government had not announced the agenda when the report appeared.",
+    source: "Hans India",
+    url: "https://www.thehansindia.com/news/cities/hyderabad/assembly-winter-session-from-dec-21-1152027",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "delimitation"
+  },
+  {
+    headline: "CM Vijay to roll out maiden SUV scheme for MLAs amid opposition DMK rejecting scheme",
+    blurb: "PTI's report on ThePrint says Tamil Nadu plans to hand SUVs to about 123 MLAs on Thursday. All 59 DMK legislators have declined, with Udhayanidhi Stalin calling it a burden on the treasury, and the CPI and CPI(M), who support the government from outside, have also refused.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/cm-vijay-to-roll-out-maiden-suv-scheme-for-mlas-amid-opposition-dmk-rejecting-scheme/3128649/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "tn-mla-cars"
+  },
+  {
+    headline: "Hindu-Sikh or Gujarat-Punjab? OpIndia’s ground investigation uncovers 3 major revelations behind Visnagar controversy",
+    blurb: "OpIndia says residents it spoke to described the demolished structure as a Sikh family's makeshift place of worship on encroached land, not a public gurdwara, and said it had been removed before without controversy. The outlet links the current attention to Punjab's coming election. This is OpIndia's account and relies largely on unnamed residents.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/hindu-sikh-or-gujarat-punjab-opindias-ground-investigation-uncovers-3-major-revelations-behind-visnagar-controversy/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-16",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "Congress leader Kamal Kishore Sharma murder: Chandigarh Police identify suspects; shooters flee towards Himachal",
+    blurb: "The Tribune reports that police say they have identified some suspects from CCTV footage. Two assailants are reportedly involved and are said to have driven to Nayagaon, fired at a locked house and headed towards Himachal Pradesh. The report mentions no arrest.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/chandigarh/congress-leader-kamal-kishore-murder-chandigarh-police-identify-suspects-shooters-flee-towards-himachal/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "kamal-kishore-killing"
+  },
+  {
     headline: "Punjab Cong leader's murder: BJP, SAD demand CM Mann's resignation; AAP says Chandigarh under central govt control",
     blurb: "PTI's report on ThePrint says the BJP and the Akali Dal blame the state government and want Bhagwant Mann to quit. AAP minister Harpal Singh Cheema replied that law and order in Chandigarh falls under the Union Home Ministry. The Congress is asking why Mohali Congress president Kamal Kishore Sharma had no security despite threats it says were known.",
     source: "ThePrint",
@@ -245,16 +285,6 @@ const STORIES = [
     topic: "asansol-mine-blast"
   },
   {
-    headline: "AAP seeks Gujarat CM's dismissal as Punjab Assembly debate reignites sacrilege politics ahead of 2027 polls",
-    blurb: "The Statesman reports that Education Minister Harjot Singh Bains moved a resolution seeking Gujarat Chief Minister Bhupendra Patel's dismissal, the Prime Minister's intervention and a high-level inquiry. The Congress backed it while questioning Chief Minister Mann's record on sacrilege cases. The report does not give a vote outcome.",
-    source: "The Statesman",
-    url: "https://www.thestatesman.com/india/aap-seeks-gujarat-cms-dismissal-as-punjab-assembly-debate-reignites-sacrilege-politics-ahead-of-2027-polls-1503675050.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "visnagar-gurdwara"
-  },
-  {
     headline: "UP: Akhilesh hits back at Shah, alleges voter roll rigging",
     blurb: "Millennium Post reports that Akhilesh Yadav alleged the BJP and the Election Commission added about 50 lakh new voters in Uttar Pradesh without proper verification, and launched a website on the claim. He was also answering Amit Shah's remark that the SP and Congress were already out of the 2027 race.",
     source: "Millennium Post",
@@ -363,6 +393,16 @@ const STORIES = [
     lean: "left",
     date: "2026-12-16",
     topic: "india-us-trade"
+  },
+  {
+    headline: "'If he runs again, I endorse him': Trump backs fourth term for Modi",
+    blurb: "Scroll reports that US President Donald Trump said in Miami on 14 December that he would endorse Narendra Modi if Modi sought another term. Modi did not say whether he would run. The remarks came soon after the two sides announced an interim trade deal.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097750/if-he-runs-again-i-endorse-him-trump-backs-fourth-term-for-modi",
+    category: "world",
+    lean: "left",
+    date: "2026-12-15",
+    topic: "g20-miami"
   },
   {
     headline: "Telangana gives in principle nod to Godavari-Cauvery link project, demands 50% water share",
@@ -2193,75 +2233,5 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-10",
     topic: "paschim-banga"
-  },
-  {
-    headline: "Cabinet clears anti-doping Bill, proposes up to 5 years in jail for traffickers",
-    blurb: "The Union Cabinet approved a proposed amendment making the supply of banned substances to athletes a crime, with up to five years in jail, a fine of up to Rs 2 lakh, or both, Deccan Herald reports. Athletes' own violations stay under the existing framework. It is expected to be tabled in the Winter Session.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/cabinet-clears-anti-doping-bill-proposes-up-to-5-years-in-jail-for-traffickers-4248426",
-    category: "national",
-    lean: "center",
-    date: "2026-12-09",
-    topic: "cabinet-dec9"
-  },
-  {
-    headline: "FCRA Bill Faces Mounting Opposition As JPC Seeks More Time, Experts Flag Constitutional Concerns",
-    blurb: "The parliamentary committee studying the foreign-funding amendment decided to seek an extension, PTI reports via The Daily Jagran. Christian groups, a former Supreme Court judge and DMK members raised objections. The opposition alleges the Bill targets minorities; the government says it is not religion-specific.",
-    source: "The Daily Jagran",
-    url: "https://www.thedailyjagran.com/india/news/fcra-bill-faces-mounting-opposition-as-jpc-seeks-more-time-experts-flag-constitutional-concerns-10339302",
-    category: "national",
-    lean: "center",
-    date: "2026-12-09",
-    topic: "fcra-bill"
-  },
-  {
-    headline: "Muslim mob attacks officials and police over land for defence park project in Assam",
-    blurb: "OpIndia reports that at least ten police and civil staff were injured and government vehicles damaged, and that police said preliminary findings suggest the attack was planned. Residents told officials they have lived there for decades without land titles and do not want to move; the local minister said alternative land had been identified.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/assam-nellie-defence-park-muslim-mob-attack-officials-police/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-09",
-    topic: "nellie-defence-park"
-  },
-  {
-    headline: "Cabinet approves Rs 8,873 crore Sagarmala 2.0 scheme to add 160 MTPA port capacity",
-    blurb: "The Union Cabinet approved a 10-year, Rs 8,872.85 crore second phase of the Sagarmala port programme, ANI reports via The Tribune. The government expects it to add about 160 million tonnes a year of port capacity.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/business/cabinet-approves-rs-8873-crore-sagarmala-2-0-scheme-to-add-160-mtpa-port-capacity",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-09",
-    topic: "cabinet-dec9"
-  },
-  {
-    headline: "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India’s heritage landscape",
-    blurb: "The Cabinet approved a policy to bring private partners into heritage sites and raise the number of ticketed monuments from 144 to 500 in phases, News On AIR reports. The government is targeting about Rs 10,000 crore of private investment over three years.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/cabinet-approves-national-policy-for-heritage-public-private-partnerships-to-transform-indias-heritage-landscape/",
-    category: "national",
-    lean: "state-run",
-    date: "2026-12-09",
-    topic: "cabinet-dec9"
-  },
-  {
-    headline: "EWS quota must be carved out from 50% General Category, not SC/ST/OBC quota: Supreme Court",
-    blurb: "The Supreme Court held that the 10% quota for economically weaker sections must come out of the general category share, not the SC, ST or OBC quotas, The Tribune reports. A bench of Justices Manmohan and Vijay Bishnoi sent a Bihar case back to the Patna High Court.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/ews-quota-must-be-carved-out-of-50-general-category-not-sc-st-obc-quota-sc",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-09",
-    topic: "ews-quota"
-  },
-  {
-    headline: "Supreme Court Says 10% EWS Quota Must Be Drawn From General Category: Here’s Why This Matters",
-    blurb: "The Wire explains the December 3 order, which rejected the Bihar government's reading of the 2022 EWS judgment. It also notes that challenges to the Rs 8 lakh EWS income limit are still pending.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/law/ews-quota-general-category-supreme-court",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-09",
-    topic: "ews-quota"
   }
 ];
