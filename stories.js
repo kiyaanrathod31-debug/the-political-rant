@@ -1,9 +1,39 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 16 December 2026
+// Last updated: 17 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "India, EU Sign Free Trade Deal",
+    blurb: "The Wire reports that the pact signed in Brussels is not yet in force: it needs the European Parliament's approval and clearance from India's Union cabinet. It says India has kept dairy and cereals out of the concessions while cutting car tariffs under an annual quota, and notes that the two sides' headline percentages measure different things.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+    category: "world",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "india-eu-fta"
+  },
+  {
+    headline: "India, Belgium elevate relations to strategic partnership; ink pacts on counter-terrorism, mobility",
+    blurb: "PTI's report on ThePrint says Modi and Belgian Prime Minister Bart De Wever met in Brussels and that eight agreements followed, including a letter of intent for a joint working group on counter-terrorism. Talks on a migration and mobility pact were concluded, and Belgium joined the India-led Indo-Pacific Oceans Initiative.",
+    source: "ThePrint",
+    url: "https://theprint.in/world/india-belgium-elevate-relations-to-strategic-partnership-ink-pacts-on-counter-terrorism-mobility/3128864/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "india-belgium"
+  },
+  {
+    headline: "Plea In Supreme Court Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed Through 'Defections & Coercion'",
+    blurb: "LiveLaw reports a petition by advocate Shailendra Mani Tripathi, who alleges the package passed with the help of defections and pressure on opposition MPs, and that the Speaker did not first decide pending disqualification pleas. He seeks an interim stay and a bar on forming the Delimitation Commission. These are the petitioner's claims; the court has not ruled on them.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "delimitation"
+  },
   {
     headline: "Assembly winter session from Dec 21",
     blurb: "The Hans India reports that Telangana's Assembly is likely to meet from 21 to 24 December and to adopt a resolution opposing delimitation, over concerns about the southern states' share of seats. The government had not announced the agenda when the report appeared.",
@@ -395,6 +425,16 @@ const STORIES = [
     topic: "india-us-trade"
   },
   {
+    headline: "High-level meeting on Mahanadi water dispute scheduled for December 16 postponed",
+    blurb: "KalingaTV reports that the meeting Union Home Minister Amit Shah was to chair with the Odisha and Chhattisgarh chief ministers has been put off, reportedly after Chhattisgarh's Vishnu Deo Sai cancelled his Delhi visit following the security breach at the state Assembly. The report gives no new date.",
+    source: "KalingaTV",
+    url: "https://kalingatv.com/odisha/high-level-meeting-on-mahanadi-water-dispute-scheduled-for-december-16-postponed/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "mahanadi-dispute"
+  },
+  {
     headline: "'If he runs again, I endorse him': Trump backs fourth term for Modi",
     blurb: "Scroll reports that US President Donald Trump said in Miami on 14 December that he would endorse Narendra Modi if Modi sought another term. Modi did not say whether he would run. The remarks came soon after the two sides announced an interim trade deal.",
     source: "Scroll",
@@ -743,16 +783,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-15",
     topic: "deepam-contempt"
-  },
-  {
-    headline: "Amit Shah to chair meeting on Mahanadi water dispute between Odisha, Chhattisgarh Dec 16",
-    blurb: "Home Minister Amit Shah is to meet the two Chief Ministers in Delhi on December 16, OrissaPost reports, ahead of a tribunal hearing on December 21. Odisha alleges that Chhattisgarh's upstream barrages block the river's flow; Chhattisgarh says it takes only its share.",
-    source: "OrissaPost",
-    url: "https://www.orissapost.com/amit-shah-to-chair-meeting-on-mahanadi-water-dispute-between-odisha-chhattisgarh-dec-16/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "mahanadi-dispute"
   },
   {
     headline: "High on intent, opaque in content, heavily in favour of US on extent: Cong on trade deal",
