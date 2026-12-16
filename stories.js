@@ -5,6 +5,116 @@
 
 const STORIES = [
   {
+    headline: "Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 8; Declines To Consider Interim Bail",
+    blurb: "LiveLaw reports that a bench of Justices MM Sundresh, PB Varale and NK Singh will hear the Delhi riots conspiracy bail pleas on merits on 8 January 2027. It refused to take up interim bail. Solicitor General Tushar Mehta, opposing interim relief, argued the two had delayed the trial, which their counsel disputed.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-supreme-court-to-hear-arguments-on-january-8-declines-to-consider-interim-bail-562829",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "delhi-riots-bail"
+  },
+  {
+    headline: "'How To Deal With Sexual Assault By Man On Man?': Supreme Court Asks Centre On Plea For Gender-Neutral Rape Law",
+    blurb: "LiveLaw reports that the Supreme Court sent a plea on the rape provision of the Bharatiya Nyaya Sanhita, which covers acts by a man against a woman, to the Solicitor General's office. The Chief Justice observed that a clear statute would be better than case-by-case interpretation, and that the call rests with Parliament.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/how-to-deal-with-sexual-assault-by-man-on-man-supreme-court-asks-centre-on-plea-for-gender-neutral-rape-law-562836",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "gender-neutral-rape-law"
+  },
+  {
+    headline: "Is security cover for politicians becoming a status symbol? Supreme Court while hearing Abhishek Banerjee plea",
+    blurb: "Bar and Bench reports that the court suggested Banerjee revive proceedings in the Calcutta High Court over the cut in his security from Z-plus to X category. The West Bengal government was asked to take instructions, and the matter was posted for 17 December.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/is-security-cover-for-politicians-becoming-a-status-symbol-supreme-court-while-hearing-abhishek-banerjee-plea",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "ED Searches Against Subhash Chandra, Essel Group In Money Laundering Case",
+    blurb: "Outlook Business reports that the Enforcement Directorate searched 17 premises on 16 December, including Subhash Chandra's Delhi home, in a case arising from LIC Housing Finance's complaint of a Rs 1,322 crore loss. The agency alleges he submitted certificates inflating his net worth to secure loans. A company spokesperson said it was studying the matter.",
+    source: "Outlook Business",
+    url: "https://www.outlookbusiness.com/corporate/ed-searches-against-subhash-chandra-essel-group-in-money-laundering-case",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "essel-ed-searches"
+  },
+  {
+    headline: "The biggest problem at Asansol mine is rescued bodies aren't easy to identify",
+    blurb: "ThePrint reports from Asansol that bodies recovered early on 16 December were badly decomposed and had been sent to Bardhaman Medical College for identification. It says police have arrested two people, including a director of the private operator, and registered FIRs against five others. Some families say the rescue has been too slow.",
+    source: "ThePrint",
+    url: "https://theprint.in/feature/the-biggest-problem-at-asansol-mine-is-rescued-bodies-arent-easy-to-identify/3127843/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "AAP seeks Gujarat CM's dismissal as Punjab Assembly debate reignites sacrilege politics ahead of 2027 polls",
+    blurb: "The Statesman reports that Education Minister Harjot Singh Bains moved a resolution seeking Gujarat Chief Minister Bhupendra Patel's dismissal, the Prime Minister's intervention and a high-level inquiry. The Congress backed it while questioning Chief Minister Mann's record on sacrilege cases. The report does not give a vote outcome.",
+    source: "The Statesman",
+    url: "https://www.thestatesman.com/india/aap-seeks-gujarat-cms-dismissal-as-punjab-assembly-debate-reignites-sacrilege-politics-ahead-of-2027-polls-1503675050.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "UP: Akhilesh hits back at Shah, alleges voter roll rigging",
+    blurb: "Millennium Post reports that Akhilesh Yadav alleged the BJP and the Election Commission added about 50 lakh new voters in Uttar Pradesh without proper verification, and launched a website on the claim. He was also answering Amit Shah's remark that the SP and Congress were already out of the 2027 race.",
+    source: "Millennium Post",
+    url: "https://www.millenniumpost.in/nation/up-akhilesh-hits-back-at-shah-alleges-voter-roll-rigging-687057",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "up-voter-rolls"
+  },
+  {
+    headline: "Puducherry Assembly ratifies delimitation amendment bill",
+    blurb: "News Today reports that a special sitting of the Union Territory's Assembly ratified the 132nd Amendment on 16 December and passed a supporting resolution. It says the House would grow from 30 seats to 45. A Union Territory's vote does not count towards the state ratification threshold.",
+    source: "News Today",
+    url: "https://newstodaynet.com/2026/12/16/puducherry-assembly-ratifies-delimitation-amendment-bill/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "delimitation"
+  },
+  {
+    headline: "SP chief Akhilesh Yadav hits out at 'anti-reservation BJP govt' over reduction in OBC quota in Bengal",
+    blurb: "IANS, carried by Social News XYZ, reports that Akhilesh Yadav criticised West Bengal's BJP government for cutting OBC reservation in higher education admissions from 17% to 7%. The government says the change keeps total reservation within the 50% ceiling and follows a 2024 Calcutta High Court ruling on OBC certificates.",
+    source: "Social News XYZ",
+    url: "https://www.socialnews.xyz/2026/12/16/sp-chief-akhilesh-yadav-hits-out-at-anti-reservation-bjp-govt-over-reduction-in-obc-quota-in-bengal/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "bengal-obc-quota"
+  },
+  {
+    headline: "\"When you don't want to act, you cite a judgment\": Court pulls up Delhi Police in Sonia Gandhi electoral roll case",
+    blurb: "Organiser reports that a Rouse Avenue magistrate questioned why no FIR had been registered when police themselves said a cognisable offence was prima facie made out. The complaint alleges Sonia Gandhi was on the rolls before she became a citizen. She denies it, and the court has reserved its order.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/16/432873/law/when-you-dont-want-to-act-you-cite-a-judgment-court-pulls-up-delhi-police-in-sonia-gandhi-electoral-roll-case/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-16",
+    topic: "sonia-voter-roll"
+  },
+  {
+    headline: "Manipur CM Convoy Ambush: NIA chargesheets five accused including three KNF-MC cadres",
+    blurb: "Organiser reports that the NIA has chargesheeted five people over the June 2024 ambush on the advance convoy of then Chief Minister N Biren Singh in Kangpokpi district, including three alleged Kuki National Front-Military Council cadres and two Assam Rifles personnel. The agency says its investigation is continuing.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/16/432866/bharat/manipur/manipur-cm-convoy-ambush-nia-chargesheets-five-accused-including-three-knf-mc-cadres/",
+    category: "defence",
+    lean: "right",
+    date: "2026-12-16",
+    topic: "manipur-convoy-ambush"
+  },
+  {
     headline: "Bengal mine blast: Toll mounts to 18, nearly 40 workers still trapped; multi-agency rescue ops on",
     blurb: "PTI, via ThePrint, puts the Chinakuri toll at 18 late on the morning of 16 December, with eight bodies recovered and about 40 miners still underground more than 63 hours after the blast. The Army has joined the rescue and the Centre has sought help from Australian expert Arnold Dix. A CITU leader alleged the private operator put production ahead of safety.",
     source: "ThePrint",
@@ -93,6 +203,26 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "india-eu-fta"
+  },
+  {
+    headline: "'Why Was No FIR Registered?' Court Questions Police Over Sonia Gandhi's 1980 Voter Enrolment",
+    blurb: "Outlook reports that police confirmed her name appears in the 1980 and 1983 rolls, but the original enrolment forms have not been traced. Gandhi has called the complaint frivolous and politically motivated.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/sonia-gandhi-voter-list-case-1980-electoral-roll-fir-forgery-citizenship-delhi-court-police",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "sonia-voter-roll"
+  },
+  {
+    headline: "Code word 'Virat Kohli 657': CBI arrests 3 ED officials for demanding Rs 1 crore bribe from Delhi-based businessman",
+    blurb: "PTI, via Deccan Herald, reports that the CBI arrested three Enforcement Directorate officers posted in Visakhapatnam. They are accused of demanding a bribe by threatening to implicate the businessman and attach his property.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/delhi/code-word-virat-kohli-657-cbi-arrests-3-ed-officials-for-demanding-rs-1-crore-bribe-from-delhi-based-businessman-4255302",
+    category: "national",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "ed-officers-bribe"
   },
   {
     headline: "Kulti mine blast: Congress claims up to 200 trapped underground, alleges massive cover-up",
@@ -585,16 +715,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "Probe into lapses at Chinakuri mine explosion to follow rescue ops: Union Coal Minister",
-    blurb: "Union Coal Minister G Kishan Reddy said an inquiry into possible lapses or human error would follow once rescue work is done, PTI reports via ThePrint. Counts differ: the Chief Minister told the Assembly at least one worker had died and 57 were trapped, while the mine operator ECL's chief put it at two dead and 51 trapped.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/probe-into-lapses-at-chinakuri-mine-explosion-to-follow-rescue-ops-union-coal-minister/3126403/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
-  },
-  {
     headline: "Vijay’s Norway trip gets frosty reception at home as TN Oppn demands answers on public spending, deals",
     blurb: "Leader of the Opposition Udhayanidhi Stalin asked why details of the Chief Minister's five-day visit had not been disclosed, and a state BJP leader said it achieved nothing, ThePrint reports. Official sources said talks covered renewable energy, maritime industries and waste management.",
     source: "ThePrint",
@@ -713,16 +833,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-14",
     topic: "abhishek-contempt"
-  },
-  {
-    headline: "'We don't see any urgency': Supreme Court on Abhishek Banerjee's plea for security, asks why he cannot approach High Court",
-    blurb: "The Supreme Court agreed to examine Banerjee's plea but did not list it for Tuesday, Deccan Herald reports. His counsel said his security had been cut from Z+ to the X category and that he was attacked twice last weekend.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/we-dont-see-any-urgency-supreme-court-on-abhishek-banerjees-plea-for-security-asks-why-he-cannot-approach-high-court-4253383",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "tmc-convoy"
   },
   {
     headline: "Bengal mine blast: Anger over police action amidst slow rescue, CM at site",
@@ -1575,6 +1685,16 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
+    headline: "West Bengal Assembly Passes Reservation Amendment Bill, Introduces 10% EWS Quota in Higher Education",
+    blurb: "Republic World, carrying ANI, reports that the Assembly passed the amendment on 11 December. It adds up to 10% of seats for Economically Weaker Sections, ties the OBC definition to the 1993 Backward Classes Commission law, and takes effect from 18 May 2026 once enacted.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/west-bengal-assembly-passes-reservation-amendment-bill-introduces-10-ews-quota-in-higher-education-2026-12-11-143067",
+    category: "states",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "bengal-obc-quota"
+  },
+  {
     headline: "Congress backs Nellie eviction; demands compensation for affected Indian citizens",
     blurb: "A Congress delegation that visited Nellie said it does not object to removing encroachments from government land but wants fair compensation and rehabilitation for affected Indian citizens, The Assam Tribune reports. A delegation member alleged a possible third-party role in the violence and sought an inquiry. Residents have said ancestral farmland is being taken without adequate consultation.",
     source: "The Assam Tribune",
@@ -1973,15 +2093,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-09",
     topic: "ews-quota"
-  },
-  {
-    headline: "Maratha reservation protest looms as December 17 deadline nears",
-    blurb: "Quota activist Manoj Jarange Patil announced a fast unto death from December 19 if the Maharashtra government does not meet his demands by December 17, The News Mill reports. He wants 10% reservation in jobs and education for Marathas. Chief Minister Devendra Fadnavis has said the main demands were conceded, though some are before courts.",
-    source: "The News Mill",
-    url: "https://thenewsmill.com/2026/12/maratha-reservation-protest-looms-as-december-17-deadline-nears/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-08",
-    topic: "maratha-quota"
   }
 ];

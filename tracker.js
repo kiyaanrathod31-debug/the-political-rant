@@ -26,7 +26,7 @@ const TRACKER = {
         RJ:[2,2],MP:[3,2],CG:[4,2],JH:[5,2],WB:[6,2],AS:[7,2],NL:[8,2],
         GJ:[1,3],MH:[3,3],OD:[5,3],ME:[7,3],MN:[8,3],
         GA:[2,4],KA:[3,4],TG:[4,4],AP:[5,4],TR:[7,4],MZ:[8,4],KL:[3,5],TN:[4,5]},
-  assent: "President Droupadi Murmu gave assent on 12 December and the Centre issued the gazette notification the same day, IANS reports. A Delimitation Commission is expected to be notified later this month. Delhi also voted to ratify on 11 Dec, but as a Union Territory it does not count.",
+  assent: "President Droupadi Murmu gave assent on 12 December and the Centre issued the gazette notification the same day, IANS reports. A Delimitation Commission is expected to be notified later this month. Delhi voted to ratify on 11 Dec and Puducherry on 16 Dec, but as Union Territories neither counts.",
   watch: [
     {title:"Jharkhand Assembly winter session", date:"2026-12-17", end:"2026-12-23", note:"A discussion on the delimitation law is planned."},
     {title:"Karnataka special session on delimitation", date:"2026-12-21", end:"2026-12-22", note:"Both Houses meet in Bengaluru."},
