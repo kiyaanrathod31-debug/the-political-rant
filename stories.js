@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Bengal mine tragedy: Seven more bodies recovered; death toll climbs to 8",
+    blurb: "National Herald reports early on 16 December that the toll from the Chinakuri colliery blast has reached eight and that at least 50 workers are still feared trapped. It says Army personnel have joined the rescue, where toxic gas, poor ventilation and blocked passages are slowing teams.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/bengal-mine-tragedy-seven-more-bodies-recovered-death-toll-climbs-to-8",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
+    blurb: "Scroll reports that President Trump said after the G20 summit that India would cut or remove tariffs on all US industrial goods, including cars, spend at least $500 billion on American products and buy almost all its coal from the US. These are his claims, and the deal's final text is not yet signed. Scroll notes that Commerce Minister Piyush Goyal has said the $500 billion purchase plan is not legally binding.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
+    category: "economy",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "india-us-trade"
+  },
+  {
     headline: "India & European Union to sign free trade agreement in Brussels today",
     blurb: "Millennium Post reports that India and the 27-nation EU are due to sign the agreement on 16 December with PM Modi present, and that it is expected to take effect in March or April 2027. It says EU carmakers would get a concessional quota of up to 100,000 passenger vehicles a year, rising later, while dairy, cereals and poultry are among the protected sectors.",
     source: "Millennium Post",
@@ -13,6 +33,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "india-eu-fta"
+  },
+  {
+    headline: "Karthigai Deepam row: SC raps Tamil Nadu govt, says stone silence can't be tolerated",
+    blurb: "At the 15 December hearing, the Supreme Court bench said officials passing the buck would not be tolerated and criticised the state government's silence on its earlier directive, PTI reports via ThePrint. It asked what action was taken against the Madurai district collector and listed the matter for 11 January.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/karthigai-deepam-row-sc-raps-tamil-nadu-govt-says-stone-silence-cant-be-tolerated/3127200/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "deepam-contempt"
   },
   {
     headline: "Maharashtra CM Devendra Fadnavis announces ₹57,557 crore drought relief package",
@@ -123,16 +153,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-15",
     topic: "uttarakhand-conversions"
-  },
-  {
-    headline: "Chinakuri mine blast: Toll rises to five; Army, Australian teams to join rescue operations",
-    blurb: "A PTI report in ThePrint says NDRF teams recovered four more bodies, taking the toll from the West Bengal colliery blast to five. Chief Minister Suvendu Adhikari said the Army would be deployed and an Australian specialist team was expected on Wednesday. The number still trapped is unclear: his earlier figure differs from the one given by ECL officials and a state minister.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/chinakuri-mine-blast-toll-rises-to-five-army-australian-teams-to-join-rescue-operations/3127590/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Bihar Congress 'unanimously resolves' to snap ties with RJD over support for delimitation bill",
