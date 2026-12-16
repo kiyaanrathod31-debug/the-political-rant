@@ -5,6 +5,126 @@
 
 const STORIES = [
   {
+    headline: "India & European Union to sign free trade agreement in Brussels today",
+    blurb: "Millennium Post reports that India and the 27-nation EU are due to sign the agreement on 16 December with PM Modi present, and that it is expected to take effect in March or April 2027. It says EU carmakers would get a concessional quota of up to 100,000 passenger vehicles a year, rising later, while dairy, cereals and poultry are among the protected sectors.",
+    source: "Millennium Post",
+    url: "https://www.millenniumpost.in/business/india-european-union-to-sign-free-trade-agreement-in-brussels-today-687092",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "india-eu-fta"
+  },
+  {
+    headline: "Maharashtra CM Devendra Fadnavis announces ₹57,557 crore drought relief package",
+    blurb: "News On AIR reports that the Chief Minister announced the package in the Assembly in Nagpur. It includes ₹2,000 a month for farmers in drought-hit areas from January to May and a waiver of ₹69,450 crore in power dues for farm pumps of up to 7.5 HP.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/maharashtra-cm-devendra-fadnavis-announces-%E2%82%B957557-crore-drought-relief-package/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-15",
+    topic: "maharashtra-farmers"
+  },
+  {
+    headline: "Fadnavis Announces Rs 57,557-Crore Drought Relief Package",
+    blurb: "Deccan Chronicle adds that 316 talukas have been declared drought-hit, and carries the opposition response: state Congress chief Harshwardhan Sapkal called the ₹2,000 monthly aid inadequate and demanded ₹1 lakh per hectare for crop losses.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/fadnavis-announces-rs-57557-crore-drought-relief-package-2014287",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "maharashtra-farmers"
+  },
+  {
+    headline: "LG nominates 5 members to J-K Assembly; 4 of them children of terror attack victims",
+    blurb: "PTI, via ThePrint, reports that Lt Governor Manoj Sinha nominated five members with voting rights: four relatives of Kashmiri Pandits killed by terrorists and one representative of people displaced from PoJK. Congress, the National Conference and the PDP objected, saying a challenge to the nomination power is pending in the High Court.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/lg-nominates-5-members-to-j-k-assembly-4-of-them-children-of-terror-attack-victims/3127727/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "jk-nominated-mlas"
+  },
+  {
+    headline: "J&K LG nominates five Assembly members",
+    blurb: "The Pioneer reports that the nominations were made under Sections 15, 15A and 15B of the J&K Reorganisation Act and published in the official gazette. It reports that the ruling National Conference called them unconstitutional, objected that the elected Council of Ministers was not involved, and is examining legal options.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/jk-lg-nominates-five-assembly-members",
+    category: "states",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "jk-nominated-mlas"
+  },
+  {
+    headline: "West Bengal assembly passes bill to amend SC/ST certificate law; govt sets 28-day issuance target",
+    blurb: "A PTI report in Deccan Herald says the amendment drops the need for documents dating back to 1950 and aims to issue certificates within 28 days. The minister in charge said 441 fake certificates had been cancelled under the current government and blamed the previous one; that is his claim.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/west-bengal-assembly-passes-bill-to-amend-scst-certificate-law-govt-sets-28-day-issuance-target-4255577",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "bengal-scst-bill"
+  },
+  {
+    headline: "Supreme Court questions legal basis of plea against Speaker's recognition of 6 UBT MPs' merger with Sena Shinde",
+    blurb: "Deccan Herald reports that the bench asked how the Tenth Schedule applies when no disqualification petition has been filed against the six MPs. Shiv Sena (UBT) argued the Speaker could not accept the merger without such proceedings; the Solicitor General called it an internal, housekeeping matter.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/supreme-court-questions-legal-basis-of-plea-against-speakers-recognition-of-6-ubt-mps-merger-with-sena-shinde-4255223",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "shivsena-ubt-merger"
+  },
+  {
+    headline: "‘Will deal with iron fist’: Supreme Court dissatisfied with KPCC apology for post against CJI",
+    blurb: "Onmanorama reports that the Supreme Court was not satisfied with the Kerala Congress committee's apology over an October post calling for the Chief Justice to resign, and asked for a further affidavit naming who was responsible. The KPCC says a party worker posted it without approval.",
+    source: "Onmanorama",
+    url: "https://www.onmanorama.com/news/kerala/2026/12/15/will-deal-with-iron-fist-supreme-court-dissatisfied-with-kpcc-apology-for-post-against-cji.html",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "kpcc-cji-contempt"
+  },
+  {
+    headline: "'Remorse Not From Heart': SC's 'Iron Fist' Warning To Kerala Congress Over Post Targeting CJI",
+    blurb: "Republic World reports the bench doubted the sincerity of the party's affidavits and asked what action had been taken against the person who posted. It notes the court issued contempt notices to KPCC office-bearers on 6 November and has given the party another chance to explain.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/remorse-not-from-heart-sc-s-iron-fist-warning-to-kerala-congress-over-post-targeting-cji-2026-12-15-143366",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-15",
+    topic: "kpcc-cji-contempt"
+  },
+  {
+    headline: "Uniform Civil Code under active consideration of Haryana govt: CM in Assembly",
+    blurb: "PTI, via ThePrint, reports that Chief Minister Nayab Singh Saini told the Assembly a Haryana Uniform Civil Code is under active consideration, in reply to a BJP MLA's question on live-in relationships and marriages without parental consent. No bill has been introduced according to the report.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/uniform-civil-code-under-active-consideration-of-haryana-govt-cm-in-assembly/3127657/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "haryana-ucc"
+  },
+  {
+    headline: "Sikh community takes out protest rally in Jammu over Gurudwara demolition in Gujarat",
+    blurb: "PTI, via ThePrint, reports that Sikh organisations marched in Jammu over the Visnagar gurdwara demolition, demanding an FIR, arrests, apologies from top leaders and a time-bound investigation.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sikh-community-takes-out-protest-rally-in-jammu-over-gurudwara-demolition-in-gujarat/3127612",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "‘Anti-Conversion’ policy, Uttarakhand: 8,000 persons perform ‘Ghar Wapsi’",
+    blurb: "SabrangIndia reports that Chief Minister Pushkar Singh Dhami told a VHP gathering in Khatima that more than 8,000 people had returned to Hinduism, which he credited to the state's anti-conversion law. A VHP functionary told The Hindu the figure covers two years; it has not been independently verified.",
+    source: "SabrangIndia",
+    url: "https://sabrangindia.in/anti-conversion-policy-uttarakhand-8000-persons-perform-ghar-wapsi/",
+    category: "states",
+    lean: "left",
+    date: "2026-12-15",
+    topic: "uttarakhand-conversions"
+  },
+  {
     headline: "Chinakuri mine blast: Toll rises to five; Army, Australian teams to join rescue operations",
     blurb: "A PTI report in ThePrint says NDRF teams recovered four more bodies, taking the toll from the West Bengal colliery blast to five. Chief Minister Suvendu Adhikari said the Army would be deployed and an Australian specialist team was expected on Wednesday. The number still trapped is unclear: his earlier figure differs from the one given by ECL officials and a state minister.",
     source: "ThePrint",
@@ -215,6 +335,16 @@ const STORIES = [
     topic: "g20-miami"
   },
   {
+    headline: "Assam Cabinet Clears Farm Loan Settlement Scheme, Over 3.5 lakh Farmers Set To Benefit",
+    blurb: "Deccan Chronicle reports that farmers with Kisan Credit Card dues of up to ₹1 lakh could settle by paying 20%, with the state and banks each covering 40%. About 3.5 lakh farmers are expected to benefit; a detailed notification is still awaited.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/news/politics/assam-cabinet-clears-farm-loan-settlement-scheme-over-35-lakh-farmers-set-to-benefit-2013781",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "assam-kcc-settlement"
+  },
+  {
     headline: "Maharashtra govt positive on farmers' demands after tractor march: Rohit Pawar",
     blurb: "NCP (SP) MLA Rohit Pawar said the state government responded positively to several demands, including on drought relief, after a tractor march from Shegaon to Nagpur, PTI reports via ThePrint. He said the deadline to register for a Rs 5,000 advance was extended to December 30, and he expects the Chief Minister's response before the session ends.",
     source: "ThePrint",
@@ -383,16 +513,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "sp-congress-up"
-  },
-  {
-    headline: "Chinakuri blast: CM Adhikari meets families of miners; assures 'everything will be normal'",
-    blurb: "By Monday evening The Week put the number feared trapped at 53, with methane and a collapsed wall slowing rescuers. It says police have arrested two people, including a director of the firm contracted to run the mine, and are looking for five others. Counts have differed between reports.",
-    source: "The Week",
-    url: "https://www.theweek.in/news/india/2026/12/14/chinakuri-blast-cm-adhikari-meets-families-of-miners-assures-everything-will-be-normal.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Take down websites hosting materials on suicide methods, SC orders Centre",
@@ -1541,16 +1661,6 @@ const STORIES = [
     url: "https://swarajyamag.com/world/european-union-council-clears-india-eu-free-trade-agreement-for-signing-on-16-december-ahead-of-pm-modis-brussels-visit",
     category: "world",
     lean: "right",
-    date: "2026-12-10",
-    topic: "india-eu-fta"
-  },
-  {
-    headline: "EU-India trade pact: Brussels approves historic aggrement, set to be signed on December 16",
-    blurb: "The EU Council has authorised signing and provisional application of the agreement, Business Today reports. Two-way trade is about 180 billion euros a year, and EU exporters are expected to save around 4 billion euros a year in tariffs.",
-    source: "Business Today",
-    url: "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
-    category: "world",
-    lean: "center",
     date: "2026-12-10",
     topic: "india-eu-fta"
   },
