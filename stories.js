@@ -5,6 +5,76 @@
 
 const STORIES = [
   {
+    headline: "Punjab Cong leader's murder: BJP, SAD demand CM Mann's resignation; AAP says Chandigarh under central govt control",
+    blurb: "PTI's report on ThePrint says the BJP and the Akali Dal blame the state government and want Bhagwant Mann to quit. AAP minister Harpal Singh Cheema replied that law and order in Chandigarh falls under the Union Home Ministry. The Congress is asking why Mohali Congress president Kamal Kishore Sharma had no security despite threats it says were known.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/punjab-cong-leaders-murder-bjp-sad-demand-cm-manns-resignation-aap-says-chandigarh-under-central-govt-control/3128650/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Punjab: Congress leader Kamal Kishore Sharma shot dead outside party office in Chandigarh",
+    blurb: "OpIndia reports that the Chandigarh SSP said the vehicle used in the attack had been identified and was being traced. Sharma's son had reportedly been warned by police days earlier about a possible threat. The motive and the attackers' identities had not been established.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/punjab-congress-leader-kamal-kishore-sharma-shot-dead-outside-party-office-in-chandigarh/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-16",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Punjab Cong leader Kamal Kishore shot dead near party office in Chandigarh",
+    blurb: "National Herald reports that the Mohali district leader was shot near the Punjab Congress office, and a party meeting chaired by K C Venugopal was called off. MLA Raj Kumar Verka told The Indian Express the family had received threats for about a week. Early accounts differ on the vehicle the attackers used.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/punjab-cong-leader-kamal-kishore-shot-dead-near-party-office-in-chandigarh",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Mother of all deals: India, EU sign landmark Free Trade Agreement",
+    blurb: "Siasat reports that the agreement was signed in Brussels with Prime Minister Modi, European Council President Antonio Costa and Commission President Ursula von der Leyen present. Earlier in the day India and Belgium upgraded ties to a strategic partnership, according to the Ministry of External Affairs.",
+    source: "Siasat",
+    url: "https://www.siasat.com/mother-of-all-deals-india-eu-sign-landmark-free-trade-agreement-3602710/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "india-eu-fta"
+  },
+  {
+    headline: "Supreme Court Collegium Recommends P&H CJ Justice Ashwani Kumar Mishra As Judge Of Supreme Court",
+    blurb: "LiveLaw reports that the Collegium has recommended the Punjab and Haryana High Court Chief Justice, whose parent court is Allahabad, for elevation. It follows the recent law raising the Supreme Court's sanctioned strength from 34 to 38 judges.",
+    source: "LiveLaw",
+    url: "https://livelaw.in/top-stories/supreme-court-collegium-recommends-ph-cj-justice-ashwani-kumar-mishra-as-judge-of-supreme-court-562885",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "collegium-recommendation"
+  },
+  {
+    headline: "TMC moves to disqualify 21 MPs, including Kirti Azad, for backing delimitation bill",
+    blurb: "Scroll reports that the Mamata Banerjee-led faction filed the petitions with Speaker Om Birla against 20 rebel MPs and Kirti Azad for defying the party whip. The 20 had announced a merger with the Nationalist Citizens Party of India, which Mahua Moitra says the Speaker has not recognised.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097790/tmc-moves-to-disqualify-21-mps-including-kirti-azad-for-backing-delimitation-bill",
+    category: "national",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "tmc-disqualification"
+  },
+  {
+    headline: "Trinamool submits petitions seeking disqualification of 20 rebel MPs, Kirti Azad for defying whip on delimitation Bills",
+    blurb: "Deccan Herald adds that the new petitions invoke the Tenth Schedule clause on voting against party instructions, while an earlier petition accusing the 20 of voluntarily leaving the party is still pending. The report carries no response from the rebel MPs or the Speaker.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/trinamool-submits-petitions-seeking-disqualification-of-20-rebel-mps-kirti-azad-for-defying-whip-on-delimitation-bills-4256429",
+    category: "national",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "tmc-disqualification"
+  },
+  {
     headline: "Punjab Assembly passes resolution on Gujarat gurdwara demolition amid stormy exchanges",
     blurb: "The Tribune reports that the House unanimously condemned the demolition of the Visnagar gurdwara and the alleged sacrilege of the Guru Granth Sahib, sought a high-level inquiry and asked for the Gujarat Chief Minister's dismissal. BJP and Akali Dal MLAs were absent at the time of passage; two BJP MLAs and one Akali MLA had been taken into preventive custody outside.",
     source: "The Tribune",
@@ -293,16 +363,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-16",
     topic: "india-us-trade"
-  },
-  {
-    headline: "India & European Union to sign free trade agreement in Brussels today",
-    blurb: "Millennium Post reports that India and the 27-nation EU are due to sign the agreement on 16 December with PM Modi present, and that it is expected to take effect in March or April 2027. It says EU carmakers would get a concessional quota of up to 100,000 passenger vehicles a year, rising later, while dairy, cereals and poultry are among the protected sectors.",
-    source: "Millennium Post",
-    url: "https://www.millenniumpost.in/business/india-european-union-to-sign-free-trade-agreement-in-brussels-today-687092",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "india-eu-fta"
   },
   {
     headline: "Telangana gives in principle nod to Godavari-Cauvery link project, demands 50% water share",
