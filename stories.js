@@ -5,14 +5,134 @@
 
 const STORIES = [
   {
-    headline: "Umar Khalid, Sharjeel Imam Bail Pleas: Supreme Court To Hear Arguments On January 8; Declines To Consider Interim Bail",
-    blurb: "LiveLaw reports that a bench of Justices MM Sundresh, PB Varale and NK Singh will hear the Delhi riots conspiracy bail pleas on merits on 8 January 2027. It refused to take up interim bail. Solicitor General Tushar Mehta, opposing interim relief, argued the two had delayed the trial, which their counsel disputed.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-supreme-court-to-hear-arguments-on-january-8-declines-to-consider-interim-bail-562829",
+    headline: "Punjab Assembly passes resolution on Gujarat gurdwara demolition amid stormy exchanges",
+    blurb: "The Tribune reports that the House unanimously condemned the demolition of the Visnagar gurdwara and the alleged sacrilege of the Guru Granth Sahib, sought a high-level inquiry and asked for the Gujarat Chief Minister's dismissal. BJP and Akali Dal MLAs were absent at the time of passage; two BJP MLAs and one Akali MLA had been taken into preventive custody outside.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/live-blog/punjab/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "visnagar-gurdwara"
+  },
+  {
+    headline: "SC declines interim bail to Umar Khalid, Sharjeel Imam; hearing shifted to January 11",
+    blurb: "Deccan Herald reports that the bench first fixed 8 January 2027 and then moved the hearing to 11 January because one judge would be unavailable. It will decide the pleas on merits without waiting for a larger-bench reference. Kapil Sibal said Khalid has been in custody over six years without charges being framed; the Solicitor General opposed interim relief.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/sc-declines-interim-bail-to-umar-khalid-sharjeel-imam-hearing-shifted-to-january-11-4256568",
     category: "courts",
     lean: "center",
     date: "2026-12-16",
     topic: "delhi-riots-bail"
+  },
+  {
+    headline: "Delhi SIR: Supreme Court extends enumeration deadline for left-out voters to December 31",
+    blurb: "Bar and Bench reports that left-out Delhi voters now have until 31 December to submit forms under the electoral roll revision, with claims decided by 15 January and the final roll due on 31 January 2027. The Election Commission agreed to the timeline.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/delhi-sir-supreme-court-extends-enumeration-deadline-for-left-out-voters-to-december-31",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "delhi-sir"
+  },
+  {
+    headline: "Jharkhand SIR deadline extended, final electoral roll to be published on 29 Dec",
+    blurb: "National Herald reports that the Election Commission gave Jharkhand seven more days at the request of the state's Chief Electoral Officer. Claims and objections must now be settled by 22 December, and 1,11,194 cases were still pending on 7 December.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/jharkhand-sir-deadline-extended-final-electoral-roll-to-be-published-on-29-december",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "jharkhand-sir"
+  },
+  {
+    headline: "Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027 due to drought, SIR, board exams",
+    blurb: "Bar and Bench reports that the court called this the final extension for the pending polls. The state had sought time until June, citing drought, the electoral roll revision, the census and board exams.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/litigation/supreme-court-extends-deadline-for-maharashtra-local-body-elections-to-april-30-2027-due-to-drought-sir-board-exams",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "maharashtra-local-polls"
+  },
+  {
+    headline: "Supreme Court Refuses To Stay Azam Khan's Conviction In Dual PAN Card Case",
+    blurb: "LiveLaw reports that the court declined to stay the Samajwadi Party leader's conviction, and asked the Allahabad High Court to take up his revision plea in early January and try to decide it by the third week. Khan's concern is losing the chance to contest the coming Assembly elections.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case-562838",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "azam-khan-pan"
+  },
+  {
+    headline: "DMK lodges DVAC complaint against CM Vijay, minister P Venkataramanan over 'illegal' NOC for land",
+    blurb: "Deccan Herald (PTI) reports that the DMK has asked the state vigilance agency to register an FIR, alleging misuse of office in a Housing Board no-objection certificate for plots in Porur issued 22 days after Vijay took office. These are the party's allegations, not findings.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/tamil-nadu/dmk-lodges-dvac-complaint-against-cm-vijay-minister-p-venkataramanan-over-illegal-noc-for-land-4256316",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "vijay-land-noc"
+  },
+  {
+    headline: "TVK rejects DMK's irregularity charge over NOC for CM Vijay's property",
+    blurb: "DT Next reports that ministers from the ruling TVK denied any irregularity, saying the certificate was granted in February 2021 by the competent authorities after a court order, and invited the DMK to go to court. The DMK's account puts the grant this year; the two versions differ.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/tvk-rejects-dmks-irregularity-charge-over-noc-for-cm-vijays-property",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "vijay-land-noc"
+  },
+  {
+    headline: "In fight for water, forests, land & dignity, I stand with tribal people: Rahul on Chhattisgarh Assembly breach",
+    blurb: "National Herald reports that Rahul Gandhi accused the BJP of stripping tribal communities of rights and weakening PESA and forest law safeguards, and called the storming of the Assembly a warning to the party. The state government has alleged that the Congress instigated the protesters.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/talk-to-tribals-protect-their-rights-rahul-gandhi-warns-bjp-after-chhattisgarh-assembly-breach",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "Bengal Mine Blast: Warnings of Severe Methane Levels Were Repeatedly Ignored, Say Workers",
+    blurb: "The Wire reports that workers say they warned managers about gas levels before the Chinakuri blast and no action was taken. It notes that headcounts given by the Coal Ministry and Eastern Coalfields do not match, and that the private operator and ECL had not responded.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/labour/asansol-kulti-bengal-mine-blast-methane-workers-warnings-death-toll",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "J&K LG Manoj Sinha's MLA Nominations Raise Serious Questions over Democracy, Constitutional Propriety",
+    blurb: "The Wire reports the National Conference's view that the nominations bypass the elected government and could shift the Assembly's numbers while a court challenge is pending. It also carries criticism from PDP leaders and Mirwaiz Umar Farooq over the absence of Muslim and Sikh nominees, and the BJP's defence.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/jk-lg-manoj-sinhas-mla-nominations-raise-serious-questions-over-democracy-constitutional-propriety",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "jk-nominated-mlas"
+  },
+  {
+    headline: "CRPF withdraws order seeking caste details of Republic Day medal nominees",
+    blurb: "DT Next (PTI) reports that the force cancelled its 12 December message asking for the caste of personnel nominated for Republic Day medals, after criticism online and from Congress leader Adhir Ranjan Chowdhury.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/national/crpf-withdraws-order-seeking-caste-details-of-republic-day-medal-nominees",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "crpf-caste-medals"
+  },
+  {
+    headline: "India should not legalise crypto yet, says finance panel chief Bhartruhari Mahtab",
+    blurb: "ThePrint (PTI) reports that the chairman of Parliament's finance committee, a BJP MP, argued against legalising virtual digital assets for now. The committee has approved a draft report that it hopes to table in the Winter Session.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/india-should-not-legalise-crypto-yet-says-finance-panel-chief-bhartruhari-mahtab/3128199/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "crypto-regulation"
   },
   {
     headline: "'How To Deal With Sexual Assault By Man On Man?': Supreme Court Asks Centre On Plea For Gender-Neutral Rape Law",
@@ -115,26 +235,6 @@ const STORIES = [
     topic: "manipur-convoy-ambush"
   },
   {
-    headline: "Bengal mine blast: Toll mounts to 18, nearly 40 workers still trapped; multi-agency rescue ops on",
-    blurb: "PTI, via ThePrint, puts the Chinakuri toll at 18 late on the morning of 16 December, with eight bodies recovered and about 40 miners still underground more than 63 hours after the blast. The Army has joined the rescue and the Centre has sought help from Australian expert Arnold Dix. A CITU leader alleged the private operator put production ahead of safety.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/bengal-mine-blast-toll-mounts-to-18-nearly-40-workers-still-trapped-multi-agency-rescue-ops-on/3127945/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "Punjab Assembly begins special session with obituary references; Cong moves privilege motion against CM; Khaira stopped from entering",
-    blurb: "The Tribune's live coverage says the special sitting on the Visnagar gurdwara demolition opened on 16 December. Chief Minister Bhagwant Mann said the structure was pulled down without prior notice and announced plans for an MLA delegation to Gujarat. Congress moved a privilege motion against Mann, and its debarred MLA Sukhpal Khaira was stopped from entering.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/liveblog/aap-government/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "visnagar-gurdwara"
-  },
-  {
     headline: "'Dimagi Naxals' won't succeed: CM Sai after tribals vandalise Chhattisgarh Assembly",
     blurb: "Deccan Herald reports that Chief Minister Vishnu Deo Sai condemned the violence on 16 December and police banned rallies on four main Raipur roads for two months. Deputy CM Vijay Sharma alleged the Congress instigated the protesters. Leader of the Opposition Charan Das Mahant said the government failed to open talks in time.",
     source: "Deccan Herald",
@@ -203,6 +303,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "india-eu-fta"
+  },
+  {
+    headline: "Telangana gives in principle nod to Godavari-Cauvery link project, demands 50% water share",
+    blurb: "Deccan Herald (PTI) reports that Telangana accepted the Centre's river-linking proposal in principle while asking for half the allocated water. Chief Minister Revanth Reddy also objected to Karnataka's plan to raise the Almatti dam.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/telangana/telangana-gives-in-principle-nod-to-godavari-cauvery-link-project-demands-50-water-share-4254577",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "godavari-cauvery-link"
   },
   {
     headline: "'Why Was No FIR Registered?' Court Questions Police Over Sonia Gandhi's 1980 Voter Enrolment",
@@ -583,6 +693,16 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-15",
     topic: "g20-miami"
+  },
+  {
+    headline: "AAP Loses Ninth MLA In Six Weeks As Dalbir Singh Tong Joins SAD Ahead Of Punjab Polls",
+    blurb: "Outlook reports that the Baba Bakala MLA, who was denied an AAP ticket last month, joined the Akali Dal on 14 December. It counts him as the ninth legislator to leave AAP in about six weeks, with others having gone to the BJP or SAD.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/elections/punjab-assembly-elections-2027-aap-mla-dalbir-singh-tong-joins-sad-ninth-mla-defection",
+    category: "states",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "punjab-aap-exits"
   },
   {
     headline: "Assam Cabinet Clears Farm Loan Settlement Scheme, Over 3.5 lakh Farmers Set To Benefit",
@@ -1633,16 +1753,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-12",
     topic: "mekedatu"
-  },
-  {
-    headline: "Delhi riots conspiracy case: Supreme Court special bench to hear bail pleas of Umar Khalid, Sharjeel Imam on December 16",
-    blurb: "The Supreme Court has set up a three-judge bench headed by Justice M M Sundresh to hear the two accused's bail pleas on December 16, Deccan Herald reports. It follows a question over two of the court's earlier rulings on bail under the anti-terror law UAPA. Both have been in custody for nearly six years without a conviction.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/delhi-riots-conspiracy-case-supreme-court-special-bench-to-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-december-16-4252108",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delhi-riots-bail"
   },
   {
     headline: "MP UCC Bill Receives Presidential Nod, May Come Into Force On Jan 1",
