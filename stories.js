@@ -925,6 +925,26 @@ const STORIES = [
     topic: "india-us-trade"
   },
   {
+    headline: "HC slams diversion of HRTC buses for Cong govt's anniversary event, questions presence of bureaucrats",
+    blurb: "PTI's report on ThePrint says the Himachal Pradesh High Court on 15 December ordered the immediate return of 1,220 state transport buses, about a third of the fleet, that had been requisitioned for the Congress government's fourth-anniversary event in Hamirpur. The Bench questioned why the Chief Secretary, DGP and other senior officials attended what it called a political gathering, and put the commuters affected at about 60,000. The matter was listed again on 16 December.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/hc-slams-diversion-of-hrtc-buses-for-cong-govts-anniversary-event-questions-presence-of-bureaucrats/3127640/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "himachal-hrtc-buses"
+  },
+  {
+    headline: "Call for early elections if you are confident of your popularity: BJP to Sukhu govt",
+    blurb: "PTI reports via ThePrint that on the Himachal Congress government's fourth anniversary, state BJP president Rajiv Bindal challenged Chief Minister Sukhvinder Singh Sukhu to seek a fresh mandate. Bindal alleged financial mismanagement and unfulfilled poll promises, and demanded details of advertising spend. Leader of Opposition Jai Ram Thakur said senior Congress leaders skipped the event. The report carries no response from the government.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/call-for-early-elections-if-you-are-confident-of-your-popularity-bjp-to-sukhu-govt/3127468/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "himachal-four-years"
+  },
+  {
     headline: "High-level meeting on Mahanadi water dispute scheduled for December 16 postponed",
     blurb: "KalingaTV reports that the meeting Union Home Minister Amit Shah was to chair with the Odisha and Chhattisgarh chief ministers has been put off, reportedly after Chhattisgarh's Vishnu Deo Sai cancelled his Delhi visit following the security breach at the state Assembly. The report gives no new date.",
     source: "KalingaTV",
@@ -1180,16 +1200,6 @@ const STORIES = [
     source: "Organiser",
     url: "https://organiser.org/2026/12/15/432725/world/india-us-trade-deal-farmers-protected-american-market-opens-for-agriculture-marine-exports-how-india-sealed-big-win/",
     category: "economy",
-    lean: "right",
-    date: "2026-12-15",
-    topic: "india-us-trade"
-  },
-  {
-    headline: "Rahul Gandhi’s five questions on India-US trade deal ignore basic facts in his hurry to downplay Modi govt's achievement",
-    blurb: "In an OpIndia piece answering Rahul Gandhi's questions, the writer argues that farm exclusions were already public and the official release mentions no data localisation rollback or Boeing order. It notes that India's release says it \"intends\" to buy $500 billion of US goods while the US Trade Representative used \"committed\", and that legal text is still to be finalised.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/2026/12/rahul-gandhi-posts-5-questions-to-modi-govt-over-india-us-trade-deal-fact-check/",
-    category: "opinion",
     lean: "right",
     date: "2026-12-15",
     topic: "india-us-trade"
