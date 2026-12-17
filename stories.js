@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "Bengal Coal Mine Blast: Death Toll Rises to 33, Third Accused Arrested",
+    blurb: "Citing PTI, Deccan Chronicle reports that more bodies have been located in the Chinakuri mine but retrieving them will take time, and officials put those still feared trapped at about 29. Other reports earlier on 17 December gave a toll of 18. Police arrested a third person named in the FIR, Rakesh Garai; others named in it are reported to be absconding.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/current-affairs/bengal-coal-mine-blast-death-toll-rises-to-33-third-accused-arrested-2014756",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Kamal Kishore murder: Police close in on shooters; had warned Congress leader, son of threat days before killing",
+    blurb: "The Tribune reports that police have detained a person they describe as a close aide of the suspected attackers and are treating personal rivalry as the main suspected motive, while checking other theories. Police say Sharma and his son were warned days earlier. Congress leader K C Venugopal alleges police already knew he was being followed.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/chandigarh/kamal-kishore-murder-police-close-in-on-shooters-had-warned-congress-leader-son-of-threat-days-before-killing/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Tamil Nadu CM Vijay hands over SUVs to MLAs; DMK and Left decline",
+    blurb: "The News Mill reports that Chief Minister C Joseph Vijay began handing official vehicles to the legislators willing to take them on 17 December. The government says they help MLAs reach rural areas; DMK and Left members declined, citing the state's debt, and Opposition Leader Udhayanidhi Stalin accused the government of hypocrisy.",
+    source: "The News Mill",
+    url: "https://thenewsmill.com/2026/12/tamil-nadu-cm-vijay-hands-over-suvs-to-mlas-dmk-and-left-decline/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "tn-mla-cars"
+  },
+  {
+    headline: "SC declines AAP plea to bind rebels to party whip",
+    blurb: "PTI's report in The Tribune says the Supreme Court would not order seven Rajya Sabha members who moved from AAP to the BJP to follow AAP's whip while their disqualification is pending. It asked the Rajya Sabha secretariat to reply to Sanjay Singh's plea and will take the matter up after that.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/punjab/sc-declines-aap-plea-to-bind-rebels-to-party-whip/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "aap-rs-rebels"
+  },
+  {
     headline: "Rahul, Priyanka Gandhi to address joint Congress rally in UP today",
     blurb: "An IANS report in Siasat says Rahul Gandhi and Priyanka Gandhi Vadra are due to hold a rally in Saharanpur on 17 December as Congress prepares for the 2027 Assembly elections. State party chief Aradhna Misra Mona predicted a large turnout.",
     source: "Siasat",
@@ -175,16 +215,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "CM Vijay to roll out maiden SUV scheme for MLAs amid opposition DMK rejecting scheme",
-    blurb: "PTI's report on ThePrint says Tamil Nadu plans to hand SUVs to about 123 MLAs on Thursday. All 59 DMK legislators have declined, with Udhayanidhi Stalin calling it a burden on the treasury, and the CPI and CPI(M), who support the government from outside, have also refused.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/cm-vijay-to-roll-out-maiden-suv-scheme-for-mlas-amid-opposition-dmk-rejecting-scheme/3128649/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "tn-mla-cars"
-  },
-  {
     headline: "Hindu-Sikh or Gujarat-Punjab? OpIndia’s ground investigation uncovers 3 major revelations behind Visnagar controversy",
     blurb: "OpIndia says residents it spoke to described the demolished structure as a Sikh family's makeshift place of worship on encroached land, not a public gurdwara, and said it had been removed before without controversy. The outlet links the current attention to Punjab's coming election. This is OpIndia's account and relies largely on unnamed residents.",
     source: "OpIndia",
@@ -193,16 +223,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-16",
     topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Congress leader Kamal Kishore Sharma murder: Chandigarh Police identify suspects; shooters flee towards Himachal",
-    blurb: "The Tribune reports that police say they have identified some suspects from CCTV footage. Two assailants are reportedly involved and are said to have driven to Nayagaon, fired at a locked house and headed towards Himachal Pradesh. The report mentions no arrest.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/chandigarh/congress-leader-kamal-kishore-murder-chandigarh-police-identify-suspects-shooters-flee-towards-himachal/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "kamal-kishore-killing"
   },
   {
     headline: "Punjab Cong leader's murder: BJP, SAD demand CM Mann's resignation; AAP says Chandigarh under central govt control",
@@ -433,16 +453,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "essel-ed-searches"
-  },
-  {
-    headline: "The biggest problem at Asansol mine is rescued bodies aren't easy to identify",
-    blurb: "ThePrint reports from Asansol that bodies recovered early on 16 December were badly decomposed and had been sent to Bardhaman Medical College for identification. It says police have arrested two people, including a director of the private operator, and registered FIRs against five others. Some families say the rescue has been too slow.",
-    source: "ThePrint",
-    url: "https://theprint.in/feature/the-biggest-problem-at-asansol-mine-is-rescued-bodies-arent-easy-to-identify/3127843/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "UP: Akhilesh hits back at Shah, alleges voter roll rigging",
@@ -1203,16 +1213,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-14",
     topic: "abhishek-contempt"
-  },
-  {
-    headline: "Bengal mine blast: Anger over police action amidst slow rescue, CM at site",
-    blurb: "Police used a lathicharge and detained several people as relatives confronted them over the pace of the Chinakuri rescue, National Herald reports; police say protesters threw bricks and vandalised a help desk. Counts of the trapped differ, with the Chief Minister telling the Assembly 57.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/bengal-chinakuri-coal-mine-blast-asansol-kulti-lathicharge-workers-trapped",
-    category: "states",
-    lean: "left",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Families spend sleepless night outside Bengal colliery as 48 workers remain trapped underground",
