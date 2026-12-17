@@ -25,6 +25,76 @@ const STORIES = [
     topic: "india-belgium"
   },
   {
+    headline: "SC says RCI qualified special educators don't need to clear general TET for appointment",
+    blurb: "PTI's report on ThePrint says a bench of Justices Dipankar Datta and Sheel Nagu held that qualifications prescribed by the Rehabilitation Council of India are enough to appoint special educators for children with disabilities, and that the general Teacher Eligibility Test cannot be added as a requirement. The directions apply to all states and Union Territories, though those with a different legal framework may ask for clarification.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sc-says-rci-qualified-special-educators-dont-need-to-clear-general-tet-for-appointment/3128008/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "special-educators-tet"
+  },
+  {
+    headline: "Madras HC grants bail to TVK MLA Arul Vignesh in sexual harassment case",
+    blurb: "The News Minute reports that the High Court gave conditional bail to the ruling party's Kallakurichi MLA, who was arrested on November 27 on a complaint by a woman IAS officer. He must stay in Tiruppur district for eight weeks and not contact her, and a special investigation team is to file its final report by December 22. These are accusations; no court has ruled on them.",
+    source: "The News Minute",
+    url: "https://www.thenewsminute.com/tamil-nadu/madras-hc-grants-bail-to-tvk-mla-arul-vignesh-in-sexual-harassment-case",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "tvk-mla-bail"
+  },
+  {
+    headline: "Bill to regulate clinical establishments passed in Maharashtra assembly",
+    blurb: "PTI's report on ThePrint says the Assembly passed a bill on registering and regulating nursing homes, maternity homes and day care centres, which Health Minister Prakash Abitkar said protects patients' rights. Congress MLA Amin Patel and the Samajwadi Party's Raees Shaikh argued it has gaps, including on treatment rates and grievance redress.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/bill-to-regulate-clinical-establishments-passed-in-maharashtra-assembly/3128656/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "maharashtra-clinical-bill"
+  },
+  {
+    headline: "Maharashtra Introduces Bill To Curb Harassment By Microfinance Firms, Proposes Up To 10 Years' Jail",
+    blurb: "ETV Bharat reports that a bill introduced in the Assembly would bar lenders and recovery agents from threats, assault, entering homes or seizing livelihood assets, and require lenders to register. Illegal recovery could draw up to 10 years in jail. It has been introduced, not passed.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/state/maharashtra-introduces-bill-to-curb-harassment-by-microfinance-firms-proposes-up-to-10-years-jail-enn26121609116",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "maharashtra-microfinance-bill"
+  },
+  {
+    headline: "Kerala Cabinet approves comprehensive development package for Attappady",
+    blurb: "UNI reports that Chief Minister V D Satheesan said the Cabinet cleared a package for the tribal region of Attappady aimed at infant mortality and malnutrition among mothers and children, also covering healthcare, roads, electricity, land under the Forest Rights Act and schooling.",
+    source: "UNI India",
+    url: "https://www.uniindia.com/south-india/cabinet-kerala-decisions-16ms39/279536",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "kerala-attappady"
+  },
+  {
+    headline: "India-US deal: Oppn accuses Modi of 'surrender' after Trump's tariff claim",
+    blurb: "Business Standard reports that opposition parties alleged the government had given up the interests of farmers and small industry, and that the INDIA bloc wants the concessions placed before Parliament in the Winter Session. BJP spokesperson Sambit Patra called the deal a \"win-win\" on India's terms.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "Jharkhand Assembly Speaker chairs all-party meeting ahead of winter session",
+    blurb: "PTI's report on ThePrint says the session runs from December 17 to 23 and that a two-hour debate on the delimitation law, covering what it could mean for Jharkhand, is set for December 22. Opposition leader Babulal Marandi said the Business Advisory Committee would take the final call, and that his party would join if the debate goes ahead.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/jharkhand-assembly-speaker-chairs-all-party-meeting-ahead-of-winter-session/3128221/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "delimitation"
+  },
+  {
     headline: "Plea In Supreme Court Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed Through 'Defections & Coercion'",
     blurb: "LiveLaw reports a petition by advocate Shailendra Mani Tripathi, who alleges the package passed with the help of defections and pressure on opposition MPs, and that the Speaker did not first decide pending disqualification pleas. He seeks an interim stay and a bar on forming the Delimitation Commission. These are the petitioner's claims; the court has not ruled on them.",
     source: "LiveLaw",
@@ -783,16 +853,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-15",
     topic: "deepam-contempt"
-  },
-  {
-    headline: "High on intent, opaque in content, heavily in favour of US on extent: Cong on trade deal",
-    blurb: "Congress communications chief Jairam Ramesh criticised the interim deal on December 15, PTI reports via ThePrint. He said India's concessions have not been made public, asked whether the farm import duty cuts of February 2026 still stand, predicted US imports would at least double in five years and warned of risks to digital sovereignty.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/high-on-intent-opaque-in-content-heavily-in-favour-of-us-on-extent-cong-on-trade-deal/3126777/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "india-us-trade"
   },
   {
     headline: "India, United States sign trade deal",
