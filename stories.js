@@ -5,6 +5,116 @@
 
 const STORIES = [
   {
+    headline: "One killed as fire breaks out in Kolkata building housing Bengal CEO's office; 5 rescued (Lead)",
+    blurb: "A fire on the morning of 17 December hit the 12-storey Shipping Corporation building on Strand Road, which also houses the state's Chief Electoral Officer. IANS reports one death, confirmed by hospital officials, and five people rescued. Officials said no EVMs are kept there but important documents are. The fire minister said a short circuit was possible and a forensic inquiry would establish the cause.",
+    source: "Social News XYZ",
+    url: "https://www.socialnews.xyz/2026/12/17/one-killed-as-fire-breaks-out-in-kolkata-building-housing-bengal-ceos-office-5-rescued-lead",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "kolkata-ceo-office-fire"
+  },
+  {
+    headline: "TMC MP Alleges Evidence Destruction Following Kolkata Office Fire",
+    blurb: "Trinamool MP Abhishek Banerjee alleged that the fire reportedly destroyed electoral records and digital evidence, and called it an administrative failure of the state government. An Additional Chief Electoral Officer said officials were awaiting fire brigade clearance before assessing the damage.",
+    source: "Asianet Newsable",
+    url: "https://newsable.asianetnews.com/india/tmc-mp-alleges-evidence-destruction-following-kolkata-office-fire-articleshow-i6ckfgc",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "kolkata-ceo-office-fire"
+  },
+  {
+    headline: "ED raids nine locations in Kerala over alleged fraud linked to proposed Messi visit",
+    blurb: "The Enforcement Directorate searched nine places on 17 December in a money laundering case over the plan to bring Lionel Messi to Kerala, National Herald reports. They included the office of Reporter Broadcasting Corporation and the home of former sports minister V Abdurahiman. The agency is examining sponsorship money, foreign remittances and the handover of a Kochi stadium; none of the allegations has been proved.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/enforcement-directorate-raids-nine-locations-in-kerala-over-alleged-fraud-linked-to-proposed-messi-visit",
+    category: "states",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "messi-kerala-ed"
+  },
+  {
+    headline: "CPI(M) in Keralam opposes ED search at locations linked to Abdurahiman",
+    blurb: "CPI(M) state secretary M V Govindan called the allegation over the cancelled football event politically motivated and said the party would oppose the Enforcement Directorate's move legally and politically, PTI reports.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/cpim-in-keralam-opposes-ed-search-at-locations-linked-to-abdurahiman/3129142",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "messi-kerala-ed"
+  },
+  {
+    headline: "\"Deeply worrisome\": India condemns attack on Chinese bulk carrier in Gulf of Aden; two Indians feared missing",
+    blurb: "The foreign ministry condemned a 16 December strike by an unidentified projectile on the Chinese-flagged carrier off Djibouti, which sank. Shipping Minister Sarbananda Sonowal said 19 of 23 crew were rescued and four, including two Indians, were missing. The Indian Navy and the embassy are helping with the search.",
+    source: "The Tribune",
+    url: "https://tribuneindia.com/news/commercial-shipping-attacks/deeply-worrisome-india-condemns-attack-on-chinese-bulk-carrier-in-gulf-of-aden-two-indians-feared-missing",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "gulf-of-aden-attack"
+  },
+  {
+    headline: "Rahul says Trump has Modi’s ‘janampatri’, claims US trade deal signed under pressure",
+    blurb: "At the Congress rally in Saharanpur, Rahul Gandhi alleged that Prime Minister Modi accepted the trade deal under pressure from US President Donald Trump and is holding back details until after elections. He claimed the deal would hurt farmers and small traders.",
+    source: "The Federal",
+    url: "https://thefederal.com/elections-2027/rahul-says-trump-has-modis-janampatri-claims-us-fta-signed-under-pressure-266495",
+    category: "national",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "congress-saharanpur"
+  },
+  {
+    headline: "Kamal Kishore murder: Gangwar angle emerges; Spain-based gangster claims responsibility, Nayagaon house under scanner",
+    blurb: "Social media posts in the names of foreign-based associates of the Lawrence Bishnoi gang claim the killing, and police are verifying whether they are genuine, The Tribune reports. A police official called a separate post by a Spain-based man vague and dubious. Sources link the shooting to a gang rivalry, which is not confirmed.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/chandigarh/kamal-kishore-murder-gangwar-angle-emerges-spain-based-gangster-claims-responsibility-nayagaon-house-under-scanner/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Raj Panchayat election results: Cong leads in Karauli with 77 seats; results declared for 177 of 194 wards",
+    blurb: "Counting on 17 December covered the four districts that voted separately. In a partial Karauli count of panchayat samiti wards, IANS put Congress on 77, independents on 68, BJP on 24 and BSP on 7. These are not final figures.",
+    source: "Punjab Kesari",
+    url: "https://english.punjabkesari.com/india/karauli-panchayat-election-results-2026-congress-leads-with-77-seats-results-declared-for-177-of-194-wards",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "rajasthan-panchayat-polls"
+  },
+  {
+    headline: "Supreme Court issues notices to Tamil Nadu Speaker, six MLAs on plea challenging acceptance of their resignations",
+    blurb: "An AIADMK petition challenges a Madras High Court ruling that upheld the Speaker's acceptance of six resignations. The legislators were elected on AIADMK tickets and later joined the TVK. A bench led by the Chief Justice sought replies within three weeks.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/supreme-court-issues-notices-to-tamil-nadu-speaker-six-mlas-on-plea-challenging-acceptance-of-their-resignations-4257666",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "tn-mla-resignations"
+  },
+  {
+    headline: "Supreme Court Clarifies Powers Of State Human Rights Commissions : Can't Entertain Private Disputes; Recommendations Not Binding",
+    blurb: "A two-judge bench held that the commissions may inquire into rights violations by private persons in some circumstances but cannot take up private disputes. Their recommendations do not bind, though they can approach a constitutional court if one is ignored.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-clarifies-powers-of-state-human-rights-commissions-cant-entertain-private-disputes-recommendations-not-binding-563011",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "shrc-powers"
+  },
+  {
+    headline: "Defence Ministry Revises Financial Powers to Expedite Procurement",
+    blurb: "Defence Minister Rajnath Singh released revised financial delegation rules that take effect on 21 December. The Secretary of Military Affairs can clear up to Rs 1,000 crore in areas such as ammunition and fuel.",
+    source: "Asianet Newsable",
+    url: "https://newsable.asianetnews.com/india/defence-ministry-revises-financial-powers-to-expedite-procurement-articleshow-17x1uz1",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "defence-financial-powers"
+  },
+  {
     headline: "Bengal Coal Mine Blast: Death Toll Rises to 33, Third Accused Arrested",
     blurb: "Citing PTI, Deccan Chronicle reports that more bodies have been located in the Chinakuri mine but retrieving them will take time, and officials put those still feared trapped at about 29. Other reports earlier on 17 December gave a toll of 18. Police arrested a third person named in the FIR, Rakesh Garai; others named in it are reported to be absconding.",
     source: "Deccan Chronicle",
@@ -93,6 +203,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "india-belgium"
+  },
+  {
+    headline: "Suvendu announces education reforms, says students will get tabs instead of mobiles",
+    blurb: "West Bengal Chief Minister Suvendu Adhikari said students will be given tablets in place of mobile phones, at an added cost of Rs 400 crore, and announced bicycles from class 8. He also alleged irregularities under the previous Trinamool government.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/suvendu-announces-education-reforms-says-students-will-get-tabs-instead-of-mobiles/3128392/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "bengal-education-reforms"
   },
   {
     headline: "Amit Shah, SAD chief Sukhbir Badal discuss seat-sharing for Punjab Assembly polls",
