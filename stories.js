@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Rahul, Priyanka Gandhi to address joint Congress rally in UP today",
+    blurb: "An IANS report in Siasat says Rahul Gandhi and Priyanka Gandhi Vadra are due to hold a rally in Saharanpur on 17 December as Congress prepares for the 2027 Assembly elections. State party chief Aradhna Misra Mona predicted a large turnout.",
+    source: "Siasat",
+    url: "https://www.siasat.com/rahul-priyanka-gandhi-to-address-joint-congress-rally-in-up-today-3602778/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "congress-saharanpur"
+  },
+  {
+    headline: "Suvendu Adhikari Announces Rs 97 Lakh Compensation For Chinakuri Mine Blast Victims",
+    blurb: "Outlook reports the package for each bereaved family combines Rs 77 lakh from Coal India and Rs 20 lakh from the state. With 18 bodies recovered and nearly 40 workers still feared trapped, the Chief Minister said the state would not object to a CBI probe.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/suvendu-adhikari-announces-rs-97-lakh-compensation-for-chinakuri-mine-blast-victims",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "CM Suvendu Adhikari rejects Akhilesh Yadav’s OBC quota claim",
+    blurb: "The News Mill reports that the West Bengal Chief Minister's Office called Akhilesh Yadav's post \"fabricated and malicious\" and said a legal notice is being sent. It said the change follows the Calcutta High Court striking down classes added to the OBC list after 2010, and that a new OBC survey will run from 7 January to 31 March 2027.",
+    source: "The News Mill",
+    url: "https://thenewsmill.com/2026/12/cm-suvendu-adhikari-rejects-akhilesh-yadavs-obc-quota-claim/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "bengal-obc-quota"
+  },
+  {
     headline: "India, EU Sign Free Trade Deal",
     blurb: "The Wire reports that the pact signed in Brussels is not yet in force: it needs the European Parliament's approval and clearance from India's Union cabinet. It says India has kept dairy and cereals out of the concessions while cutting car tariffs under an annual quota, and notes that the two sides' headline percentages measure different things.",
     source: "The Wire",
@@ -23,6 +53,36 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "india-belgium"
+  },
+  {
+    headline: "Amit Shah, SAD chief Sukhbir Badal discuss seat-sharing for Punjab Assembly polls",
+    blurb: "The Tribune reports that the two met for nearly two hours in New Delhi on 16 December about the 2027 Punjab election. It says the BJP may settle for 40 to 50 seats, against the 23 it traditionally contested with the Akalis, with a formal announcement likely only after the BJP National Executive meets on 19 and 20 December.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/amit-shah-sad-chief-sukhbir-badal-discuss-seat-sharing-for-punjab-assembly-polls/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "punjab-bjp-sad"
+  },
+  {
+    headline: "‘Blueprint to re-colonise India’: Samyukt Kisan Morcha sees threat to farmers in India-US trade deal",
+    blurb: "PTI's report on ThePrint says the farmers' umbrella group rejected the interim deal, alleging the government gave in to US pressure and that cheaper American cotton, apples and animal-feed grain could depress domestic prices. It also wants a legal guarantee of minimum support price and will decide its agitation plan on 20 December.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/blueprint-to-re-colonise-india-samyukt-kisan-morcha-sees-threat-to-farmers-in-india-us-trade-deal/3128734/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "Plea In Supreme Court Seeks Verification Of 80 Lakh Suspected Duplicate Entries In Uttar Pradesh Draft Voter List",
+    blurb: "LiveLaw reports that activist Sandeep Pandey's petition cites a study claiming about 80 lakh entries in the draft roll fall into groups with similar details, and asks for confirmed duplicates to be removed before the final roll on 4 January. It notes the state's Chief Electoral Officer has said far fewer may prove to be actual duplicates. These are claims yet to be tested in court.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-verification-of-80-lakh-suspected-duplicate-entries-in-uttar-pradesh-draft-voter-list-562763",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "up-voter-rolls"
   },
   {
     headline: "SC says RCI qualified special educators don't need to clear general TET for appointment",
