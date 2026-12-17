@@ -5,6 +5,66 @@
 
 const STORIES = [
   {
+    headline: "Madras HC Warns Tamil Nadu of President's Rule, CRPF Deployment Over Delayed Land Eviction",
+    blurb: "The Wire reports that Justice V. Lakshminarayanan warned on 17 December that he could look to Article 356 and order in the CRPF if police do not enforce a decades-old decree on about 6.5 acres in Kolathur, Chennai. The state said it had demolished six houses, that 250 to 300 stand on the land, and asked for more time, which the judge refused.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/law/madras-hc-warns-tamil-nadu-of-presidents-rule-crpf-deployment-over-delayed-land-eviction",
+    category: "states",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "madras-hc-eviction"
+  },
+  {
+    headline: "Madras High Court warns Tamil Nadu of President’s Rule, threatens CRPF deployment over failure to enforce court order",
+    blurb: "The Pioneer adds that the judge cited Articles 256 and 356, and summoned a city civil court judge because a stay order shown on the eCourts portal was missing from the physical file. The decree holder's counsel said only 4,400 square feet had been recovered. The matter was listed again for 18 December.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/law-justice/madras-high-court-warns-tamil-nadu-of-presidents-rule-threatens-crpf-deployment-over-failure-to-enforce-court-order",
+    category: "states",
+    lean: "right",
+    date: "2026-12-17",
+    topic: "madras-hc-eviction"
+  },
+  {
+    headline: "Supreme Court bans construction across Ganga floodplains, tells states to remove illegal structures",
+    blurb: "Business Today reports that the court barred construction in the active, 25-year and 100-year floodplain zones of the Ganga and its tributaries. The 11 basin states must identify and remove unauthorised buildings, using satellite monitoring, and report on compliance.",
+    source: "Business Today",
+    url: "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "ganga-floodplain"
+  },
+  {
+    headline: "Maharashtra SIR Deadlines Extended, ECI Tells Supreme Court",
+    blurb: "LiveLaw reports that the Election Commission moved Maharashtra's enumeration form deadline to 31 December, with the final roll due on 31 January. A petitioner said about 2.07 crore names had been dropped as absent, shifted, dead or duplicate and only about 71,000 had applied to return. The court said it would consider further extensions if needed.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-maharashtra-sir-time-to-file-enumeration-forms-extended-logical-discrepancy-asdd-voters-further-extension-sought-563028",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "maharashtra-sir"
+  },
+  {
+    headline: "Is Raising Tribal Issues ‘Naxalism’, Ask Protesters After Chhattisgarh CM’s ‘Dimagi Naxal’ Remark",
+    blurb: "The Wire reports protest organisers' answer to the Chief Minister: a Sarv Adivasi Samaj leader asked how raising community problems makes them Naxals, condemned the vandalism and blamed outsiders for it. He said the group will give a government committee one month before the next phase of its agitation.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/is-raising-tribal-issues-naxalism-ask-protesters-after-chhattisgarh-cms-dimagi-naxal-remark",
+    category: "states",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "\"Keen to have alliance with Samajwadi to defeat BJP in UP\": Venugopal on seat-sharing talks with SP",
+    blurb: "An ANI report on India Gazette quotes Congress general secretary K C Venugopal saying the party wants the alliance, and UP in-charge Rajendra Pal Gautam saying talks between top leaders are under way. The Congress is also inviting ticket applications for all 403 seats from 18 to 24 December. No seat deal had been announced.",
+    source: "India Gazette",
+    url: "https://www.indiagazette.com/news/279509448/keen-to-have-alliance-with-samajwadi-to-defeat-bjp-in-up-venugopal-on-seat-sharing-talks-with-sp",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "sp-congress-up"
+  },
+  {
     headline: "Sanjay Nishad withdraws agitation after UP govt's decision to form panel to review demands",
     blurb: "An IANS report on TenNews says Nishad called off the protest on 17 December after a BJP MLA and a state minister met him and the government promised a committee to examine the community's demands, including legal questions. Nishad says the withdrawal is temporary and his campaign for reservation will continue.",
     source: "TenNews",
@@ -395,6 +455,16 @@ const STORIES = [
     topic: "india-belgium"
   },
   {
+    headline: "TMC's Derek O'Brien Says FCRA Bill Won't Be Passed In Winter Session, Links It To Goa Polls",
+    blurb: "A PTI report in ETV Bharat quotes the TMC MP predicting the foreign funding amendment will not pass in the session starting 21 December, which he links to BJP concern about Goa's elections. Opposition parties and Christian groups object to letting an authority take over assets of organisations that lose FCRA registration.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/state/tmc-derek-o-brien-says-fcra-bill-wont-be-passed-in-winter-session-links-it-to-goa-polls-enn26121605500",
+    category: "national",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "fcra-bill"
+  },
+  {
     headline: "Bengal speaker’s conduct is ‘unfortunate’, says HC in fresh challenge to LoP appointment",
     blurb: "Scroll reports that the Calcutta High Court made the remark on 15 December while hearing an MLA from Mamata Banerjee's TMC faction, who challenges Speaker Rathindra Bose's re-appointment of Ritabrata Banerjee as Leader of the Opposition. The court issued notice and has not decided the case.",
     source: "Scroll",
@@ -683,16 +753,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "vijay-land-noc"
-  },
-  {
-    headline: "In fight for water, forests, land & dignity, I stand with tribal people: Rahul on Chhattisgarh Assembly breach",
-    blurb: "National Herald reports that Rahul Gandhi accused the BJP of stripping tribal communities of rights and weakening PESA and forest law safeguards, and called the storming of the Assembly a warning to the party. The state government has alleged that the Congress instigated the protesters.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/talk-to-tribals-protect-their-rights-rahul-gandhi-warns-bjp-after-chhattisgarh-assembly-breach",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "chhattisgarh-assembly-breach"
   },
   {
     headline: "Bengal Mine Blast: Warnings of Severe Methane Levels Were Repeatedly Ignored, Say Workers",
@@ -2503,6 +2563,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-11",
     topic: "sohrabuddin"
+  },
+  {
+    headline: "FCRA unlikely in Parliament's winter session; SC ex-judge terms rules ‘harsh’",
+    blurb: "The Tribune cites official sources saying there is no rush to bring the bill, which a joint parliamentary committee is still examining. Former Supreme Court judge Madan Lokur called some provisions extremely harsh. Earlier PTI reporting had said it might be taken up this session.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/fcra-unlikely-in-parliaments-winter-session-sc-ex-judge-terms-rules-harsh/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "fcra-bill"
   },
   {
     headline: "Government is working to ensure that SpiceJet resumes its operations: Civil Aviation Minister Ram Mohan Naidu",
