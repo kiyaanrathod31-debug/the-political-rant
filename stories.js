@@ -5,6 +5,126 @@
 
 const STORIES = [
   {
+    headline: "Yogi Under Pressure? Sanjay Nishad Reminds Adityanath Of His Unfulfilled 'Nishad Reservation' Promise",
+    blurb: "Outlook reports that UP Fisheries Minister and Nishad Party chief Sanjay Nishad skipped the 17 December Cabinet meeting, citing health, as community members marched for Scheduled Caste status. Police barricaded the route to the Assembly and detained several supporters. Nishad had said a day earlier, after meeting the Chief Minister, that his party remains in the NDA.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/elections/up-assembly-elections-sanjay-nishad-sc-statusprotest-march-akhilesh-yadav-nda",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "up-nishad-protest"
+  },
+  {
+    headline: "UP minister leads protests against own government demanding SC reservation for Nishad community",
+    blurb: "Scroll reports that protesters clashed with police while trying to cross barricades towards the Assembly. Nishad and his son accused police of stopping them from raising the issue, and the son said several party workers were put under house arrest beforehand. Officials asked for two days to study the party's documents, and SP chief Akhilesh Yadav backed the protesters.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097814/up-minister-leads-protests-against-own-government-demanding-sc-reservation-for-nishad-community",
+    category: "states",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "up-nishad-protest"
+  },
+  {
+    headline: "UP govt presents 2nd supplementary budget; special focus on women's welfare, farmers (Lead)",
+    blurb: "IANS reports that Finance Minister Suresh Khanna tabled a second supplementary budget of Rs 80,446.96 crore on 17 December. The largest share, Rs 60,325 crore, is for the CM Kamal Yojana, and Rs 12,500 crore goes to the Kisan Kalyan Yojana.",
+    source: "Social News XYZ",
+    url: "https://www.socialnews.xyz/2026/12/17/up-govt-presents-second-supplementary-budget-special-focus-on-womens-welfare-farmers-lead",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "up-supplementary-budget"
+  },
+  {
+    headline: "BSP Candidate List: Mayawati's Party Releases Second List For UP Elections 2027",
+    blurb: "Oneindia reports that the BSP named a second batch of 25 candidates for the 2027 Uttar Pradesh election on 17 December, taking its declared seats to 50. Mayawati says the party will contest on its own, without an alliance.",
+    source: "Oneindia",
+    url: "https://www.oneindia.com/india/bsp-candidate-list-mayawatis-party-releases-second-list-for-up-elections-2027-8291921.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "up-bsp-candidates"
+  },
+  {
+    headline: "BJP stages protest on first day of Jharkhand Assembly's Winter Session; raises jobs, recruitment issues",
+    blurb: "IANS reports that BJP legislators protested outside the Assembly as the winter session opened on 17 December. They accused the Hemant Soren government of breaking promises to job aspirants and demanded a CBI inquiry into recruitment matters, and also raised paddy payments and law and order.",
+    source: "Social News XYZ",
+    url: "https://www.socialnews.xyz/2026/12/17/bjp-stages-protest-on-first-day-of-jharkhand-assemblys-winter-session-raises-jobs-recruitment-issues/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "jharkhand-winter-session"
+  },
+  {
+    headline: "Post-Assembly unrest, Chhattisgarh govt grants district collectors NSA detention powers for 3 months",
+    blurb: "PTI's report in Deccan Herald says district magistrates in all 33 districts have been authorised to order preventive detention under the National Security Act from 1 January to 31 March 2027. The Home Department notification cites reports of possible threats to communal harmony and law and order.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/chhattisgarh/post-assembly-unrest-chhattisgarh-govt-grants-district-collectors-nsa-detention-powers-for-3-months-4257212",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "India-US trade deal negotiated in an absolutely friendly, cordial atmosphere: Goyal",
+    blurb: "Speaking in Brussels, Commerce Minister Piyush Goyal rejected reports that the India-US talks had come close to collapse, PTI reports via ThePrint. He said GM crops and dairy were protected, and that farm goods India already imports were given quotas or a margin of preference.",
+    source: "ThePrint",
+    url: "https://theprint.in/economy/india-us-trade-deal-negotiated-in-an-absolutely-friendly-cordial-atmosphere-goyal/3129398/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "india-us-trade"
+  },
+  {
+    headline: "West Bengal says will review security threat to Abhishek Banerjee; Supreme Court asks Calcutta HC to reconsider Banerjee's plea",
+    blurb: "Bar and Bench reports that the Supreme Court revived Banerjee's petition in the Calcutta High Court, to be listed on 21 December, after the state said it would reassess the threat to him within two days. The top court did not decide the merits of the cut in his security.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/litigation/west-bengal-says-will-review-security-threat-to-abhishek-banerjee-supreme-court-asks-calcutta-hc-to-reconsider-banerjees-plea",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Darjeeling Bandh: Calcutta High Court Directs State To Ensure Uninterrupted Movement Of Tourists, Functioning Of Essential Services",
+    blurb: "LiveLaw reports that a division bench told the West Bengal government to see that a declared indefinite shutdown in Darjeeling did not disrupt tourists, residents, transport or essential services. The case is a public interest petition, returnable on 21 December.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/high-court/calcutta-high-court/darjeeling-bandh-calcutta-high-court-directs-state-to-ensure-uninterrupted-movement-of-tourists-functioning-of-essential-services-562979",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "darjeeling-bandh"
+  },
+  {
+    headline: "Bikramaditya Rai lifts indefinite bandh in Darj, admitted to hosp",
+    blurb: "Millennium Post reports that Bikramaditya Rai, on hunger strike for Gorkhaland, called off the indefinite bandh on the evening of its first day, 16 December. He cited the High Court's direction and requests to spare the tourist season, and said the call had been meant to make the MP and MLAs accountable.",
+    source: "Millennium Post",
+    url: "https://www.millenniumpost.in/bengal/bikramaditya-rai-lifts-indefinite-bandh-in-darj-admitted-to-hosp-687220",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "darjeeling-bandh"
+  },
+  {
+    headline: "SC Collegium recommends appointment of advocates, judicial officers as judges of 8 HCs",
+    blurb: "PTI reports via ThePrint that the Collegium headed by Chief Justice Surya Kant recommended new judges for eight High Courts, including 15 advocates for Allahabad, seven for Delhi, and seven advocates and three judicial officers for Punjab and Haryana. These are recommendations, not yet appointments.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/sc-collegium-recommends-appointment-of-advocates-judicial-officers-as-judges-of-8-hcs/3129484/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "hc-judge-appointments"
+  },
+  {
+    headline: "Raj local polls: Cong sweeps Kota District Council, secures 17 of 22 seats",
+    blurb: "IANS reports that in Kota district, Congress had won 17 of the 22 district council wards declared and the BJP five, out of 25 wards in all. Congress was also ahead of the BJP in the Khairabad and Chechat panchayat samitis.",
+    source: "Social News XYZ",
+    url: "https://www.socialnews.xyz/2026/12/17/raj-local-polls-cong-sweeps-kota-district-council-secures-17-of-22-seats/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "rajasthan-panchayat-polls"
+  },
+  {
     headline: "One killed as fire breaks out in Kolkata building housing Bengal CEO's office; 5 rescued (Lead)",
     blurb: "A fire on the morning of 17 December hit the 12-storey Shipping Corporation building on Strand Road, which also houses the state's Chief Electoral Officer. IANS reports one death, confirmed by hospital officials, and five people rescued. Officials said no EVMs are kept there but important documents are. The fire minister said a short circuit was possible and a forensic inquiry would establish the cause.",
     source: "Social News XYZ",
@@ -555,16 +675,6 @@ const STORIES = [
     topic: "gender-neutral-rape-law"
   },
   {
-    headline: "Is security cover for politicians becoming a status symbol? Supreme Court while hearing Abhishek Banerjee plea",
-    blurb: "Bar and Bench reports that the court suggested Banerjee revive proceedings in the Calcutta High Court over the cut in his security from Z-plus to X category. The West Bengal government was asked to take instructions, and the matter was posted for 17 December.",
-    source: "Bar and Bench",
-    url: "https://www.barandbench.com/news/is-security-cover-for-politicians-becoming-a-status-symbol-supreme-court-while-hearing-abhishek-banerjee-plea",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "tmc-convoy"
-  },
-  {
     headline: "ED Searches Against Subhash Chandra, Essel Group In Money Laundering Case",
     blurb: "Outlook Business reports that the Enforcement Directorate searched 17 premises on 16 December, including Subhash Chandra's Delhi home, in a case arising from LIC Housing Finance's complaint of a Rs 1,322 crore loss. The agency alleges he submitted certificates inflating his net worth to secure loans. A company spokesperson said it was studying the matter.",
     source: "Outlook Business",
@@ -1043,16 +1153,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-15",
     topic: "deepam-contempt"
-  },
-  {
-    headline: "India, United States sign trade deal",
-    blurb: "Scroll reports that the interim deal signed in Miami aims for $500 billion in two-way trade by 2030, and that India says dairy, poultry and genetically modified foods are safeguarded. Some tariff details were not announced, and the deal takes effect only after a final text is signed and both countries finish their legal processes.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097749/india-united-states-sign-trade-deal",
-    category: "economy",
-    lean: "left",
-    date: "2026-12-15",
-    topic: "india-us-trade"
   },
   {
     headline: "India-US interim trade deal: An explainer",
