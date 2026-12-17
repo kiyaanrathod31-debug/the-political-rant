@@ -5,6 +5,76 @@
 
 const STORIES = [
   {
+    headline: "Sanjay Nishad withdraws agitation after UP govt's decision to form panel to review demands",
+    blurb: "An IANS report on TenNews says Nishad called off the protest on 17 December after a BJP MLA and a state minister met him and the government promised a committee to examine the community's demands, including legal questions. Nishad says the withdrawal is temporary and his campaign for reservation will continue.",
+    source: "TenNews",
+    url: "https://tennews.in/sanjay-nishad-withdraws-agitation-after-up-govts-decision-to-form-panel-to-review-demands/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "up-nishad-protest"
+  },
+  {
+    headline: "Maharashtra: Congress Leaders Seek Sharad Pawar's NCP (SP) Expulsion From MVA Over Delimitation Bill Stand",
+    blurb: "Free Press Journal reports that a Congress committee meeting in Nagpur unanimously resolved on 17 December to seek NCP (SP)'s removal from the Maha Vikas Aghadi for backing the delimitation amendment. The resolution goes to the AICC, and no final decision has been taken. The report carries no response from NCP (SP) to the resolution.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/mumbai/maharashtra-congress-leaders-seek-sharad-pawars-ncp-sp-expulsion-from-mva-over-delimitation-bill-stand",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "mva-ncp-split"
+  },
+  {
+    headline: "Mohali Congress Chief's Murder Revives Militancy Era Fears, Puts AAP, BJP in the Dock Ahead of Polls",
+    blurb: "The Wire looks at the political fallout of Kamal Kishore Sharma's killing. The Congress and Akali Dal blame the state government, AAP points at the BJP-run Centre, and analysts quoted by the outlet link it to worries about gang violence before the Punjab election. No motive has been established.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/mohali-congress-chiefs-murder-revives-militancy-era-fears-puts-aap-bjp-in-the-dock-ahead-of-polls",
+    category: "states",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Shooters in Punjab Congress leader's murder identified: SSP",
+    blurb: "Daijiworld reports that the Mohali police chief says those involved have been identified and will be caught soon. He rejected the Congress allegation that earlier threats were ignored, saying police had received no official threat information from any state or central agency.",
+    source: "Daijiworld",
+    url: "https://daijiworld.com/news/newsDisplay?newsID=1338212",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Rupee slides further despite India-EU trade deal optimism",
+    blurb: "National Herald reports that the rupee closed at 92.2925 to the dollar on 17 December, down about 20 paise, its second straight fall. It cites higher crude oil prices, a stronger dollar and company demand for dollars.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/business/rupee-falls-against-dollar-crude-oil-prices-december-17-2026",
+    category: "economy",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "rupee"
+  },
+  {
+    headline: "‘Honest govt or govt of thieves?’: Priyanka asks UP voters to choose",
+    blurb: "National Herald reports on Priyanka Gandhi Vadra's speech at the Saharanpur rally. She criticised the Centre over prices and the proposed US trade deal, and made allegations about exam paper leaks, adulterated fertiliser and voter list deletions.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/priyanka-gandhi-saharanpur-rally-bjp-rahul-gandhi-uttar-pradesh-assembly-election",
+    category: "states",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "congress-saharanpur"
+  },
+  {
+    headline: "SC offers interim protection to journalists booked under SC/ST Act on Delhi Police ACP’s complaint",
+    blurb: "Newslaundry reports that the Supreme Court on 17 December barred coercive action until 4 January and asked the Delhi High Court to hear the plea for interim relief. One of the journalists calls the FIR retaliation for her own complaint against the officer; a police report disputes her account. The court has not ruled on either claim.",
+    source: "Newslaundry",
+    url: "https://newslaundry.com/2026/12/17/sc-offers-interim-protection-to-journalists-booked-under-scst-act-on-delhi-police-acps-complaint",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-17",
+    topic: "journalists-scst-fir"
+  },
+  {
     headline: "Yogi Under Pressure? Sanjay Nishad Reminds Adityanath Of His Unfulfilled 'Nishad Reservation' Promise",
     blurb: "Outlook reports that UP Fisheries Minister and Nishad Party chief Sanjay Nishad skipped the 17 December Cabinet meeting, citing health, as community members marched for Scheduled Caste status. Police barricaded the route to the Assembly and detained several supporters. Nishad had said a day earlier, after meeting the Chief Minister, that his party remains in the NDA.",
     source: "Outlook",
@@ -325,6 +395,16 @@ const STORIES = [
     topic: "india-belgium"
   },
   {
+    headline: "Bengal speaker’s conduct is ‘unfortunate’, says HC in fresh challenge to LoP appointment",
+    blurb: "Scroll reports that the Calcutta High Court made the remark on 15 December while hearing an MLA from Mamata Banerjee's TMC faction, who challenges Speaker Rathindra Bose's re-appointment of Ritabrata Banerjee as Leader of the Opposition. The court issued notice and has not decided the case.",
+    source: "Scroll",
+    url: "https://scroll.in/latest/1097783/bengal-speakers-conduct-is-unfortunate-says-hc-in-fresh-challenge-to-lop-appointment",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "bengal-lop"
+  },
+  {
     headline: "Suvendu announces education reforms, says students will get tabs instead of mobiles",
     blurb: "West Bengal Chief Minister Suvendu Adhikari said students will be given tablets in place of mobile phones, at an added cost of Rs 400 crore, and announced bicycles from class 8. He also alleged irregularities under the previous Trinamool government.",
     source: "ThePrint",
@@ -481,16 +561,6 @@ const STORIES = [
     url: "https://www.opindia.com/news-updates/punjab-congress-leader-kamal-kishore-sharma-shot-dead-outside-party-office-in-chandigarh/",
     category: "states",
     lean: "right",
-    date: "2026-12-16",
-    topic: "kamal-kishore-killing"
-  },
-  {
-    headline: "Punjab Cong leader Kamal Kishore shot dead near party office in Chandigarh",
-    blurb: "National Herald reports that the Mohali district leader was shot near the Punjab Congress office, and a party meeting chaired by K C Venugopal was called off. MLA Raj Kumar Verka told The Indian Express the family had received threats for about a week. Early accounts differ on the vehicle the attackers used.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/punjab-cong-leader-kamal-kishore-shot-dead-near-party-office-in-chandigarh",
-    category: "states",
-    lean: "left",
     date: "2026-12-16",
     topic: "kamal-kishore-killing"
   },
@@ -1593,6 +1663,16 @@ const STORIES = [
     lean: "left",
     date: "2026-12-14",
     topic: "indigo-outage"
+  },
+  {
+    headline: "Supriya Sule's 'Third Front' Hint Triggers Congress Attack, Cautious BJP Response",
+    blurb: "Outlook reports that NCP (SP) working president Supriya Sule floated the idea of parties between the Congress and BJP staying together. The state Congress chief mocked it as the BJP's 'B team', a BJP minister rejected that charge, and an NCP (SP) MP said the party's top leaders would decide its direction.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/supriya-sule-hints-at-third-front-in-maharashtra-sparks-congress-and-bjp-reaction",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "mva-ncp-split"
   },
   {
     headline: "'Deadlines Are Always Pushed': Akhilesh Yadav Responds To Congress's 17 December Ultimatum",
