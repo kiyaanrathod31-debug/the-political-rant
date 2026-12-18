@@ -25,6 +25,16 @@ const STORIES = [
     topic: "sambhal-mosque-survey"
   },
   {
+    headline: "Explained: The timeline of Sambhal Jama Masjid dispute and the fight to reclaim the temple site",
+    blurb: "OpIndia's explainer, published after the Supreme Court declined to interfere with the survey order, sets out the dispute's timeline from the November 2024 suit by eight Hindu plaintiffs to the Allahabad High Court's May 2025 ruling upholding the survey. It reports that the trial court must hear all parties on the sealed Advocate Commissioner's report and decide for itself whether the suit is maintainable under the Places of Worship Act. The piece states the plaintiffs' claim that the mosque was built over a temple and calls the order a small victory for them; that is the outlet's framing. It says the survey report itself has not been made public.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/jama-masjid-sambhal-dispute-hindus-fight-to-reclaim-temple-court-verdicts-timeline/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-18",
+    topic: "sambhal-mosque-survey"
+  },
+  {
     headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
     blurb: "PTI reports that Special Judge Sanjay Jindal acquitted Ratan Bir Kalra, Sajith Abraham, Rajat Dogra, Vishal Ahuja and the firm Tristar Enterprises in the CBI case over lanyards bought for the 2010 Commonwealth Games. The CBI had alleged the bidding was manipulated. In a 130-page verdict the judge said the charges were not proved beyond reasonable doubt, that there was no direct evidence of an agreement between the accused, and that no demand for money was shown.",
     source: "The Tribune",
