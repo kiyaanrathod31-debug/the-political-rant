@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Karnataka cabinet passes resolution against delimitation law",
+    blurb: "Deccan Herald reports that Karnataka's Cabinet passed a resolution opposing the Centre's delimitation legislation while backing 33 per cent women's reservation, ahead of a two-day special legislature session on 21 and 22 December. Chief Minister D K Shivakumar said the government is opposed to delimitation but fully supports the quota. The paper says day two is set for the delimitation debate, where the government plans to move the ratification resolution and have it defeated to record the state's objections, and notes that this would not affect the law's validity. BJP MP Basavaraj Bommai called the Cabinet meeting futile and said the Delimitation Commission will carry the process forward.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/karnataka-cabinet-passes-resolution-against-delimitation-law-4258609",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "delimitation"
+  },
+  {
     headline: "Supreme Court refuses to interfere with civil court order for Sambhal mosque survey, allows trial to proceed",
     blurb: "A Supreme Court bench of Justices PS Narasimha and Alok Aradhe declined to disturb the civil court's order for a survey of Sambhal's Shahi Jama Masjid, in a suit that claims a Hindu temple was demolished to build it. The trial court is to hear all parties' objections to the Advocate Commissioner's report before considering it, and to decide separately, on its own merits, the application to reject the suit. The district administration must keep the peace. The mosque committee had argued that the survey was ordered and done within a day and repeated on about six hours' notice, which it said fuelled communal tension. The report gives little of the Court's reasoning.",
     source: "Bar & Bench",
