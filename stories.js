@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
+    blurb: "PTI reports that Special Judge Sanjay Jindal acquitted Ratan Bir Kalra, Sajith Abraham, Rajat Dogra, Vishal Ahuja and the firm Tristar Enterprises in the CBI case over lanyards bought for the 2010 Commonwealth Games. The CBI had alleged the bidding was manipulated. In a 130-page verdict the judge said the charges were not proved beyond reasonable doubt, that there was no direct evidence of an agreement between the accused, and that no demand for money was shown.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/delhi/cwg-2010-corruption-case-delhi-court-acquits-3-officials-cites-serious-and-reasonable-doubts",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "cwg-lanyard-acquittal"
+  },
+  {
+    headline: "CBI Court Acquits Five in 2010 Commonwealth Games Lanyard Tender Case; Says Conspiracy, Corruption Charges Not Proved",
+    blurb: "Republic World adds case detail: the contract was for 1.5 lakh accreditation lanyards, awarded at Rs 68.40 lakh against an estimate of Rs 70 lakh. The CBI had alleged forged test reports and experience certificates. The judge noted that the technical committee only made recommendations that higher authorities, who were not accused, reviewed and approved, that no financial loss to the Organising Committee was established, and that the CBI never tested the lanyards.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/cbi-court-acquits-five-in-2010-commonwealth-games-lanyard-tender-case-says-conspiracy-corruption-charges-not-proved-2026-12-17-143555",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-17",
+    topic: "cwg-lanyard-acquittal"
+  },
+  {
+    headline: "Delhi HC directs removal of encroachments from Zone 'O' along Yamuna river",
+    blurb: "PTI reports that a Delhi High Court bench of Justices Prathibha M Singh and Manmeet P S Arora, in an order of 16 December, directed action “in the first instance” against encroachments in the active floodplain of Zone O and asked authorities for proposals to make it a Green Zone. The court relied on Master Plan 2047 and a Supreme Court order of 4 November. The DDA's counsel said Zone O covers about 9,700 hectares.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/delhi-hc-directs-removal-of-encroachments-from-zone-o-along-yamuna-river/3129637/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "yamuna-zone-o"
+  },
+  {
+    headline: "Delhi High Court Orders Immediate Removal Of Illegal Encroachments From Active Yamuna Floodplains",
+    blurb: "ETV Bharat adds that the MCD, DDA and other agencies are to begin anti-encroachment drives and file status reports before the next hearing on 10 February 2027. It cites a DDA report putting illegal construction at about 1,593 hectares of Zone O, and names unauthorised settlements at Majnu ka Tila and Garhi Mandu among those covered. It says the area may be used only for recreation and essential public infrastructure.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/state/delhi-high-court-orders-immediate-removal-of-illegal-encroachments-from-active-yamuna-floodplains-enn26121704845",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "yamuna-zone-o"
+  },
+  {
     headline: "Madras HC Warns Tamil Nadu of President's Rule, CRPF Deployment Over Delayed Land Eviction",
     blurb: "The Wire reports that Justice V. Lakshminarayanan warned on 17 December that he could look to Article 356 and order in the CRPF if police do not enforce a decades-old decree on about 6.5 acres in Kolathur, Chennai. The state said it had demolished six houses, that 250 to 300 stand on the land, and asked for more time, which the judge refused.",
     source: "The Wire",
@@ -2423,6 +2463,26 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "tmc-convoy"
+  },
+  {
+    headline: "Shivraj Singh Chouhan announces Rs 2,509 crore development projects for Northeast",
+    blurb: "Union Rural Development Minister Shivraj Singh Chouhan announced the projects in Shillong on 12 December, with Meghalaya CM Conrad Sangma present. Deccan Herald reports about 99,135 new houses worth Rs 1,288.76 crore across six north-eastern states, Rs 1,220.99 crore for rural roads in Meghalaya under PMGSY phase four, and wider Awaas Plus eligibility, including two-wheeler owners and households earning up to Rs 15,000 a month.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/shivraj-singh-chouhan-announces-rs-2509-crore-development-projects-for-northeast-4251800",
+    category: "states",
+    lean: "center",
+    date: "2026-12-12",
+    topic: "ne-rural-package"
+  },
+  {
+    headline: "Centre Sanctions Rs 2,510 Crore Development Package For Rural Housing And Connectivity In Northeast India",
+    blurb: "Swarajya, citing a Rural Development Ministry statement, gives the state-wise housing split: Meghalaya 32,250, Tripura 29,976, Manipur 17,217, Nagaland 8,893, Arunachal Pradesh 6,088 and Mizoram 4,711. It also reports a separate Rs 1,155.09 crore for Meghalaya under the Viksit Bharat-G RAM G scheme with the minimum wage raised to Rs 300, and a plan to develop the region as a horticulture hub with a regional agriculture conference in 2027.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/north-east/centre-sanctions-rs-2510-crore-development-package-for-rural-housing-and-connectivity-in-northeast-india",
+    category: "states",
+    lean: "right",
+    date: "2026-12-12",
+    topic: "ne-rural-package"
   },
   {
     headline: "West Bengal Assembly Passes Reservation Amendment Bill, Introduces 10% EWS Quota in Higher Education",
