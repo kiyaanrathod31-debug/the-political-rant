@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Essential Commodities Act | Supreme Court Strikes Down 2009 Law Excluding State-Advised Cane Price From Levy Sugar Price Fixation",
+    blurb: "LiveLaw reports that a Supreme Court bench of Justices Vikram Nath and Sandeep Mehta struck down provisions of the Essential Commodities (Amendment and Validation) Act, 2009, which had left state-advised and additional cane prices out of the calculation of levy sugar prices, along with a 2010 change to the Sugarcane (Control) Order, 1966. On the report's account, the Court found the 2009 change a disproportionate burden on mills that violated Articles 14 and 19(1)(g), and said Parliament may fix a defect a court has identified but cannot simply nullify a judgment. The petitions were filed by sugar mills, led by Bajaj Hindusthan. The authorities must now refix levy sugar prices for the crushing seasons concerned. The ruling was delivered on 17 December.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/supreme-court/essential-commodities-act-supreme-court-strikes-down-2009-law-excluding-state-advised-cane-price-from-levy-sugar-price-fixation-563126",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "sugar-levy-ruling"
+  },
+  {
     headline: "Karnataka cabinet passes resolution against delimitation law",
     blurb: "Deccan Herald reports that Karnataka's Cabinet passed a resolution opposing the Centre's delimitation legislation while backing 33 per cent women's reservation, ahead of a two-day special legislature session on 21 and 22 December. Chief Minister D K Shivakumar said the government is opposed to delimitation but fully supports the quota. The paper says day two is set for the delimitation debate, where the government plans to move the ratification resolution and have it defeated to record the state's objections, and notes that this would not affect the law's validity. BJP MP Basavaraj Bommai called the Cabinet meeting futile and said the Delimitation Commission will carry the process forward.",
     source: "Deccan Herald",
