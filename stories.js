@@ -1,6 +1,6 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 17 December 2026
+// Last updated: 18 December 2026
 // ============================================================
 
 const STORIES = [
@@ -1735,6 +1735,16 @@ const STORIES = [
     topic: "indigo-outage"
   },
   {
+    headline: "Telangana Winter Session: Delimitation Bill, El Nino on agenda",
+    blurb: "Siasat reports that the Telangana Assembly's winter session is likely to begin on 28 December, after the Christmas holidays, and says the dates could change. Other reports on the site point to 21 December, so the start date is yet to be confirmed. Siasat says the Revanth Reddy government is likely to oppose the delimitation Bill while possibly still backing 33 per cent women's reservation, and describes this as expectation, not a stated decision.",
+    source: "Siasat",
+    url: "https://www.siasat.com/telangana-winter-session-delimitation-bill-el-nio-on-agenda-3599607/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-13",
+    topic: "delimitation"
+  },
+  {
     headline: "Supriya Sule's 'Third Front' Hint Triggers Congress Attack, Cautious BJP Response",
     blurb: "Outlook reports that NCP (SP) working president Supriya Sule floated the idea of parties between the Congress and BJP staying together. The state Congress chief mocked it as the BJP's 'B team', a BJP minister rejected that charge, and an NCP (SP) MP said the party's top leaders would decide its direction.",
     source: "Outlook",
@@ -2573,176 +2583,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-11",
     topic: "sohrabuddin"
-  },
-  {
-    headline: "FCRA unlikely in Parliament's winter session; SC ex-judge terms rules ‘harsh’",
-    blurb: "The Tribune cites official sources saying there is no rush to bring the bill, which a joint parliamentary committee is still examining. Former Supreme Court judge Madan Lokur called some provisions extremely harsh. Earlier PTI reporting had said it might be taken up this session.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/fcra-unlikely-in-parliaments-winter-session-sc-ex-judge-terms-rules-harsh/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "fcra-bill"
-  },
-  {
-    headline: "Government is working to ensure that SpiceJet resumes its operations: Civil Aviation Minister Ram Mohan Naidu",
-    blurb: "News On AIR reports the minister saying the government wants SpiceJet flying again and is drafting a plan meant to treat affected stakeholders fairly. He said the DGCA had given the airline time to overhaul operations and the government was awaiting its plan to restore services.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/government-is-working-to-ensure-that-spicejet-resumes-its-operations-civil-aviation-minister-ram-mohan-naidu/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-10",
-    topic: "spicejet-halt"
-  },
-  {
-    headline: "BSE halts SpiceJet share trading after delayed results, airline moves tribunal",
-    blurb: "National Herald reports that the BSE suspended trading in SpiceJet shares over delayed financial results and that the airline appealed. It puts the loss for the year to March 2026 at about Rs 1,810 crore and describes a cash squeeze, grounded aircraft and delayed payments to employees, vendors and lessors.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/business/bse-halts-spicejet-share-trading-after-delayed-results-airline-moves-tribunal",
-    category: "economy",
-    lean: "left",
-    date: "2026-12-10",
-    topic: "spicejet-halt"
-  },
-  {
-    headline: "Maharashtra to approve data centres only after addressing public, environmental concerns: Minister",
-    blurb: "Industries Minister Uday Samant told the Legislative Council that Amazon's and Lodha's proposed projects will be cleared only after an expert committee under Anil Kakodkar reports, PTI reports via ThePrint. Thane residents have protested the Amazon project over noise, water and power use; the company says it follows all environmental laws.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/maharashtra-to-approve-data-centres-only-after-addressing-public-environmental-concerns-minister/3122580/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "maharashtra-data-centres"
-  },
-  {
-    headline: "European Union Council Clears India-EU Free Trade Agreement For Signing On 16 December Ahead Of PM Modi's Brussels Visit",
-    blurb: "Citing India's Commerce Ministry, Swarajya reports that the pact gives preferential access to over 99% of Indian exports by value, while India cuts tariffs on some European goods such as cars and medicines and shields sensitive farm sectors. It still needs the European Parliament's consent after signing.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/world/european-union-council-clears-india-eu-free-trade-agreement-for-signing-on-16-december-ahead-of-pm-modis-brussels-visit",
-    category: "world",
-    lean: "right",
-    date: "2026-12-10",
-    topic: "india-eu-fta"
-  },
-  {
-    headline: "Delhi Cabinet Clears New Excise Policy: How Much More Will You Pay For Liquor?",
-    blurb: "The policy, effective 1 April 2027, could raise liquor prices by up to 20-25% and bring in an estimated Rs 1,000-1,200 crore more a year, Outlook reports. It also sets higher duties on Indian-made spirits and requires billing and barcode scanning for every sale.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/delhi-cabinet-clears-new-excise-policy-how-much-more-will-you-pay-for-liquor",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "delhi-excise"
-  },
-  {
-    headline: "Union cabinet approves ratification of UN high seas treaty for conservation of marine biodiversity in international waters",
-    blurb: "The Union Cabinet approved ratification of the High Seas Treaty, known as the BBNJ Agreement, which covers marine life in waters beyond national jurisdiction, Newsonair reports. The Ministry of Earth Sciences will coordinate implementation in India.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/union-cabinet-approves-ratification-of-bbnj-agreement/",
-    category: "world",
-    lean: "state-run",
-    date: "2026-12-10",
-    topic: "high-seas-treaty"
-  },
-  {
-    headline: "Delimitation vote has opened new doors for Congress in Maharashtra & Bihar, Rahul says at CWC meet",
-    blurb: "ThePrint reports that the committee's resolution named no parties. KC Venugopal said the INDIA alliance should go ahead, with its door open to parties strongly opposed to the BJP, and the Congress will set up task forces to monitor the Delimitation Commission.",
-    source: "ThePrint",
-    url: "https://theprint.in/politics/delimitation-vote-has-opened-new-doors-for-congress-in-maharashtra-bihar-rahul-says-at-cwc-meet/3123230/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "india-bloc"
-  },
-  {
-    headline: "CWC censures INDIA bloc allies; Rahul pushes for Congress to go it alone",
-    blurb: "The Congress Working Committee censured opposition MPs who backed the delimitation Bills, and Rahul Gandhi urged the party to build its own strength and partner with parties that share its ideology, National Herald reports. The meeting did not formally end ties with any INDIA bloc partner.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/rahul-gandhi-rethink-india-bloc-alliances-cwc-meeting-delimitation-bills",
-    category: "national",
-    lean: "left",
-    date: "2026-12-10",
-    topic: "india-bloc"
-  },
-  {
-    headline: "Punjab: AAP MLA dies allegedly by suicide in prison",
-    blurb: "Scroll, citing Hindustan Times, reports that former minister Laljit Singh Bhullar was found dead on December 10 in an Amritsar prison. He had been held since March in a case over the death of a warehousing corporation official who had accused him of harassment. The charges had not been decided by a court.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097663/punjab-aap-mla-dies-allegedly-by-suicide-in-prison",
-    category: "states",
-    lean: "left",
-    date: "2026-12-10",
-    topic: "bhullar-death"
-  },
-  {
-    headline: "Laljit Bhullar’s death: Punjab govt orders judicial inquiry by sitting judge",
-    blurb: "The Punjab government ordered a judicial inquiry under an Amritsar judge into Bhullar's death in custody, PTI reports via ThePrint. A senior police officer said the circumstances point to suicide; the family alleges murder. The BJP and the Leader of the Opposition sought other probes, and AAP asked parties not to politicise the death.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/laljit-bhullars-death-punjab-govt-orders-judicial-inquiry-by-sitting-judge/3123321/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "bhullar-death"
-  },
-  {
-    headline: "UGC invites public feedback on 2026 equity regulations amid controversy; December 15 deadline announced",
-    blurb: "Organiser reports that the UGC is taking comments on the stayed equity regulations until December 15 through its feedback portal. It notes that the December 8 notice did not name the review committee's members or terms of reference, and that the 2012 regulations remain in force meanwhile.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/10/431773/bharat/ugc-invites-public-feedback-on-2026-equity-regulations-amid-controversy-december-15-deadline-announced/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-10",
-    topic: "ugc-equity"
-  },
-  {
-    headline: "K’taka Assembly passes bills to repeal anti-conversion law, regulate govt premises, societies amid BJP protest",
-    blurb: "The Karnataka Assembly passed three bills on December 10, PTI reports via ThePrint: repeal of the anti-conversion law, prior permission for larger gatherings on government property, and new rules for societies. Opposition members alleged the premises bill targets RSS route marches, which the government denied.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/ktaka-assembly-passes-bills-to-repeal-anti-conversion-law-regulate-govt-premises-societies-amid-bjp-protest/3123407/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "karnataka-bills"
-  },
-  {
-    headline: "Allahabad HC quashes preventive detention of journalist Satyam Verma under NSA",
-    blurb: "The Allahabad High Court quashed journalist Satyam Verma's detention under the National Security Act and ordered Rs 10 lakh in compensation, to be recovered from the officials responsible, PTI reports via ThePrint. The bench sharply criticised the role of the Noida District Magistrate, who was the detaining authority.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/allahabad-hc-quashes-preventive-detention-of-journalist-satyam-verma-under-nsa/3123117/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "noida-nsa"
-  },
-  {
-    headline: "Maharashtra passes bill to enhance punishment for paper leaks in competitive exams",
-    blurb: "The Maharashtra Assembly unanimously passed an amendment on December 10 raising the maximum jail term for exam paper leaks to 10 years and the maximum fine to Rs 10 crore, The Pioneer reports. It still needs the Legislative Council's approval.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/maharashtra-passes-bill-to-enhance-punishment-for-paper-leaks-in-competitive-exams",
-    category: "states",
-    lean: "right",
-    date: "2026-12-10",
-    topic: "maha-exam"
-  },
-  {
-    headline: "PM-DevINE 2.0: Union Cabinet approves Rs 30,000 crore package for Northeast development",
-    blurb: "The Union Cabinet approved continuing Northeast development schemes for 2026-27 to 2030-31, Organiser reports: Rs 20,000 crore initially, with about Rs 10,000 crore more that may be sanctioned later depending on spending.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/10/431688/bharat/pm-devine-2-0-union-cabinet-approves-rs-30000-crore-package-for-northeast-development/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-10",
-    topic: "cabinet-dec9"
-  },
-  {
-    headline: "Supreme Court Reiterates EWS Quota Must Be Carved Out Of Unreserved Category, Cannot Extend To SC/ST/OBC Beneficiaries",
-    blurb: "Swarajya reports that the court said groups already covered by SC, ST and OBC reservations cannot also draw on the EWS quota, and returned the matter to the Patna High Court for fresh consideration.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/legal/supreme-court-reiterates-ews-quota-must-be-carved-out-of-unreserved-category-cannot-extend-to-scstobc-beneficiaries",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-10",
-    topic: "ews-quota"
   },
   {
     headline: "West Bengal assembly passes resolution to rename state to Paschimbanga",
