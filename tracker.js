@@ -2,7 +2,7 @@
 // TRACKER DATA — edit by hand as things change
 // ============================================================
 const TRACKER = {
-  updated: "16 Dec 2026",
+  updated: "18 Dec 2026",
   needed: 14,
   states: {
     // status: ratified | scheduled | rejected | undecided | unknown
@@ -29,7 +29,7 @@ const TRACKER = {
   assent: "President Droupadi Murmu gave assent on 12 December and the Centre issued the gazette notification the same day, IANS reports. A Delimitation Commission is expected to be notified later this month. Delhi voted to ratify on 11 Dec and Puducherry on 16 Dec, but as Union Territories neither counts.",
   watch: [
     {title:"Jharkhand Assembly winter session", date:"2026-12-17", end:"2026-12-23", note:"A debate on the delimitation law is planned for 22 December."},
-    {title:"Telangana Assembly winter session", date:"2026-12-21", note:"A resolution opposing delimitation is expected, The Hans India reports; not yet on an announced agenda."},
+    {title:"Telangana Assembly winter session", date:"2026-12-21", note:"A resolution opposing delimitation is expected, The Hans India reports; Siasat reports the session may instead start on 28 December, so the date is yet to be confirmed."},
     {title:"Karnataka special session on delimitation", date:"2026-12-21", end:"2026-12-22", note:"Both Houses meet in Bengaluru."},
     {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Runs 21 to 30 December."},
     {title:"Supreme Court: CEC and Election Commissioners appointment law", date:"2027-01-19", note:"A five-judge bench is hearing the challenge to the 2023 law."},
