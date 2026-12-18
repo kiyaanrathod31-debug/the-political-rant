@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Supreme Court refuses to interfere with civil court order for Sambhal mosque survey, allows trial to proceed",
+    blurb: "A Supreme Court bench of Justices PS Narasimha and Alok Aradhe declined to disturb the civil court's order for a survey of Sambhal's Shahi Jama Masjid, in a suit that claims a Hindu temple was demolished to build it. The trial court is to hear all parties' objections to the Advocate Commissioner's report before considering it, and to decide separately, on its own merits, the application to reject the suit. The district administration must keep the peace. The mosque committee had argued that the survey was ordered and done within a day and repeated on about six hours' notice, which it said fuelled communal tension. The report gives little of the Court's reasoning.",
+    source: "Bar & Bench",
+    url: "https://www.barandbench.com/news/supreme-court-refuses-to-interfere-with-civil-court-order-for-sambhal-mosque-survey-allows-trial-to-proceed",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "sambhal-mosque-survey"
+  },
+  {
     headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
     blurb: "PTI reports that Special Judge Sanjay Jindal acquitted Ratan Bir Kalra, Sajith Abraham, Rajat Dogra, Vishal Ahuja and the firm Tristar Enterprises in the CBI case over lanyards bought for the 2010 Commonwealth Games. The CBI had alleged the bidding was manipulated. In a 130-page verdict the judge said the charges were not proved beyond reasonable doubt, that there was no direct evidence of an agreement between the accused, and that no demand for money was shown.",
     source: "The Tribune",
