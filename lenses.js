@@ -19,7 +19,7 @@ const LENSES = [
     {q: "How firm is the $500 billion?", a: "PTI's explainer says it is a stated intention, subject to conditions. OpIndia notes the US Trade Representative used the word 'committed'."}
   ],
   voices: [
-    {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'India, United States sign trade deal'. Notes that some tariff details were not announced.", url:"https://scroll.in/latest/1097749/india-united-states-sign-trade-deal"},
+    {kind:"outlet", lean:"left", source:"Scroll", line:"Headline: 'India, United States announce trade deal'. Notes that some tariff details were not announced.", url:"https://scroll.in/latest/1097749/india-united-states-sign-trade-deal"},
     {kind:"outlet", lean:"center", source:"ThePrint", line:"Headline: 'India-US interim trade deal: An explainer'. Sets out what takes effect only after signing.", url:"https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/"},
     {kind:"outlet", lean:"right", source:"Organiser", line:"Headline says farmers are protected and calls the deal a big win.", url:"https://organiser.org/2026/12/15/432725/world/india-us-trade-deal-farmers-protected-american-market-opens-for-agriculture-marine-exports-how-india-sealed-big-win/"},
     {kind:"outlet", lean:"right", source:"OpIndia", line:"Argues that Rahul Gandhi's five questions overlook public information.", url:"https://www.opindia.com/2026/12/rahul-gandhi-posts-5-questions-to-modi-govt-over-india-us-trade-deal-fact-check/"},
