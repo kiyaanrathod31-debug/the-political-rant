@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Rahul Gandhi, Kharge write to PM, seek debate on tribal rights, SIR during ‘short’ Winter Session",
+    blurb: "The Tribune reports that Congress president Mallikarjun Kharge and Lok Sabha Leader of Opposition Rahul Gandhi have written to Prime Minister Narendra Modi asking for parliamentary debates on tribal rights and on the Special Intensive Revision of electoral rolls. The letter says tribal communities face an assault on land, forest and water rights, and alleges \"massive disenfranchisement\" of voters through SIR. It describes the 21 to 30 December session, with seven sittings, as the shortest separate Winter Session in Parliament's history. Kharge said the Home Minister had indicated the government was ready for detailed deliberation on SIR. The report carries no government response yet.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/rahul-gandhi-kharge-write-to-pm-seek-debate-on-tribal-rights-sir-during-short-winter-session/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "All-party meeting convened by Kiren Rijiju ahead of winter session",
     blurb: "The News Mill (with ANI inputs) reports that Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December at Parliament House Annexe, ahead of a Winter Session running 21 to 30 December. Per the Parliamentary Bulletin cited, the Rajya Sabha is expected to take up six Bills: amendments to the National Anti-Doping law and to the Central, Integrated and Union Territory GST Acts, a Banking Corporate Governance Reforms Bill, and a Delhi laws Bill that would extend a 2011 Act's validity to 31 December 2030. Rijiju said in a post on X that he hopes for constructive debate and decisions. The report carries no opposition reaction.",
     source: "The News Mill",
@@ -135,16 +145,6 @@ const STORIES = [
     topic: "cwg-lanyard-acquittal"
   },
   {
-    headline: "Delhi HC directs removal of encroachments from Zone 'O' along Yamuna river",
-    blurb: "PTI reports that a Delhi High Court bench of Justices Prathibha M Singh and Manmeet P S Arora, in an order of 16 December, directed action “in the first instance” against encroachments in the active floodplain of Zone O and asked authorities for proposals to make it a Green Zone. The court relied on Master Plan 2047 and a Supreme Court order of 4 November. The DDA's counsel said Zone O covers about 9,700 hectares.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/delhi-hc-directs-removal-of-encroachments-from-zone-o-along-yamuna-river/3129637/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "yamuna-zone-o"
-  },
-  {
     headline: "Delhi High Court Orders Immediate Removal Of Illegal Encroachments From Active Yamuna Floodplains",
     blurb: "ETV Bharat adds that the MCD, DDA and other agencies are to begin anti-encroachment drives and file status reports before the next hearing on 10 February 2027. It cites a DDA report putting illegal construction at about 1,593 hectares of Zone O, and names unauthorised settlements at Majnu ka Tila and Garhi Mandu among those covered. It says the area may be used only for recreation and essential public infrastructure.",
     source: "ETV Bharat",
@@ -215,16 +215,6 @@ const STORIES = [
     topic: "sp-congress-up"
   },
   {
-    headline: "Sanjay Nishad withdraws agitation after UP govt's decision to form panel to review demands",
-    blurb: "An IANS report on TenNews says Nishad called off the protest on 17 December after a BJP MLA and a state minister met him and the government promised a committee to examine the community's demands, including legal questions. Nishad says the withdrawal is temporary and his campaign for reservation will continue.",
-    source: "TenNews",
-    url: "https://tennews.in/sanjay-nishad-withdraws-agitation-after-up-govts-decision-to-form-panel-to-review-demands/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "up-nishad-protest"
-  },
-  {
     headline: "Maharashtra: Congress Leaders Seek Sharad Pawar's NCP (SP) Expulsion From MVA Over Delimitation Bill Stand",
     blurb: "Free Press Journal reports that a Congress committee meeting in Nagpur unanimously resolved on 17 December to seek NCP (SP)'s removal from the Maha Vikas Aghadi for backing the delimitation amendment. The resolution goes to the AICC, and no final decision has been taken. The report carries no response from NCP (SP) to the resolution.",
     source: "Free Press Journal",
@@ -241,16 +231,6 @@ const STORIES = [
     url: "https://m.thewire.in/article/politics/mohali-congress-chiefs-murder-revives-militancy-era-fears-puts-aap-bjp-in-the-dock-ahead-of-polls",
     category: "states",
     lean: "left",
-    date: "2026-12-17",
-    topic: "kamal-kishore-killing"
-  },
-  {
-    headline: "Shooters in Punjab Congress leader's murder identified: SSP",
-    blurb: "Daijiworld reports that the Mohali police chief says those involved have been identified and will be caught soon. He rejected the Congress allegation that earlier threats were ignored, saying police had received no official threat information from any state or central agency.",
-    source: "Daijiworld",
-    url: "https://daijiworld.com/news/newsDisplay?newsID=1338212",
-    category: "states",
-    lean: "center",
     date: "2026-12-17",
     topic: "kamal-kishore-killing"
   },
@@ -365,16 +345,6 @@ const STORIES = [
     topic: "tmc-convoy"
   },
   {
-    headline: "Darjeeling Bandh: Calcutta High Court Directs State To Ensure Uninterrupted Movement Of Tourists, Functioning Of Essential Services",
-    blurb: "LiveLaw reports that a division bench told the West Bengal government to see that a declared indefinite shutdown in Darjeeling did not disrupt tourists, residents, transport or essential services. The case is a public interest petition, returnable on 21 December.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/high-court/calcutta-high-court/darjeeling-bandh-calcutta-high-court-directs-state-to-ensure-uninterrupted-movement-of-tourists-functioning-of-essential-services-562979",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "darjeeling-bandh"
-  },
-  {
     headline: "Bikramaditya Rai lifts indefinite bandh in Darj, admitted to hosp",
     blurb: "Millennium Post reports that Bikramaditya Rai, on hunger strike for Gorkhaland, called off the indefinite bandh on the evening of its first day, 16 December. He cited the High Court's direction and requests to spare the tourist season, and said the call had been meant to make the MP and MLAs accountable.",
     source: "Millennium Post",
@@ -395,30 +365,10 @@ const STORIES = [
     topic: "hc-judge-appointments"
   },
   {
-    headline: "Raj local polls: Cong sweeps Kota District Council, secures 17 of 22 seats",
-    blurb: "IANS reports that in Kota district, Congress had won 17 of the 22 district council wards declared and the BJP five, out of 25 wards in all. Congress was also ahead of the BJP in the Khairabad and Chechat panchayat samitis.",
-    source: "Social News XYZ",
-    url: "https://www.socialnews.xyz/2026/12/17/raj-local-polls-cong-sweeps-kota-district-council-secures-17-of-22-seats/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "rajasthan-panchayat-polls"
-  },
-  {
     headline: "One killed as fire breaks out in Kolkata building housing Bengal CEO's office; 5 rescued (Lead)",
     blurb: "A fire on the morning of 17 December hit the 12-storey Shipping Corporation building on Strand Road, which also houses the state's Chief Electoral Officer. IANS reports one death, confirmed by hospital officials, and five people rescued. Officials said no EVMs are kept there but important documents are. The fire minister said a short circuit was possible and a forensic inquiry would establish the cause.",
     source: "Social News XYZ",
     url: "https://www.socialnews.xyz/2026/12/17/one-killed-as-fire-breaks-out-in-kolkata-building-housing-bengal-ceos-office-5-rescued-lead",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "kolkata-ceo-office-fire"
-  },
-  {
-    headline: "TMC MP Alleges Evidence Destruction Following Kolkata Office Fire",
-    blurb: "Trinamool MP Abhishek Banerjee alleged that the fire reportedly destroyed electoral records and digital evidence, and called it an administrative failure of the state government. An Additional Chief Electoral Officer said officials were awaiting fire brigade clearance before assessing the damage.",
-    source: "Asianet Newsable",
-    url: "https://newsable.asianetnews.com/india/tmc-mp-alleges-evidence-destruction-following-kolkata-office-fire-articleshow-i6ckfgc",
     category: "states",
     lean: "center",
     date: "2026-12-17",
@@ -463,16 +413,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "congress-saharanpur"
-  },
-  {
-    headline: "Kamal Kishore murder: Gangwar angle emerges; Spain-based gangster claims responsibility, Nayagaon house under scanner",
-    blurb: "Social media posts in the names of foreign-based associates of the Lawrence Bishnoi gang claim the killing, and police are verifying whether they are genuine, The Tribune reports. A police official called a separate post by a Spain-based man vague and dubious. Sources link the shooting to a gang rivalry, which is not confirmed.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/chandigarh/kamal-kishore-murder-gangwar-angle-emerges-spain-based-gangster-claims-responsibility-nayagaon-house-under-scanner/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "kamal-kishore-killing"
   },
   {
     headline: "Raj Panchayat election results: Cong leads in Karauli with 77 seats; results declared for 177 of 194 wards",
@@ -555,26 +495,6 @@ const STORIES = [
     topic: "aap-rs-rebels"
   },
   {
-    headline: "Rahul, Priyanka Gandhi to address joint Congress rally in UP today",
-    blurb: "An IANS report in Siasat says Rahul Gandhi and Priyanka Gandhi Vadra are due to hold a rally in Saharanpur on 17 December as Congress prepares for the 2027 Assembly elections. State party chief Aradhna Misra Mona predicted a large turnout.",
-    source: "Siasat",
-    url: "https://www.siasat.com/rahul-priyanka-gandhi-to-address-joint-congress-rally-in-up-today-3602778/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "congress-saharanpur"
-  },
-  {
-    headline: "Suvendu Adhikari Announces Rs 97 Lakh Compensation For Chinakuri Mine Blast Victims",
-    blurb: "Outlook reports the package for each bereaved family combines Rs 77 lakh from Coal India and Rs 20 lakh from the state. With 18 bodies recovered and nearly 40 workers still feared trapped, the Chief Minister said the state would not object to a CBI probe.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/suvendu-adhikari-announces-rs-97-lakh-compensation-for-chinakuri-mine-blast-victims",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "asansol-mine-blast"
-  },
-  {
     headline: "CM Suvendu Adhikari rejects Akhilesh Yadav’s OBC quota claim",
     blurb: "The News Mill reports that the West Bengal Chief Minister's Office called Akhilesh Yadav's post \"fabricated and malicious\" and said a legal notice is being sent. It said the change follows the Calcutta High Court striking down classes added to the OBC list after 2010, and that a new OBC survey will run from 7 January to 31 March 2027.",
     source: "The News Mill",
@@ -655,16 +575,6 @@ const STORIES = [
     topic: "punjab-bjp-sad"
   },
   {
-    headline: "‘Blueprint to re-colonise India’: Samyukt Kisan Morcha sees threat to farmers in India-US trade deal",
-    blurb: "PTI's report on ThePrint says the farmers' umbrella group rejected the interim deal, alleging the government gave in to US pressure and that cheaper American cotton, apples and animal-feed grain could depress domestic prices. It also wants a legal guarantee of minimum support price and will decide its agitation plan on 20 December.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/blueprint-to-re-colonise-india-samyukt-kisan-morcha-sees-threat-to-farmers-in-india-us-trade-deal/3128734/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "india-us-trade"
-  },
-  {
     headline: "Plea In Supreme Court Seeks Verification Of 80 Lakh Suspected Duplicate Entries In Uttar Pradesh Draft Voter List",
     blurb: "LiveLaw reports that activist Sandeep Pandey's petition cites a study claiming about 80 lakh entries in the draft roll fall into groups with similar details, and asks for confirmed duplicates to be removed before the final roll on 4 January. It notes the state's Chief Electoral Officer has said far fewer may prove to be actual duplicates. These are claims yet to be tested in court.",
     source: "LiveLaw",
@@ -725,16 +635,6 @@ const STORIES = [
     topic: "kerala-attappady"
   },
   {
-    headline: "India-US deal: Oppn accuses Modi of 'surrender' after Trump's tariff claim",
-    blurb: "Business Standard reports that opposition parties alleged the government had given up the interests of farmers and small industry, and that the INDIA bloc wants the concessions placed before Parliament in the Winter Session. BJP spokesperson Sambit Patra called the deal a \"win-win\" on India's terms.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/politics/india-us-deal-oppn-accuses-modi-of-surrender-after-trump-s-tariff-claim-126121601429_1.html",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "india-us-trade"
-  },
-  {
     headline: "Jharkhand Assembly Speaker chairs all-party meeting ahead of winter session",
     blurb: "PTI's report on ThePrint says the session runs from December 17 to 23 and that a two-hour debate on the delimitation law, covering what it could mean for Jharkhand, is set for December 22. Opposition leader Babulal Marandi said the Business Advisory Committee would take the final call, and that his party would join if the debate goes ahead.",
     source: "ThePrint",
@@ -773,16 +673,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-16",
     topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Punjab Cong leader's murder: BJP, SAD demand CM Mann's resignation; AAP says Chandigarh under central govt control",
-    blurb: "PTI's report on ThePrint says the BJP and the Akali Dal blame the state government and want Bhagwant Mann to quit. AAP minister Harpal Singh Cheema replied that law and order in Chandigarh falls under the Union Home Ministry. The Congress is asking why Mohali Congress president Kamal Kishore Sharma had no security despite threats it says were known.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/punjab-cong-leaders-murder-bjp-sad-demand-cm-manns-resignation-aap-says-chandigarh-under-central-govt-control/3128650/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "kamal-kishore-killing"
   },
   {
     headline: "Punjab: Congress leader Kamal Kishore Sharma shot dead outside party office in Chandigarh",
@@ -895,16 +785,6 @@ const STORIES = [
     topic: "azam-khan-pan"
   },
   {
-    headline: "DMK lodges DVAC complaint against CM Vijay, minister P Venkataramanan over 'illegal' NOC for land",
-    blurb: "Deccan Herald (PTI) reports that the DMK has asked the state vigilance agency to register an FIR, alleging misuse of office in a Housing Board no-objection certificate for plots in Porur issued 22 days after Vijay took office. These are the party's allegations, not findings.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/tamil-nadu/dmk-lodges-dvac-complaint-against-cm-vijay-minister-p-venkataramanan-over-illegal-noc-for-land-4256316",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "vijay-land-noc"
-  },
-  {
     headline: "TVK rejects DMK's irregularity charge over NOC for CM Vijay's property",
     blurb: "DT Next reports that ministers from the ruling TVK denied any irregularity, saying the certificate was granted in February 2021 by the competent authorities after a court order, and invited the DMK to go to court. The DMK's account puts the grant this year; the two versions differ.",
     source: "DT Next",
@@ -975,16 +855,6 @@ const STORIES = [
     topic: "essel-ed-searches"
   },
   {
-    headline: "UP: Akhilesh hits back at Shah, alleges voter roll rigging",
-    blurb: "Millennium Post reports that Akhilesh Yadav alleged the BJP and the Election Commission added about 50 lakh new voters in Uttar Pradesh without proper verification, and launched a website on the claim. He was also answering Amit Shah's remark that the SP and Congress were already out of the 2027 race.",
-    source: "Millennium Post",
-    url: "https://www.millenniumpost.in/nation/up-akhilesh-hits-back-at-shah-alleges-voter-roll-rigging-687057",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "up-voter-rolls"
-  },
-  {
     headline: "Puducherry Assembly ratifies delimitation amendment bill",
     blurb: "News Today reports that a special sitting of the Union Territory's Assembly ratified the 132nd Amendment on 16 December and passed a supporting resolution. It says the House would grow from 30 seats to 45. A Union Territory's vote does not count towards the state ratification threshold.",
     source: "News Today",
@@ -993,16 +863,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "delimitation"
-  },
-  {
-    headline: "SP chief Akhilesh Yadav hits out at 'anti-reservation BJP govt' over reduction in OBC quota in Bengal",
-    blurb: "IANS, carried by Social News XYZ, reports that Akhilesh Yadav criticised West Bengal's BJP government for cutting OBC reservation in higher education admissions from 17% to 7%. The government says the change keeps total reservation within the 50% ceiling and follows a 2024 Calcutta High Court ruling on OBC certificates.",
-    source: "Social News XYZ",
-    url: "https://www.socialnews.xyz/2026/12/16/sp-chief-akhilesh-yadav-hits-out-at-anti-reservation-bjp-govt-over-reduction-in-obc-quota-in-bengal/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "bengal-obc-quota"
   },
   {
     headline: "\"When you don't want to act, you cite a judgment\": Court pulls up Delhi Police in Sonia Gandhi electoral roll case",
@@ -1023,16 +883,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-16",
     topic: "manipur-convoy-ambush"
-  },
-  {
-    headline: "'Dimagi Naxals' won't succeed: CM Sai after tribals vandalise Chhattisgarh Assembly",
-    blurb: "Deccan Herald reports that Chief Minister Vishnu Deo Sai condemned the violence on 16 December and police banned rallies on four main Raipur roads for two months. Deputy CM Vijay Sharma alleged the Congress instigated the protesters. Leader of the Opposition Charan Das Mahant said the government failed to open talks in time.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/chhattisgarh/dimagi-naxals-wont-succeed-cm-sai-after-tribals-vandalise-chhattisgarh-assembly-4256024",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "chhattisgarh-assembly-breach"
   },
   {
     headline: "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In Constitution's Preamble",
@@ -1155,36 +1005,6 @@ const STORIES = [
     topic: "ed-officers-bribe"
   },
   {
-    headline: "Kulti mine blast: Congress claims up to 200 trapped underground, alleges massive cover-up",
-    blurb: "National Herald reports that West Bengal Congress president Shubhankar Sarkar claimed up to 200 people could be missing, far above the government's figure of 57, and alleged that authorities were concealing bodies. The claim is not confirmed. The report also says workers alleged safety violations by the private operator.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/kulti-mine-blast-congress-claims-up-to-200-trapped-underground-alleges-massive-cover-up",
-    category: "states",
-    lean: "left",
-    date: "2026-12-15",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "Chhattisgarh govt removes Intelligence chief, Raipur collector, rural SP after Assembly vandalism",
-    blurb: "Deccan Herald reports that the state government moved out its Intelligence chief, the Raipur Collector and the Raipur Rural SP on the night of 15 December, hours after protesters broke into the Assembly complex.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/chhattisgarh/chhattisgarh-govt-removes-intelligence-chief-raipur-collector-rural-sp-after-assembly-vandalism-4255580",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "chhattisgarh-assembly-breach"
-  },
-  {
-    headline: "Chhattisgarh: Police fire tear gas as Adivasi protesters vandalise Assembly",
-    blurb: "Scroll reports that thousands of protesters under the Sarva Adivasi Samaj banner entered the Assembly premises on 15 December and that police used water cannons and tear gas. Their 15-point charter includes restoring 32% Scheduled Tribe reservation, enforcing the PESA and Forest Rights Acts, a separate Census religion code for Adivasis and opposition to a proposed Uniform Civil Code.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097776/chhattisgarh-police-fire-tear-gas-as-adivasi-protesters-vandalise-assembly",
-    category: "states",
-    lean: "left",
-    date: "2026-12-15",
-    topic: "chhattisgarh-assembly-breach"
-  },
-  {
     headline: "Tribal protesters breach Chhattisgarh Assembly, vandalise CM and Speaker offices in Raipur",
     blurb: "The Pioneer reports that protesters broke through barricades while the winter session was on, and that both police and protesters were reportedly injured. It quotes organiser Lalit Nareti acknowledging that organisers struggled to control the crowd.",
     source: "The Pioneer",
@@ -1193,16 +1013,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-15",
     topic: "chhattisgarh-assembly-breach"
-  },
-  {
-    headline: "Karthigai Deepam row: SC raps Tamil Nadu govt, says stone silence can't be tolerated",
-    blurb: "At the 15 December hearing, the Supreme Court bench said officials passing the buck would not be tolerated and criticised the state government's silence on its earlier directive, PTI reports via ThePrint. It asked what action was taken against the Madurai district collector and listed the matter for 11 January.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/karthigai-deepam-row-sc-raps-tamil-nadu-govt-says-stone-silence-cant-be-tolerated/3127200/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "deepam-contempt"
   },
   {
     headline: "Maharashtra CM Devendra Fadnavis announces ₹57,557 crore drought relief package",
@@ -1295,16 +1105,6 @@ const STORIES = [
     topic: "haryana-ucc"
   },
   {
-    headline: "Sikh community takes out protest rally in Jammu over Gurudwara demolition in Gujarat",
-    blurb: "PTI, via ThePrint, reports that Sikh organisations marched in Jammu over the Visnagar gurdwara demolition, demanding an FIR, arrests, apologies from top leaders and a time-bound investigation.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sikh-community-takes-out-protest-rally-in-jammu-over-gurudwara-demolition-in-gujarat/3127612",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "visnagar-gurdwara"
-  },
-  {
     headline: "‘Anti-Conversion’ policy, Uttarakhand: 8,000 persons perform ‘Ghar Wapsi’",
     blurb: "SabrangIndia reports that Chief Minister Pushkar Singh Dhami told a VHP gathering in Khatima that more than 8,000 people had returned to Hinduism, which he credited to the state's anti-conversion law. A VHP functionary told The Hindu the figure covers two years; it has not been independently verified.",
     source: "SabrangIndia",
@@ -1339,16 +1139,6 @@ const STORIES = [
     blurb: "A PTI report in ETV Bharat focuses on the national issues in Gandhi's Phagwara speech: he claimed the trade deal would open the door to American farmers, described the delimitation law as redrawing India's political map, and said no Congress MP had backed it while some from other opposition parties did.",
     source: "ETV Bharat",
     url: "https://www.etvbharat.com/en/bharat/rahul-gandhi-addressing-at-the-congress-insaaf-rally-at-punjab-phagwara-enn26121505108",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "punjab-rahul-rally"
-  },
-  {
-    headline: "Rahul Gandhi's Phagwara Rally 'Complete Flop', Says BJP; Hits Out At Congress Over 1984 Anti-Sikh Riots",
-    blurb: "Ommcom News reports BJP leader Tarun Chugh's response: he called the rally a \"complete flop\" and attacked Congress over the 1984 anti-Sikh violence and Operation Blue Star, alleging that party workers had used voter lists to identify Sikh families. These are Chugh's claims.",
-    source: "Ommcom News",
-    url: "https://ommcomnews.com/india-news/rahul-gandhis-phagwara-rally-complete-flop-says-bjp-hits-out-at-congress-over-1984-anti-sikh-riots/",
     category: "states",
     lean: "center",
     date: "2026-12-15",
@@ -1455,16 +1245,6 @@ const STORIES = [
     topic: "deepam-contempt"
   },
   {
-    headline: "India-US interim trade deal: An explainer",
-    blurb: "PTI, via ThePrint, says Goyal and Greer signed a joint statement announcing the substantial conclusion of talks on an interim first phase. It takes effect only after the final text is signed and legal steps are done, which an official said could take two to three months. A proposed 25% US duty could fall to 17%, though rates are not final. India is giving no duty benefits on sensitive farm and dairy goods, and states an intention to buy $500 billion of US products over five years, subject to conditions.",
-    source: "ThePrint",
-    url: "https://theprint.in/economy/india-us-interim-trade-deal-an-explainer/3126743/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "india-us-trade"
-  },
-  {
     headline: "PM Modi Proposes DEEP, FAIR, FAST Initiatives at G20, Calls for ‘Growth That Delivers for People’",
     blurb: "At the Miami summit, Modi proposed a platform to share deregulation reforms, a push for more transparent international credit ratings and a plan for cheaper, faster cross-border remittances, DD India reports. The summit ends on December 15, when the G20 presidency passes to the UK.",
     source: "DD India",
@@ -1495,16 +1275,6 @@ const STORIES = [
     topic: "assam-kcc-settlement"
   },
   {
-    headline: "Maharashtra govt positive on farmers' demands after tractor march: Rohit Pawar",
-    blurb: "NCP (SP) MLA Rohit Pawar said the state government responded positively to several demands, including on drought relief, after a tractor march from Shegaon to Nagpur, PTI reports via ThePrint. He said the deadline to register for a Rs 5,000 advance was extended to December 30, and he expects the Chief Minister's response before the session ends.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/maharashtra-govt-positive-on-farmers-demands-after-tractor-march-rohit-pawar/3126487/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "maharashtra-farmers"
-  },
-  {
     headline: "'Stop delaying Bengaluru civic polls': Supreme Court seeks undertaking from Karnataka SEC to conduct polls by February",
     blurb: "The Supreme Court set February 15, 2027 as the outer limit for elections to Bengaluru's five city corporations and asked the State Election Commission to file a schedule by December 16, Deccan Herald reports. The commission had sought more time, citing problems with electoral rolls after the SIR exercise.",
     source: "Deccan Herald",
@@ -1513,16 +1283,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "bengaluru-civic-polls"
-  },
-  {
-    headline: "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-    blurb: "An explainer setting the Chinakuri blast against India's mine safety record. Al Jazeera reports 54 coal mine deaths last year, the most since 2016, and says contract workers, who face inadequate safety training, made up 53% of coal mine deaths in 2025. Officials' preliminary view is that methane had built up.",
-    source: "Al Jazeera",
-    url: "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Supreme Court seeks to regulate acid sales like those of guns and controlled drugs",
@@ -1645,16 +1405,6 @@ const STORIES = [
     topic: "jinnah-remark"
   },
   {
-    headline: "SP-Congress alliance to contest all 403 UP Assembly seats together: Shivpal Yadav",
-    blurb: "Samajwadi Party leader Shivpal Singh Yadav said the two parties will fight all 403 seats as an alliance, with their national leaderships still discussing how to divide them, ThePrint reports, carrying PTI.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sp-congress-alliance-to-contest-all-403-up-assembly-seats-together-shivpal-yadav/3126315",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "sp-congress-up"
-  },
-  {
     headline: "Take down websites hosting materials on suicide methods, SC orders Centre",
     blurb: "The Supreme Court asked the Centre to ensure that five websites allegedly facilitating discussions on suicide methods are taken down within two days, The Tribune reports. The matter arose from concerns raised by a national task force on student suicides.",
     source: "The Tribune",
@@ -1775,16 +1525,6 @@ const STORIES = [
     topic: "pre-budget"
   },
   {
-    headline: "DGCA asks airlines to prepare for IT system outages",
-    blurb: "After the disruption to flights, the aviation regulator told airlines to keep manual or offline fallbacks for check-in and boarding, The Hans India reports. Significant IT outages affecting flights must be reported to the DGCA within two hours, with a root-cause report within seven days.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/cities/new-delhi/dgca-asks-airlines-to-prepare-for-it-system-outages-1151289",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "indigo-outage"
-  },
-  {
     headline: "India's wholesale inflation eases to 11.92% in November: Why fuel and power remain a concern",
     blurb: "Wholesale price inflation eased to 11.92% in November from 12.29% in October, according to Commerce Ministry data reported by Business Today. Fuel and power inflation slowed but stayed high at 31.22%. The figures are provisional.",
     source: "Business Today",
@@ -1903,36 +1643,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-13",
     topic: "delimitation"
-  },
-  {
-    headline: "Supriya Sule's 'Third Front' Hint Triggers Congress Attack, Cautious BJP Response",
-    blurb: "Outlook reports that NCP (SP) working president Supriya Sule floated the idea of parties between the Congress and BJP staying together. The state Congress chief mocked it as the BJP's 'B team', a BJP minister rejected that charge, and an NCP (SP) MP said the party's top leaders would decide its direction.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/supriya-sule-hints-at-third-front-in-maharashtra-sparks-congress-and-bjp-reaction",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "mva-ncp-split"
-  },
-  {
-    headline: "'Deadlines Are Always Pushed': Akhilesh Yadav Responds To Congress's 17 December Ultimatum",
-    blurb: "Oneindia reports that Akhilesh Yadav brushed aside the Congress's 17 December deadline for a UP seat-sharing deal and denied any disagreement. It reports the Congress is seeking 181 of the 403 seats, while SP leader Ram Gopal Yadav said the party had offered 26.",
-    source: "Oneindia",
-    url: "https://www.oneindia.com/india/deadlines-are-always-pushed-akhilesh-yadav-responds-to-congress-17-december-ultimatum-8288227.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "sp-congress-up"
-  },
-  {
-    headline: "Rajasthan Muslim Alliance flags concerns over UCC Bill to CM",
-    blurb: "A day before the vote, the alliance asked for the bill to go to a select committee, PTI reports via Siasat. It objected to the inheritance provisions, penalties for customary divorce and police being sent live-in couples' details, citing privacy and religious-freedom guarantees.",
-    source: "Siasat",
-    url: "https://siasat.com/rajasthan-muslim-alliance-flags-concerns-over-ucc-bill-to-cm-3600407",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "rajasthan-ucc"
   },
   {
     headline: "Upendra Kushwaha's RLM Split: 3 Of 4 MLAs Move EC, Claim Party Name & Symbol",
@@ -2135,16 +1845,6 @@ const STORIES = [
     topic: "jinnah-remark"
   },
   {
-    headline: "Rahul Gandhi and Akhilesh Yadav to meet: Congress-SP alliance talks reach crucial stage over seat-sharing",
-    blurb: "Seat-sharing for the 2027 Uttar Pradesh election is still open between the Congress and the Samajwadi Party, The Week reports. It says the Congress has lowered its ask from 181 to about 120 seats, against an SP offer it puts at 26, though figures differ. Akhilesh Yadav has told party leaders the two will contest together.",
-    source: "The Week",
-    url: "https://www.theweek.in/news/india/2026/12/13/rahul-gandhi-and-akhilesh-yadav-to-meet-congress-sp-alliance-talks-reach-crucial-stage-over-seat-sharing.html",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "sp-congress-up"
-  },
-  {
     headline: "Bangladesh Minister claims Ganges Treaty valid until Dec 31, despite crossing 30 years",
     blurb: "Bangladesh's junior water resources minister, Forhad Hossain Azad, claims the 1996 treaty stays in effect until December 31 although its 30-year term ended on December 12, ANI reports via The Tribune. Other reports describe it as lapsed. India has said the Joint Rivers Commission is the platform for talks.",
     source: "The Tribune",
@@ -2205,32 +1905,12 @@ const STORIES = [
     topic: "tn-paddy"
   },
   {
-    headline: "Telangana reports seventh Nipah case; surveillance intensified in Haryana",
-    blurb: "Haryana has stepped up contact tracing after people travelling from Telangana fell ill and died, The News Minute reports. All 19 samples from Haryana tested negative for Nipah, and post-mortems on three of the dead cited a severe lung infection and cardiac arrest. Telangana's confirmed cases stood at seven on December 12.",
-    source: "The News Minute",
-    url: "https://www.thenewsminute.com/telangana/telangana-reports-seventh-nipah-case-surveillance-intensified-in-haryana",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "nipah"
-  },
-  {
     headline: "India and Canada conclude CEPA negotiations: What India gains, which sectors benefit and how farmers' interests are protected",
     blurb: "OpIndia's explainer says Canada will scrap duties on about 98% of tariff lines, helping textiles, leather and jewellery exports, while India keeps dairy and other sensitive farm items out of its concessions. The text still needs legal scrutiny and approvals, and both sides aim to sign in 2027.",
     source: "OpIndia",
     url: "https://opindia.com/2026/12/india-canada-cepa-trade-deal-tariff-benefits",
     category: "economy",
     lean: "right",
-    date: "2026-12-13",
-    topic: "modi-canada"
-  },
-  {
-    headline: "India, Canada sign four agreements to deepen defence, skills cooperation",
-    blurb: "India and Canada signed four documents in Ottawa on December 12, covering protection of classified information, defence cooperation, skill development and talent and innovation, PTI reports via ThePrint. External Affairs Minister S Jaishankar announced them after meeting his Canadian counterpart and the Canadian defence minister.",
-    source: "ThePrint",
-    url: "https://theprint.in/world/india-canada-sign-four-agreements-to-deepen-defence-skills-cooperation/3125110/",
-    category: "world",
-    lean: "center",
     date: "2026-12-13",
     topic: "modi-canada"
   },
@@ -2285,16 +1965,6 @@ const STORIES = [
     topic: "nagaland-fnta"
   },
   {
-    headline: "Cong sends Surjewala to Bihar, alliance with RJD under review",
-    blurb: "The Congress has named Randeep Surjewala as observer for Bihar, with a state unit meeting on December 15 to discuss the future of the RJD alliance, The Tribune reports, citing sources. The strain follows votes by three RJD Lok Sabha MPs for the delimitation-linked amendment.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/cong-sends-surjewala-to-bihar-alliance-with-rjd-under-review",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "bihar-congress-rjd"
-  },
-  {
     headline: "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
     blurb: "European Commission President Ursula von der Leyen confirmed the pact will be signed when she meets Prime Minister Modi, expected on 16 December in Brussels, DD India reports, citing ANI. It aims to cut or remove tariffs on more than 90% of goods.",
     source: "DD India",
@@ -2303,26 +1973,6 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-12",
     topic: "india-eu-fta"
-  },
-  {
-    headline: "Rajendra Pal Gautam clarifies Jinnah remark, expresses regret for slip",
-    blurb: "Uttar Pradesh Congress in-charge Rajendra Pal Gautam has apologised for naming Muhammad Ali Jinnah at a Mathura rally, saying he had meant Abdul Ghaffar Khan, The News Mill reports, with ANI inputs. Congress distanced itself from the remark, which Jairam Ramesh called \"most unfortunate\".",
-    source: "The News Mill",
-    url: "https://thenewsmill.com/2026/12/rajendra-pal-gautam-clarifies-jinnah-remark-expresses-regret-for-slip/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "jinnah-remark"
-  },
-  {
-    headline: "BJP, Congress workers clash in Thane over Jinnah remark; police personnel injured",
-    blurb: "BJP and Congress workers clashed outside the Congress office in Thane on 12 December during a BJP protest over the Jinnah remark, The Pioneer reports, with stone-pelting that left several police personnel injured. Police detained workers from both parties; no case had been registered when the report was published.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/bjp-congress-workers-clash-in-thane-over-jinnah-remark-police-personnel-injured",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "jinnah-remark"
   },
   {
     headline: "Akhilesh Yadav Has Visited the Ram Temple, But Can he Hold the Muslim-Dalit-OBC Coalition together?",
@@ -2385,16 +2035,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "Gujarat Deputy CM speaks to Akal Takht Jathedar, offers apology over gurdwara demolition",
-    blurb: "Gujarat Deputy Chief Minister Harsh Sanghavi expressed regret for the government over the demolition of a gurdwara in Visnagar and acknowledged a serious administrative mistake, The Tribune reports. The acting Akal Takht Jathedar sought strict action against the officials responsible. Land has been allotted for a new gurdwara.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/punjab/gujarat-deputy-cm-speaks-to-akal-takht-jathedar-offers-apology-over-gurdwara-demolition/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "visnagar-gurdwara"
-  },
-  {
     headline: "Gujarat suspends officer, allots land for gurdwara as demolition sparks outrage",
     blurb: "National Herald reports that the Visnagar municipality razed the gurdwara on December 8 during an anti-encroachment drive. AAP and the Akali Dal (Waris Punjab De) allege the Guru Granth Sahib was inside at the time; the BJP says the scripture was safe and denies sacrilege.",
     source: "National Herald",
@@ -2431,16 +2071,6 @@ const STORIES = [
     url: "https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/",
     category: "states",
     lean: "right",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Abhishek Banerjee's convoy attacked in Kolkata's Joka; BJP denies role, calls it 'staged drama'",
-    blurb: "Trinamool MP Abhishek Banerjee's convoy was hit with bricks, stones and other objects near Joka on December 12 as he headed to a police summons, PTI reports via ThePrint. Banerjee blames BJP workers and calls it an attempt on his life. The BJP denies any role and blames Trinamool infighting. Police had made no arrests at the time of the report.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/abhishek-banerjees-convoy-attacked-in-kolkatas-joka-bjp-denies-role-calls-it-staged-drama/3124916/",
-    category: "states",
-    lean: "center",
     date: "2026-12-12",
     topic: "tmc-convoy"
   },
@@ -2565,26 +2195,6 @@ const STORIES = [
     topic: "ladakh-councils"
   },
   {
-    headline: "বেআইনি জমায়েত! মমতার বিরুদ্ধে এফআইআর, পুলিশের জালে অভিষেকের গাড়ি চালক, নিরাপত্তারক্ষী",
-    blurb: "Bengali daily Sangbad Pratidin reports that New Alipore police registered an FIR against former Chief Minister Mamata Banerjee over an alleged unlawful gathering and road blockade on December 12, also naming Trinamool leaders including Kunal Ghosh and Dola Sen. It says Abhishek Banerjee's car driver and a security guard were arrested over the Joka convoy incident. The allegations have not been tested in court.",
-    source: "Sangbad Pratidin",
-    url: "https://m.sangbadpratidin.in/article/kolkata/new-alipore-police-file-fir-against-mamata-banerjee-kunal-ghosh/pid/1470950",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Bengal CM warns of legal action against Mamata Banerjee over Diamond Harbour incident (Lead)",
-    blurb: "Chief Minister Suvendu Adhikari rejected Trinamool's allegations over the attack on Abhishek Banerjee's convoy on December 12, IANS reports via The Hans India. He said charges would be filed against Mamata Banerjee for obstructing traffic, and that Abhishek Banerjee is entitled only to X-category security.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/kolkata/bengal-cm-warns-of-legal-action-against-mamata-banerjee-over-diamond-harbour-incident-lead-1150938",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
     headline: "Shivraj Singh Chouhan announces Rs 2,509 crore development projects for Northeast",
     blurb: "Union Rural Development Minister Shivraj Singh Chouhan announced the projects in Shillong on 12 December, with Meghalaya CM Conrad Sangma present. Deccan Herald reports about 99,135 new houses worth Rs 1,288.76 crore across six north-eastern states, Rs 1,220.99 crore for rural roads in Meghalaya under PMGSY phase four, and wider Awaas Plus eligibility, including two-wheeler owners and households earning up to Rs 15,000 a month.",
     source: "Deccan Herald",
@@ -2645,16 +2255,6 @@ const STORIES = [
     topic: "paschimbanga-rename"
   },
   {
-    headline: "West Bengal Assembly Passes Resolution to Rename State 'Paschim Banga' Across All Languages",
-    blurb: "Open Magazine reports that the state Cabinet had approved the proposal on 23 November before the Assembly took it up under Rule 169, and that Chief Minister Suvendu Adhikari asked the Speaker to publish a book documenting the change and listing the MLAs who backed it. It adds that earlier proposals, a 2011 one for Paschim Banga and a 2018 TMC resolution for \"Bangla\", were not approved by the Centre. Whether the Centre will take up this resolution is yet to be seen.",
-    source: "Open Magazine",
-    url: "https://openthemagazine.com/india/west-bengal-assembly-passes-resolution-to-rename-state-paschim-banga-across-all-languages",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "paschimbanga-rename"
-  },
-  {
     headline: "Congress dumps RJD over delimitation row: How the INDI bloc's unity crumbles when political convenience takes precedence",
     blurb: "OpIndia reports that Bihar Congress chief Rajesh Ram said on 7 December that the party's alliance with the RJD was no longer functioning, after three of the RJD's four Lok Sabha MPs voted for the Constitution (132nd Amendment) Bill. Misa Bharti said her vote was for women's reservation, and Tejashwi Yadav continued to oppose the Bill. Ram alleged the BJP had pressured or lured the MPs; this is his claim, not an established fact. The piece carries OpIndia's own framing that the Opposition's unity has \"crumbled\", which is the outlet's view rather than a reported fact.",
     source: "OpIndia",
@@ -2663,5 +2263,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-07",
     topic: "india-bloc-rift"
-  },
+  }
 ];
