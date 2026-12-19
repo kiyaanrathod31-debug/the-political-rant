@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Delhi Assembly passes resolution lauding PM Modi for ‘historic’ trade deals",
+    blurb: "The Hawk, carrying an IANS report, says Delhi Chief Minister Rekha Gupta tabled a resolution at the start of the Delhi Assembly's winter session congratulating Prime Minister Narendra Modi on signing trade deals with three major global economic markets within four days. Gupta said the deals open opportunities for Delhi's traders, MSMEs and startups and protect farmers' interests; according to her post on X, the House passed it unanimously. The report mentions applause from the treasury benches and carries no opposition reaction.",
+    source: "The Hawk",
+    url: "https://www.thehawk.in/news/india/delhi-assembly-passes-resolution-lauding-pm-modi-for-historic-trade-deals",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "delhi-winter-session"
+  },
+  {
     headline: "Rahul Gandhi, Kharge write to PM, seek debate on tribal rights, SIR during ‘short’ Winter Session",
     blurb: "The Tribune reports that Congress president Mallikarjun Kharge and Lok Sabha Leader of Opposition Rahul Gandhi have written to Prime Minister Narendra Modi asking for parliamentary debates on tribal rights and on the Special Intensive Revision of electoral rolls. The letter says tribal communities face an assault on land, forest and water rights, and alleges \"massive disenfranchisement\" of voters through SIR. It describes the 21 to 30 December session, with seven sittings, as the shortest separate Winter Session in Parliament's history. Kharge said the Home Minister had indicated the government was ready for detailed deliberation on SIR. The report carries no government response yet.",
     source: "The Tribune",
