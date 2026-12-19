@@ -2,7 +2,7 @@
 // TRACKER DATA — edit by hand as things change
 // ============================================================
 const TRACKER = {
-  updated: "18 Dec 2026",
+  updated: "19 Dec 2026",
   needed: 14,
   states: {
     // status: ratified | scheduled | rejected | undecided | unknown
@@ -31,7 +31,7 @@ const TRACKER = {
     {title:"Jharkhand Assembly winter session", date:"2026-12-17", end:"2026-12-23", note:"A debate on the delimitation law is planned for 22 December."},
     {title:"Telangana Assembly winter session", date:"2026-12-21", note:"A resolution opposing delimitation is expected, The Hans India reports; Siasat reports the session may instead start on 28 December, so the date is yet to be confirmed."},
     {title:"Karnataka special session on delimitation", date:"2026-12-21", end:"2026-12-22", note:"Both Houses meet in Bengaluru."},
-    {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Runs 21 to 30 December."},
+    {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Runs 21 to 30 December. Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December; the Rajya Sabha is expected to take up six Bills, The News Mill reports."},
     {title:"Supreme Court: CEC and Election Commissioners appointment law", date:"2027-01-19", note:"A five-judge bench is hearing the challenge to the 2023 law."},
     {title:"Foreign Secretary changes", date:"2026-12-30", note:"Pavan Kapoor takes over from Vikram Misri."}
   ]

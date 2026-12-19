@@ -1,9 +1,69 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 18 December 2026
+// Last updated: 19 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "All-party meeting convened by Kiren Rijiju ahead of winter session",
+    blurb: "The News Mill (with ANI inputs) reports that Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December at Parliament House Annexe, ahead of a Winter Session running 21 to 30 December. Per the Parliamentary Bulletin cited, the Rajya Sabha is expected to take up six Bills: amendments to the National Anti-Doping law and to the Central, Integrated and Union Territory GST Acts, a Banking Corporate Governance Reforms Bill, and a Delhi laws Bill that would extend a 2011 Act's validity to 31 December 2030. Rijiju said in a post on X that he hopes for constructive debate and decisions. The report carries no opposition reaction.",
+    source: "The News Mill",
+    url: "https://thenewsmill.com/2026/12/all-party-meeting-convened-by-kiren-rijiju-ahead-of-winter-session/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "SC Declines Plea To Discharge Congress MP Pawan Khera In Criminal Case Over Remarks On PM Modi",
+    blurb: "ETV Bharat reports that a Supreme Court bench of Justices PS Narasimha and Alok Aradhe rejected Congress leader Pawan Khera's plea seeking discharge and challenging the framing of charges over his February 2023 Mumbai press-conference remark that referred to the Prime Minister as \"Narendra Gautam Das Modi\". The trial court has been told to decide the case within eight months. The case stems from FIRs registered in Lucknow, Varanasi and Assam. Khera's counsel Abhishek Manu Singhvi argued that the Allahabad High Court had not examined the merits of his challenge. The report says the detailed judgment was to be uploaded later.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/supreme-court-declines-plea-to-discharge-congress-mp-pawan-khera-in-criminal-case-over-remarks-on-pm-modi-enn26121801759",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "pawan-khera-case"
+  },
+  {
+    headline: "SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters",
+    blurb: "Bar and Bench reports that a bench led by CJI Surya Kant orally asked Solicitor General Tushar Mehta to advise West Bengal to reconsider an alleged policy of denying welfare benefits such as ration to voters deleted in the SIR, in light of the Court's Bihar SIR ruling; Mehta said he would examine it. Petitioners' counsel Prashant Bhushan cited the state PDS minister's 15 December Assembly statement that such people would not get ration, while Justice Joymalya Bagchi said an Assembly statement alone may not be actionable unless it causes actual deprivation. On appeals, the Election Commission has indicated tribunals would rise from 17 to about 72, and the bench asked it to approach the Calcutta High Court Chief Justice about more appointments. The matter is next listed on 4 January 2027.",
+    source: "Bar and Bench",
+    url: "https://www.barandbench.com/news/sir-supreme-court-asks-west-bengal-to-revisit-policy-to-deny-welfare-benefits-to-deleted-voters",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "bengal-sir"
+  },
+  {
+    headline: "India secures USD 250 bn FDI commitment from Canada under trade deal: Goyal",
+    blurb: "ThePrint (PTI) reports that Commerce Minister Piyush Goyal said India has secured a USD 250 billion FDI commitment from Canada, spread over 15 years, under the trade agreement whose negotiations were announced as concluded on 12 December; he said it would generate millions of jobs. The report says the investment chapter follows the EFTA model, under which India may take remedial measures, including clawing back tariff concessions, if the target is not met, with a three-year grace period described. Goyal also pointed to cooperation on critical minerals, mining, nuclear and clean energy, and a possible link between UPI and Canada's payment system. The agreement is to roll out next year.",
+    source: "ThePrint",
+    url: "https://theprint.in/economy/india-secures-usd-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal/3130585/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "modi-canada"
+  },
+  {
+    headline: "SC Rejects Bilkis Bano Convict's Review Plea, Calls Challenge an 'Afterthought'",
+    blurb: "The Wire reports that a Supreme Court bench of Justices MM Sundresh and Prasanna B Varale dismissed a review petition by Ramesh Rupabhai Chandana, one of the 11 men convicted in the Bilkis Bano case. The bench cited an inordinate delay of 1,431 days and found no grounds to revisit its January 2022 ruling that had upheld his conviction, calling the challenge an afterthought raised only after the Court set aside Gujarat's remission in January 2024. The 11 had been released in August 2022 under that remission.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/law/sc-rejects-bilkis-bano-convicts-review-plea-an-afterthought",
+    category: "courts",
+    lean: "left",
+    date: "2026-12-18",
+    topic: "bilkis-bano-review"
+  },
+  {
+    headline: "NHAI Can't Approve Multiple Toll Plazas Within 60 Km On Same Section & Direction Of National Highway : Supreme Court",
+    blurb: "LiveLaw reports that a Supreme Court bench of Justices Ujjal Bhuyan and Atul S Chandurkar held it impermissible to approve more than one toll plaza within 60 km on the same section and direction of a national highway under the National Highways Fee Rules, 2008. The Court rejected the Solicitor General's argument that a proviso to Rule 8(2) lets NHAI approve any number of plazas, saying an exception cannot dilute the main rule. The appeal arose from a J&K and Ladakh High Court judgment on the Lakhanpur, Thandi Khui and Bann plazas on the Pathankot-Udhampur stretch of NH-44. The report does not state the final disposition of the appeal.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/supreme-court/nhai-cant-approve-multiple-toll-plazas-within-60-km-on-same-section-direction-of-national-highway-supreme-court-563242",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "nhai-toll-plazas"
+  },
   {
     headline: "Essential Commodities Act | Supreme Court Strikes Down 2009 Law Excluding State-Advised Cane Price From Levy Sugar Price Fixation",
     blurb: "LiveLaw reports that a Supreme Court bench of Justices Vikram Nath and Sandeep Mehta struck down provisions of the Essential Commodities (Amendment and Validation) Act, 2009, which had left state-advised and additional cane prices out of the calculation of levy sugar prices, along with a 2010 change to the Sugarcane (Control) Order, 1966. On the report's account, the Court found the 2009 change a disproportionate burden on mills that violated Articles 14 and 19(1)(g), and said Parliament may fix a defect a court has identified but cannot simply nullify a judgment. The petitions were filed by sugar mills, led by Bajaj Hindusthan. The authorities must now refix levy sugar prices for the crushing seasons concerned. The ruling was delivered on 17 December.",
@@ -43,6 +103,16 @@ const STORIES = [
     lean: "right",
     date: "2026-12-18",
     topic: "sambhal-mosque-survey"
+  },
+  {
+    headline: "Delhi Assembly to consider private universities, GST Bills",
+    blurb: "Nation Press reports that the Delhi Assembly's winter session runs 18 to 23 December, with four sitting days. Chief Minister Rekha Gupta, who holds the Finance portfolio, is to introduce the Delhi Goods and Services Tax (Amendment) Bill, 2026, and Education Minister Ashish Sood the Delhi Private Universities Bill, 2026. Papers listed for the House include CAG Report No. 03 of 2026 on disaster management in Delhi. Question Hour is scheduled on all four sitting days.",
+    source: "Nation Press",
+    url: "https://www.nationpress.com/all/delhi-assembly-to-take-up-gst-university-bills",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "delhi-winter-session"
   },
   {
     headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
@@ -533,6 +603,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "india-belgium"
+  },
+  {
+    headline: "Shillong byelection schedule awaits roll revision: Meghalaya CEO",
+    blurb: "UNI India reports that, according to Meghalaya's Chief Electoral Officer Dr B D R Tiwari, the Election Commission is expected to announce the Shillong parliamentary bypoll schedule after the ongoing Special Summary Revision of electoral rolls ends, and the state machinery is ready. The revision uses 1 January 2027 as the qualifying date, with claims and objections open from 1 to 31 December and to be disposed of by 14 January 2027. The poll date has not been announced.",
+    source: "UNI India",
+    url: "https://www.uniindia.com/east-india/politics-meghalaya-shillong-lok-sabha-bypoll/278849",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "shillong-bypoll"
   },
   {
     headline: "TMC's Derek O'Brien Says FCRA Bill Won't Be Passed In Winter Session, Links It To Goa Polls",
@@ -2523,185 +2603,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-12",
     topic: "ne-rural-package"
-  },
-  {
-    headline: "West Bengal Assembly Passes Reservation Amendment Bill, Introduces 10% EWS Quota in Higher Education",
-    blurb: "Republic World, carrying ANI, reports that the Assembly passed the amendment on 11 December. It adds up to 10% of seats for Economically Weaker Sections, ties the OBC definition to the 1993 Backward Classes Commission law, and takes effect from 18 May 2026 once enacted.",
-    source: "Republic World",
-    url: "https://www.republicworld.com/india/west-bengal-assembly-passes-reservation-amendment-bill-introduces-10-ews-quota-in-higher-education-2026-12-11-143067",
-    category: "states",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "bengal-obc-quota"
-  },
-  {
-    headline: "Congress backs Nellie eviction; demands compensation for affected Indian citizens",
-    blurb: "A Congress delegation that visited Nellie said it does not object to removing encroachments from government land but wants fair compensation and rehabilitation for affected Indian citizens, The Assam Tribune reports. A delegation member alleged a possible third-party role in the violence and sought an inquiry. Residents have said ancestral farmland is being taken without adequate consultation.",
-    source: "The Assam Tribune",
-    url: "https://assamtribune.com/assam/congress-backs-nellie-eviction-demands-compensation-for-affected-indian-citizens-1623836",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "nellie-defence-park"
-  },
-  {
-    headline: "India, Czech Republic elevate ties to strategic partnership, set 5-year goal to triple bilateral trade",
-    blurb: "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis raised ties to a strategic partnership in Prague and set a goal of tripling annual trade, now over $4 billion, in five years, Deccan Herald reports. Seven agreements were signed, covering areas including nuclear energy and defence.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/india-czech-republic-elevate-ties-to-strategic-partnership-set-5-year-goal-to-triple-bilateral-trade-4250036",
-    category: "world",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "modi-czech"
-  },
-  {
-    headline: "Centre to decide on online NEET format in 10 days, says Pralhad Joshi",
-    blurb: "Education Minister Pralhad Joshi said the Centre will decide within seven to 10 days whether NEET moves online or stays pen-and-paper, Business Standard reports. NEET-UG 2026 was cancelled in May after a paper leak and held again in June. A task force led by Nandan Nilekani is studying exam reforms.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/india-news/centre-to-decide-on-online-neet-format-in-10-days-says-pralhad-joshi-126121101266_1.html",
-    category: "national",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "neet-format"
-  },
-  {
-    headline: "Modi Cabinet Approves UN High Seas Treaty Ratification, Giving India A Greater Say In Governance Of Nearly 65 Per Cent Of World's Oceans",
-    blurb: "Swarajya reports that a UN notification records India's ratification on December 4 and that the treaty takes effect for India on January 3, 2027. It says India's position is that the agreement does not affect its sovereignty or maritime jurisdiction.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/politics/modi-cabinet-approves-un-high-seas-treaty-ratification-giving-india-a-greater-say-in-governance-of-nearly-65-per-cent-of-worlds-oceans",
-    category: "world",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "high-seas-treaty"
-  },
-  {
-    headline: "Manipur: Persons displaced by ethnic violence can cast votes via postal ballots",
-    blurb: "Scroll reports the postal ballot decision against the background of the conflict: these will be Manipur's first state polls since violence began in May 2023, and about 24,000 displaced people remain in relief camps, according to figures given to the Assembly. Final electoral rolls are due on January 4.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097697/manipur-voters-displaced-by-ethnic-violence-can-cast-votes-through-postal-ballots-ec",
-    category: "states",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "manipur-polls"
-  },
-  {
-    headline: "Internally displaced persons in Manipur to get postal ballot option in assembly polls: CEC",
-    blurb: "Speaking in Imphal, Chief Election Commissioner Gyanesh Kumar said no displaced voter would be left behind, PTI reports via ThePrint. He said police and district officials had assured the Commission that polling would be free of violence.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/internally-displaced-persons-in-manipur-to-get-postal-ballot-option-in-assembly-polls-cec/3123810/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "manipur-polls"
-  },
-  {
-    headline: "Draft paper on AI regulation: Govt body may gather ‘intel’, firms can’t blame AI’s ‘probabilistic nature’",
-    blurb: "A MeitY consultation paper reviewed by ThePrint proposes that the IndiaAI Safety Institute could gather information on AI risks and seek access to systems and logs, and that companies should not escape liability because AI output is probabilistic. It stops short of committing to a new law. The IT Secretary said the paper is being reworked before release.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "ai-regulation"
-  },
-  {
-    headline: "Twist in AAP MLA’s death: After accusing CM Mann of murder, Bhullar’s wife seeks his intervention",
-    blurb: "ThePrint reports that Surinderpal Kaur, widow of AAP MLA Laljit Singh Bhullar, appealed to Chief Minister Bhagwant Mann for justice on December 11, a day after blaming him. She maintains her husband was murdered and sought an FIR against former Congress MLA Harminder Singh Gill and others, over alleged threats. Gill denied any role. Police have said it was suicide.",
-    source: "ThePrint",
-    url: "https://theprint.in/politics/twist-in-aap-mlas-death-after-accusing-mann-of-murder-bhullars-wife-seeks-his-intervention/3124360/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "bhullar-death"
-  },
-  {
-    headline: "Karnataka passes bill to repeal BJP’s anti-conversion law",
-    blurb: "The Karnataka Legislative Council passed the bill to repeal the 2022 anti-conversion law on December 11, a day after the Assembly, amid opposition protests, Scroll reports. Repeal was a Congress promise in its 2023 manifesto.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097702/karnataka-passes-bill-to-repeal-bjps-anti-conversion-law",
-    category: "states",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "karnataka-bills"
-  },
-  {
-    headline: "No-Confidence Motion Against Mohan Yadav Govt Defeated By Voice Vote Amid Uproar In MP Assembly",
-    blurb: "The Congress motion against the Mohan Yadav government was defeated by voice vote, IANS reports via Ommcom News. The opposition alleged irregularities in several areas and said a full debate was avoided; the Chief Minister said the government had nothing to hide and asked for documentary evidence.",
-    source: "Ommcom News",
-    url: "https://ommcomnews.com/india-news/no-confidence-motion-against-mohan-yadav-govt-defeated-by-voice-vote-amid-uproar-in-mp-assembly/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "mp-noconfidence"
-  },
-  {
-    headline: "Rahul Gandhi launches UP election campaign from Mathura; accuses BJP of ‘loot’ and ‘vote chori’",
-    blurb: "Opening Congress's Uttar Pradesh campaign, Rahul Gandhi alleged that elections are being stolen and that the BJP was trying to steal seats through delimitation, National Herald reports. These are his allegations; the report does not independently verify them.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/rahul-gandhi-launches-up-election-campaign-from-mathura-accuses-bjp-of-loot-and-vote-chori",
-    category: "national",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "mathura"
-  },
-  {
-    headline: "ECI Says It Can Clear Bengal's Excluded Voter Appeals by December 31, 2028. They May Miss Elections Until Then.",
-    blurb: "The Wire reports that the Election Commission told the Supreme Court, in a note filed on December 10, that it plans to dispose of appeals by voters left off Bengal's revised rolls by the end of 2028. The note, as The Wire reports it, shows about 22.3 lakh appeals pending and does not say what happens to those voters if elections come first.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/eci-says-it-can-clear-bengals-excluded-voter-appeals-by-december-31-2028-they-may-miss-elections-until-then",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "bengal-sir"
-  },
-  {
-    headline: "Opinion: The Delimitation Bill and the Domestication of Democracy",
-    blurb: "In The Wire, Sachin Rao, who identifies himself as a Congress Party worker, argues that the amendment is the latest step in an effort to capture Indian democracy. He says he expects the BJP to use the redrawing of seats and the women's quota to its electoral advantage, and calls for resistance through local organising.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/the-delimitation-bill-and-the-domestication-of-democracy",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-11",
-    topic: "delimitation"
-  },
-  {
-    headline: "Why Modi's Canada visit is dividing the diaspora",
-    blurb: "Al Jazeera reports that some Sikh groups, including the World Sikh Organization of Canada, objected to the Toronto rally and say the community faces intimidation from Indian agents, citing the 2023 killing of Hardeep Singh Nijjar. India denies involvement and calls the allegations 'absurd and baseless'. Carney said he would skip the rally as it was 'more of a personal event' for Modi.",
-    source: "Al Jazeera",
-    url: "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora",
-    category: "world",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "modi-canada"
-  },
-  {
-    headline: "Sohrabuddin case: Supreme Court questions CBI over 92 witnesses turning hostile, reserves order",
-    blurb: "Hearing a challenge by Sohrabuddin Shaikh's brother to the acquittal of 22 accused, most of them police personnel, a bench led by CJI Surya Kant asked the CBI what it had done to protect witnesses, LiveLaw reports. Of 210 witnesses, 92 turned hostile. Justice Bagchi said a retrial might be futile, and the CJI said the matter needed introspection about the justice system's credibility. The court reserved its order.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-11",
-    topic: "sohrabuddin"
-  },
-  {
-    headline: "West Bengal assembly passes resolution to rename state to Paschimbanga",
-    blurb: "The Week reports that the Mamata Banerjee faction of the TMC backed the December 10 resolution, a change from its earlier preference for \"Bangla\" or \"Bengal\", proposals the Centre did not approve. During the debate TMC MLA Kunal Ghosh raised \"Joy Bangla\" slogans while BJP members chanted \"Jai Paschim Banga\". Chief Minister Suvendu Adhikari recounted the 1947 Partition in his speech. The resolution now goes to the central government for final approval under the Constitution.",
-    source: "The Week",
-    url: "https://www.theweek.in/news/india/2026/12/10/west-bengal-name-change-resolution-paschim-banga.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "paschim-banga"
-  },
-  {
-    headline: "West Bengal Assembly unanimously adopts resolution to rename state as ‘Paschim Banga’ in all languages",
-    blurb: "Newsonair reports the Assembly unanimously adopted the resolution on December 10, moved by Parliamentary Affairs Minister Shankar Ghosh. Chief Minister Suvendu Adhikari said the unanimous support reflected the sentiments of the people and that the name represents the state's history, culture and identity. He also highlighted the role of Dr Syama Prasad Mookerjee in the formation of West Bengal. The resolution will be sent to the Centre for necessary legal action.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-10",
-    topic: "paschim-banga"
   }
 ];
