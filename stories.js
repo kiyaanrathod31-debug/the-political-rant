@@ -2603,5 +2603,35 @@ const STORIES = [
     lean: "right",
     date: "2026-12-12",
     topic: "ne-rural-package"
+  },
+  {
+    headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
+    blurb: "Siasat, carrying a PTI report, says the West Bengal Assembly passed a resolution on 10 December, moved by Parliamentary Affairs Minister Shankar Ghosh under Rule 169, to replace the English name \"West Bengal\" and the Hindi name with a single name, Paschimbanga, in all languages. The report says the resolution now goes to the Centre and that the Assembly's approval does not by itself change the constitutional name. Chief Minister Suvendu Adhikari said the previous Mamata Banerjee government had erased Bengal's history and that he expects the Centre to approve this time. TMC's Kunal Ghosh and the Left, Congress and ISF members are reported as backing the proposal, though Ghosh said \"Banga\" would have been a better name.",
+    source: "Siasat",
+    url: "https://www.siasat.com/bengal-assembly-unanimously-backs-renaming-state-as-paschimbanga-3597993/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "paschimbanga-rename"
+  },
+  {
+    headline: "West Bengal Assembly unanimously adopts resolution to rename state as 'Paschim Banga' in all languages",
+    blurb: "News On AIR, the public broadcaster's news service, reports that the resolution was moved by Parliamentary Affairs Minister Shankar Ghosh and will be sent to the Centre for necessary legal action. It quotes Chief Minister Suvendu Adhikari as saying the unanimous support reflected the sentiments of the people and that the name represents the state's history, culture and identity, and as highlighting the role of Syama Prasad Mookerjee and others in the state's formation. The report carries no opposition reaction beyond the unanimous vote.",
+    source: "News On AIR",
+    url: "https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-10",
+    topic: "paschimbanga-rename"
+  },
+  {
+    headline: "West Bengal Assembly Passes Resolution to Rename State 'Paschim Banga' Across All Languages",
+    blurb: "Open Magazine reports that the state Cabinet had approved the proposal on 23 November before the Assembly took it up under Rule 169, and that Chief Minister Suvendu Adhikari asked the Speaker to publish a book documenting the change and listing the MLAs who backed it. It adds that earlier proposals, a 2011 one for Paschim Banga and a 2018 TMC resolution for \"Bangla\", were not approved by the Centre. Whether the Centre will take up this resolution is yet to be seen.",
+    source: "Open Magazine",
+    url: "https://openthemagazine.com/india/west-bengal-assembly-passes-resolution-to-rename-state-paschim-banga-across-all-languages",
+    category: "states",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "paschimbanga-rename"
   }
 ];
