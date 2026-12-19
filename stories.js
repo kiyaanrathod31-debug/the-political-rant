@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
+    blurb: "LiveLaw reports that a Supreme Court bench of Justices Aravind Kumar and Vipul M Pancholi, hearing on 17 December, stayed a Karnataka High Court order that had asked the SBI-led bank consortium to consider closing its recovery proceedings against Vijay Mallya. The Court issued notice on the banks' appeal against the High Court's 14 October judgment and barred the banks from liquidating the disputed United Breweries shares while the case is pending. The dispute stems from petitions by Diageo Holdings Netherlands BV over the pledged shares; the report gives no next hearing date.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-stays-karnataka-hc-order-directing-sbi-led-consortium-to-close-recovery-proceedings-against-vijay-mallya-563309",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "mallya-recovery"
+  },
+  {
     headline: "Convene Assembly, address drought, crop loss in Cauvery delta: Stalin tells TN CM",
     blurb: "The Week, carrying a PTI report, says DMK president MK Stalin wrote to Chief Minister C Joseph Vijay on 18 December asking for a special Assembly session on water stress and crop loss in the Cauvery delta. Citing a DMK panel's findings, he said paddy on about 6.27 lakh of 11.92 lakh cultivated acres is completely damaged and that Karnataka has not released water despite four directives from Cauvery regulators. His demands include drought relief of Rs 35,000 per acre, crop insurance payouts, loan waivers and a Supreme Court approach. The report carries no response from the state government.",
     source: "The Week",
@@ -2235,26 +2245,6 @@ const STORIES = [
     topic: "ne-rural-package"
   },
   {
-    headline: "Congress to open doors to ideologically 'committed' allies against BJP",
-    blurb: "Deccan Herald reports that after a three-and-a-half-hour CWC meeting, with 33 leaders speaking, Congress signalled it would admit new allies it considers ideologically committed. Leaders from Maharashtra and Bihar reportedly urged that the RJD and NCP(SP) be removed from the bloc. Venugopal said Congress would explore Prashant Kishor's Jan Suraaj Party as a possible ally, while the Bihar Congress ruled out any tie-up with Kishor. Jairam Ramesh said Rahul Gandhi told the meeting that \"new doors\" had opened in Maharashtra and Bihar.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/congress-to-open-doors-to-ideologically-committed-allies-against-bjp-4249466",
-    category: "national",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "india-bloc-rift"
-  },
-  {
-    headline: "CWC censures INDIA bloc allies; Rahul pushes for Congress to go it alone",
-    blurb: "National Herald reports that the Congress Working Committee adopted a resolution on 10 December calling the delimitation push a \"profound conspiracy against democracy\" and censuring Opposition MPs who voted for the related Bills. It asked for the present Lok Sabha seat count and state shares to be frozen for 25 years and for the 33 per cent women's quota to apply from 2029 without waiting for delimitation, and announced a nationwide campaign. Rahul Gandhi urged the party to rethink alliances and partner only with ideologically aligned parties; K.C. Venugopal said no ally had been formally dropped and the bloc's future would be decided collectively.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/rahul-gandhi-rethink-india-bloc-alliances-cwc-meeting-delimitation-bills",
-    category: "national",
-    lean: "left",
-    date: "2026-12-10",
-    topic: "india-bloc-rift"
-  },
-  {
     headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
     blurb: "Siasat, carrying a PTI report, says the West Bengal Assembly passed a resolution on 10 December, moved by Parliamentary Affairs Minister Shankar Ghosh under Rule 169, to replace the English name \"West Bengal\" and the Hindi name with a single name, Paschimbanga, in all languages. The report says the resolution now goes to the Centre and that the Assembly's approval does not by itself change the constitutional name. Chief Minister Suvendu Adhikari said the previous Mamata Banerjee government had erased Bengal's history and that he expects the Centre to approve this time. TMC's Kunal Ghosh and the Left, Congress and ISF members are reported as backing the proposal, though Ghosh said \"Banga\" would have been a better name.",
     source: "Siasat",
@@ -2274,24 +2264,4 @@ const STORIES = [
     date: "2026-12-10",
     topic: "paschimbanga-rename"
   },
-  {
-    headline: "Parliament's Winter Session to Be Held from December 21 to 30",
-    blurb: "DD News reports that Parliamentary Affairs Minister Kiren Rijiju announced the Winter Session dates on X after President Droupadi Murmu approved summoning both Houses on the government's recommendation. Rijiju said the Christmas holiday would be considered while scheduling business. The report says Congress's KC Venugopal criticised the schedule as leaving only seven working days and objected to a sitting on Christmas Eve, and accused the government of avoiding debate on inflation, jobs and the Chief Election Commissioner. It also recaps that the earlier special sitting passed the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, the latter 363 to 166 in the Lok Sabha.",
-    source: "DD News",
-    url: "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/",
-    category: "national",
-    lean: "state-run",
-    date: "2026-12-05",
-    topic: "parliament-winter-session"
-  },
-  {
-    headline: "Congress dumps RJD over delimitation row: How the INDI bloc's unity crumbles when political convenience takes precedence",
-    blurb: "OpIndia reports that Bihar Congress chief Rajesh Ram said on 7 December that the party's alliance with the RJD was no longer functioning, after three of the RJD's four Lok Sabha MPs voted for the Constitution (132nd Amendment) Bill. Misa Bharti said her vote was for women's reservation, and Tejashwi Yadav continued to oppose the Bill. Ram alleged the BJP had pressured or lured the MPs; this is his claim, not an established fact. The piece carries OpIndia's own framing that the Opposition's unity has \"crumbled\", which is the outlet's view rather than a reported fact.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/2026/12/congress-dumps-rjd-over-delimitation-row-how-the-indi-blocs-unity-crumbles-when-political-convenience-takes-precedence/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-07",
-    topic: "india-bloc-rift"
-  }
 ];
