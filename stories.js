@@ -2605,6 +2605,26 @@ const STORIES = [
     topic: "ne-rural-package"
   },
   {
+    headline: "Congress to open doors to ideologically 'committed' allies against BJP",
+    blurb: "Deccan Herald reports that after a three-and-a-half-hour CWC meeting, with 33 leaders speaking, Congress signalled it would admit new allies it considers ideologically committed. Leaders from Maharashtra and Bihar reportedly urged that the RJD and NCP(SP) be removed from the bloc. Venugopal said Congress would explore Prashant Kishor's Jan Suraaj Party as a possible ally, while the Bihar Congress ruled out any tie-up with Kishor. Jairam Ramesh said Rahul Gandhi told the meeting that \"new doors\" had opened in Maharashtra and Bihar.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/congress-to-open-doors-to-ideologically-committed-allies-against-bjp-4249466",
+    category: "national",
+    lean: "center",
+    date: "2026-12-10",
+    topic: "india-bloc-rift"
+  },
+  {
+    headline: "CWC censures INDIA bloc allies; Rahul pushes for Congress to go it alone",
+    blurb: "National Herald reports that the Congress Working Committee adopted a resolution on 10 December calling the delimitation push a \"profound conspiracy against democracy\" and censuring Opposition MPs who voted for the related Bills. It asked for the present Lok Sabha seat count and state shares to be frozen for 25 years and for the 33 per cent women's quota to apply from 2029 without waiting for delimitation, and announced a nationwide campaign. Rahul Gandhi urged the party to rethink alliances and partner only with ideologically aligned parties; K.C. Venugopal said no ally had been formally dropped and the bloc's future would be decided collectively.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/rahul-gandhi-rethink-india-bloc-alliances-cwc-meeting-delimitation-bills",
+    category: "national",
+    lean: "left",
+    date: "2026-12-10",
+    topic: "india-bloc-rift"
+  },
+  {
     headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
     blurb: "Siasat, carrying a PTI report, says the West Bengal Assembly passed a resolution on 10 December, moved by Parliamentary Affairs Minister Shankar Ghosh under Rule 169, to replace the English name \"West Bengal\" and the Hindi name with a single name, Paschimbanga, in all languages. The report says the resolution now goes to the Centre and that the Assembly's approval does not by itself change the constitutional name. Chief Minister Suvendu Adhikari said the previous Mamata Banerjee government had erased Bengal's history and that he expects the Centre to approve this time. TMC's Kunal Ghosh and the Left, Congress and ISF members are reported as backing the proposal, though Ghosh said \"Banga\" would have been a better name.",
     source: "Siasat",
@@ -2633,5 +2653,15 @@ const STORIES = [
     lean: "center",
     date: "2026-12-10",
     topic: "paschimbanga-rename"
-  }
+  },
+  {
+    headline: "Congress dumps RJD over delimitation row: How the INDI bloc's unity crumbles when political convenience takes precedence",
+    blurb: "OpIndia reports that Bihar Congress chief Rajesh Ram said on 7 December that the party's alliance with the RJD was no longer functioning, after three of the RJD's four Lok Sabha MPs voted for the Constitution (132nd Amendment) Bill. Misa Bharti said her vote was for women's reservation, and Tejashwi Yadav continued to oppose the Bill. Ram alleged the BJP had pressured or lured the MPs; this is his claim, not an established fact. The piece carries OpIndia's own framing that the Opposition's unity has \"crumbled\", which is the outlet's view rather than a reported fact.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/congress-dumps-rjd-over-delimitation-row-how-the-indi-blocs-unity-crumbles-when-political-convenience-takes-precedence/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-07",
+    topic: "india-bloc-rift"
+  },
 ];
