@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Convene Assembly, address drought, crop loss in Cauvery delta: Stalin tells TN CM",
+    blurb: "The Week, carrying a PTI report, says DMK president MK Stalin wrote to Chief Minister C Joseph Vijay on 18 December asking for a special Assembly session on water stress and crop loss in the Cauvery delta. Citing a DMK panel's findings, he said paddy on about 6.27 lakh of 11.92 lakh cultivated acres is completely damaged and that Karnataka has not released water despite four directives from Cauvery regulators. His demands include drought relief of Rs 35,000 per acre, crop insurance payouts, loan waivers and a Supreme Court approach. The report carries no response from the state government.",
+    source: "The Week",
+    url: "https://www.theweek.in/wire-updates/national/2026/12/18/convene-assembly-address-drought-crop-loss-in-cauvery-delta-stalin-tells-tn-cm.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "tn-cauvery-delta"
+  },
+  {
     headline: "Delhi Assembly passes resolution lauding PM Modi for ‘historic’ trade deals",
     blurb: "The Hawk, carrying an IANS report, says Delhi Chief Minister Rekha Gupta tabled a resolution at the start of the Delhi Assembly's winter session congratulating Prime Minister Narendra Modi on signing trade deals with three major global economic markets within four days. Gupta said the deals open opportunities for Delhi's traders, MSMEs and startups and protect farmers' interests; according to her post on X, the House passed it unanimously. The report mentions applause from the treasury benches and carries no opposition reaction.",
     source: "The Hawk",
@@ -2263,6 +2273,16 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-10",
     topic: "paschimbanga-rename"
+  },
+  {
+    headline: "Parliament's Winter Session to Be Held from December 21 to 30",
+    blurb: "DD News reports that Parliamentary Affairs Minister Kiren Rijiju announced the Winter Session dates on X after President Droupadi Murmu approved summoning both Houses on the government's recommendation. Rijiju said the Christmas holiday would be considered while scheduling business. The report says Congress's KC Venugopal criticised the schedule as leaving only seven working days and objected to a sitting on Christmas Eve, and accused the government of avoiding debate on inflation, jobs and the Chief Election Commissioner. It also recaps that the earlier special sitting passed the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, the latter 363 to 166 in the Lok Sabha.",
+    source: "DD News",
+    url: "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/",
+    category: "national",
+    lean: "state-run",
+    date: "2026-12-05",
+    topic: "parliament-winter-session"
   },
   {
     headline: "Congress dumps RJD over delimitation row: How the INDI bloc's unity crumbles when political convenience takes precedence",
