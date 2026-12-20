@@ -55,6 +55,16 @@ const STORIES = [
     topic: "mallya-recovery"
   },
   {
+    headline: "RBI minutes signal no immediate rate cuts amid elevated inflation",
+    blurb: "News On AIR reports on the minutes of the Monetary Policy Committee meeting of 2 to 4 December, released on 18 December. The committee voted 5 to 1 to raise the repo rate by 50 basis points to 6%. Governor Sanjay Malhotra is quoted as saying inflation is projected to ease gradually but stay above the 4% target. The report says future moves under the calibrated tightening stance will depend on data, meeting by meeting, and that the next meeting is on 3 to 5 February 2027.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-18",
+    topic: "rbi-mpc-minutes"
+  },
+  {
     headline: "BJP National Executive to Discuss Women's Reservation, Trade Pacts",
     blurb: "Deccan Chronicle previews the first meeting of the reconstituted BJP National Executive, to be held on 19 and 20 December at Guru Gobind Singh Indraprastha University's East Delhi campus. It describes it as the first such meeting since January 2023. Four resolutions are listed: a political resolution, trade deals with the US, Canada and the EU, the Nari Shakti Vandan Adhiniyam (33 per cent women's reservation) and economic reforms. The party will also plan for Assembly elections in Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur. About 361 delegates are expected. General secretary Sunil Bansal is quoted saying four resolutions will be tabled, and that Prime Minister Narendra Modi will address the concluding session on Sunday.",
     source: "Deccan Chronicle",
