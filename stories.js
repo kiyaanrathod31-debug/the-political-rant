@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "All-party meet: Govt calls for ruckus-free Winter Session; opposition to raise SIR, tribal rights, mine tragedy",
+    blurb: "ThePrint, carrying PTI, reports that Defence Minister Rajnath Singh chaired the all-party meeting on 20 December, ahead of a Winter Session that runs from 21 to 30 December with seven sittings. Parliamentary Affairs Minister Kiren Rijiju said 51 leaders from 31 parties attended, that more than 50 issues were raised, and that not all can be accommodated. Congress's Gaurav Gogoi asked for discussions on tribal rights, SIR voter deletions, farmers' distress and price rise, and the TMC named the Asansol mine tragedy. The CPI asked for trade agreements to be placed before Parliament. The RJD did not attend. The government's listed business includes three GST amendment Bills, the Anti-Doping amendment and the Banking Corporate Governance Reforms Bill.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/all-party-meet-govt-calls-for-ruckus-free-winter-session-opposition-to-raise-sir-tribal-rights-mine-tragedy/3132065/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
+    blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
+    source: "Outlook India",
+    url: "https://www.outlookindia.com/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "banking-reforms-bill"
+  },
+  {
+    headline: "Banking reforms bill a prelude to privatisation of PSU banks, alleges Congress",
+    blurb: "PSU Watch reports that Congress communications chief Jairam Ramesh alleges the Banking Corporate Governance Reforms Bill is a precursor to privatising public sector banks, and links its timing to the India-US trade negotiations, which he calls one-sided. The All India Bank Employees' Association objects to foreign ownership, board restructuring and a possible end to employee and officer representation on boards, and has asked members to prepare for protests and strikes. The report says the Bill would raise the foreign investment ceiling from 20 to 49 per cent, with the 10 per cent voting-rights cap likely to stay, and that the final provisions are still awaited. A Rajya Sabha bulletin describes the aims as operational flexibility and better access to global capital.",
+    source: "PSU Watch",
+    url: "https://psuwatch.com/newsupdates/banking-reforms-bill-a-prelude-to-privatisation-of-psu-banks-alleges-congress",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "banking-reforms-bill"
+  },
+  {
     headline: "Kharge, Rahul write to PM Modi seeking debate on tribal rights and SIR during Winter Session",
     blurb: "The Wire reports that Mallikarjun Kharge and Rahul Gandhi, the Leaders of Opposition in the Rajya Sabha and Lok Sabha, have jointly written to the Prime Minister. They link the demand for a tribal-rights debate to 20 years of the Forest Rights Act and 30 years of the PESA law, and ask for a detailed discussion on the Special Intensive Revision, which they allege has disenfranchised voters. The letter also cites remarks by the Union Home Minister that they read as readiness for deliberation. Kharge also posted it on X. The report notes no government response yet.",
     source: "The Wire",
@@ -2003,26 +2033,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-13",
     topic: "thiruvannamalai"
-  },
-  {
-    headline: "Delimitation and women's quota laws cross final Constitutional hurdle",
-    blurb: "President Droupadi Murmu gave assent on December 12 to the constitutional amendment, the Delimitation Act and a Union Territories law, The Federal reports. The government is next expected to set up a Delimitation Commission to redraw constituencies, with public objections invited before its report.",
-    source: "The Federal",
-    url: "https://thefederal.com/category/news/delimitation-and-womens-quota-laws-cross-final-constitutional-hurdle-265987",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "SP MLA votes in favour as Uttar Pradesh Assembly ratifies delimitation bill amid Opposition protests",
-    blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
   },
   {
     headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
