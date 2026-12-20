@@ -1,9 +1,29 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 19 December 2026
+// Last updated: 20 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Kharge, Rahul write to PM Modi seeking debate on tribal rights and SIR during Winter Session",
+    blurb: "The Wire reports that Mallikarjun Kharge and Rahul Gandhi, the Leaders of Opposition in the Rajya Sabha and Lok Sabha, have jointly written to the Prime Minister. They link the demand for a tribal-rights debate to 20 years of the Forest Rights Act and 30 years of the PESA law, and ask for a detailed discussion on the Special Intensive Revision, which they allege has disenfranchised voters. The letter also cites remarks by the Union Home Minister that they read as readiness for deliberation. Kharge also posted it on X. The report notes no government response yet.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/kharge-rahul-write-to-pm-modi-seeking-debate-on-tribal-rights-and-sir-during-winter-session",
+    category: "national",
+    lean: "left",
+    date: "2026-12-19",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "Asansol Coal Mine Blast: Rescue Teams Reach Deep Inside Mine In Search Of 20 Workers Feared Trapped, 34 Bodies Recovered Out Of 42",
+    blurb: "Free Press Journal, carrying a PTI report on 19 December, says rescuers have reached the areas of the Chinakuri mine where the remaining 20 workers are feared trapped, a week after the blast. It puts the number of bodies located at 42, of which 34 have been brought up, 11 of them overnight. A ventilation fan fault on Friday halted work for about 12 hours and led to protests by relatives before the search resumed. Unnamed officials say the aim is to recover everyone, but that conditions inside are not very favourable.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/asansol-coal-mine-blast-rescue-teams-reach-deep-inside-mine-in-search-of-20-workers-feared-trapped-34-bodies-recovered-out-of-42",
+    category: "national",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "asansol-mine-blast"
+  },
   {
     headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
     blurb: "LiveLaw reports that a Supreme Court bench of Justices Aravind Kumar and Vipul M Pancholi, hearing on 17 December, stayed a Karnataka High Court order that had asked the SBI-led bank consortium to consider closing its recovery proceedings against Vijay Mallya. The Court issued notice on the banks' appeal against the High Court's 14 October judgment and barred the banks from liquidating the disputed United Breweries shares while the case is pending. The dispute stems from petitions by Diageo Holdings Netherlands BV over the pledged shares; the report gives no next hearing date.",
@@ -1985,76 +2005,6 @@ const STORIES = [
     topic: "thiruvannamalai"
   },
   {
-    headline: "Nagaland constitutes 13-member interim council for Frontier Nagaland Territorial Authority",
-    blurb: "A PTI report carried by ThePrint says the Nagaland government notified a 13-member interim council on December 12 to oversee the Frontier Nagaland Territorial Authority until it is formally constituted under the FNTA Act, 2026. Members were nominated on the recommendation of the Eastern Nagaland People's Organisation after consulting tribal councils, and the council can run for at most a year. The report names no chairperson and carries no reactions.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/nagaland-constitutes-13-member-interim-council-for-frontier-nagaland-territorial-authority/3124984/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "nagaland-fnta"
-  },
-  {
-    headline: "EU, India to Sign Free Trade Agreement Next Week, Von der Leyen Confirms",
-    blurb: "European Commission President Ursula von der Leyen confirmed the pact will be signed when she meets Prime Minister Modi, expected on 16 December in Brussels, DD India reports, citing ANI. It aims to cut or remove tariffs on more than 90% of goods.",
-    source: "DD India",
-    url: "https://ddindia.co.in/2026/12/eu-india-to-sign-free-trade-agreement-next-week-von-der-leyen-confirms/",
-    category: "world",
-    lean: "state-run",
-    date: "2026-12-12",
-    topic: "india-eu-fta"
-  },
-  {
-    headline: "Akhilesh Yadav Has Visited the Ram Temple, But Can he Hold the Muslim-Dalit-OBC Coalition together?",
-    blurb: "An analysis in The Wire argues that Akhilesh Yadav's first Ram temple visit blunts a BJP line of attack, but that his harder task before the 2027 Uttar Pradesh election is to reassure Muslim voters and widen support among Dalits and non-Yadav OBCs through candidate selection and party posts.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/akhilesh-yadav-has-visited-the-ram-temple-but-can-he-hold-the-muslim-dalit-obc-coalition-together",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "akhilesh-ayodhya"
-  },
-  {
-    headline: "Prashant Kishor says he is open to forming an alliance with Congress in Bihar",
-    blurb: "Jan Suraaj founder Prashant Kishor said on December 11 that he is open to an alliance with the Congress in Bihar if it first ends ties with the RJD, Scroll reports. He alleged that the RJD has harmed the state. The Congress central leadership had not yet commented on the state unit's break with the RJD.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097716/prashant-kishor-says-he-is-open-to-forming-an-alliance-with-congress-in-bihar",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "bihar-congress-rjd"
-  },
-  {
-    headline: "Building 2 nuclear attack subs; not hard to target ports if they aid China in conflict: Navy chief",
-    blurb: "Navy chief Admiral Krishna Swaminathan said the government has approved two nuclear-powered attack submarines, which the Navy is building, ThePrint reports. Speaking at a Delhi think-tank event, he said a country that lets a warring party's forces use its seaports would itself become a belligerent.",
-    source: "ThePrint",
-    url: "https://theprint.in/defence/building-2-nuclear-attack-subs-not-hard-to-target-ports-if-they-aid-china-in-conflict-navy-chief/3124621/",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "navy-submarines"
-  },
-  {
-    headline: "Nagaland Assembly withdraws report on compulsory singing of Vande Mataram",
-    blurb: "The Nagaland Assembly on December 12 withdrew a committee report and its recommendations on the singing or playing of Vande Mataram, citing “prevailing circumstances”, PTI reports via ThePrint. The Naga Students' Federation had protested a day earlier. In March the House had opposed compulsory singing and sent the matter to a committee.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/nagaland-assembly-withdraws-report-on-compulsory-singing-of-vande-mataram/3124582/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "nagaland-vande-mataram"
-  },
-  {
-    headline: "Former NITI Aayog member VK Paul to head 8-member panel reviewing UGC equity rules",
-    blurb: "The University Grants Commission has set up an eight-member committee under V K Paul to review its 2026 equity regulations, The Tribune reports, carrying PTI. It will look at the definition of caste-based discrimination, segregation and the omission of ragging. The Supreme Court stayed the rules in January and wants the panel's report within eight weeks.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/former-niti-aayog-member-vk-paul-to-head-panel-reviewing-ugc-equity-regulations/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "ugc-equity"
-  },
-  {
     headline: "Delimitation and women's quota laws cross final Constitutional hurdle",
     blurb: "President Droupadi Murmu gave assent on December 12 to the constitutional amendment, the Delimitation Act and a Union Territories law, The Federal reports. The government is next expected to set up a Delimitation Commission to redraw constituencies, with public objections invited before its report.",
     source: "The Federal",
@@ -2065,126 +2015,6 @@ const STORIES = [
     topic: "delimitation"
   },
   {
-    headline: "Gujarat suspends officer, allots land for gurdwara as demolition sparks outrage",
-    blurb: "National Herald reports that the Visnagar municipality razed the gurdwara on December 8 during an anti-encroachment drive. AAP and the Akali Dal (Waris Punjab De) allege the Guru Granth Sahib was inside at the time; the BJP says the scripture was safe and denies sacrilege.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/gujarat-gurdwara-demolition-row-visnagar-officer-suspended",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Reliance pays Rs 16,371 crore to close KG-D6 dispute",
-    blurb: "Reliance Industries has agreed to pay the government Rs 16,371 crore, in two instalments due in December 2026 and April 2027, to settle a dispute over alleged gas migration from ONGC fields into its KG-D6 block, The Hans India reports. The mediated settlement carries no admission of liability or wrongdoing by Reliance, and the Supreme Court has disposed of the company's petition.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/business/reliance-pays-rs-16371-crore-to-close-kg-d6-dispute-1150727",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "kg-basin"
-  },
-  {
-    headline: "Govt allows duty-free raw sugar imports without quantity cap under DGFT certificate route until July 31, 2027",
-    blurb: "Raw sugar can now be imported duty-free without a quantity limit against DGFT registration certificates until July 31, 2027, ANI reports via The Tribune. A separate tariff rate quota allows up to 10 lakh tonnes duty-free until March 31, 2027. The DGFT has yet to publish the application procedure.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/business/govt-allows-duty-free-raw-sugar-imports-without-quantity-cap-under-dgft-certificate-route-until-july-31-2027",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "sugar-imports"
-  },
-  {
-    headline: "Kolkata: Abhishek Banerjee's convoy attacked in Joka, TMC blames BJP workers; protesters reveal his vehicle hit a woman",
-    blurb: "OpIndia reports that the convoy was attacked while Banerjee was travelling to the Diamond Harbour police chief's office, and that he alleged BJP workers were behind it. Protesters alleged a convoy vehicle hit and seriously injured a woman. BJP MP Sudhanshu Trivedi said the Trinamool should introspect rather than blame others.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/kolkata-abhishek-banerjees-convoy-attacked-in-joka/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Abhishek Banerjee's convoy attacked near Kolkata, TMC alleges BJP 'planted hooligans'",
-    blurb: "Scroll reports that vehicles in the Trinamool leader's convoy were pelted and struck on December 12, and that Banerjee was not injured. The TMC alleges the BJP placed attackers along his route and that police looked away. Scroll's report, as we read it, did not yet carry a BJP response.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097711/bengal-abhishek-banerjees-convoy-attacked-near-kolkata-tmc-alleges-bjp-planted-hooligans",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "TVK govt runs on astrology, numerology instead of logic, alleges DMK leader Udhayanidhi Stalin",
-    blurb: "Udhayanidhi Stalin, the DMK's Leader of the Opposition, alleged on December 12 that the TVK government relies on astrology, numerology and rituals in running Tamil Nadu, PTI reports via Deccan Herald. He also said he expected the government to fall on its own. The report carries no TVK response.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/tamil-nadu/tvk-govt-runs-on-astrology-numerology-instead-of-logic-alleges-dmk-leader-udhayanidhi-stalin-4251873",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "tn-politics"
-  },
-  {
-    headline: "Karnataka CM D K Shivakumar questions Centre over beef exports, says India ranks fourth globally",
-    blurb: "Speaking in Belagavi on December 12, Shivakumar asked why the BJP-led Centre has not banned beef exports, PTI reports via Deccan Herald. He alleged that some exporters had donated to the BJP through electoral bonds. The remarks came a day after the state legislature passed a cattle preservation bill that the BJP protested.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-questions-centre-over-beef-exports-says-india-ranks-fourth-globally-4251684",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "karnataka-cattle"
-  },
-  {
-    headline: "Rahul Gandhi Holds Massive Roadshow In Jaipur After Congress' Panchayat Poll Victory, Party Eyes 2028 Assembly Elections",
-    blurb: "Rahul Gandhi led a roadshow of about two kilometres from Jaipur airport on December 12 and then addressed a training camp for Congress national secretaries, the Free Press Journal reports. State Congress leaders framed the event as building momentum for the 2028 Assembly polls.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/india/rahul-gandhi-holds-massive-roadshow-in-jaipur-after-congress-panchayat-poll-victory-party-eyes-2028-assembly-elections",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "rajasthan-congress"
-  },
-  {
-    headline: "Ahead of polls, UP announces Rs 20,000 aid scheme for three crore women",
-    blurb: "The UP government announced the CM-Kamal scheme on December 11, with a first instalment of Rs 10,000 due before December 25 and a further Rs 10,000 for those who go on to take a business loan, Scroll reports. SP chief Akhilesh Yadav called it a debt trap. Scroll puts the estimated cost at Rs 60,000 crore.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097709/ahead-of-polls-up-announces-rs-20000-aid-scheme-for-three-crore-women",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "up-cm-kamal"
-  },
-  {
-    headline: "Uttar Pradesh Assembly Polls 2027: CM Yogi Adityanath announces CM KAMAL Yojana, Rs 10,000 assistance for 3 crore women",
-    blurb: "Chief Minister Yogi Adityanath announced the scheme in the Assembly on December 11, Organiser reports. It offers Rs 10,000 in initial help to three crore women in the first phase and interest-free, collateral-free loans of Rs 5 lakh to Rs 10 lakh for eligible women. Enrolment runs from December 14 to 22.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/12/432088/bharat/uttar-pradesh/uttar-pradesh-assembly-polls-2027-cm-yogi-adityanath-announces-cm-kamal-yojana-rs-10000-assistance-for-3-crore-women/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "up-cm-kamal"
-  },
-  {
-    headline: "Eye on 48.4% women voters, Punjab CM Bhagwant Mann plans major pre-poll announcement",
-    blurb: "Chief Minister Bhagwant Mann said on December 12 that his government will make a major announcement for women on Monday, The Tribune reports. It did not say what it will be. The paper's sources say another cash transfer is unlikely, and it places the move in the run-up to the 2027 Assembly elections.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/punjab/48-4-of-punjabs-voters-are-women-cm-mann-to-announce-major-initiative-for-daughters-sisters-and-mothers-ahead-of-elections/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "punjab-women"
-  },
-  {
-    headline: "Custodial death of Ex-Punjab Minister Laljit Singh Bhullar: BJP demands CBI probe",
-    blurb: "The BJP has asked for a CBI inquiry into the death of former Punjab minister and AAP MLA Laljit Singh Bhullar in Amritsar Central Jail, where he was in judicial custody, Organiser reports. BJP spokesperson Gaurav Bhatia called the circumstances suspicious. The Punjab government has ordered a judicial inquiry by a sitting judge, the report says, citing ANI.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/12/432062/politics/custodial-death-of-ex-punjab-minister-laljit-singh-bhullar-bjp-demands-cbi-probe/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "bhullar-death"
-  },
-  {
     headline: "SP MLA votes in favour as Uttar Pradesh Assembly ratifies delimitation bill amid Opposition protests",
     blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
     source: "Deccan Herald",
@@ -2193,56 +2023,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-12",
     topic: "delimitation"
-  },
-  {
-    headline: "Karnataka will honour Tamil Nadu water commitment, says Shivakumar amid Mekedatu row",
-    blurb: "Chief Minister DK Shivakumar said in Belagavi on December 12 that Karnataka will honour the court-mandated release of 177 TMC of Cauvery water to Tamil Nadu, National Herald reports. He called the proposed Mekedatu project a balancing reservoir and accused Union Minister HD Kumaraswamy of misleading people about it. Kumaraswamy had said the Chief Minister's remarks strengthened Tamil Nadu's case.",
-    source: "National Herald",
-    url: "https://nationalheraldindia.com/national/karnataka-will-honour-tamil-nadu-water-commitment-says-shivakumar-amid-mekedatu-row",
-    category: "states",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "mekedatu"
-  },
-  {
-    headline: "MP UCC Bill Receives Presidential Nod, May Come Into Force On Jan 1",
-    blurb: "President Droupadi Murmu has assented to Madhya Pradesh's Uniform Civil Code Bill, Chief Minister Mohan Yadav announced, Deccan Chronicle reports. An official says it may take effect on January 1, 2027, after notification. The bill bans polygamy and requires marriages, divorces and live-in relationships to be registered.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/mp-ucc-bill-receives-presidential-nod-may-come-into-force-on-jan-1-2013314",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "mp-ucc"
-  },
-  {
-    headline: "When the mountain spoke up, said no",
-    blurb: "In a National Herald opinion piece on the first elections to Ladakh's eight new Hill Development Councils, the writer notes that the Congress won 50 seats and the BJP 20, and argues that changes to voter rolls and ward boundaries did not save the BJP. The piece calls for local consent rather than central control.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/ladakh-hill-council-elections-congress-victory-delimitation-gerrymandering",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "ladakh-councils"
-  },
-  {
-    headline: "Shivraj Singh Chouhan announces Rs 2,509 crore development projects for Northeast",
-    blurb: "Union Rural Development Minister Shivraj Singh Chouhan announced the projects in Shillong on 12 December, with Meghalaya CM Conrad Sangma present. Deccan Herald reports about 99,135 new houses worth Rs 1,288.76 crore across six north-eastern states, Rs 1,220.99 crore for rural roads in Meghalaya under PMGSY phase four, and wider Awaas Plus eligibility, including two-wheeler owners and households earning up to Rs 15,000 a month.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/shivraj-singh-chouhan-announces-rs-2509-crore-development-projects-for-northeast-4251800",
-    category: "states",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "ne-rural-package"
-  },
-  {
-    headline: "Centre Sanctions Rs 2,510 Crore Development Package For Rural Housing And Connectivity In Northeast India",
-    blurb: "Swarajya, citing a Rural Development Ministry statement, gives the state-wise housing split: Meghalaya 32,250, Tripura 29,976, Manipur 17,217, Nagaland 8,893, Arunachal Pradesh 6,088 and Mizoram 4,711. It also reports a separate Rs 1,155.09 crore for Meghalaya under the Viksit Bharat-G RAM G scheme with the minimum wage raised to Rs 300, and a plan to develop the region as a horticulture hub with a regional agriculture conference in 2027.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/north-east/centre-sanctions-rs-2510-crore-development-package-for-rural-housing-and-connectivity-in-northeast-india",
-    category: "states",
-    lean: "right",
-    date: "2026-12-12",
-    topic: "ne-rural-package"
   },
   {
     headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
@@ -2263,5 +2043,5 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-10",
     topic: "paschimbanga-rename"
-  },
+  }
 ];
