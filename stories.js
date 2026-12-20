@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Parliament Winter Session All-Party Meet: Govt Hopeful Of Meaningful Discussions; Oppn Seeks Debate On SIR, Chhattisgarh Violence & Coal Mine Tragedy",
+    blurb: "ETV Bharat reports on the all-party meeting held at the Parliament House Annexe on Sunday 20 December, a day before the Winter Session opens. It says Kiren Rijiju convened it and Defence Minister Rajnath Singh chaired it. Opposition parties asked for debates on the Special Intensive Revision of electoral rolls, on the Chhattisgarh tribal protests that reportedly saw vandalism at the state assembly (Congress wants this taken up first), and on the Asansol mine disaster, raised by the Trinamool Congress, which also raised alleged EVM fires in West Bengal. Rising prices were another opposition demand. The government says it will discuss issues under the rules, but Rijiju is reported to have said that with more than 50 issues raised and a short session, not all can be taken up. The session runs from 21 to 30 December.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/all-party-meeting-today-december-20-sunday-ahead-of-parliament-winter-session-2026-enn26122000690",
+    category: "national",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Chinakuri Blast Case: 'Missing CCTV footage and registers recovered', says Bengal CM Suvendu Adhikari",
     blurb: "India.com reports from Asansol that Chief Minister Suvendu Adhikari visited the injured and held a review meeting on Saturday. As the report relays it, the number of workers listed as missing has risen from 58 to 62, and DNA samples have been taken from families so that bodies can be handed over once reports arrive. The CM is quoted indirectly as saying the original mine register has been recovered and will be checked against CCTV footage to count who was underground; the headline also mentions CCTV footage, but the text only describes the register. Police are reported to have arrested six of ten accused, including the operator company's managing director, with teams out of state for the rest; these are arrests, not findings of guilt. An ECL official says water is slowing recovery of bodies.",
     source: "India.com",
@@ -43,6 +53,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-19",
     topic: "mallya-recovery"
+  },
+  {
+    headline: "BJP National Executive to Discuss Women's Reservation, Trade Pacts",
+    blurb: "Deccan Chronicle previews the first meeting of the reconstituted BJP National Executive, to be held on 19 and 20 December at Guru Gobind Singh Indraprastha University's East Delhi campus. It describes it as the first such meeting since January 2023. Four resolutions are listed: a political resolution, trade deals with the US, Canada and the EU, the Nari Shakti Vandan Adhiniyam (33 per cent women's reservation) and economic reforms. The party will also plan for Assembly elections in Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur. About 361 delegates are expected. General secretary Sunil Bansal is quoted saying four resolutions will be tabled, and that Prime Minister Narendra Modi will address the concluding session on Sunday.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/politics/bjp-national-executive-to-discuss-womens-reservation-trade-pacts-2015335",
+    category: "national",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "bjp-executive"
   },
   {
     headline: "Convene Assembly, address drought, crop loss in Cauvery delta: Stalin tells TN CM",
