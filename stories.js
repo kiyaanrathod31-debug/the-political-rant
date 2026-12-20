@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Chinakuri Blast Case: 'Missing CCTV footage and registers recovered', says Bengal CM Suvendu Adhikari",
+    blurb: "India.com reports from Asansol that Chief Minister Suvendu Adhikari visited the injured and held a review meeting on Saturday. As the report relays it, the number of workers listed as missing has risen from 58 to 62, and DNA samples have been taken from families so that bodies can be handed over once reports arrive. The CM is quoted indirectly as saying the original mine register has been recovered and will be checked against CCTV footage to count who was underground; the headline also mentions CCTV footage, but the text only describes the register. Police are reported to have arrested six of ten accused, including the operator company's managing director, with teams out of state for the rest; these are arrests, not findings of guilt. An ECL official says water is slowing recovery of bodies.",
+    source: "India.com",
+    url: "https://www.india.com/news/india/asansol-chinakuri-blast-mine-suvendu-adhikari-west-bengal-suvendu-adhikari-ndrf-agnimitra-paul-abodh-ghosh-thakur-amit-shah-8555037/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "asansol-mine-blast"
+  },
+  {
     headline: "Kharge, Rahul write to PM Modi seeking debate on tribal rights and SIR during Winter Session",
     blurb: "The Wire reports that Mallikarjun Kharge and Rahul Gandhi, the Leaders of Opposition in the Rajya Sabha and Lok Sabha, have jointly written to the Prime Minister. They link the demand for a tribal-rights debate to 20 years of the Forest Rights Act and 30 years of the PESA law, and ask for a detailed discussion on the Special Intensive Revision, which they allege has disenfranchised voters. The letter also cites remarks by the Union Home Minister that they read as readiness for deliberation. Kharge also posted it on X. The report notes no government response yet.",
     source: "The Wire",
