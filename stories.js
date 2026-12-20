@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "SIR, Chhattisgarh Adivasi Protest, Bengal Mine Blast, Debate on Opposition Choice: Inside All-Party Meet",
+    blurb: "The Wire's account of the Sunday 20 December all-party meeting adds who raised what and how the exchange went. It reports that Congress and the Trinamool Congress pressed for a discussion on the Special Intensive Revision, Congress's Gaurav Gogoi sought a special discussion on the Chhattisgarh tribal protests, and the Trinamool sought a calling-attention motion on the Asansol mine blast, with the Left parties and JMM also wanting a discussion. The opposition also asked for a short-duration discussion on a subject of its choosing. As The Wire relays it, Kiren Rijiju said the meeting was only for recording views and that topics follow the rules, while Derek O'Brien said no opposition notice had been accepted for discussion in the past decade. It also reports a sharp exchange between Rijiju and the Trinamool's Kalyan Banerjee, that the RJD sent no representative, and that seven Bills are listed, including one to raise foreign investment in public sector banks from 20% to 49%.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/all-party-meet-sir-adivasi-protest-coal-mine-blast-debate-opposition",
+    category: "national",
+    lean: "left",
+    date: "2026-12-20",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Parliament Winter Session All-Party Meet: Govt Hopeful Of Meaningful Discussions; Oppn Seeks Debate On SIR, Chhattisgarh Violence & Coal Mine Tragedy",
     blurb: "ETV Bharat reports on the all-party meeting held at the Parliament House Annexe on Sunday 20 December, a day before the Winter Session opens. It says Kiren Rijiju convened it and Defence Minister Rajnath Singh chaired it. Opposition parties asked for debates on the Special Intensive Revision of electoral rolls, on the Chhattisgarh tribal protests that reportedly saw vandalism at the state assembly (Congress wants this taken up first), and on the Asansol mine disaster, raised by the Trinamool Congress, which also raised alleged EVM fires in West Bengal. Rising prices were another opposition demand. The government says it will discuss issues under the rules, but Rijiju is reported to have said that with more than 50 issues raised and a short session, not all can be taken up. The session runs from 21 to 30 December.",
     source: "ETV Bharat",
@@ -55,6 +65,26 @@ const STORIES = [
     topic: "mallya-recovery"
   },
   {
+    headline: "Chhattisgarh Assembly vandalism: Involvement of Congress is 'clearly visible', says CM",
+    blurb: "In this PTI report carried by Deccan Herald, Chief Minister Vishnu Deo Sai says he sees Congress involvement in the 15 December violence at the Assembly and suggests it could be part of an INDIA bloc effort against BJP and NDA governments. He also says people from neighbouring states took part and that former Naxalites cannot be ruled out, and that the investigation will establish who was responsible. Congress has not been named in any finding; these are the Chief Minister's statements. He says the Additional DGP (Intelligence) has been removed and action against other officials could follow, and rejects the tribal leaders' claim that their grievances went unheard. The report mentions no arrests or FIRs.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/chhattisgarh/vandalism-at-chhattisgarh-assembly-involvement-of-congress-is-clearly-visible-says-cm-4258662",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
+    headline: "Vandalism at Chhattisgarh Assembly: Congress blames government, forms probe committee",
+    blurb: "Deccan Herald, carrying a PTI report, says the state Congress held protests across Chhattisgarh, burning effigies of Chief Minister Vishnu Deo Sai and Home Minister Vijay Sharma. Congress's Malkit Singh Gaidu alleges the government failed to arrange adequate security despite having information about the Sarva Adivasi Samaj's gherao call, and says the two should take moral responsibility and resign. The party has formed a five-member committee headed by former minister Mohan Markam, asked to report within three days. The report carries no response from the state government.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/chhattisgarh/vandalism-at-chhattisgarh-assembly-congress-blames-government-forms-probe-committee-4258666",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "chhattisgarh-assembly-breach"
+  },
+  {
     headline: "RBI minutes signal no immediate rate cuts amid elevated inflation",
     blurb: "News On AIR reports on the minutes of the Monetary Policy Committee meeting of 2 to 4 December, released on 18 December. The committee voted 5 to 1 to raise the repo rate by 50 basis points to 6%. Governor Sanjay Malhotra is quoted as saying inflation is projected to ease gradually but stay above the 4% target. The report says future moves under the calibrated tightening stance will depend on data, meeting by meeting, and that the next meeting is on 3 to 5 February 2027.",
     source: "Newsonair",
@@ -102,16 +132,6 @@ const STORIES = [
     category: "national",
     lean: "center",
     date: "2026-12-19",
-    topic: "parliament-winter-session"
-  },
-  {
-    headline: "All-party meeting convened by Kiren Rijiju ahead of winter session",
-    blurb: "The News Mill (with ANI inputs) reports that Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December at Parliament House Annexe, ahead of a Winter Session running 21 to 30 December. Per the Parliamentary Bulletin cited, the Rajya Sabha is expected to take up six Bills: amendments to the National Anti-Doping law and to the Central, Integrated and Union Territory GST Acts, a Banking Corporate Governance Reforms Bill, and a Delhi laws Bill that would extend a 2011 Act's validity to 31 December 2030. Rijiju said in a post on X that he hopes for constructive debate and decisions. The report carries no opposition reaction.",
-    source: "The News Mill",
-    url: "https://thenewsmill.com/2026/12/all-party-meeting-convened-by-kiren-rijiju-ahead-of-winter-session/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-18",
     topic: "parliament-winter-session"
   },
   {
