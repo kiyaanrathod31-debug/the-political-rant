@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
+    blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
+    source: "Outlook India",
+    url: "https://www.outlookindia.com/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "banking-reforms-bill"
+  },
+  {
+    headline: "Banking reforms bill a prelude to privatisation of PSU banks, alleges Congress",
+    blurb: "PSU Watch reports that Congress communications chief Jairam Ramesh alleges the Banking Corporate Governance Reforms Bill is a precursor to privatising public sector banks, and links its timing to the India-US trade negotiations, which he calls one-sided. The All India Bank Employees' Association objects to foreign ownership, board restructuring and a possible end to employee and officer representation on boards, and has asked members to prepare for protests and strikes. The report says the Bill would raise the foreign investment ceiling from 20 to 49 per cent, with the 10 per cent voting-rights cap likely to stay, and that the final provisions are still awaited. A Rajya Sabha bulletin describes the aims as operational flexibility and better access to global capital.",
+    source: "PSU Watch",
+    url: "https://psuwatch.com/newsupdates/banking-reforms-bill-a-prelude-to-privatisation-of-psu-banks-alleges-congress",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "banking-reforms-bill"
+  },
+  {
     headline: "SIR, Chhattisgarh Adivasi Protest, Bengal Mine Blast, Debate on Opposition Choice: Inside All-Party Meet",
     blurb: "The Wire's account of the Sunday 20 December all-party meeting adds who raised what and how the exchange went. It reports that Congress and the Trinamool Congress pressed for a discussion on the Special Intensive Revision, Congress's Gaurav Gogoi sought a special discussion on the Chhattisgarh tribal protests, and the Trinamool sought a calling-attention motion on the Asansol mine blast, with the Left parties and JMM also wanting a discussion. The opposition also asked for a short-duration discussion on a subject of its choosing. As The Wire relays it, Kiren Rijiju said the meeting was only for recording views and that topics follow the rules, while Derek O'Brien said no opposition notice had been accepted for discussion in the past decade. It also reports a sharp exchange between Rijiju and the Trinamool's Kalyan Banerjee, that the RJD sent no representative, and that seven Bills are listed, including one to raise foreign investment in public sector banks from 20% to 49%.",
     source: "The Wire",
