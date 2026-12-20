@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Mekedatu project: Wildlife panel clears survey for Karnataka reservoir",
+    blurb: "Deccan Herald reports that the Standing Committee of the National Board for Wildlife approved survey and investigation work for Karnataka's proposed Mekedatu reservoir at a 23 November meeting, with minutes made public this week. The minutes say the nod is not permission for construction or submergence and depends on the outcome of pending Supreme Court proceedings. Karnataka plans 20 boreholes inside the Cauvery Wildlife Sanctuary. The report says the Tamil Nadu government opposes the project, arguing it would affect downstream flows.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/wildlife-panel-gives-nod-to-karnatakas-mekedatu-project-survey-4260453",
+    category: "states",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "mekedatu-survey"
+  },
+  {
+    headline: "Centre opens doors for Mekedatu dam: B Manickam Tagore",
+    blurb: "DT Next reports that Tamil Nadu Congress president B Manickam Tagore calls the Centre's clearance a betrayal of farmers and disputes that it is only a survey, while AIADMK's Edappadi K Palaniswami and PMK's Anbumani Ramadoss also criticise it, according to the report. Anbumani demands the permission be withdrawn and an all-party meeting be called. The Centre's approval is described as covering survey work only. Separately, Deccan Herald quotes Tamil Nadu Water Resources Minister N Anand saying the state will not allow construction and will pursue the matter legally.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/centre-opens-doors-for-mekedatu-dam-b-manickam-tagore",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "mekedatu-survey"
+  },
+  {
     headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
     blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
     source: "Outlook India",
@@ -1045,26 +1065,6 @@ const STORIES = [
     topic: "up-cm-kamal"
   },
   {
-    headline: "Uttar Pradesh: Cheques, Not Jobs",
-    blurb: "Countercurrents carries an opinion piece by Nihar Nalini Sarangi on Uttar Pradesh's Rs 60,000-crore CM-Kamal women's scheme. The author argues that it pays cash first and adds training and loans later, and reads eligibility being tied to the electoral roll as a sign it is aimed at voters. To make the case, the piece cites a Maharashtra study on how transfers get spent, and the Odisha and Bihar schemes as earlier pre-election examples. These are the author's arguments, not findings of the outlet; the state government presents the scheme as one for women's self-reliance.",
-    source: "Countercurrents",
-    url: "https://countercurrents.org/2026/12/uttar-pradesh-cheques-not-jobs/",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-12",
-    topic: "up-cm-kamal"
-  },
-  {
-    headline: "Yogi Government Launches CM KAMAL Yojana, To Provide Rs 20,000 Financial Assistance And Interest-Free Loans To Three Crore Women",
-    blurb: "Swarajya reports that Chief Minister Yogi Adityanath announced the CM KAMAL Yojana in the state Legislative Council on 11 December. About three crore women would get Rs 10,000 to start an enterprise and another Rs 10,000 once a bank loan is sanctioned, with interest-free, collateral-free loans of Rs 5 lakh to Rs 10 lakh planned. Eligible women are aged 18 to 60 on 1 January 2027, one per family, and registered voters in the state; the first instalment is meant to come before 25 December. The report notes that the announcement comes ahead of the 2027 Assembly elections.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/politics/yogi-government-launches-cm-kamal-yojana-to-provide-rs-20000-financial-assistance-and-interest-free-loans-to-three-crore-women",
-    category: "states",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "up-cm-kamal"
-  },
-  {
     headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
     blurb: "Scroll reports that President Trump said after the G20 summit that India would cut or remove tariffs on all US industrial goods, including cars, spend at least $500 billion on American products and buy almost all its coal from the US. These are his claims, and the deal's final text is not yet signed. Scroll notes that Commerce Minister Piyush Goyal has said the $500 billion purchase plan is not legally binding.",
     source: "Scroll",
@@ -2083,35 +2083,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-13",
     topic: "thiruvannamalai"
-  },
-  {
-    headline: "Delimitation and women's quota laws cross final Constitutional hurdle",
-    blurb: "President Droupadi Murmu gave assent on December 12 to the constitutional amendment, the Delimitation Act and a Union Territories law, The Federal reports. The government is next expected to set up a Delimitation Commission to redraw constituencies, with public objections invited before its report.",
-    source: "The Federal",
-    url: "https://thefederal.com/category/news/delimitation-and-womens-quota-laws-cross-final-constitutional-hurdle-265987",
-    category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "Bengal Assembly unanimously backs renaming state as Paschimbanga",
-    blurb: "Siasat, carrying a PTI report, says the West Bengal Assembly passed a resolution on 10 December, moved by Parliamentary Affairs Minister Shankar Ghosh under Rule 169, to replace the English name \"West Bengal\" and the Hindi name with a single name, Paschimbanga, in all languages. The report says the resolution now goes to the Centre and that the Assembly's approval does not by itself change the constitutional name. Chief Minister Suvendu Adhikari said the previous Mamata Banerjee government had erased Bengal's history and that he expects the Centre to approve this time. TMC's Kunal Ghosh and the Left, Congress and ISF members are reported as backing the proposal, though Ghosh said \"Banga\" would have been a better name.",
-    source: "Siasat",
-    url: "https://www.siasat.com/bengal-assembly-unanimously-backs-renaming-state-as-paschimbanga-3597993/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-10",
-    topic: "paschimbanga-rename"
-  },
-  {
-    headline: "West Bengal Assembly unanimously adopts resolution to rename state as 'Paschim Banga' in all languages",
-    blurb: "News On AIR, the public broadcaster's news service, reports that the resolution was moved by Parliamentary Affairs Minister Shankar Ghosh and will be sent to the Centre for necessary legal action. It quotes Chief Minister Suvendu Adhikari as saying the unanimous support reflected the sentiments of the people and that the name represents the state's history, culture and identity, and as highlighting the role of Syama Prasad Mookerjee and others in the state's formation. The report carries no opposition reaction beyond the unanimous vote.",
-    source: "News On AIR",
-    url: "https://newsonair.gov.in/west-bengal-assembly-unanimously-adopts-resolution-to-rename-state-as-paschim-banga-in-all-languages/",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-10",
-    topic: "paschimbanga-rename"
   }
 ];
