@@ -165,16 +165,6 @@ const STORIES = [
     topic: "sambhal-mosque-survey"
   },
   {
-    headline: "Delhi Assembly to consider private universities, GST Bills",
-    blurb: "Nation Press reports that the Delhi Assembly's winter session runs 18 to 23 December, with four sitting days. Chief Minister Rekha Gupta, who holds the Finance portfolio, is to introduce the Delhi Goods and Services Tax (Amendment) Bill, 2026, and Education Minister Ashish Sood the Delhi Private Universities Bill, 2026. Papers listed for the House include CAG Report No. 03 of 2026 on disaster management in Delhi. Question Hour is scheduled on all four sitting days.",
-    source: "Nation Press",
-    url: "https://www.nationpress.com/all/delhi-assembly-to-take-up-gst-university-bills",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "delhi-winter-session"
-  },
-  {
     headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
     blurb: "PTI reports that Special Judge Sanjay Jindal acquitted Ratan Bir Kalra, Sajith Abraham, Rajat Dogra, Vishal Ahuja and the firm Tristar Enterprises in the CBI case over lanyards bought for the 2010 Commonwealth Games. The CBI had alleged the bidding was manipulated. In a 130-page verdict the judge said the charges were not proved beyond reasonable doubt, that there was no direct evidence of an agreement between the accused, and that no demand for money was shown.",
     source: "The Tribune",
@@ -503,16 +493,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "defence-financial-powers"
-  },
-  {
-    headline: "Bengal Coal Mine Blast: Death Toll Rises to 33, Third Accused Arrested",
-    blurb: "Citing PTI, Deccan Chronicle reports that more bodies have been located in the Chinakuri mine but retrieving them will take time, and officials put those still feared trapped at about 29. Other reports earlier on 17 December gave a toll of 18. Police arrested a third person named in the FIR, Rakesh Garai; others named in it are reported to be absconding.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/current-affairs/bengal-coal-mine-blast-death-toll-rises-to-33-third-accused-arrested-2014756",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Kamal Kishore murder: Police close in on shooters; had warned Congress leader, son of threat days before killing",
@@ -975,6 +955,36 @@ const STORIES = [
     topic: "noida-nsa"
   },
   {
+    headline: "'Conspiracy to burden women with debt': Akhilesh slams CM-Kamal scheme",
+    blurb: "ThePrint, carrying a PTI report from Lucknow, says Samajwadi Party president Akhilesh Yadav has called Uttar Pradesh's CM-Kamal scheme a conspiracy to burden women with debt. He claims it is built on the voter list, and says women in Maharashtra faced demands for FIRs and women in Madhya Pradesh were dropped from lists, and that Bihar women did not get even a first instalment; the report does not verify these claims. Chief Minister Yogi Adityanath launched the portal on 14 December: Rs 20,000 in two payments, plus collateral-free, interest-free loans of up to Rs 10 lakh. Yadav also promised Rs 40,000 to women if the SP wins in 2027. The report carries no response from the BJP or the state government.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/conspiracy-to-burden-women-with-debt-akhilesh-slams-cm-kamal-scheme/3127658/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "Uttar Pradesh: Cheques, Not Jobs",
+    blurb: "Countercurrents carries an opinion piece by Nihar Nalini Sarangi on Uttar Pradesh's Rs 60,000-crore CM-Kamal women's scheme. The author argues that it pays cash first and adds training and loans later, and reads eligibility being tied to the electoral roll as a sign it is aimed at voters. To make the case, the piece cites a Maharashtra study on how transfers get spent, and the Odisha and Bihar schemes as earlier pre-election examples. These are the author's arguments, not findings of the outlet; the state government presents the scheme as one for women's self-reliance.",
+    source: "Countercurrents",
+    url: "https://countercurrents.org/2026/12/uttar-pradesh-cheques-not-jobs/",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-12",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "Yogi Government Launches CM KAMAL Yojana, To Provide Rs 20,000 Financial Assistance And Interest-Free Loans To Three Crore Women",
+    blurb: "Swarajya reports that Chief Minister Yogi Adityanath announced the CM KAMAL Yojana in the state Legislative Council on 11 December. About three crore women would get Rs 10,000 to start an enterprise and another Rs 10,000 once a bank loan is sanctioned, with interest-free, collateral-free loans of Rs 5 lakh to Rs 10 lakh planned. Eligible women are aged 18 to 60 on 1 January 2027, one per family, and registered voters in the state; the first instalment is meant to come before 25 December. The report notes that the announcement comes ahead of the 2027 Assembly elections.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/politics/yogi-government-launches-cm-kamal-yojana-to-provide-rs-20000-financial-assistance-and-interest-free-loans-to-three-crore-women",
+    category: "states",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "up-cm-kamal"
+  },
+  {
     headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
     blurb: "Scroll reports that President Trump said after the G20 summit that India would cut or remove tariffs on all US industrial goods, including cars, spend at least $500 billion on American products and buy almost all its coal from the US. These are his claims, and the deal's final text is not yet signed. Scroll notes that Commerce Minister Piyush Goyal has said the $500 billion purchase plan is not legally binding.",
     source: "Scroll",
@@ -1413,16 +1423,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-14",
     topic: "tmc-symbol"
-  },
-  {
-    headline: "Karnataka to hold two-day special Legislature session on December 21, 22",
-    blurb: "The government has asked for a special session on December 21 and 22 to adopt a resolution on delimitation and the women's reservation law, Vartha Bharati reports. Two bills on state emblems and Karnataka identity, pending from the Belagavi session, will also be taken up.",
-    source: "Vartha Bharati",
-    url: "https://english.varthabharati.in/karnataka/karnataka-to-hold-two-day-special-legislature-session-on-december-21-22-2298585",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "delimitation"
   },
   {
     headline: "Vijay’s Norway trip gets frosty reception at home as TN Oppn demands answers on public spending, deals",
@@ -2010,16 +2010,6 @@ const STORIES = [
     source: "The Federal",
     url: "https://thefederal.com/category/news/delimitation-and-womens-quota-laws-cross-final-constitutional-hurdle-265987",
     category: "national",
-    lean: "center",
-    date: "2026-12-12",
-    topic: "delimitation"
-  },
-  {
-    headline: "SP MLA votes in favour as Uttar Pradesh Assembly ratifies delimitation bill amid Opposition protests",
-    blurb: "The resolution moved by Chief Minister Yogi Adityanath passed by voice vote on December 12 amid opposition protests, Deccan Herald reports. SP members walked out before the vote, but SP MLA Swami Omvesh defied the party line and backed it. Under the change, UP's Assembly would grow from 403 to 605 seats and its Lok Sabha seats from 80 to 120.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/uttar-pradesh/sp-mla-votes-in-favour-as-uttar-pradesh-assembly-ratifies-delimitation-bill-amid-opposition-protests-4251864",
-    category: "states",
     lean: "center",
     date: "2026-12-12",
     topic: "delimitation"
