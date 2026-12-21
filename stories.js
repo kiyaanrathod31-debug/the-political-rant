@@ -1,6 +1,6 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 20 December 2026
+// Last updated: 21 December 2026
 // ============================================================
 
 const STORIES = [
@@ -23,6 +23,36 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "mekedatu-survey"
+  },
+  {
+    headline: "Maharashtra legislature’s winter session concludes; Budget sitting from March 1",
+    blurb: "ThePrint, carrying PTI, reports that Maharashtra's two-week winter session in Nagpur ended on 18 December, with Governor Jishnu Dev Varma proroguing both Houses. It says the Houses ratified the Constitution (132nd Amendment) Bill linked to delimitation and women's reservation, which the report says would expand the Assembly from 288 to 432 seats, and passed legislation raising the punishment for exam paper leaks to up to 10 years in jail and a fine of up to Rs 10 crore. It also mentions Chief Minister Devendra Fadnavis's Rs 57,557 crore relief package for drought-hit farmers and says the Budget session begins in Mumbai on 1 March 2027.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/maharashtra-legislatures-winter-session-concludes-budget-sitting-from-march-1/3130678/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "maharashtra-winter-session"
+  },
+  {
+    headline: "Punjab Cong leader murder: 2 suspects held; Cong holds protest for justice to family",
+    blurb: "ThePrint, carrying PTI, reports that Chandigarh police said on 18 December that two suspects had been apprehended and were being questioned over the killing of Mohali Congress president Kamal Kishore Sharma, without giving details. Police had earlier named Akashdeep Pannu, who has prior criminal cases, as an accused and recovered the car used in the attack from Baddi in Himachal Pradesh; the report says police are probing multiple motives and does not say whether Pannu is among those held. Punjab Congress protested in Mohali for a second day: Balbir Singh Sidhu alleged police had prior intelligence of the threat, Amarinder Singh Raja Warring demanded Chief Minister Bhagwant Mann's resignation, and Sharma's wife asked for justice.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/punjab-cong-leader-murder-2-suspects-held-cong-holds-protest-for-justice-to-family/3130833/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "kamal-kishore-killing"
+  },
+  {
+    headline: "Bengal mine blast: 42 dead, rescue operations resume after 12 hrs",
+    blurb: "Siasat reports that the Centre announced a high-level panel on 18 December to establish the cause and sequence of events behind the Chinakuri No. 3 mine explosion near Kulti, and to examine whether safety protocols, gas monitoring and ventilation were adequate; findings are due within 15 days of its formation. The report puts the toll at 42, with 19 traced bodies still underground that day, and says police arrested two officials, whom it does not name. It says Left parties and trade unions blamed the Centre, the state government, Eastern Coalfields and private operators, and that families of trapped workers protested at the site.",
+    source: "Siasat",
+    url: "https://www.siasat.com/high-level-panel-to-probe-bengal-mine-blast-that-claimed-42-lives-3603482/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "asansol-mine-blast"
   },
   {
     headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
@@ -653,6 +683,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "india-belgium"
+  },
+  {
+    headline: "BJP MP disputes Chinakuri toll as picnic, film fest put Bengal govt under fire",
+    blurb: "National Herald reports on the political reaction in Bengal on 16 December, when it puts the toll at 18 against an official count of 58 workers trapped. It says BJP MP Dhullu Mahato, after visiting the mine, claimed more than 105 people were inside and sought a probe into alleged coal theft. It says Trinamool's Kunal Ghosh questioned the timing of the Speaker's announcement of a legislators' picnic, and that Chief Minister Suvendu Adhikari attended the Kolkata film festival opening, calling it a prior commitment and saying he would meet families afterwards. BJP's Locket Chatterjee is quoted as saying saving lives is the priority and there should be no politics.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/chinakuri-mine-disaster-bjp-mp-kolkata-film-festival-assembly-picnic",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "asansol-mine-blast"
   },
   {
     headline: "Shillong byelection schedule awaits roll revision: Meghalaya CEO",
@@ -1763,325 +1803,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-14",
     topic: "indigo-outage"
-  },
-  {
-    headline: "Telangana Winter Session: Delimitation Bill, El Nino on agenda",
-    blurb: "Siasat reports that the Telangana Assembly's winter session is likely to begin on 28 December, after the Christmas holidays, and says the dates could change. Other reports on the site point to 21 December, so the start date is yet to be confirmed. Siasat says the Revanth Reddy government is likely to oppose the delimitation Bill while possibly still backing 33 per cent women's reservation, and describes this as expectation, not a stated decision.",
-    source: "Siasat",
-    url: "https://www.siasat.com/telangana-winter-session-delimitation-bill-el-nio-on-agenda-3599607/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "delimitation"
-  },
-  {
-    headline: "Upendra Kushwaha's RLM Split: 3 Of 4 MLAs Move EC, Claim Party Name & Symbol",
-    blurb: "Three of the Rashtriya Lok Morcha's four Bihar MLAs have asked the Election Commission to recognise their claim to the party, and they accuse its chief Upendra Kushwaha of nepotism, Outlook reports. Kushwaha says the trouble began when he rejected their proposal to merge the party.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/upendra-kushwaha-rlm-split-rebel-mlas-election-commission-party-symbol",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "rlm-split"
-  },
-  {
-    headline: "'Annapurna Bhandar' aid to reach women from Dec 14, 'Bharosa' scheme to start in Jan: Suvendu",
-    blurb: "Chief Minister Suvendu Adhikari said on 13 December that Annapurna payments would reach accounts from Monday and that a Bharosa scheme for unemployed youth would start in January, with Rs 2,000 for graduates and Rs 1,500 for non-graduates, ThePrint reports, carrying PTI.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/annapurna-bhandar-aid-to-reach-women-from-dec-14-bharosa-scheme-to-start-in-jan-suvendu/3125545/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "bengal-bharosa"
-  },
-  {
-    headline: "Road rage death sparks protests, market closure in Udaipur city",
-    blurb: "A murder case has been registered over the death of 20-year-old Rahul Gayari, with four people arrested and a minor detained, The Pioneer reports. According to the family's complaint, he was attacked after his autorickshaw allegedly brushed a motorcycle. Protests on 13 December brought shop closures, stone-pelting between two groups and police action.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/page1/road-rage-death-sparks-protests-market-closure-in-udaipur-city",
-    category: "states",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "udaipur-violence"
-  },
-  {
-    headline: "40 arrested, 46 detained over attack on officials in Assam's Nellie",
-    blurb: "Police have arrested 40 people and detained 46 others over the 8 December attack on officials discussing land acquisition for a proposed defence park at Nellie in Morigaon district, ThePrint reports, carrying PTI. Several police personnel were injured. The state Cabinet had approved about 6,000 bighas for the park in November.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/40-arrested-46-detained-over-attack-on-officials-in-assams-nellie/3125665/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "nellie-defence-park"
-  },
-  {
-    headline: "Udaipur tense after youth's road rage murder, prohibitory orders imposed",
-    blurb: "Alongside the curbs on gatherings, National Herald reports that shops linked to the Waqf Board were reportedly set on fire and that there were reports of a Muslim man being assaulted and an elderly man attacked during the protests, in which Hindu organisations took part. The victim's family had refused to accept the body, seeking demolition of the accused's houses, compensation and a government job.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/udaipur-violence-youth-murder-road-rage-protests",
-    category: "states",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "udaipur-violence"
-  },
-  {
-    headline: "Sri Lanka President Dissanayake to be Republic Day 2027 chief guest",
-    blurb: "Sri Lankan President Anura Kumara Dissanayake has accepted an invitation to be chief guest at India's Republic Day on 26 January 2027, The Week reports, citing a Sunday Times (Sri Lanka) report that relied on sources. It would be the first time since 2014 that a leader from India's immediate neighbourhood has been invited for the role, the report says.",
-    source: "The Week",
-    url: "https://www.theweek.in/news/india/2026/12/13/sri-lanka-president-dissanayake-to-be-republic-day-2027-chief-guest.html",
-    category: "world",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "republic-day-guest"
-  },
-  {
-    headline: "CEC Gyanesh Kumar holds first media interaction since SIR, announces postal ballots for displaced voters in Manipur",
-    blurb: "Organiser reports that Chief Election Commissioner Gyanesh Kumar said displaced electors can vote by postal ballot from relief camps in the coming Manipur Assembly election. No schedule or number of phases has been announced; he said parties' request for single-phase polling would be considered. The Assembly's term ends on March 13, 2027.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/13/432257/bharat/cec-gyanesh-kumar-holds-first-media-interaction-since-sir-announces-postal-ballots-for-displaced-voters-in-manipur",
-    category: "states",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "manipur-polls"
-  },
-  {
-    headline: "BSF foils infiltration bid, unearths 150-metre cross-border tunnel in Samba",
-    blurb: "A search on December 13 found a 150-metre tunnel along the International Border in Jammu's Samba district, a day after the BSF stopped a suspected infiltration attempt, The Federal reports, carrying PTI and citing officials. Officials said three to four infiltrators were believed involved and their fate was not known. The BSF had not yet issued an official statement.",
-    source: "The Federal",
-    url: "https://thefederal.com/category/states/north/jammu-and-kashmir/bsf-foils-infiltration-bid-unearths-150-metre-cross-border-tunnel-in-samba-266084",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "samba-tunnel"
-  },
-  {
-    headline: "Rajnath Singh, Adityanath inaugurate military drone technology facility at IIT-Kanpur",
-    blurb: "Defence Minister Rajnath Singh and Chief Minister Yogi Adityanath opened the National Military Drone Technology Hub at IIT-Kanpur on December 13, PTI reports via ThePrint. It carries a proposed investment of Rs 500 crore, with the Army Design Bureau as nodal agency, to develop, test and certify military drones and counter-drone systems.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/rajnath-singh-adityanath-inaugurate-military-drone-technology-facility-at-iit-kanpur/3125318/",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "drone-hub"
-  },
-  {
-    headline: "MK Stalin Calls Rahul Gandhi A ‘Broken Record’ Over Repeated ‘Betrayal’ Allegations Against DMK",
-    blurb: "DMK president MK Stalin called Rahul Gandhi a \"broken record\" on December 13 for accusing his party of betrayal over the delimitation law, The Hans India reports. Stalin defended the DMK's support and asked Gandhi to find out where the TVK stands. The report says Congress had not immediately responded.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/tamilnadu/mk-stalin-calls-rahul-gandhi-a-broken-record-over-repeated-betrayal-allegations-against-dmk-1151166",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "delimitation"
-  },
-  {
-    headline: "BJP reconstitutes National Executive Committee ahead of 2027 Assembly polls, PM Modi, Advani and Raghav Chadha among members",
-    blurb: "BJP president Nitin Nabin has reconstituted the party's National Executive with 95 members and 35 special invitees, OpIndia reports. Raghav Chadha, who left the Aam Aadmi Party, is among the new entrants. The body is due to meet in Delhi on December 19 and 20.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/bjp-national-executive-committee-2027-assembly-elections-modi-advani-chadha/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "bjp-executive"
-  },
-  {
-    headline: "Sanjay Kumar Jha new JD(U) national president",
-    blurb: "Rajya Sabha MP Sanjay Kumar Jha took over as JD(U) national president on December 13, succeeding Nitish Kumar, at a party meeting in Patna, ANI reports via ThePrint. Bihar Deputy Chief Minister Vijay Kumar Choudhary said Nitish Kumar alone would decide what post his son Nishant Kumar gets.",
-    source: "ThePrint",
-    url: "https://theprint.in/politics/sanjay-kumar-jha-new-jdu-national-president/3125405/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "jdu-president"
-  },
-  {
-    headline: "Tanker carrying 19 Indian sailors hit by projectile in Strait of Hormuz",
-    blurb: "The Marshall Islands-flagged tanker MT Captain Leon was hit by an unidentified projectile in the Strait of Hormuz on December 11, ThePrint reports. Shipping Minister Sarbananda Sonowal said all 19 Indian crew were safe and uninjured. It is not clear who fired it.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/tanker-carrying-19-indian-sailors-hit-by-projectile-in-strait-of-hormuz/3125358/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "hormuz-tanker"
-  },
-  {
-    headline: "Govt proposes JJ Act overhaul, seeks to replace 'juvenile' with 'child'; proposes stricter penalties",
-    blurb: "The Union government has released a draft bill to replace the juvenile justice law, open for public comments until December 21, PTI reports via DT Next. It would use \"child\" in place of \"juvenile\", rename bodies including the Juvenile Justice Board, and raise penalties for several offences.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/national/govt-proposes-jj-act-overhaul-seeks-to-replace-juvenile-with-child-proposes-stricter-penalties",
-    category: "national",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "jj-act-draft"
-  },
-  {
-    headline: "India's New Assault Rifle: Sher in Name, Russian by Design",
-    blurb: "In an analysis for The Wire, Rahul Bedi argues that the AK-203 made near Amethi is an achievement in local manufacturing but not an Indian design. He notes that the government puts indigenous content at 100%, and that Army user trials are still required before series production.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/security/indias-new-assault-rifle-sher-in-name-russian-by-design",
-    category: "defence",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "ak203-rifle"
-  },
-  {
-    headline: "Keralam CM Satheesan distances govt from Nalanda Dialogue, seeks explanation from GIFT, organisers",
-    blurb: "Chief Minister V D Satheesan said on December 13 that his government did not organise the Keralam Nalanda Dialogue and had not permitted its name, or his, to be used, PTI reports via ThePrint. Explanations will be sought from the organisers. Congress MP Shashi Tharoor defended archaeologist K K Muhammed's participation.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/keralam-cm-satheesan-distances-govt-from-nalanda-dialogue-seeks-explanation-from-gift-organisers/3125457/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "nalanda-dialogue"
-  },
-  {
-    headline: "Delhi HC permits Vinesh Phogat to participate in Haryana state trials",
-    blurb: "The Delhi High Court on December 13 allowed Vinesh Phogat to take part in the weigh-in for the Haryana state trials on December 14, DT Next reports. The interim relief came while she challenges her six-month suspension by the Wrestling Federation of India. A copy of the order was awaited.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/national/delhi-hc-permits-vinesh-phogat-to-participate-in-haryana-state-trials",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "vinesh-wfi"
-  },
-  {
-    headline: "Delhi HC Says Vinesh Phogat's Suspension Is In Abeyance, Paves Way For Participation In Trials",
-    blurb: "The Wire reports the reasoning behind the December 13 interim order: Justice Neena Bansal Krishna held the wrestling federation's suspension in abeyance, citing an earlier court order of October 29, and observed that Phogat had not been given a hearing. She may take part in the December 14 state trials if otherwise qualified. The case is next listed on December 14.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/law/delhi-hc-vinesh-phogat-suspension-in-abeyance-haryana-selection-trials",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "vinesh-wfi"
-  },
-  {
-    headline: "Mamata dismisses CM's claim that her house's on port land, shows documents to media",
-    blurb: "Former Chief Minister Mamata Banerjee rejected Chief Minister Suvendu Adhikari's claim that her Kalighat home stands on Port Trust land and showed documents to reporters, PTI reports via ThePrint. Adhikari had on December 12 asked for the property papers to be examined. The dispute is unresolved.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/mamata-dismisses-cms-claim-that-her-houses-on-port-land-shows-documents-to-media/3125319/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "kalighat-land"
-  },
-  {
-    headline: "‘Jinnah glorifiers must be punished’: Amit Shah targets Rahul Gandhi over remark by Congress leader in UP rally",
-    blurb: "At a rally in Darbhanga on December 12, Home Minister Amit Shah attacked Rahul Gandhi and the Congress over a UP Congress leader's reference to Muhammad Ali Jinnah, Organiser reports. The leader, Rajendra Pal Gautam, has apologised, calling it a slip of the tongue, and the Congress has disowned the remark.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/13/432216/bharat/jinnah-glorifiers-must-be-punished-amit-shah-targets-rahul-gandhi-over-remark-by-congress-leader-in-up-rally/",
-    category: "national",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "jinnah-remark"
-  },
-  {
-    headline: "Bangladesh Minister claims Ganges Treaty valid until Dec 31, despite crossing 30 years",
-    blurb: "Bangladesh's junior water resources minister, Forhad Hossain Azad, claims the 1996 treaty stays in effect until December 31 although its 30-year term ended on December 12, ANI reports via The Tribune. Other reports describe it as lapsed. India has said the Joint Rivers Commission is the platform for talks.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/world/bangladesh-minister-claims-ganges-treaty-valid-until-dec-31-despite-crossing-30-years",
-    category: "world",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "ganga-treaty"
-  },
-  {
-    headline: "Ganga water treaty lapses without renewal, Bangladesh begs for talk with India: Here is what happened",
-    blurb: "OpIndia reports that the 30-year treaty lapsed on December 12 without a successor. It quotes Bangladesh's water resources minister as saying there had been no new development since a December 4 letter from India, and former diplomat Veena Sikri as saying India will not be rushed into negotiations.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/ganga-water-treaty-lapses-without-renewal-bangladesh-begs-for-talk-with-india-here-is-what-happened/",
-    category: "world",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "ganga-treaty"
-  },
-  {
-    headline: "Modi in Ottawa: India, Canada Finalise Trade Deal, Set Up Joint Security Task Force",
-    blurb: "The Wire reports that India and Canada concluded trade pact talks, set a C$70 billion trade target for 2030 and created a joint task force on transnational crime and terrorism. It notes that neither prime minister explicitly mentioned the security allegations, including the Nijjar case, in public statements.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/diplomacy/modi-in-ottawa-india-canada-finalise-trade-deal-set-up-joint-security-task-force",
-    category: "world",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "modi-canada"
-  },
-  {
-    headline: "People Against SIR Condemns Delhi Police For Summoning Three Activists a Day After Reassuring Them",
-    blurb: "The group People Against SIR-Delhi says police sent fresh notices to three activists on December 12, less than a day after telling them they would not be summoned again, The Wire reports. The notices relate to a December 10 protest against the voter roll revision. The group calls the move arbitrary.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/rights/people-against-sir-condemns-delhi-police-for-summoning-three-activists-a-day-after-reassuring-them",
-    category: "national",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "sir-protest"
-  },
-  {
-    headline: "Over 1,000 rescued from snowbound J&K’s Zojila Pass",
-    blurb: "Police, the Border Roads Organisation, disaster responders and the CRPF, with army support, spent about 10 hours moving more than 1,000 stranded people off the Zojila Pass, National Herald reports. Police counted 377 vehicles. An avalanche hit a police vehicle during the operation, and the four people in it escaped.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/over-1000-rescued-from-snowbound-jammu-and-kashmirs-zojila-pass",
-    category: "states",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "zojila-rescue"
-  },
-  {
-    headline: "TN: 603 mills suspend paddy procurement, seek govt help over mounting losses",
-    blurb: "About 603 rice mills in Tamil Nadu have stopped accepting paddy for milling for 10 days, National Herald reports. The millers' association says high-moisture, poor-quality paddy is causing losses. The report says the halt raises fears of raw rice shortages at ration shops, and it carries no government response.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/tamil-nadu-603-mills-suspend-paddy-procurement-seek-govt-help-over-mounting-losses",
-    category: "states",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "tn-paddy"
-  },
-  {
-    headline: "India and Canada conclude CEPA negotiations: What India gains, which sectors benefit and how farmers' interests are protected",
-    blurb: "OpIndia's explainer says Canada will scrap duties on about 98% of tariff lines, helping textiles, leather and jewellery exports, while India keeps dairy and other sensitive farm items out of its concessions. The text still needs legal scrutiny and approvals, and both sides aim to sign in 2027.",
-    source: "OpIndia",
-    url: "https://opindia.com/2026/12/india-canada-cepa-trade-deal-tariff-benefits",
-    category: "economy",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "modi-canada"
-  },
-  {
-    headline: "Ramachandra Guha: If a regime is deeply unpopular, gerrymandering can't help",
-    blurb: "In an opinion column for Scroll, historian Ramachandra Guha argues that the new delimitation law threatens Indian democracy because it could enable gerrymandering. He also argues that public discontent can still defeat it, and that opposition parties should plan for 2027 and 2029 on that basis.",
-    source: "Scroll",
-    url: "https://scroll.in/article/1097717/ramachandra-guha-if-a-regime-is-deeply-unpopular-gerrymandering-cant-help",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-13",
-    topic: "delimitation"
-  },
-  {
-    headline: "Keralam: LDF and UDF betrayed women by opposing Women's Reservation Bill, says BJP leader R Sreelekha",
-    blurb: "BJP state vice president R Sreelekha, speaking in Thiruvananthapuram on December 11, said both the LDF and the UDF had betrayed women through the Kerala Assembly's resolution against the bills, Organiser reports. She also called the Congress's gerrymandering charge hypocritical.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/13/432176/bharat/keralam-ldf-and-udf-betrayed-women-by-opposing-womens-reservation-bill-says-bjp-leader-r-sreelekha/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "delimitation"
-  },
-  {
-    headline: "Judge says speech rights not selective, bars DMK MLA Markandayan's arrest before Dec 15",
-    blurb: "The Madras High Court on December 12 barred police from arresting DMK MLA G V Markandayan before December 15 while it hears his anticipatory bail plea, DT Next reports. The case concerns remarks he is alleged to have made about MDMK leader Durai Vaiko. Markandayan says he meant no threat.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/tamilnadu/judge-says-speech-rights-not-selective-bars-dmk-mla-markandayans-arrest-before-dec-15",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-13",
-    topic: "dmk-markandayan"
-  },
-  {
-    headline: "Tamil Nadu: Madras HC orders removal of encroachments from sacred Thiruvannamalai hill and Girivalam path",
-    blurb: "A Madras High Court Division Bench has directed authorities to remove encroachments from Arunachala Hill and the Girivalam path, Organiser reports. Eligible homeless poor families are to be given house sites or tenements before removal. The order is dated November 30, and compliance is to be reported on January 6, 2027.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/13/432193/bharat/tamil-nadu-madras-hc-orders-removal-of-encroachments-from-sacred-thiruvannamalai-hill-and-girivalam-path/",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-13",
-    topic: "thiruvannamalai"
   }
 ];
