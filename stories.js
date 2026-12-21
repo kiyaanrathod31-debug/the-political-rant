@@ -5,10 +5,10 @@
 
 const STORIES = [
   {
-    headline: "Lok Sabha, Rajya Sabha adjourned until 2pm after Opposition protests",
-    blurb: "NewsBytes reports that the Winter Session opened on 21 December with Opposition MPs raising slogans and demanding discussion on tribal rights, the Special Intensive Revision of electoral rolls and the Chinakuri coal mine tragedy, and that both Houses were adjourned until 2 pm. It says Speaker Om Birla urged decorum, Minister of State Arjun Ram Meghwal called for action against Opposition MPs over alleged disruption of Question Hour, and Rahul Gandhi moved an adjournment motion on alleged erosion of tribal rights. New in this report: Finance Minister Nirmala Sitharaman said a high-level committee is assessing Maharashtra's drought, and NCP (SP) MP Supriya Sule raised inflation in the state. Reports differ on the detail of what happened in the House; this is one outlet's account.",
-    source: "NewsBytes",
-    url: "https://www.newsbytesapp.com/news/politics/parliament-winter-session-begins-with-protests/story",
+    headline: "Lok Sabha adjourned for day amid Opposition protest over tribal rights issue",
+    blurb: "ThePrint, carrying a PTI report, says the Lok Sabha was adjourned for the day on the first sitting of the Winter Session (21 December) after Opposition sloganeering forced repeated adjournments; the report says seven questions were taken up in Question Hour and External Affairs Minister S Jaishankar made a statement on the Prime Minister's recent visits abroad. Parliamentary Affairs Minister Kiren Rijiju said the government respects tribal rights and accused the Opposition of raising the issue for political gain, while Minister of State Arjun Ram Meghwal asked the Speaker to act against MPs he alleged threw papers at the Secretary General. Speaker Om Birla said the repeated disruptions appeared pre-planned. The report carries no direct Opposition statement, so their reply is yet to be heard on record here.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/3132499",
     category: "national",
     lean: "center",
     date: "2026-12-21",
