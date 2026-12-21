@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Lok Sabha, Rajya Sabha adjourned until 2pm after Opposition protests",
+    blurb: "NewsBytes reports that the Winter Session opened on 21 December with Opposition MPs raising slogans and demanding discussion on tribal rights, the Special Intensive Revision of electoral rolls and the Chinakuri coal mine tragedy, and that both Houses were adjourned until 2 pm. It says Speaker Om Birla urged decorum, Minister of State Arjun Ram Meghwal called for action against Opposition MPs over alleged disruption of Question Hour, and Rahul Gandhi moved an adjournment motion on alleged erosion of tribal rights. New in this report: Finance Minister Nirmala Sitharaman said a high-level committee is assessing Maharashtra's drought, and NCP (SP) MP Supriya Sule raised inflation in the state. Reports differ on the detail of what happened in the House; this is one outlet's account.",
+    source: "NewsBytes",
+    url: "https://www.newsbytesapp.com/news/politics/parliament-winter-session-begins-with-protests/story",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "K'taka Assembly’s Special Session today: Cong to oppose delimitation, BJP-JD(S) flag all-male cabinet",
     blurb: "The Hawk, carrying an IANS report, says the Karnataka Legislature's two-day special sitting on 21 and 22 December lists the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, both already passed by Parliament. The Congress government plans to move a resolution opposing delimitation while saying it backs women's reservation in principle. The report says BJP leaders argue a state legislature cannot overturn a central law after presidential assent. New in this report: BJP and JD(S) plan to attack the government because no woman sits in the state Cabinet, and Leader of the Opposition R Ashoka says the Congress cannot champion women's empowerment without women in its own Cabinet.",
     source: "The Hawk",
