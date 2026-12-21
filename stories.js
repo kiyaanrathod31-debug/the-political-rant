@@ -25,6 +25,16 @@ const STORIES = [
     topic: "mekedatu-survey"
   },
   {
+    headline: "Caste survey likely to stir up a storm during 2-day special session of Karnataka legislature",
+    blurb: "Deccan Herald previews the two-day special session that opens in Bengaluru on 21 December. It says the Congress government and the BJP-JD(S) opposition are expected to clash over the unreleased caste survey report: Siddaramaiah says there is no stay on implementing it, while Chief Minister D K Shivakumar has taken a different line on its legal status, according to the paper. The BJP has warned of a statewide agitation from January 2027 unless the report is made public. Day one is slated for the Karnataka Asmite and Cultural Symbols Protection Bill and the State Symbols (Prevention of Improper Use) Bill; day two for a resolution rejecting the delimitation law, which the paper describes as largely symbolic since the President gave assent on 12 December.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/caste-survey-likely-to-stir-up-a-storm-during-2-day-special-session-of-karnataka-legislature-4261195",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "karnataka-special-session"
+  },
+  {
     headline: "Maharashtra legislature’s winter session concludes; Budget sitting from March 1",
     blurb: "ThePrint, carrying PTI, reports that Maharashtra's two-week winter session in Nagpur ended on 18 December, with Governor Jishnu Dev Varma proroguing both Houses. It says the Houses ratified the Constitution (132nd Amendment) Bill linked to delimitation and women's reservation, which the report says would expand the Assembly from 288 to 432 seats, and passed legislation raising the punishment for exam paper leaks to up to 10 years in jail and a fine of up to Rs 10 crore. It also mentions Chief Minister Devendra Fadnavis's Rs 57,557 crore relief package for drought-hit farmers and says the Budget session begins in Mumbai on 1 March 2027.",
     source: "ThePrint",
