@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Winter Session Off to Stormy Start as Opposition Demands Discussion on Chhattisgarh Tribal Rights, SIR",
+    blurb: "The Wire reports that on day one Rahul Gandhi, as Leader of the Opposition, gave notice of an adjournment motion on what it describes as the erosion of Adivasi rights over land, forests and self-governance, and that Opposition MPs raised slogans in the Lok Sabha. In the Rajya Sabha, the report says Mallikarjun Kharge was not allowed to raise the issue under Rule 267 and the Opposition walked out; Leader of the House J P Nadda is quoted as saying the Leader of Opposition would not be allowed to speak unless the Opposition listened, and Kharge accused Chairman C P Radhakrishnan of blocking a discussion. New in this report: Finance Minister Nirmala Sitharaman introduced three GST amendment Bills in the Lok Sabha, and the Business Advisory Committee had not yet set time for debates on SIR or the Asansol mine blast, per the report.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/winter-session-off-to-stormy-start-as-opposition-demands-discussion-on-chhattisgarh-tribal-rights-sir",
+    category: "national",
+    lean: "left",
+    date: "2026-12-21",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Lok Sabha adjourned for day amid Opposition protest over tribal rights issue",
     blurb: "ThePrint, carrying a PTI report, says the Lok Sabha was adjourned for the day on the first sitting of the Winter Session (21 December) after Opposition sloganeering forced repeated adjournments; the report says seven questions were taken up in Question Hour and External Affairs Minister S Jaishankar made a statement on the Prime Minister's recent visits abroad. Parliamentary Affairs Minister Kiren Rijiju said the government respects tribal rights and accused the Opposition of raising the issue for political gain, while Minister of State Arjun Ram Meghwal asked the Speaker to act against MPs he alleged threw papers at the Secretary General. Speaker Om Birla said the repeated disruptions appeared pre-planned. The report carries no direct Opposition statement, so their reply is yet to be heard on record here.",
     source: "ThePrint",
@@ -114,26 +124,8 @@ const STORIES = [
     date: "2026-12-18",
     topic: "banking-reforms-bill"
   },
-  {
-    headline: "SIR, Chhattisgarh Adivasi Protest, Bengal Mine Blast, Debate on Opposition Choice: Inside All-Party Meet",
-    blurb: "The Wire's account of the Sunday 20 December all-party meeting adds who raised what and how the exchange went. It reports that Congress and the Trinamool Congress pressed for a discussion on the Special Intensive Revision, Congress's Gaurav Gogoi sought a special discussion on the Chhattisgarh tribal protests, and the Trinamool sought a calling-attention motion on the Asansol mine blast, with the Left parties and JMM also wanting a discussion. The opposition also asked for a short-duration discussion on a subject of its choosing. As The Wire relays it, Kiren Rijiju said the meeting was only for recording views and that topics follow the rules, while Derek O'Brien said no opposition notice had been accepted for discussion in the past decade. It also reports a sharp exchange between Rijiju and the Trinamool's Kalyan Banerjee, that the RJD sent no representative, and that seven Bills are listed, including one to raise foreign investment in public sector banks from 20% to 49%.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/all-party-meet-sir-adivasi-protest-coal-mine-blast-debate-opposition",
-    category: "national",
-    lean: "left",
-    date: "2026-12-20",
-    topic: "parliament-winter-session"
-  },
-  {
-    headline: "Parliament Winter Session All-Party Meet: Govt Hopeful Of Meaningful Discussions; Oppn Seeks Debate On SIR, Chhattisgarh Violence & Coal Mine Tragedy",
-    blurb: "ETV Bharat reports on the all-party meeting held at the Parliament House Annexe on Sunday 20 December, a day before the Winter Session opens. It says Kiren Rijiju convened it and Defence Minister Rajnath Singh chaired it. Opposition parties asked for debates on the Special Intensive Revision of electoral rolls, on the Chhattisgarh tribal protests that reportedly saw vandalism at the state assembly (Congress wants this taken up first), and on the Asansol mine disaster, raised by the Trinamool Congress, which also raised alleged EVM fires in West Bengal. Rising prices were another opposition demand. The government says it will discuss issues under the rules, but Rijiju is reported to have said that with more than 50 issues raised and a short session, not all can be taken up. The session runs from 21 to 30 December.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/bharat/all-party-meeting-today-december-20-sunday-ahead-of-parliament-winter-session-2026-enn26122000690",
-    category: "national",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "parliament-winter-session"
-  },
+
+
   {
     headline: "Chinakuri Blast Case: 'Missing CCTV footage and registers recovered', says Bengal CM Suvendu Adhikari",
     blurb: "India.com reports from Asansol that Chief Minister Suvendu Adhikari visited the injured and held a review meeting on Saturday. As the report relays it, the number of workers listed as missing has risen from 58 to 62, and DNA samples have been taken from families so that bodies can be handed over once reports arrive. The CM is quoted indirectly as saying the original mine register has been recovered and will be checked against CCTV footage to count who was underground; the headline also mentions CCTV footage, but the text only describes the register. Police are reported to have arrested six of ten accused, including the operator company's managing director, with teams out of state for the rest; these are arrests, not findings of guilt. An ECL official says water is slowing recovery of bodies.",
