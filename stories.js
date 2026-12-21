@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "K'taka Assembly’s Special Session today: Cong to oppose delimitation, BJP-JD(S) flag all-male cabinet",
+    blurb: "The Hawk, carrying an IANS report, says the Karnataka Legislature's two-day special sitting on 21 and 22 December lists the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, both already passed by Parliament. The Congress government plans to move a resolution opposing delimitation while saying it backs women's reservation in principle. The report says BJP leaders argue a state legislature cannot overturn a central law after presidential assent. New in this report: BJP and JD(S) plan to attack the government because no woman sits in the state Cabinet, and Leader of the Opposition R Ashoka says the Congress cannot champion women's empowerment without women in its own Cabinet.",
+    source: "The Hawk",
+    url: "https://www.thehawk.in/news/states-and-uts/karnataka/ktaka-assemblys-special-session-today-cong-to-oppose-delimitation-bjp-jds-flag-all-male-cabinet",
+    category: "states",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "karnataka-special-session"
+  },
+  {
+    headline: "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026",
+    blurb: "The Press Information Bureau's release says Defence Minister Rajnath Singh chaired the all-party meeting at the Parliament House Annexe, convened by Parliamentary Affairs Minister Kiren Rijiju, with 45 leaders from 31 parties attending. It says the Winter Session starts on 21 December and is likely to end on 30 December, with seven sittings over ten days, and that eight items of government business (seven legislative, one financial) were tentatively identified. The release says leaders raised issues of national importance and Rijiju asked all parties to cooperate for smooth functioning. It does not list the issues raised; other reports differ on the attendance figures.",
+    source: "PIB",
+    url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352096&reg=48&lang=2",
+    category: "national",
+    lean: "state-run",
+    date: "2026-12-20",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Mekedatu project: Wildlife panel clears survey for Karnataka reservoir",
     blurb: "Deccan Herald reports that the Standing Committee of the National Board for Wildlife approved survey and investigation work for Karnataka's proposed Mekedatu reservoir at a 23 November meeting, with minutes made public this week. The minutes say the nod is not permission for construction or submergence and depends on the outcome of pending Supreme Court proceedings. Karnataka plans 20 boreholes inside the Cauvery Wildlife Sanctuary. The report says the Tamil Nadu government opposes the project, arguing it would affect downstream flows.",
     source: "Deccan Herald",
