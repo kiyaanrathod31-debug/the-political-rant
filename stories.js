@@ -1135,6 +1135,16 @@ const STORIES = [
     topic: "noida-nsa"
   },
   {
+    headline: "State Can Denotify Institutions Set Up By Previous Government Citing Financial Constraints: Himachal Pradesh High Court",
+    blurb: "LiveLaw reports that a Himachal Pradesh High Court Division Bench of Chief Justice G.S. Sandhawalia and Justice Bipin Chander Negi (decision dated 10 December) upheld the Congress-led state government's decision to denotify institutions that were set up or upgraded under the previous BJP government, such as Development Blocks and Primary Health Centres. The court said such decisions fall within the state's policy domain and can be justified by circumstances like financial constraints. It noted a state order of 12 December 2022 directed a review of post-April 2022 cabinet decisions, and that similar steps were taken in 2007, 2012 and 2017. The petitions were disposed of, with petitioners allowed to submit representations for the state to consider on merits.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/high-court/himachal-pradesh-high-court/hp-high-court-financial-constraints-justify-denotification-institutions-opened-previous-govt-562632",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-15",
+    topic: "himachal-denotification-ruling"
+  },
+  {
     headline: "'Conspiracy to burden women with debt': Akhilesh slams CM-Kamal scheme",
     blurb: "ThePrint, carrying a PTI report from Lucknow, says Samajwadi Party president Akhilesh Yadav has called Uttar Pradesh's CM-Kamal scheme a conspiracy to burden women with debt. He claims it is built on the voter list, and says women in Maharashtra faced demands for FIRs and women in Madhya Pradesh were dropped from lists, and that Bihar women did not get even a first instalment; the report does not verify these claims. Chief Minister Yogi Adityanath launched the portal on 14 December: Rs 20,000 in two payments, plus collateral-free, interest-free loans of up to Rs 10 lakh. Yadav also promised Rs 40,000 to women if the SP wins in 2027. The report carries no response from the BJP or the state government.",
     source: "ThePrint",
