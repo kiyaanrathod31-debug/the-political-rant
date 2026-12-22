@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
+    blurb: "LiveLaw reports that a Madurai Bench of the Madras High Court (Justices GR Swaminathan and MD Sumathi) quashed ten entries in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016, which gave Backward Class or Most Backward Class status to several Christian communities and converts, in G Kodeeswaran v State of Tamil Nadu. The court held the inclusions were not backed by quantifiable data and did not meet the tests under Article 16(4). Appointments already made are not disturbed, but appointees can no longer claim backward-class status under the State list, and the TNPSC has been told to issue a corrigendum. The report carries no reaction from the state government or political parties, and it does not say whether an appeal has been filed.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "madras-hc-christian-quota"
+  },
+  {
+    headline: "Madras HC strikes down reservation for several Christian communities in Tamil Nadu's BC and MBC lists, says inclusion lacked quantifiable data",
+    blurb: "OpIndia's report on the 22 December ruling adds details of the court's reasoning: it says the bench rejected the state's argument that the entries were shielded by the Ninth Schedule, held that a survey must come before inclusion rather than after, and noted that some communities were added before the Ambasankar Commission reported. It also says the court rejected the argument that judicial review should be limited. The outlet frames the order as a correction of executive inclusions made without data and gives the state's defence only briefly. Existing appointments are protected, according to the report.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/madras-hc-strikes-down-reservation-for-several-christian-communities-in-tamil-nadus-bc-and-mbc-lists-says-inclusion-lacked-quantifiable-data/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-22",
+    topic: "madras-hc-christian-quota"
+  },
+  {
     headline: "Parliament logjam ends as government agrees to discuss tribal issues",
     blurb: "Deccan Herald reports that after two rounds of talks with opposition floor leaders on 22 December, the government agreed to a discussion on tribal issues, with the Lok Sabha to take it up on 28 December and the Rajya Sabha on 29 December, according to government sources. It says the Samajwadi Party, which wanted a debate on the Special Intensive Revision (SIR) on Monday, agreed to the tribal-rights discussion on Tuesday, and that opposition leaders say the government now wants SIR taken up later, possibly in the Budget Session. A senior minister is quoted, unnamed, as saying Congress is not entirely wrong to ask for the discussion. This supersedes the earlier reported offer to split SIR and tribal issues between the Houses.",
     source: "Deccan Herald",
