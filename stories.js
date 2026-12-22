@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Karnataka assembly adopts resolution rejecting recent constitutional amendment",
+    blurb: "Deccan Herald reports that the Karnataka Assembly adopted a resolution on 22 December rejecting the constitutional amendments passed through the Constitution (132nd Amendment) Bill, 2026, amid din, and then adjourned sine die. Chief Minister D K Shivakumar moved it; the text backs women's reservation under the 106th Amendment but says delimitation should not be linked to it. Leader of Opposition R Ashoka (BJP) argued a state cannot reject a central law already in force, and BJP MLAs tore the resolution. The paper says the Legislative Council adopted it too; the report does not describe any legal effect and gives no vote count.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/karnataka-assembly-adopts-resolution-rejecting-recent-constitutional-amendment-4263541",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "karnataka-special-session"
+  },
+  {
     headline: "Delhi Assembly suspends Atishi, five other AAP MLAs for remainder of Winter Session",
     blurb: "ThePrint reports that the Delhi Assembly suspended Leader of Opposition Atishi and five other AAP MLAs (Punardeep Singh Sahni, Kuldeep Kumar, Zubair Ahmad, Somdatt and Sanjeev Jha) for the rest of the Winter Session. Per the report, the action came under Rule 277 on a resolution moved by Parliamentary Affairs Minister Parvesh Sahib Singh and passed by voice vote. Speaker Vijender Gupta said the members had disrupted proceedings, and that Atishi must apologise or explain her alleged remarks on respect for the Sikh Gurus in the next session. The report carries no AAP response, and the text and date line differ on whether the sitting was Monday or Tuesday.",
     source: "ThePrint",
@@ -123,6 +133,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "karnataka-special-session"
+  },
+  {
+    headline: "2020 Delhi Riots: Court Grants 4 Days' Interim Bail To Umar Khalid To Meet Ailing Mother",
+    blurb: "Outlook reports that a Delhi court (Additional Sessions Judge Sameer Bajpai) on 19 December granted Umar Khalid four days' interim bail, 22 to 26 December, ahead of his mother's scheduled coronary angiogram on 23 December. Delhi Police opposed the longer period sought. Khalid, arrested in September 2020 in the UAPA 'larger conspiracy' case over the February 2020 Delhi riots, remains in custody otherwise; his regular bail pleas have been rejected so far and a challenge is pending in the Supreme Court. The page is inconsistent on how many days he had sought, and a detailed order was awaited.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/2020-delhi-riots-court-grants-4-days-interim-bail-to-umar-khalid-to-meet-ailing-mother",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "delhi-riots-bail"
   },
   {
     headline: "Maharashtra legislature’s winter session concludes; Budget sitting from March 1",
