@@ -45,6 +45,16 @@ const STORIES = [
     topic: "parliament-winter-session"
   },
   {
+    headline: "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
+    blurb: "The Prime Minister's Office release on the Press Information Bureau site says PM Narendra Modi took part in the Nari Samman Karyakram in Varanasi on 22 December and that the Uttar Pradesh government launched the CM Kamal Yojana there, with the PM releasing the first instalment of Rs 10,000. Each beneficiary is set to receive Rs 20,000 in total, and nearly three crore women are expected to benefit, per the release. The release quotes Modi saying 33 per cent of seats in the Lok Sabha and state assemblies will be reserved for women from 2029. It is a government release, so it carries the government's account only; the Samajwadi Party's earlier criticism of the scheme is covered in the other report on this event.",
+    source: "PIB",
+    url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353371&reg=48&lang=2",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-22",
+    topic: "up-cm-kamal"
+  },
+  {
     headline: "'Courts running Tamil Nadu': DMK chief M K Stalin launches broadside against TVK govt",
     blurb: "Deccan Herald reports that at a Christmas event in Chennai on 20 December, DMK president M K Stalin attacked Chief Minister C Joseph Vijay's seven-month-old TVK government, saying it came to power on a false image of change and that the courts are now effectively running it. He alleged that rules were bent to secure a no-objection certificate and CMDA approval for Vijay's Porur land; the report says TVK ministers deny any violation and that the DMK has asked the vigilance directorate to probe the NOC. Stalin also cited Madras High Court bail for a TVK MLA, falling GST revenue and the timing of Mettur dam water release; the report carries no government reply to those points.",
     source: "Deccan Herald",
@@ -103,6 +113,56 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-20",
     topic: "parliament-winter-session"
+  },
+  {
+    headline: "Food crunch in Lakshadweep sparks hartal, dhow owners plan court battle",
+    blurb: "Onmanorama reports that restrictions on cargo movement to Lakshadweep have left supply vessels stranded at Beypore and Mangaluru, and dhow owners plan to move the High Court. It says new rules barring private construction material made dhow runs commercially unviable, and a hartal was called on Androth island by the People's United Front. A Beypore port officer says several dhows have waited over ten days and about seven were allowed to sail in the past week; a union leader says cargo handling has almost stopped. The administration says the regulation is meant to ensure security and orderly cargo movement, that essential commodities are not restricted, and that 18 vessels were permitted to sail in three days from 15 December.",
+    source: "Onmanorama",
+    url: "https://www.onmanorama.com/news/kerala/2026/12/20/food-crunch-in-lakshadweep-sparks-hartal-dhow-owners-plan-court-battle.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "lakshadweep-cargo"
+  },
+  {
+    headline: "Pinarayi Vijayan seeks withdrawal of restrictions on cargo movement by Lakshadweep admn",
+    blurb: "ThePrint, carrying a PTI report, says Kerala Leader of Opposition Pinarayi Vijayan has asked for the Lakshadweep administration's cargo restrictions and a 90-day prohibitory order on Androth to be lifted, and for the Centre to step in. He alleges the administration has interfered with islanders' food habits, culture and land rights since 2021, that goods are spoiling and prices rising, and that about 20,000 cargo-dependent jobs are at risk; these are his claims, not findings. CPI(M) MLA P A Muhammad Riyas urged Chief Minister V D Satheesan to intervene, saying large volumes of goods are stuck at Beypore. The report says the administration cited town and country planning regulations for the curbs.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/pinarayi-vijayan-seeks-withdrawal-of-restrictions-on-cargo-movement-by-lakshadweep-admn/3131431/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "lakshadweep-cargo"
+  },
+  {
+    headline: "Cong seeks Yogi's resignation over Mahakumbh deaths, alleges cover-up",
+    blurb: "National Herald reports that UP Congress spokesperson Surendra Singh Rajput demanded Chief Minister Yogi Adityanath's resignation at a press conference on 19 December, a day after a commission report on the 29 January 2025 Mahakumbh stampede was tabled in the Assembly. Rajput alleges the government concealed the true toll and says the report's location-wise figures (15, six, five and ten deaths at other spots) show more deaths than the official 37; he also cites a BBC report on compensation and alleges some families signed false accounts. The paper says the report confirmed 37 deaths, blamed a sudden convergence of pilgrims and ruled out conspiracy or terrorism. The page carries no response from the state government or the BJP.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/cong-seeks-yogis-resignation-over-mahakumbh-deaths-alleges-cover-up",
+    category: "states",
+    lean: "left",
+    date: "2026-12-19",
+    topic: "mahakumbh-report"
+  },
+  {
+    headline: "Cong seeks Adityanath's resignation over Mahakumbh deaths, alleges cover-up",
+    blurb: "ThePrint, carrying a PTI report, describes the 235-page commission report tabled in the UP Assembly on 18 December: it confirms 37 deaths (30 at Sangam Nose, seven elsewhere), notes shortcomings in administrative oversight while praising coordination among departments, and recommends restricting sitting and belongings within 500 metres of the Sangam ghats and appointing a full-time mela officer. It then reports Congress's demand for the Chief Minister's resignation, which rests on Congress's own reading of the figures. The report carries no reaction from the state government or the BJP.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/cong-seeks-adityanaths-resignation-over-mahakumbh-deaths-alleges-cover-up/3131357/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "mahakumbh-report"
+  },
+  {
+    headline: "Maratha quota: Jarange launches fresh hunger strike, vows to continue till demands are met",
+    blurb: "ThePrint, carrying a PTI report, says activist Manoj Jarange began a fresh hunger strike at Patoda in Beed district on 19 December after leaving his village in Jalna. His demands include withdrawal of cases against Maratha protesters, clarity on Kunbi certificates tied to 58 lakh records, recognition of the Bombay and Hyderabad Gazettes, and compensation for families of those who died in the agitation. He says the state has stalled certificates, government resolutions and case withdrawals despite ministers' assurances in September, and that the three-month window has ended. The report carries no statement from the Maharashtra government.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/maratha-quota-jarange-launches-fresh-hunger-strike-vows-to-continue-till-demands-are-met/3131121/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "jarange-maratha-quota"
   },
   {
     headline: "Mekedatu project: Wildlife panel clears survey for Karnataka reservoir",
