@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Delhi Assembly suspends Atishi, five other AAP MLAs for remainder of Winter Session",
+    blurb: "ThePrint reports that the Delhi Assembly suspended Leader of Opposition Atishi and five other AAP MLAs (Punardeep Singh Sahni, Kuldeep Kumar, Zubair Ahmad, Somdatt and Sanjeev Jha) for the rest of the Winter Session. Per the report, the action came under Rule 277 on a resolution moved by Parliamentary Affairs Minister Parvesh Sahib Singh and passed by voice vote. Speaker Vijender Gupta said the members had disrupted proceedings, and that Atishi must apologise or explain her alleged remarks on respect for the Sikh Gurus in the next session. The report carries no AAP response, and the text and date line differ on whether the sitting was Monday or Tuesday.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/delhi-assembly-suspends-atishi-five-other-aap-mlas-for-remainder-of-winter-session/3133420/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "delhi-winter-session"
+  },
+  {
+    headline: "153 militants of KCP factions surrender in Manipur, lay down 122 firearms",
+    blurb: "Business Standard, carrying a PTI report, says 153 cadres of three Kangleipak Communist Party factions surrendered at a homecoming ceremony in Imphal on 22 December: 95 from KCP (Nongdrenkhomba) with 79 firearms, 16 from KCP (Ibungo Ngangom) with 20, and 42 from KCP (Ningtamba) with 23. An unnamed police officer is quoted saying they returned to the mainstream. The report carries no statement from the state government and no reaction from other groups.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/india-news/153-militants-of-kcp-factions-surrender-in-manipur-lay-down-122-firearms-126122200258_1.html",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "manipur-kcp-surrender"
+  },
+  {
     headline: "Govt Offers To Discuss SIR In Lok Sabha, Tribal Issue In Rajya Sabha After Protests; Ball In Congress' Court",
     blurb: "The Daily Jagran reports that after the stormy first day (21 December), Parliamentary Affairs Minister Kiren Rijiju reportedly contacted the Opposition that evening and proposed splitting the two demands between the Houses: SIR in the Lok Sabha, and tribal unrest in Chhattisgarh and elsewhere in the Rajya Sabha. The report says the offer came after the demand was raised at the Business Advisory Committee, where Congress chief whip Kodikunnil Suresh said the party had asked for discussion on both. It carries no formal Congress reply to the proposal, so whether the Opposition accepts is yet to be known.",
     source: "The Daily Jagran",
