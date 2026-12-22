@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "Parliament logjam ends as government agrees to discuss tribal issues",
+    blurb: "Deccan Herald reports that after two rounds of talks with opposition floor leaders on 22 December, the government agreed to a discussion on tribal issues, with the Lok Sabha to take it up on 28 December and the Rajya Sabha on 29 December, according to government sources. It says the Samajwadi Party, which wanted a debate on the Special Intensive Revision (SIR) on Monday, agreed to the tribal-rights discussion on Tuesday, and that opposition leaders say the government now wants SIR taken up later, possibly in the Budget Session. A senior minister is quoted, unnamed, as saying Congress is not entirely wrong to ask for the discussion. This supersedes the earlier reported offer to split SIR and tribal issues between the Houses.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/parliament-logjam-ends-as-government-agrees-to-discuss-tribal-issues-4264304",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "No need to discuss delimitation in Telangana Assembly, says Revanth Reddy",
+    blurb: "Telangana Today reports that Chief Minister A Revanth Reddy, asked on 22 December on the Assembly premises whether the state would bring a resolution on delimitation, said the Bill had already been passed in Parliament and notified in the gazette, so there was no need for discussion in the House. The paper notes that Congress-ruled Karnataka and Kerala have passed Assembly resolutions on the delimitation process and that a similar resolution had been expected in Telangana. It carries no reaction from the BRS or the BJP.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/no-need-for-delimitation-debate-cm",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "delimitation"
+  },
+  {
+    headline: "Jharkhand Assembly witnesses repeated disruptions, passes several bills",
+    blurb: "UNI reports from Ranchi that on the fourth day of the winter session (22 December) proceedings were adjourned several times amid protests by treasury and opposition members, yet the House passed several government bills. It says the House also took up delimitation, which had a two-hour special discussion scheduled that day, and the detention of BJP Mahila Morcha workers. The part of the report available does not say what was said in the delimitation discussion or whether any resolution or vote followed, so the outcome is yet to be confirmed.",
+    source: "UNI",
+    url: "https://www.uniindia.com/east-india/politics-jharkhand-assembly-winter-session-22ca57/286496",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "delimitation"
+  },
+  {
+    headline: "Lok Sabha Adjourned Amid Opposition Protests Over Lakshadweep Issues",
+    blurb: "Asianet Newsable reports that the Lok Sabha was adjourned until 2 pm on 22 December amid continuous sloganeering by Opposition members, after government and Opposition leaders met at 10:30 am to try to break the deadlock. It says Congress MP Priyanka Gandhi Vadra joined Kerala UDF MPs, and Lakshadweep MP M Hamdullah Sayeed also protested, demanding essential commodities for the islands and objecting to restrictions on cargo movement. Sayeed said he also wanted to raise the imposition of central rule on Lakshadweep; the report does not give the administration's response.",
+    source: "Asianet Newsable",
+    url: "https://newsable.asianetnews.com/india/lok-sabha-adjourned-amid-opposition-protests-over-lakshadweep-issues-articleshow-6wzoa8x",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "lakshadweep-cargo"
+  },
+  {
     headline: "Karnataka assembly adopts resolution rejecting recent constitutional amendment",
     blurb: "Deccan Herald reports that the Karnataka Assembly adopted a resolution on 22 December rejecting the constitutional amendments passed through the Constitution (132nd Amendment) Bill, 2026, amid din, and then adjourned sine die. Chief Minister D K Shivakumar moved it; the text backs women's reservation under the 106th Amendment but says delimitation should not be linked to it. Leader of Opposition R Ashoka (BJP) argued a state cannot reject a central law already in force, and BJP MLAs tore the resolution. The paper says the Legislative Council adopted it too; the report does not describe any legal effect and gives no vote count.",
     source: "Deccan Herald",
@@ -33,16 +73,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-22",
     topic: "manipur-kcp-surrender"
-  },
-  {
-    headline: "Govt Offers To Discuss SIR In Lok Sabha, Tribal Issue In Rajya Sabha After Protests; Ball In Congress' Court",
-    blurb: "The Daily Jagran reports that after the stormy first day (21 December), Parliamentary Affairs Minister Kiren Rijiju reportedly contacted the Opposition that evening and proposed splitting the two demands between the Houses: SIR in the Lok Sabha, and tribal unrest in Chhattisgarh and elsewhere in the Rajya Sabha. The report says the offer came after the demand was raised at the Business Advisory Committee, where Congress chief whip Kodikunnil Suresh said the party had asked for discussion on both. It carries no formal Congress reply to the proposal, so whether the Opposition accepts is yet to be known.",
-    source: "The Daily Jagran",
-    url: "https://www.thedailyjagran.com/india/news/parliament-winter-session-day-2-govt-offers-sir-discussion-in-lok-sabha-tribal-issue-in-rajya-sabha-awaits-congress-response-10340824",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "parliament-winter-session"
   },
   {
     headline: "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
