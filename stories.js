@@ -1,6 +1,6 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 21 December 2026
+// Last updated: 22 December 2026
 // ============================================================
 
 const STORIES = [
@@ -234,6 +234,16 @@ const STORIES = [
     category: "national",
     lean: "center",
     date: "2026-12-19",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "Kiren Rijiju Calls All-Party Meeting on December 20 Ahead of Parliament's Winter Session",
+    blurb: "Republic World carries an ANI report saying the Winter Session will run from 21 to 30 December after President Droupadi Murmu approved summoning both Houses, and that Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December to seek cooperation for smooth functioning. The report lists six Bills the Rajya Sabha is likely to take up: an amendment extending the Delhi laws (special provisions) Act to December 2030, a National Anti-Doping amendment, the Banking Corporate Governance Reforms Bill and three GST amendment Bills. Congress MP K C Venugopal is quoted as saying \"Let us have a discussion\", and MP Pramod Tiwari as saying delimitation and the Asansol situation are among the issues. Rijiju said the Christmas holiday would be considered in scheduling.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/kiren-rijiju-calls-all-party-meeting-on-december-20-ahead-of-parliament-s-winter-session-2026-12-18-143579",
+    category: "national",
+    lean: "right",
+    date: "2026-12-18",
     topic: "parliament-winter-session"
   },
   {
