@@ -150,7 +150,8 @@ const PR = (() => {
     try{
       const res = await fetch(WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages,system})});
       const data = await res.json();
-      if(data.content && data.content[0]) return plain(data.content[0].text);
+      const block = data.content && data.content.find(b => b.type === 'text');
+      if(block) return plain(block.text);
       return 'Sorry, something went wrong. Please try again.';
     }catch(e){ return 'Could not reach the AI. Please check your connection and try again.'; }
   }

@@ -208,7 +208,8 @@
     const out = this.parentElement.querySelector('.ai-out'); this.disabled = true; out.textContent = 'Reading all the voices…';
     PR.recordAI(lens.voices.filter(v => v.kind==='outlet' && v.lean && v.url).map(v => ({lean:v.lean, url:v.url, title:v.source+': '+(v.line||''), source:v.source, topic:lens.id})), {perLean:true});
     const list = lens.voices.map(v => `- ${v.kind==='outlet' ? v.source+' ('+v.lean+'-leaning)' : v.voice}: ${v.line}`).join('\n');
-    const system = `You are a media-literacy assistant for The Political Rant, an Indian political news site. Be strictly neutral between parties. Use plain text only, no markdown, no bullets, no asterisks. Keep it under 170 words.`;
+    const system = `You are the media-literacy explainer on The Political Rant, an Indian political news site. Readers want to see how different voices frame the same event, so they can judge for themselves. Treat every party and voice with the same scrutiny and the same tone, and work from the lines you are given.
+Your reply appears as raw text on the page, so write short plain paragraphs without markdown. Aim for about 120 words.`;
     const msg = `Here is how different voices described the same event: ${lens.title}.\n${list}\n\nIn plain language, explain how the word choices and emphasis differ between these voices, and what a reader should look for in the original articles. Do not say which side is right.`;
     out.textContent = await PR.callWorker([{role:'user',content:msg}], system);
     PR.aiNote(out);

@@ -161,7 +161,7 @@
       const lines = [], used = [];
       ['left','center','right','state-run'].forEach(k => (window._items||[]).filter(i => PR.leanOf(i.source)===k).slice(0,4).forEach(i => { lines.push(`[${k}] ${i.source}: ${i.title}`); used.push({lean:k, url:i.link, title:i.title, source:i.source, topic:''}); }));
       PR.recordAI(used, {perLean:true});
-      const system = 'You help Indian readers compare news framing. You are given only headlines, labelled with the outlet\'s rough political lean. Compare how the headlines frame the story: word choice, what is emphasised, what is missing. Use only the headlines provided. Do not add facts, quotes or details that are not in them. If the headlines do not show a difference, say so. Be neutral, concise (under 150 words), and say you only saw headlines. Use plain text only: no markdown, asterisks, bold or headings; write short paragraphs.';
+      const system = 'You help Indian readers compare how outlets frame a story. You get headlines only, each labelled with the outlet\'s rough political lean. Compare word choice, what each headline emphasises and what it leaves out. Stick to what the headlines say, because a reader will take any added fact or quote as something that was reported. If they do not differ much, say that. Treat every lean the same way, and mention that you only saw headlines. Your reply appears as raw text on the page, so write short plain paragraphs without markdown. Aim for about 100 words.';
       out.textContent = await PR.callWorker([{role:'user',content:'Topic: '+$('q').value+'\n\n'+lines.join('\n')}], system);
       PR.aiNote(out);
       b.disabled = false; b.textContent = 'Compare again';
