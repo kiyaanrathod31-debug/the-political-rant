@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Govt Offers To Discuss SIR In Lok Sabha, Tribal Issue In Rajya Sabha After Protests; Ball In Congress' Court",
+    blurb: "The Daily Jagran reports that after the stormy first day (21 December), Parliamentary Affairs Minister Kiren Rijiju reportedly contacted the Opposition that evening and proposed splitting the two demands between the Houses: SIR in the Lok Sabha, and tribal unrest in Chhattisgarh and elsewhere in the Rajya Sabha. The report says the offer came after the demand was raised at the Business Advisory Committee, where Congress chief whip Kodikunnil Suresh said the party had asked for discussion on both. It carries no formal Congress reply to the proposal, so whether the Opposition accepts is yet to be known.",
+    source: "The Daily Jagran",
+    url: "https://www.thedailyjagran.com/india/news/parliament-winter-session-day-2-govt-offers-sir-discussion-in-lok-sabha-tribal-issue-in-rajya-sabha-awaits-congress-response-10340824",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "'Courts running Tamil Nadu': DMK chief M K Stalin launches broadside against TVK govt",
+    blurb: "Deccan Herald reports that at a Christmas event in Chennai on 20 December, DMK president M K Stalin attacked Chief Minister C Joseph Vijay's seven-month-old TVK government, saying it came to power on a false image of change and that the courts are now effectively running it. He alleged that rules were bent to secure a no-objection certificate and CMDA approval for Vijay's Porur land; the report says TVK ministers deny any violation and that the DMK has asked the vigilance directorate to probe the NOC. Stalin also cited Madras High Court bail for a TVK MLA, falling GST revenue and the timing of Mettur dam water release; the report carries no government reply to those points.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/tamil-nadu/courts-running-tamil-nadu-dmk-chief-m-k-stalin-launches-broadside-against-tvk-govt-4261877",
+    category: "states",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "stalin-tvk-attack"
+  },
+  {
+    headline: "UDF approves Excise Policy: 'Dry Day' will stay, 'diet liquor' will not be sold in bakeries and there'll be no more 3-star bars",
+    blurb: "Onmanorama reports that Kerala's UDF coalition approved a revised excise policy after dropping earlier ideas of scrapping the monthly dry day and selling low-alcohol drinks through bakeries and malls. Per the report there will be no new BEVCO outlets (289 now), three-star bar licences are capped with future bar licences limited to four- and five-star hotels, and new beer and wine parlours are allowed in areas notified by the Tourism Department. Renewal of the remaining three-star bar licences was left to the Cabinet, which meets online on 22 December. The report notes tourism-sector objection to a Rs 50,000 dry-day exemption fee and carries no reaction from parties outside the UDF.",
+    source: "Onmanorama",
+    url: "https://www.onmanorama.com/news/kerala/2026/12/21/udf-approves-revised-excise-policy.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "kerala-excise-policy"
+  },
+  {
     headline: "Winter Session Off to Stormy Start as Opposition Demands Discussion on Chhattisgarh Tribal Rights, SIR",
     blurb: "The Wire reports that on day one Rahul Gandhi, as Leader of the Opposition, gave notice of an adjournment motion on what it describes as the erosion of Adivasi rights over land, forests and self-governance, and that Opposition MPs raised slogans in the Lok Sabha. In the Rajya Sabha, the report says Mallikarjun Kharge was not allowed to raise the issue under Rule 267 and the Opposition walked out; Leader of the House J P Nadda is quoted as saying the Leader of Opposition would not be allowed to speak unless the Opposition listened, and Kharge accused Chairman C P Radhakrishnan of blocking a discussion. New in this report: Finance Minister Nirmala Sitharaman introduced three GST amendment Bills in the Lok Sabha, and the Business Advisory Committee had not yet set time for debates on SIR or the Asansol mine blast, per the report.",
     source: "The Wire",
@@ -225,16 +255,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-18",
     topic: "delhi-winter-session"
-  },
-  {
-    headline: "Rahul Gandhi, Kharge write to PM, seek debate on tribal rights, SIR during ‘short’ Winter Session",
-    blurb: "The Tribune reports that Congress president Mallikarjun Kharge and Lok Sabha Leader of Opposition Rahul Gandhi have written to Prime Minister Narendra Modi asking for parliamentary debates on tribal rights and on the Special Intensive Revision of electoral rolls. The letter says tribal communities face an assault on land, forest and water rights, and alleges \"massive disenfranchisement\" of voters through SIR. It describes the 21 to 30 December session, with seven sittings, as the shortest separate Winter Session in Parliament's history. Kharge said the Home Minister had indicated the government was ready for detailed deliberation on SIR. The report carries no government response yet.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/rahul-gandhi-kharge-write-to-pm-seek-debate-on-tribal-rights-sir-during-short-winter-session/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "parliament-winter-session"
   },
   {
     headline: "Kiren Rijiju Calls All-Party Meeting on December 20 Ahead of Parliament's Winter Session",
@@ -1485,375 +1505,5 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-15",
     topic: "g20-miami"
-  },
-  {
-    headline: "AAP Loses Ninth MLA In Six Weeks As Dalbir Singh Tong Joins SAD Ahead Of Punjab Polls",
-    blurb: "Outlook reports that the Baba Bakala MLA, who was denied an AAP ticket last month, joined the Akali Dal on 14 December. It counts him as the ninth legislator to leave AAP in about six weeks, with others having gone to the BJP or SAD.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/elections/punjab-assembly-elections-2027-aap-mla-dalbir-singh-tong-joins-sad-ninth-mla-defection",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "punjab-aap-exits"
-  },
-  {
-    headline: "Assam Cabinet Clears Farm Loan Settlement Scheme, Over 3.5 lakh Farmers Set To Benefit",
-    blurb: "Deccan Chronicle reports that farmers with Kisan Credit Card dues of up to ₹1 lakh could settle by paying 20%, with the state and banks each covering 40%. About 3.5 lakh farmers are expected to benefit; a detailed notification is still awaited.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/news/politics/assam-cabinet-clears-farm-loan-settlement-scheme-over-35-lakh-farmers-set-to-benefit-2013781",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "assam-kcc-settlement"
-  },
-  {
-    headline: "'Stop delaying Bengaluru civic polls': Supreme Court seeks undertaking from Karnataka SEC to conduct polls by February",
-    blurb: "The Supreme Court set February 15, 2027 as the outer limit for elections to Bengaluru's five city corporations and asked the State Election Commission to file a schedule by December 16, Deccan Herald reports. The commission had sought more time, citing problems with electoral rolls after the SIR exercise.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/bengaluru/stop-delaying-bengaluru-civic-polls-supreme-court-seeks-undertaking-from-karnataka-sec-to-conduct-polls-by-february-4253468",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "bengaluru-civic-polls"
-  },
-  {
-    headline: "Supreme Court seeks to regulate acid sales like those of guns and controlled drugs",
-    blurb: "A bench led by the Chief Justice proposed that acid sales be taken out of private hands or licensed and recorded, much like arms and restricted drugs, Deccan Herald reports. These were suggestions rather than a binding order on sales; the Centre said it would file an affidavit next week on its measures.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/supreme-court-seeks-to-regulate-acid-sales-like-those-of-guns-and-controlled-drugs-4254155",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "acid-sales"
-  },
-  {
-    headline: "'Useless People, Reeks Of Corruption' : Supreme Court Slams TN Pollution Control Board Over Failure To Regulate Tanneries",
-    blurb: "The Supreme Court ordered the state pollution board to issue closure notices to 198 tanneries in Vellore district until they meet environmental norms, after a report that the Palar river is still polluted, LiveLaw reports. The headline quotes the bench's remarks at the hearing, which are not a finding of corruption against anyone.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/useless-people-reeks-of-corruption-supreme-court-slams-tn-pollution-control-board-over-failure-to-regulate-tanneries-562528",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "tn-tanneries"
-  },
-  {
-    headline: "Census 2027 : Supreme Court Seeks Centre's Response On Plea Seeking Drop-Down Menu For OBC Enumeration",
-    blurb: "The court issued notice, returnable in four weeks, on a petition asking that census enumerators get a list of recognised OBCs to choose from, as they do for Scheduled Castes and Scheduled Tribes, LiveLaw reports.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/census-2027-supreme-court-seeks-centres-response-on-plea-seeking-drop-down-menu-for-obc-enumeration-562524",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "census-obc"
-  },
-  {
-    headline: "Delhi Congress seeks end to construction ban, Rs 10,000 aid for workers hit by restrictions",
-    blurb: "Delhi's Congress unit wants the construction ban under the Winter Action Plan lifted and financial help for affected workers. The Tribune reports the notified restriction runs until January 20, 2027.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/delhi/delhi-congress-seeks-end-to-construction-ban-10000-aid-for-workers-hit-by-restrictions",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "delhi-construction-ban"
-  },
-  {
-    headline: "Rajasthan passes Uniform Civil Code bill",
-    blurb: "The Assembly passed the bill on December 14, Scroll reports. It bans polygamy, requires registration of marriages, divorces and live-in relationships, and gives sons and daughters equal property rights. Scheduled Tribes and communities with constitutionally protected customs are left out.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097740/rajasthan-passes-uniform-civil-code-bill",
-    category: "states",
-    lean: "left",
-    date: "2026-12-14",
-    topic: "rajasthan-ucc"
-  },
-  {
-    headline: "Rajasthan passes Uniform Civil Code Bill, 2026: CM Bhajanlal Sharma pushes one law for all as UCC momentum gathers pace",
-    blurb: "Organiser reports that Chief Minister Bhajanlal Sharma welcomed the passage and credited Prime Minister Modi's leadership. It counts Rajasthan as the fifth state with such legislation, after Gujarat, Assam and Madhya Pradesh among others, and notes West Bengal has opened a public consultation on a proposed code.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/14/432538/bharat/rajasthan/rajasthan-passes-uniform-civil-code-bill-2026-cm-bhajanlal-sharma-pushes-one-law-for-all-as-ucc-momentum-gathers-pace/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-14",
-    topic: "rajasthan-ucc"
-  },
-  {
-    headline: "Rajasthan Assembly Clears UCC Bill Amid Opposition Protest; Here's What The Legislation Proposes",
-    blurb: "The bill passed with Congress absent after its walkout, ETV Bharat reports. Congress said it was rushed without enough consultation and intrudes on personal freedom, questioning the penalties, compulsory live-in registration and the tribal exemption. Some Independent MLAs also raised concerns.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/state/rajasthan-assembly-clears-ucc-bill-amid-opposition-protest-heres-what-the-legislation-proposes-enn26121403315",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "rajasthan-ucc"
-  },
-  {
-    headline: "EC gives both TMC factions 14 days each to exchange documents in party name, symbol dispute",
-    blurb: "At the December 14 hearing, the rebel faction was given 14 days to share its documents and the Mamata Banerjee-led side another 14 to reply, PTI reports via ThePrint. The rebels alleged forged signatures on affidavits; Trinamool sources rejected the allegations. The claims to the party's name and symbol remain undecided.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/ec-gives-both-tmc-factions-14-days-each-to-exchange-documents-in-party-name-symbol-dispute/3126476/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "tmc-symbol"
-  },
-  {
-    headline: "Vijay’s Norway trip gets frosty reception at home as TN Oppn demands answers on public spending, deals",
-    blurb: "Leader of the Opposition Udhayanidhi Stalin asked why details of the Chief Minister's five-day visit had not been disclosed, and a state BJP leader said it achieved nothing, ThePrint reports. Official sources said talks covered renewable energy, maritime industries and waste management.",
-    source: "ThePrint",
-    url: "https://theprint.in/politics/vijays-norway-trip-gets-frosty-reception-at-home-as-tn-oppn-demands-answers-on-public-spending-deals/3126148/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "vijay-norway"
-  },
-  {
-    headline: "Congress steps up campaign against delimitation; to launch nationwide stir",
-    blurb: "Congress announced a task force to track how the Delimitation Act is implemented and press conferences in 56 cities, National Herald reports. Jairam Ramesh alleged the coming Delimitation Commission would be a \"rubber-stamp\" body; the party argues the exercise should have followed the 2031 Census.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/congress-nationwide-campaign-against-delimitation-act",
-    category: "national",
-    lean: "left",
-    date: "2026-12-14",
-    topic: "delimitation"
-  },
-  {
-    headline: "Shah, Yogi set the tone for UP assembly polls; target Congress-SP over appeasement politics, delimitation",
-    blurb: "Opening a two-day election-strategy visit, Home Minister Amit Shah told a rally in Agra that \"Jinnah will never again be glorified in Uttar Pradesh\" and accused the Congress and SP of opposing the delimitation amendment, The Week reports. Chief Minister Yogi Adityanath also addressed BJP events.",
-    source: "The Week",
-    url: "https://www.theweek.in/news/india/2026/12/14/shah-yogi-set-the-tone-for-up-assembly-polls-target-congress-sp-over-appeasement-politics-delimitation.html",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "jinnah-remark"
-  },
-  {
-    headline: "Take down websites hosting materials on suicide methods, SC orders Centre",
-    blurb: "The Supreme Court asked the Centre to ensure that five websites allegedly facilitating discussions on suicide methods are taken down within two days, The Tribune reports. The matter arose from concerns raised by a national task force on student suicides.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/take-down-websites-hosting-materials-on-suicide-methods-sc-orders-centre/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "suicide-websites"
-  },
-  {
-    headline: "Haryana: All 16 Nipah test reports negative in Sirsa; one patient's report awaited",
-    blurb: "Sirsa's Chief Medical Officer said all 16 samples sent to the National Institute of Virology tested negative for Nipah, according to an ANI report carried by WebIndia123. A post-mortem report for one person who died is still pending.",
-    source: "WebIndia123",
-    url: "https://news.webindia123.com/news/Articles/Health/20261214/4532505.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "nipah"
-  },
-  {
-    headline: "Rupee closes at 9-month high, emerges as best-performing Asian currency",
-    blurb: "The rupee closed at 92.19 to the dollar, its strongest since March, Business Standard reports. Analysts it cites credit softer commodity prices, expected dollar inflows and the RBI's recent rate hike, though the record November trade deficit trimmed the day's gains.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/finance/news/rupee-closes-at-9-month-high-emerges-as-best-performing-asian-currency-126121401211_1.html",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "rupee"
-  },
-  {
-    headline: "India's retail inflation at 6.17%, breaches RBI’s upper limit for second straight month in November",
-    blurb: "Official data put November retail inflation at 6.17%, above the Reserve Bank's 6% upper tolerance limit for a second month, The Tribune reports, carrying ANI. Rural inflation, at 6.74%, ran well ahead of urban inflation at 5.46%.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/business/indias-retail-inflation-at-6-17-breaches-rbis-upper-limit-for-second-straight-month-in-november",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "cpi-inflation"
-  },
-  {
-    headline: "India's retail inflation rises to 6.17% in November, food inflation at 9.04%",
-    blurb: "Food inflation edged up to 9.04% from 8.94% in October, DD News reports from Statistics Ministry data. Onion prices were up about 118% on a year earlier, garlic about 66% and sugar about 33%, while tomatoes and potatoes were cheaper.",
-    source: "DD News",
-    url: "https://ddnews.gov.in/en/indias-retail-inflation-rises-to-6-17-in-november-food-inflation-at-9-04/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-14",
-    topic: "cpi-inflation"
-  },
-  {
-    headline: "India's exports up 11 percent to USD 42.08 billion in November",
-    blurb: "Goods exports rose 11.2% from a year earlier, but imports jumped 45.64% to $91.71 billion, widening the trade deficit to $49.63 billion, DD News reports. The Commerce Secretary attributed the import rise to more crude oil, gold and electronics.",
-    source: "DD News",
-    url: "https://ddnews.gov.in/en/indias-exports-up-11-percent-to-usd-42-08-billion-in-november/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-14",
-    topic: "trade-deficit"
-  },
-  {
-    headline: "'Show restraint, maturity': Calcutta HC tells Abhishek Banerjee over judiciary remarks",
-    blurb: "Hearing a suo motu contempt case over the Trinamool MP's alleged derogatory remarks about the judiciary, a bench led by Chief Justice Ravindra V Ghuge asked him to show restraint, The Tribune reports, carrying PTI. It will examine material submitted by the state government; the next hearing is on January 18.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/show-restraint-maturity-calcutta-hc-tells-abhishek-banerjee-over-judiciary-remarks/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "abhishek-contempt"
-  },
-  {
-    headline: "Calcutta HC asks Abhishek Banerjee to show restraint in remarks on judiciary",
-    blurb: "National Herald reports that the bench asked how Banerjee could criticise the court while seeking relief from it. His lawyers said he had not received the show-cause notice and that the exact remarks should be heard before contempt proceedings go further.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/calcutta-high-court-asks-abhishek-banerjee-to-show-restraint-in-remarks-on-judiciary",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-14",
-    topic: "abhishek-contempt"
-  },
-  {
-    headline: "Families spend sleepless night outside Bengal colliery as 48 workers remain trapped underground",
-    blurb: "In an early Monday report, The Pioneer, with PTI inputs, said 82 workers were on duty when the blast hit and relatives waited overnight for word of those below. A damaged ventilation fan had limited how far rescuers could go on Sunday night.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/chinakuri-colliery-48-workers-trapped-rescue-operation",
-    category: "states",
-    lean: "right",
-    date: "2026-12-14",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "SC asks Centre, states to set up more exclusive courts for NDPS, NIA cases",
-    blurb: "A bench led by Chief Justice Surya Kant asked the Centre and states to step up work on special courts and file a fresh status report, ThePrint reports, carrying PTI. The court noted 188 dedicated NDPS courts against a stated need for 468.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sc-asks-centre-states-to-set-up-more-exclusive-courts-for-ndps-nia-cases/3126077/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "special-courts"
-  },
-  {
-    headline: "PSU Bank Stocks Fall Up To 5 Per Cent After Supreme Court Pension Ruling Raises Liability Concerns",
-    blurb: "The Supreme Court has ruled that banks covered by a 1993 settlement must revise eligible retirees' pensions to match the RBI scheme, with arrears from March 2019, Outlook Money reports. Banks have three months to calculate and pay, and public-sector bank shares fell on December 14.",
-    source: "Outlook Money",
-    url: "https://www.outlookmoney.com/invest/psu-bank-stocks-fall-upto-5-per-cent-after-supreme-court-pension-ruling-raises-liability-concerns",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "bank-pension"
-  },
-  {
-    headline: "FM Sitharaman chairs pre-Budget consultations with states, UTs for Union Budget 2027-28",
-    blurb: "Chief Ministers of nine states and UTs and three Deputy Chief Ministers joined finance ministers in New Delhi to put their fiscal priorities to Nirmala Sitharaman before the 2027-28 Budget is drafted, The Tribune reports, carrying ANI.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/budget-preparation/fm-sitharaman-chairs-pre-budget-consultations-with-states-uts-for-union-budget-2027-28",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "pre-budget"
-  },
-  {
-    headline: "India's wholesale inflation eases to 11.92% in November: Why fuel and power remain a concern",
-    blurb: "Wholesale price inflation eased to 11.92% in November from 12.29% in October, according to Commerce Ministry data reported by Business Today. Fuel and power inflation slowed but stayed high at 31.22%. The figures are provisional.",
-    source: "Business Today",
-    url: "https://www.businesstoday.in/india/story/indias-wholesale-inflation-eases-to-11-92-in-november-why-fuel-and-power-remain-a-concern-573067-2026-12-14",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "wpi-inflation"
-  },
-  {
-    headline: "Effigies of Udhayanidhi found hanging in Chennai, DMK-Congress tensions escalate",
-    blurb: "The Pioneer reports that over 118 DMK workers were detained during protests after the effigies appeared. Congress rejected allegations against its workers, and Tamil Nadu minister P Viswanathan alleged that DMK cadres staged the incident. MP Manickam Tagore alleged that Udhayanidhi Stalin's supporters attacked his effigy in Pollachi.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/effigies-of-udhayanidhi-found-hanging-in-chennai-dmk-congress-tensions-escalate",
-    category: "states",
-    lean: "right",
-    date: "2026-12-14",
-    topic: "dmk-effigy-row"
-  },
-  {
-    headline: "Udhayanidhi effigies found hanging across Chennai, DMK cadres protest",
-    blurb: "Effigies of Leader of the Opposition Udhayanidhi Stalin appeared at several Chennai spots on 13 December, The News Minute reports. The DMK filed a complaint and cases were registered at three police stations, with no one named at the time of the report. Udhayanidhi asked cadres to stop protesting against Congress, saying its workers were unlikely to be responsible.",
-    source: "The News Minute",
-    url: "https://www.thenewsminute.com/tamil-nadu/udhayanidhi-effigies-found-hanging-across-chennai-dmk-cadres-protest",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "dmk-effigy-row"
-  },
-  {
-    headline: "Amritsar: Farmers allege use of force, say were stopped, detained",
-    blurb: "Police barricaded roads in the Majha region and stopped groups of farmers heading to Chandigarh for a 15 December protest, The Tribune reports. Farmer leader Sarwan Singh Pandher alleges that hundreds were detained and villages raided. The demands include a legal MSP guarantee for five crops and debt relief.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/amritsar/amritsar-farmers-allege-use-of-force-say-were-stopped-detained/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "punjab-farmers"
-  },
-  {
-    headline: "SC sets aside order denying bail to suspended Punjab DIG Bhullar, asks HC to reconsider plea",
-    blurb: "The Supreme Court sent suspended DIG Harcharan Singh Bhullar's bail plea back to the Punjab and Haryana High Court, noting that four key prosecution witnesses have now been examined, ThePrint reports, carrying PTI. The court expressed no view on the merits of the CBI's bribery case against him.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sc-sets-aside-order-denying-bail-to-suspended-punjab-dig-bhullar-asks-hc-to-reconsider-plea/3125916/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "dig-bhullar-bail"
-  },
-  {
-    headline: "SC refuses ex-MP Anand Mohan’s plea seeking more time to surrender, asks him to return to jail first",
-    blurb: "Former Bihar MP Anand Mohan sought eight more weeks, citing his mother's health, and the Supreme Court told him to surrender first, ThePrint reports, carrying PTI. The court had on 26 November quashed the Bihar government's remission of his life sentence in the 1994 killing of IAS officer G Krishnaiah.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sc-refuses-ex-mp-anand-mohans-plea-seeking-more-time-to-surrender-asks-him-to-return-to-jail-first/3125908/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "anand-mohan"
-  },
-  {
-    headline: "IndiGo cancels over 280 flights amid global Microsoft outage, says services stabilising",
-    blurb: "Cancellations crossed 280 on Monday, Deccan Herald reports, though it was unclear how many were due to the outage alone. IndiGo said affected passengers can take a full refund or rebook on the same route at no extra charge, and the Civil Aviation Ministry said it was monitoring the situation.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/indigo-cancels-over-280-flights-amid-global-microsoft-outage-4253179",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "indigo-outage"
-  },
-  {
-    headline: "PM Modi begins G20 engagements with meetings with global counterparts, tech CEOs",
-    blurb: "Hours after landing in Miami, Modi met German Chancellor Friedrich Merz, British Prime Minister Andy Burnham, Google's Sundar Pichai and Apple's Tim Cook, ThePrint reports, carrying PTI. Talks covered the India-EU trade agreement, the India-UK Vision 2035 and technology, AI and manufacturing ties.",
-    source: "ThePrint",
-    url: "https://theprint.in/world/pm-modi-begins-g20-engagements-with-meetings-with-global-counterparts-tech-ceos/3125736/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "g20-miami"
-  },
-  {
-    headline: "Situation in Udaipur under control day after violence over youth's murder",
-    blurb: "Police said Udaipur was under control on Monday morning, ThePrint reports, carrying PTI. All four adult accused have been arrested and a minor detained; police say one of the accused was shot in the leg after snatching a policeman's pistol. Mobile internet in 12 police station areas was suspended until 5 pm on Monday.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/situation-in-udaipur-under-control-day-after-violence-over-youths-murder/3125744/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "udaipur-violence"
-  },
-  {
-    headline: "Assam Assembly Resumes Winter Session with Heavy Legislative Agenda",
-    blurb: "The Assam Assembly resumed its winter session on 14 December, due to run until 18 December, The Sentinel reports. More than a dozen bills are on the agenda, including a green cess on polluting industries, flood-zone construction curbs and changes affecting autonomous councils, along with a supplementary budget. The opposition is expected to question recent land revenue increases.",
-    source: "The Sentinel",
-    url: "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-assembly-resumes-winter-session-with-heavy-legislative-agenda",
-    category: "states",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "assam-winter-session"
-  },
-  {
-    headline: "Over 160 IndiGo flights cancelled as Microsoft outage disrupts airline systems",
-    blurb: "A Microsoft Azure outage disrupted IndiGo's booking and check-in systems, and the airline's website listed 166 cancelled flights as of 7.40 am on Monday, Scroll reports. IndiGo said by 7 am that its systems were running and services were stabilising. The Civil Aviation Ministry asked passengers to check flight status before leaving for the airport.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097726/over-160-indigo-flights-cancelled-as-microsoft-outage-disrupts-airline-systems",
-    category: "national",
-    lean: "left",
-    date: "2026-12-14",
-    topic: "indigo-outage"
   }
 ];
