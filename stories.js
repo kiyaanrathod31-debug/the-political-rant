@@ -335,6 +335,16 @@ const STORIES = [
     topic: "delhi-riots-bail"
   },
   {
+    headline: "Supreme Court Forms 9-Member Commission To Probe Vantara's Animal Acquisitions Since Sept 2025, Welfare Of Animals",
+    blurb: "LiveLaw reports that on 18 December a Supreme Court bench of Justices Prashant Kumar Mishra, Vijay Bishnoi and Shree Chandrashekhar, hearing a writ petition by the Karanartham Viramah Foundation against the Union of India and others, set up a nine-member commission chaired by former Supreme Court judge Jasti Chelameswar. It will examine animal acquisitions, imports, transfers, veterinary care, mortality records and alleged commercial activities at Vantara, limited to events after 15 September 2025, and may recommend civil, criminal or regulatory action. An interim report is due two weeks after its first meeting. Vantara's counsel argued the allegations concern transactions an earlier panel had already examined and lack specifics, and the Court recorded Vantara's undertaking not to seek fresh live-animal import permissions until June 2028. The Environment Ministry was told to provide staff and funds. The report carries no finding against anyone, and we found no left- or right-labelled coverage of this ruling to compare.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/supreme-court/supreme-court-forms-9-member-commission-to-probe-vantaras-animal-acquisitions-since-sept-2025-welfare-of-animals-563222",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "vantara-commission"
+  },
+  {
     headline: "Maharashtra legislature’s winter session concludes; Budget sitting from March 1",
     blurb: "ThePrint, carrying PTI, reports that Maharashtra's two-week winter session in Nagpur ended on 18 December, with Governor Jishnu Dev Varma proroguing both Houses. It says the Houses ratified the Constitution (132nd Amendment) Bill linked to delimitation and women's reservation, which the report says would expand the Assembly from 288 to 432 seats, and passed legislation raising the punishment for exam paper leaks to up to 10 years in jail and a fine of up to Rs 10 crore. It also mentions Chief Minister Devendra Fadnavis's Rs 57,557 crore relief package for drought-hit farmers and says the Budget session begins in Mumbai on 1 March 2027.",
     source: "ThePrint",
