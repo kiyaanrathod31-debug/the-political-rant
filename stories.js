@@ -1,9 +1,39 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 22 December 2026
+// Last updated: 23 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "FM Nirmala Sitharaman Introduces Three GST Amendment Bills in Lok Sabha",
+    blurb: "Deccan Chronicle reports that Finance Minister Nirmala Sitharaman introduced the Central, Integrated and Union Territory GST (Amendment) Bills, 2026, which give effect to decisions of the GST Council's 57th meeting on 8 October. They would omit Section 69 of the CGST Act, removing the power of arrest, and raise the prosecution threshold from Rs 1 crore to Rs 5 crore. They also set a Rs 10,000 minimum for GST notices, waive late fees for small taxpayers filing within the month of the due date, and limit inspections of vehicles in transit to officers of the origin and destination states. The report quotes two tax professionals, from Grant Thornton Bharat and EY India, welcoming the changes, and carries no reaction from opposition parties. Other reports differ on whether the bills were introduced on 21 or 22 December.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/fm-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha-2016122",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "gst-amendment-bills"
+  },
+  {
+    headline: "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
+    blurb: "Republic World, carrying an ANI report, previews the three GST amendment bills ahead of their introduction. It quotes Finance Minister Sitharaman as saying the GST Council recommended removing arrest powers, while criminal prosecution remains available where there is criminality. It adds her statement that the Council will change tax rates only once a year, effective 1 April, and that its October meeting was about process reforms and changed no rates. The report lists the Council's October recommendations: a general penalty cut from Rs 25,000 to Rs 10,000, and removal of minimum-punishment provisions so that judges decide the sentence.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/three-gst-reform-bills-to-be-introduced-in-lok-sabha-on-monday-2026-12-20-143732",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-20",
+    topic: "gst-amendment-bills"
+  },
+  {
+    headline: "'Only Rescue Teams Allowed': CM Suvendu Adhikari Denies Rahul Gandhi Entry To Asansol Mine Site",
+    blurb: "Outlook reports that West Bengal Chief Minister Suvendu Adhikari said Lok Sabha Leader of the Opposition Rahul Gandhi is welcome in Asansol but will not be allowed inside the Chinakuri mine while recovery work continues, saying only Eastern Coalfields specialists, the disaster response force and the military may enter. Gandhi was reported to be planning a visit as early as Wednesday, and Adhikari said officials would arrange meetings with bereaved families. The report says Congress leader Adhir Ranjan Chowdhury was earlier stopped by police about three kilometres from the site. It gives the toll as 42 dead with 36 bodies retrieved, six still in the shaft, and says ten people have been arrested in the case. It carries no direct Congress statement on the restriction.",
+    source: "Outlook India",
+    url: "https://www.outlookindia.com/national/suvendu-adhikari-denies-rahul-gandhi-entry-bengal-coal-mine-blast-site",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "asansol-mine-blast"
+  },
   {
     headline: "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
     blurb: "LiveLaw reports that a Madurai Bench of the Madras High Court (Justices GR Swaminathan and MD Sumathi) quashed ten entries in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016, which gave Backward Class or Most Backward Class status to several Christian communities and converts, in G Kodeeswaran v State of Tamil Nadu. The court held the inclusions were not backed by quantifiable data and did not meet the tests under Article 16(4). Appointments already made are not disturbed, but appointees can no longer claim backward-class status under the State list, and the TNPSC has been told to issue a corrigendum. The report carries no reaction from the state government or political parties, and it does not say whether an appeal has been filed.",
@@ -1307,26 +1337,6 @@ const STORIES = [
     topic: "noida-nsa"
   },
   {
-    headline: "State Can Denotify Institutions Set Up By Previous Government Citing Financial Constraints: Himachal Pradesh High Court",
-    blurb: "LiveLaw reports that a Himachal Pradesh High Court Division Bench of Chief Justice G.S. Sandhawalia and Justice Bipin Chander Negi (decision dated 10 December) upheld the Congress-led state government's decision to denotify institutions that were set up or upgraded under the previous BJP government, such as Development Blocks and Primary Health Centres. The court said such decisions fall within the state's policy domain and can be justified by circumstances like financial constraints. It noted a state order of 12 December 2022 directed a review of post-April 2022 cabinet decisions, and that similar steps were taken in 2007, 2012 and 2017. The petitions were disposed of, with petitioners allowed to submit representations for the state to consider on merits.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/high-court/himachal-pradesh-high-court/hp-high-court-financial-constraints-justify-denotification-institutions-opened-previous-govt-562632",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "himachal-denotification-ruling"
-  },
-  {
-    headline: "'Conspiracy to burden women with debt': Akhilesh slams CM-Kamal scheme",
-    blurb: "ThePrint, carrying a PTI report from Lucknow, says Samajwadi Party president Akhilesh Yadav has called Uttar Pradesh's CM-Kamal scheme a conspiracy to burden women with debt. He claims it is built on the voter list, and says women in Maharashtra faced demands for FIRs and women in Madhya Pradesh were dropped from lists, and that Bihar women did not get even a first instalment; the report does not verify these claims. Chief Minister Yogi Adityanath launched the portal on 14 December: Rs 20,000 in two payments, plus collateral-free, interest-free loans of up to Rs 10 lakh. Yadav also promised Rs 40,000 to women if the SP wins in 2027. The report carries no response from the BJP or the state government.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/conspiracy-to-burden-women-with-debt-akhilesh-slams-cm-kamal-scheme/3127658/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "up-cm-kamal"
-  },
-  {
     headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
     blurb: "Scroll reports that President Trump said after the G20 summit that India would cut or remove tariffs on all US industrial goods, including cars, spend at least $500 billion on American products and buy almost all its coal from the US. These are his claims, and the deal's final text is not yet signed. Scroll notes that Commerce Minister Piyush Goyal has said the $500 billion purchase plan is not legally binding.",
     source: "Scroll",
@@ -1335,156 +1345,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-16",
     topic: "india-us-trade"
-  },
-  {
-    headline: "HC slams diversion of HRTC buses for Cong govt's anniversary event, questions presence of bureaucrats",
-    blurb: "PTI's report on ThePrint says the Himachal Pradesh High Court on 15 December ordered the immediate return of 1,220 state transport buses, about a third of the fleet, that had been requisitioned for the Congress government's fourth-anniversary event in Hamirpur. The Bench questioned why the Chief Secretary, DGP and other senior officials attended what it called a political gathering, and put the commuters affected at about 60,000. The matter was listed again on 16 December.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/hc-slams-diversion-of-hrtc-buses-for-cong-govts-anniversary-event-questions-presence-of-bureaucrats/3127640/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "himachal-hrtc-buses"
-  },
-  {
-    headline: "Call for early elections if you are confident of your popularity: BJP to Sukhu govt",
-    blurb: "PTI reports via ThePrint that on the Himachal Congress government's fourth anniversary, state BJP president Rajiv Bindal challenged Chief Minister Sukhvinder Singh Sukhu to seek a fresh mandate. Bindal alleged financial mismanagement and unfulfilled poll promises, and demanded details of advertising spend. Leader of Opposition Jai Ram Thakur said senior Congress leaders skipped the event. The report carries no response from the government.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/call-for-early-elections-if-you-are-confident-of-your-popularity-bjp-to-sukhu-govt/3127468/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "himachal-four-years"
-  },
-  {
-    headline: "High-level meeting on Mahanadi water dispute scheduled for December 16 postponed",
-    blurb: "KalingaTV reports that the meeting Union Home Minister Amit Shah was to chair with the Odisha and Chhattisgarh chief ministers has been put off, reportedly after Chhattisgarh's Vishnu Deo Sai cancelled his Delhi visit following the security breach at the state Assembly. The report gives no new date.",
-    source: "KalingaTV",
-    url: "https://kalingatv.com/odisha/high-level-meeting-on-mahanadi-water-dispute-scheduled-for-december-16-postponed/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "mahanadi-dispute"
-  },
-  {
-    headline: "'If he runs again, I endorse him': Trump backs fourth term for Modi",
-    blurb: "Scroll reports that US President Donald Trump said in Miami on 14 December that he would endorse Narendra Modi if Modi sought another term. Modi did not say whether he would run. The remarks came soon after the two sides announced an interim trade deal.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097750/if-he-runs-again-i-endorse-him-trump-backs-fourth-term-for-modi",
-    category: "world",
-    lean: "left",
-    date: "2026-12-15",
-    topic: "g20-miami"
-  },
-  {
-    headline: "Telangana gives in principle nod to Godavari-Cauvery link project, demands 50% water share",
-    blurb: "Deccan Herald (PTI) reports that Telangana accepted the Centre's river-linking proposal in principle while asking for half the allocated water. Chief Minister Revanth Reddy also objected to Karnataka's plan to raise the Almatti dam.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/telangana/telangana-gives-in-principle-nod-to-godavari-cauvery-link-project-demands-50-water-share-4254577",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "godavari-cauvery-link"
-  },
-  {
-    headline: "'Why Was No FIR Registered?' Court Questions Police Over Sonia Gandhi's 1980 Voter Enrolment",
-    blurb: "Outlook reports that police confirmed her name appears in the 1980 and 1983 rolls, but the original enrolment forms have not been traced. Gandhi has called the complaint frivolous and politically motivated.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/sonia-gandhi-voter-list-case-1980-electoral-roll-fir-forgery-citizenship-delhi-court-police",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "sonia-voter-roll"
-  },
-  {
-    headline: "Code word 'Virat Kohli 657': CBI arrests 3 ED officials for demanding Rs 1 crore bribe from Delhi-based businessman",
-    blurb: "PTI, via Deccan Herald, reports that the CBI arrested three Enforcement Directorate officers posted in Visakhapatnam. They are accused of demanding a bribe by threatening to implicate the businessman and attach his property.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/delhi/code-word-virat-kohli-657-cbi-arrests-3-ed-officials-for-demanding-rs-1-crore-bribe-from-delhi-based-businessman-4255302",
-    category: "national",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "ed-officers-bribe"
-  },
-  {
-    headline: "Tribal protesters breach Chhattisgarh Assembly, vandalise CM and Speaker offices in Raipur",
-    blurb: "The Pioneer reports that protesters broke through barricades while the winter session was on, and that both police and protesters were reportedly injured. It quotes organiser Lalit Nareti acknowledging that organisers struggled to control the crowd.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/tribal-protesters-breach-chhattisgarh-assembly-vandalise-cm-and-speaker-offices-in-raipur",
-    category: "states",
-    lean: "right",
-    date: "2026-12-15",
-    topic: "chhattisgarh-assembly-breach"
-  },
-  {
-    headline: "Maharashtra CM Devendra Fadnavis announces ₹57,557 crore drought relief package",
-    blurb: "News On AIR reports that the Chief Minister announced the package in the Assembly in Nagpur. It includes ₹2,000 a month for farmers in drought-hit areas from January to May and a waiver of ₹69,450 crore in power dues for farm pumps of up to 7.5 HP.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/maharashtra-cm-devendra-fadnavis-announces-%E2%82%B957557-crore-drought-relief-package/",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-15",
-    topic: "maharashtra-farmers"
-  },
-  {
-    headline: "Fadnavis Announces Rs 57,557-Crore Drought Relief Package",
-    blurb: "Deccan Chronicle adds that 316 talukas have been declared drought-hit, and carries the opposition response: state Congress chief Harshwardhan Sapkal called the ₹2,000 monthly aid inadequate and demanded ₹1 lakh per hectare for crop losses.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/fadnavis-announces-rs-57557-crore-drought-relief-package-2014287",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "maharashtra-farmers"
-  },
-  {
-    headline: "LG nominates 5 members to J-K Assembly; 4 of them children of terror attack victims",
-    blurb: "PTI, via ThePrint, reports that Lt Governor Manoj Sinha nominated five members with voting rights: four relatives of Kashmiri Pandits killed by terrorists and one representative of people displaced from PoJK. Congress, the National Conference and the PDP objected, saying a challenge to the nomination power is pending in the High Court.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/lg-nominates-5-members-to-j-k-assembly-4-of-them-children-of-terror-attack-victims/3127727/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "jk-nominated-mlas"
-  },
-  {
-    headline: "J&K LG nominates five Assembly members",
-    blurb: "The Pioneer reports that the nominations were made under Sections 15, 15A and 15B of the J&K Reorganisation Act and published in the official gazette. It reports that the ruling National Conference called them unconstitutional, objected that the elected Council of Ministers was not involved, and is examining legal options.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/jk-lg-nominates-five-assembly-members",
-    category: "states",
-    lean: "right",
-    date: "2026-12-15",
-    topic: "jk-nominated-mlas"
-  },
-  {
-    headline: "West Bengal assembly passes bill to amend SC/ST certificate law; govt sets 28-day issuance target",
-    blurb: "A PTI report in Deccan Herald says the amendment drops the need for documents dating back to 1950 and aims to issue certificates within 28 days. The minister in charge said 441 fake certificates had been cancelled under the current government and blamed the previous one; that is his claim.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/west-bengal/west-bengal-assembly-passes-bill-to-amend-scst-certificate-law-govt-sets-28-day-issuance-target-4255577",
-    category: "states",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "bengal-scst-bill"
-  },
-  {
-    headline: "Supreme Court questions legal basis of plea against Speaker's recognition of 6 UBT MPs' merger with Sena Shinde",
-    blurb: "Deccan Herald reports that the bench asked how the Tenth Schedule applies when no disqualification petition has been filed against the six MPs. Shiv Sena (UBT) argued the Speaker could not accept the merger without such proceedings; the Solicitor General called it an internal, housekeeping matter.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/supreme-court-questions-legal-basis-of-plea-against-speakers-recognition-of-6-ubt-mps-merger-with-sena-shinde-4255223",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "shivsena-ubt-merger"
-  },
-  {
-    headline: "‘Will deal with iron fist’: Supreme Court dissatisfied with KPCC apology for post against CJI",
-    blurb: "Onmanorama reports that the Supreme Court was not satisfied with the Kerala Congress committee's apology over an October post calling for the Chief Justice to resign, and asked for a further affidavit naming who was responsible. The KPCC says a party worker posted it without approval.",
-    source: "Onmanorama",
-    url: "https://www.onmanorama.com/news/kerala/2026/12/15/will-deal-with-iron-fist-supreme-court-dissatisfied-with-kpcc-apology-for-post-against-cji.html",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "kpcc-cji-contempt"
   },
   {
     headline: "'Remorse Not From Heart': SC's 'Iron Fist' Warning To Kerala Congress Over Post Targeting CJI",
