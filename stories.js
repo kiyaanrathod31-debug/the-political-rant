@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "If clarifications allowed, both would've been badly exposed: Congress on Jaishankar, Goyal statements",
+    blurb: "Deccan Herald reports that on 21 December Congress communications general secretary Jairam Ramesh said no questions or clarifications were allowed on the statements by External Affairs Minister S Jaishankar in the Lok Sabha and Commerce Minister Piyush Goyal in the Rajya Sabha on the recent trade agreements, and claimed both ministers would have been \"badly exposed\" had they been allowed. Ramesh also said the government had blocked a discussion on tribal land, forest and water rights, which led to the adjournments. The report carries no response from the ministers.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/if-clarifications-allowed-both-wouldve-been-badly-exposed-congress-on-jaishankar-goyal-statements-4262465",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "trade-deals-parliament"
+  },
+  {
+    headline: "India's trade agreements with US, EU and Canada are historic hat-trick in country's economic diplomacy",
+    blurb: "Newsonair reports that Commerce Minister Piyush Goyal made a suo motu statement in the Rajya Sabha on 21 December on India's recent trade agreements. It lists the sequence as the India-Canada CEPA negotiations concluded on 12 December, the India-US interim trade agreement negotiations substantially concluded on 14 December, and the India-EU Free Trade Agreement signed in Brussels on 16 December. Goyal said India has concluded ten trade agreements covering 39 countries in six years, linked to economies worth over $60 trillion. The report carries the government's account only and no opposition response.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/indias-trade-agreements-with-us-eu-and-canada-are-historic-hat-trick-in-countrys-economic-diplomacy-says-commerce-minister-piyush-goyal-in-rs/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-21",
+    topic: "trade-deals-parliament"
+  },
+  {
     headline: "Slum dwellers, unauthorised colonies get four-year relief from demolition",
     blurb: "The Tribune reports that the Rajya Sabha on 22 December passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, extending protection from punitive action for Delhi's slum dwellers, street vendors and unauthorised colonies from 31 December 2026 to 31 December 2030. Housing Minister Manohar Lal Khattar said a resurvey found 221 of 353 jhuggi dwellers eligible for rehabilitation, and promised resettlement within 3 to 5 km of existing sites. The report says Congress-led opposition parties walked out before his reply, and Congress chief whip Jairam Ramesh said seven amendments submitted by Ajay Maken were not accepted or listed, which he called undemocratic. It adds that MPs across parties questioned the repeated extensions and asked for a permanent mechanism.",
     source: "The Tribune",
@@ -428,7 +448,7 @@ const STORIES = [
   },
   {
     headline: "RBI minutes signal no immediate rate cuts amid elevated inflation",
-    blurb: "News On AIR reports on the minutes of the Monetary Policy Committee meeting of 2 to 4 December, released on 18 December. The committee voted 5 to 1 to raise the repo rate by 50 basis points to 6%. Governor Sanjay Malhotra is quoted as saying inflation is projected to ease gradually but stay above the 4% target. The report says future moves under the calibrated tightening stance will depend on data, meeting by meeting, and that the next meeting is on 3 to 5 February 2027.",
+    blurb: "Newsonair reports on the minutes of the Monetary Policy Committee meeting of 2 to 4 December, released on 18 December. The committee voted 5 to 1 to raise the repo rate by 50 basis points to 6%. Governor Sanjay Malhotra is quoted as saying inflation is projected to ease gradually but stay above the 4% target. The report says future moves under the calibrated tightening stance will depend on data, meeting by meeting, and that the next meeting is on 3 to 5 February 2027.",
     source: "Newsonair",
     url: "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/",
     category: "economy",
