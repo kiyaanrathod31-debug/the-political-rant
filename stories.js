@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Slum dwellers, unauthorised colonies get four-year relief from demolition",
+    blurb: "The Tribune reports that the Rajya Sabha on 22 December passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, extending protection from punitive action for Delhi's slum dwellers, street vendors and unauthorised colonies from 31 December 2026 to 31 December 2030. Housing Minister Manohar Lal Khattar said a resurvey found 221 of 353 jhuggi dwellers eligible for rehabilitation, and promised resettlement within 3 to 5 km of existing sites. The report says Congress-led opposition parties walked out before his reply, and Congress chief whip Jairam Ramesh said seven amendments submitted by Ajay Maken were not accepted or listed, which he called undemocratic. It adds that MPs across parties questioned the repeated extensions and asked for a permanent mechanism.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/delhi/slum-dwellers-unauthorised-colonies-get-four-year-relief-from-demolition",
+    category: "national",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "delhi-colonies-protection-bill"
+  },
+  {
+    headline: "Rajya Sabha clears bill extending protection to unauthorised Delhi colonies till 2030",
+    blurb: "The Pioneer reports that the Rajya Sabha passed the Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 on 22 December. It says the protection, which now runs to 31 December 2026, also covers hawkers and structures such as schools, religious and cultural institutions and agricultural godowns, and that the original Act was valid until 2014 and has been extended repeatedly. Minister Manohar Lal Khattar is quoted saying residents of jhuggis will be rehabilitated within 3 to 5 km of where they live and that four years are needed to finish road network plans, regulations and development plans. Members of several parties urged a permanent solution rather than temporary relief.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/delhi/rajya-sabha-delhi-unauthorised-colonies-protection-2030",
+    category: "national",
+    lean: "right",
+    date: "2026-12-22",
+    topic: "delhi-colonies-protection-bill"
+  },
+  {
+    headline: "Kharge Takes on Rajya Sabha Chairman, Nadda Hits Back as House Erupts in Political Row",
+    blurb: "The Morning Voice reports that on 22 December, the second day of the Winter Session, Congress president Mallikarjun Kharge told Rajya Sabha Chairman C P Radhakrishnan that he sometimes acted like an \"RSS volunteer\". Leader of the House J P Nadda called the remark inappropriate and asked for it to be removed from the record, and the treasury benches protested. The report does not say whether the remark was expunged and carries no response from the Chairman. Kharge's remark came while he was seeking a discussion on tribal rights. The outlet is not yet in the site's outlet map; its lean label is provisional.",
+    source: "The Morning Voice",
+    url: "https://tmv.in/article/kharge-takes-on-rajya-sabha-chairman-nadda-hits-back-as-house-erupts-in-political-row",
+    category: "national",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "rs-kharge-chair-remark"
+  },
+  {
     headline: "FM Nirmala Sitharaman Introduces Three GST Amendment Bills in Lok Sabha",
     blurb: "Deccan Chronicle reports that Finance Minister Nirmala Sitharaman introduced the Central, Integrated and Union Territory GST (Amendment) Bills, 2026, which give effect to decisions of the GST Council's 57th meeting on 8 October. They would omit Section 69 of the CGST Act, removing the power of arrest, and raise the prosecution threshold from Rs 1 crore to Rs 5 crore. They also set a Rs 10,000 minimum for GST notices, waive late fees for small taxpayers filing within the month of the due date, and limit inspections of vehicles in transit to officers of the origin and destination states. The report quotes two tax professionals, from Grant Thornton Bharat and EY India, welcoming the changes, and carries no reaction from opposition parties. Other reports differ on whether the bills were introduced on 21 or 22 December.",
     source: "Deccan Chronicle",
@@ -1367,16 +1397,6 @@ const STORIES = [
     topic: "haryana-ucc"
   },
   {
-    headline: "‘Anti-Conversion’ policy, Uttarakhand: 8,000 persons perform ‘Ghar Wapsi’",
-    blurb: "SabrangIndia reports that Chief Minister Pushkar Singh Dhami told a VHP gathering in Khatima that more than 8,000 people had returned to Hinduism, which he credited to the state's anti-conversion law. A VHP functionary told The Hindu the figure covers two years; it has not been independently verified.",
-    source: "SabrangIndia",
-    url: "https://sabrangindia.in/anti-conversion-policy-uttarakhand-8000-persons-perform-ghar-wapsi/",
-    category: "states",
-    lean: "left",
-    date: "2026-12-15",
-    topic: "uttarakhand-conversions"
-  },
-  {
     headline: "Bihar Congress 'unanimously resolves' to snap ties with RJD over support for delimitation bill",
     blurb: "PTI, via ThePrint, reports that the Bihar Congress resolved to end its nearly three-decade alliance with the RJD because the RJD backed the delimitation bill in the Lok Sabha. State chief Rajesh Kumar Ram said the recommendation now goes to the party high command, so it is not yet final. Three of the RJD's four Lok Sabha MPs backed the bill. The report carries no response from the RJD.",
     source: "ThePrint",
@@ -1457,16 +1477,6 @@ const STORIES = [
     topic: "air-india-171-probe"
   },
   {
-    headline: "SpiceJet Extends Flight Suspension Until December 31 Amid Deepening Liquidity Crisis And Regulatory Setbacks",
-    blurb: "Free Press Journal reports the airline's third extension of its halt on scheduled flights. It says fewer than six aircraft are available, the Securities Appellate Tribunal dismissed SpiceJet's challenge to a share-trading suspension, and, according to sources, staff have not been paid for six months.",
-    source: "Free Press Journal",
-    url: "https://freepressjournal.in/business/spicejet-extends-flight-suspension-until-december-31-amid-deepening-liquidity-crisis-and-regulatory-setbacks",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-15",
-    topic: "spicejet-halt"
-  },
-  {
     headline: "Supreme Court to hear challenge to 50 pc Lok Sabha seat hike on Jan 6",
     blurb: "Siasat reports that senior advocate Vikas Singh mentioned the petition against the 107th Constitutional Amendment and Section 10 of the Delimitation Act on December 15 and sought an early hearing. Justice Joymalya Bagchi is quoted as saying the court is \"not the third chamber of the Parliament\" and that judicial review of a constitutional amendment is \"very limited\". CJI Surya Kant said the matter could be listed after the winter break, on January 6, 2027. The petitioner is advocate Priyanka Dwivedi, who says she does not oppose women's reservation but objects to linking it with the seat increase.",
     source: "Siasat",
@@ -1505,15 +1515,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-15",
     topic: "deepam-contempt"
-  },
-  {
-    headline: "PM Modi Proposes DEEP, FAIR, FAST Initiatives at G20, Calls for ‘Growth That Delivers for People’",
-    blurb: "At the Miami summit, Modi proposed a platform to share deregulation reforms, a push for more transparent international credit ratings and a plan for cheaper, faster cross-border remittances, DD India reports. The summit ends on December 15, when the G20 presidency passes to the UK.",
-    source: "DD India",
-    url: "https://ddindia.co.in/2026/12/pm-modi-proposes-deep-fair-fast-initiatives-at-g20-calls-for-growth-that-delivers-for-people",
-    category: "world",
-    lean: "state-run",
-    date: "2026-12-15",
-    topic: "g20-miami"
   }
 ];
