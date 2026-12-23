@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "India engaging with world on its own terms: Jaishankar in Lok Sabha",
+    blurb: "The Tribune reports that External Affairs Minister S Jaishankar told the Lok Sabha on Monday that India engaged its partners during PM Modi's recent four-nation tour on its own terms and without diluting its autonomy, calling it the \"diplomacy of new Bharat\". The report quotes him as saying the visit to Canada was Modi's first bilateral trip there since 2015, and that a more fragmented global order requires India to broaden its partnerships. The report carries no opposition response; it notes only that Congress members protested during Commerce Minister Piyush Goyal's Rajya Sabha statement on the US, EU and Canada trade agreements.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/india-engaging-with-world-on-its-own-terms-jaishankar-in-lok-sabha/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "trade-deals-parliament"
+  },
+  {
     headline: "If clarifications allowed, both would've been badly exposed: Congress on Jaishankar, Goyal statements",
     blurb: "Deccan Herald reports that on 21 December Congress communications general secretary Jairam Ramesh said no questions or clarifications were allowed on the statements by External Affairs Minister S Jaishankar in the Lok Sabha and Commerce Minister Piyush Goyal in the Rajya Sabha on the recent trade agreements, and claimed both ministers would have been \"badly exposed\" had they been allowed. Ramesh also said the government had blocked a discussion on tribal land, forest and water rights, which led to the adjournments. The report carries no response from the ministers.",
     source: "Deccan Herald",
