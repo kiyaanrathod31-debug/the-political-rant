@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Telangana Has 19% Fewer Names at the End of SIR",
+    blurb: "The Wire reports that the final rolls notified on 22 December show about 2.7 crore voters in Telangana, against 3.38 crore before the Special Intensive Revision, a net fall of about 68 lakh or 19 per cent. It says 73.39 lakh names were struck off in the August draft as absent, shifted, dead or duplicate, about six lakh were added since, and only 10,704 of the removed names were restored. Chief Electoral Officer C Sudarshan Reddy is quoted saying the annual summary revision could not be held this year and will be notified next month, with the updated list due in March. The report carries no reaction from political parties.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/government/telangana-has-19-fewer-names-at-the-end-of-sir",
+    category: "states",
+    lean: "left",
+    date: "2026-12-23",
+    topic: "sir-final-rolls"
+  },
+  {
+    headline: "Andhra Pradesh rolls shrink by 38.27 lakh after SIR; draft list puts count at 3.78 crore",
+    blurb: "The South First reports that Andhra Pradesh's electorate stands at 3,78,00,437 after the Special Intensive Revision, down by almost 38.27 lakh from 4,16,27,694 before it. The report says 44.89 lakh names were left out of the draft list (15.22 lakh deceased, 14.44 lakh permanently shifted, 7.37 lakh duplicates and 7.78 lakh untraceable) and 6.62 lakh were added afterwards. It notes women outnumber men by about 6.75 lakh. The piece quotes no officials or parties, and its own dates and list labels are not fully consistent, so the figures are as reported by the outlet.",
+    source: "The South First",
+    url: "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "sir-final-rolls"
+  },
+  {
+    headline: "Parliament Winter Session 2026 Live Updates: NCT Bill passes Lok Sabha test after Rajya Sabha nod",
+    blurb: "The Pioneer's live blog for 23 December says the Lok Sabha passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 that day, after the Rajya Sabha had cleared it. The Bill extends protection against demolition for jhuggi residents and specified unauthorised colonies until 31 December 2030. The same blog reports the Rajya Sabha passed the Appropriation Bill for about Rs 1.1 lakh crore in additional spending, and that the government and Opposition have settled on a tribal affairs debate on 28 December, with a discussion on electoral roll revisions still unresolved.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/parliament-winter-session-2026-live-updates-lok-sabha-and-rajya-sabha-take-up-key-business",
+    category: "national",
+    lean: "right",
+    date: "2026-12-23",
+    topic: "delhi-colonies-protection-bill"
+  },
+  {
     headline: "INDIA bloc rift threatens opposition unity ahead of Parliament's Winter Session",
     blurb: "Deccan Herald reports that splits in the INDIA bloc over the delimitation Bills are expected to weaken opposition coordination in the Winter Session. At the all-party meetings, NCP(SP) and DMK leaders reportedly did not back demands raised by Congress, Trinamool and the Samajwadi Party, and RJD sent no representative. The report says NCP(SP) and RJD, whose MPs backed or cross-voted on the Bills, are seen by many within the bloc as deserving expulsion, but no decision has been taken, and the bloc will not hold its usual morning floor-leaders meetings until the matter is settled. The report carries no response from NCP(SP) or RJD.",
     source: "Deccan Herald",
