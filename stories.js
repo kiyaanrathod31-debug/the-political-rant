@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "INDIA bloc rift threatens opposition unity ahead of Parliament's Winter Session",
+    blurb: "Deccan Herald reports that splits in the INDIA bloc over the delimitation Bills are expected to weaken opposition coordination in the Winter Session. At the all-party meetings, NCP(SP) and DMK leaders reportedly did not back demands raised by Congress, Trinamool and the Samajwadi Party, and RJD sent no representative. The report says NCP(SP) and RJD, whose MPs backed or cross-voted on the Bills, are seen by many within the bloc as deserving expulsion, but no decision has been taken, and the bloc will not hold its usual morning floor-leaders meetings until the matter is settled. The report carries no response from NCP(SP) or RJD.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/india-bloc-rift-threatens-opposition-unity-ahead-of-parliaments-winter-session-4261756",
+    category: "national",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "india-bloc-rift"
+  },
+  {
     headline: "India engaging with world on its own terms: Jaishankar in Lok Sabha",
     blurb: "The Tribune reports that External Affairs Minister S Jaishankar told the Lok Sabha on Monday that India engaged its partners during PM Modi's recent four-nation tour on its own terms and without diluting its autonomy, calling it the \"diplomacy of new Bharat\". The report quotes him as saying the visit to Canada was Modi's first bilateral trip there since 2015, and that a more fragmented global order requires India to broaden its partnerships. The report carries no opposition response; it notes only that Congress members protested during Commerce Minister Piyush Goyal's Rajya Sabha statement on the US, EU and Canada trade agreements.",
     source: "The Tribune",
