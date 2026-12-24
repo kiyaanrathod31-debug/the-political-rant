@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
+    blurb: "Business Today reports that the Lok Sabha passed the CGST, IGST and UTGST amendment bills on 24 December, three days after they were introduced. As described in the report, GST officials would lose the power to arrest, prosecution would remain possible for evasion above Rs 5 crore, and the mandatory six-month minimum jail term for certain offences would go. It says Finance Minister Nirmala Sitharaman, in her reply, put a Rs 10,000 minimum on each GST notice and described a new Section 75(14), which would retrospectively validate show-cause notices issued from 1 July 2017, as a way to settle conflicting High Court rulings. The report records no Opposition remarks and does not say when the changes take effect or whether the Rajya Sabha has taken them up.",
+    source: "Business Today",
+    url: "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "gst-amendment-bills"
+  },
+  {
+    headline: "From 5 to 10 yr in jail: Anti-doping Bill sets tougher penalties for organised doping, drug trafficking",
+    blurb: "ThePrint explains the National Anti-Doping (Amendment) Bill, 2026, introduced in the Rajya Sabha to align the 2022 Act with the revised World Anti-Doping Code that takes effect on 1 January. A new chapter on offences would cover trafficking, selling, prescribing and administering banned substances, with up to five years in jail, or up to ten where athletes under 18, commercial activity or organised crime are involved. The Sports Ministry says athletes would not be penalised for a positive test alone unless personally involved in criminal activity. The report carries no Opposition reaction; Outlook's live blog says the Rajya Sabha passed the Bill on 23 December.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/from-5-to-10-yr-in-jail-anti-doping-bill-sets-tougher-penalties-for-organised-doping-drug-trafficking/3133291/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "anti-doping-bill"
+  },
+  {
     headline: "Modi govt proposes raising FDI ceiling for public sector banks up to 49%, overhaul of boards",
     blurb: "ThePrint sets out what the Banking Corporate Governance Reforms Bill, 2026 contains. The foreign investment cap in public sector banks would go from 20 per cent to as much as 49 per cent, with the actual limit set by government notification, and any non-government investor seeking 5 per cent or more of a bank's capital or voting rights would need prior RBI approval. SBI's local boards would be abolished, its central board would need at least one woman independent director, and tenure limits for chairs, MDs and directors would be revised. The report quotes no party reaction.",
     source: "ThePrint",
