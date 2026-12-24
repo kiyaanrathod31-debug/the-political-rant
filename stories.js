@@ -15,156 +15,6 @@ const STORIES = [
     topic: "gst-amendment-bills"
   },
   {
-    headline: "From 5 to 10 yr in jail: Anti-doping Bill sets tougher penalties for organised doping, drug trafficking",
-    blurb: "ThePrint explains the National Anti-Doping (Amendment) Bill, 2026, introduced in the Rajya Sabha to align the 2022 Act with the revised World Anti-Doping Code that takes effect on 1 January. A new chapter on offences would cover trafficking, selling, prescribing and administering banned substances, with up to five years in jail, or up to ten where athletes under 18, commercial activity or organised crime are involved. The Sports Ministry says athletes would not be penalised for a positive test alone unless personally involved in criminal activity. The report carries no Opposition reaction; Outlook's live blog says the Rajya Sabha passed the Bill on 23 December.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/from-5-to-10-yr-in-jail-anti-doping-bill-sets-tougher-penalties-for-organised-doping-drug-trafficking/3133291/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "anti-doping-bill"
-  },
-  {
-    headline: "Modi govt proposes raising FDI ceiling for public sector banks up to 49%, overhaul of boards",
-    blurb: "ThePrint sets out what the Banking Corporate Governance Reforms Bill, 2026 contains. The foreign investment cap in public sector banks would go from 20 per cent to as much as 49 per cent, with the actual limit set by government notification, and any non-government investor seeking 5 per cent or more of a bank's capital or voting rights would need prior RBI approval. SBI's local boards would be abolished, its central board would need at least one woman independent director, and tenure limits for chairs, MDs and directors would be revised. The report quotes no party reaction.",
-    source: "ThePrint",
-    url: "https://theprint.in/economy/modi-govt-proposes-raising-fdi-ceiling-for-public-sector-banks-up-to-49-overhaul-of-boards/3133541/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
-    blurb: "Deccan Herald reports that, according to sources, the Lok Sabha Business Advisory Committee agreed the Bill should go to the Standing Committee on Finance. The government has not officially confirmed this, and the Bill had not yet been introduced when the report was filed. The paper says bank unions and the Opposition have criticised the proposal. The same report records Parliamentary Affairs Minister Kiren Rijiju declining the Opposition's request for a holiday on 24 December.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "Centre Plans Bill To Raise Foreign Investment Limit In Public Sector Banks From 20 Per Cent To 49 Per Cent: Report",
-    blurb: "Swarajya, citing a Bloomberg report, says the Centre plans to lift the foreign investment cap in state-run banks to 49 per cent while keeping majority state ownership. It points out that private banks already allow up to 74 per cent foreign ownership, and that the Bill would amend the SBI Act, 1955 and the 1970 and 1980 bank nationalisation laws. It notes that Congress opposes the Bill and that Jairam Ramesh has warned it could lead to privatisation. We have found no left-labelled outlet on the Bill yet.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/world/centre-plans-bill-to-raise-foreign-investment-limit-in-public-sector-banks-from-20-per-cent-to-49-per-cent-report",
-    category: "economy",
-    lean: "right",
-    date: "2026-12-19",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "400 units of free power, up to Rs 3,100 for women among Cong's 5 poll guarantees in Punjab",
-    blurb: "ThePrint, carrying PTI, reports that Congress president Mallikarjun Kharge announced five guarantees in Chandigarh on 20 December for the Punjab Assembly polls expected early next year: Rs 2,100 a month for women (Rs 3,100 for SC women), 400 free power units per family, a Rs 2,500 monthly pension for the elderly, widows and disabled people, 125 days of guaranteed work, and interest-free loans of up to Rs 25 lakh for young entrepreneurs. Party leaders Sachin Pilot, Pargat Singh, Partap Singh Bajwa and Charanjit Singh Channi were present. The report carries no reaction from AAP, BJP or the Akali Dal.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/400-units-of-free-power-up-to-rs-3100-for-women-among-congs-5-poll-guarantees-in-punjab/3131825/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "punjab-congress-guarantees"
-  },
-  {
-    headline: "Punjab elections: 400 units of free power, Rs 3,100 for SC women among Cong's 5 poll guarantees",
-    blurb: "National Herald adds the scheme names and Kharge's own words: he said the women's assistance \"will be a legal guarantee\" and that funds can be raised \"if one works prudently\". He also pointed to the shooting of Mohali Congress chief Kamal Kishore Sharma to question law and order under the AAP government, and Sachin Pilot called the state's publicity budget of Rs 2.3 crore a day wasteful. These are the Congress's claims. A fuller manifesto is promised later.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/punjab-elections-400-units-of-free-power-rs-3100-for-sc-women-among-congs-5-poll-guarantees",
-    category: "states",
-    lean: "left",
-    date: "2026-12-20",
-    topic: "punjab-congress-guarantees"
-  },
-  {
-    headline: "Punjab Polls 2027: Can Five Guarantees Put Congress Back In Power?",
-    blurb: "Outlook treats the guarantees as Congress's bid to compete with AAP on welfare. It notes Congress won 7 of 13 Lok Sabha seats in 2024 but only 18 seats in the 2022 Assembly polls against AAP's 92, and that a BJP-Akali Dal reunion would make the contest wider than two parties. It says AAP's own women's payment and 300-unit power offer are lower than what Congress now proposes, and reports Kharge accusing AAP of not delivering a promised Dalit deputy chief minister. No AAP response is quoted.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/elections/punjab-polls-2027-can-five-guarantees-put-congress-back-in-power",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "punjab-congress-guarantees"
-  },
-  {
-    headline: "India Summons Pakistani Diplomat After Armed Intruder Opens Fire On BSF Patrol Along Punjab Border",
-    blurb: "Swarajya reports India's account: the MEA summoned a senior Pakistani diplomat on 20 December over a 17 December incident in Ferozepur, where it says an armed intruder came about 180 metres into Indian territory and fired on a BSF patrol, which returned fire and killed him. India says a later search found about 4 kg of heroin, a firearm, Pakistani currency and a Pakistani ID card, and that Pakistan Rangers declined to identify the body or take custody of it. Pakistan's version, that the dead man was an unarmed farmer, is noted as rejected by the BSF.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/security/india-summons-pakistani-diplomat-after-armed-intruder-opens-fire-on-bsf-patrol-along-punjab-border",
-    category: "defence",
-    lean: "right",
-    date: "2026-12-20",
-    topic: "ferozepur-intruder-pakistan"
-  },
-  {
-    headline: "Pakistan and India summon diplomats over border incident",
-    blurb: "Al Jazeera sets out both governments' positions. India says the border keeps seeing infiltration attempts from the Pakistani side and wants smuggling networks investigated. Pakistan says it summoned India's deputy high commissioner to protest what it called unprovoked BSF firing near Kasur on 17 December, and says the dead man, a local farmer, had not crossed the border and was unarmed. The two accounts of what happened differ, and the report does not settle which is right.",
-    source: "Al Jazeera",
-    url: "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
-    category: "world",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "ferozepur-intruder-pakistan"
-  },
-  {
-    headline: "India summons Pakistan diplomat over cross-border infiltration attempts",
-    blurb: "News On AIR carries the government line: the MEA delivered a strong demarche, saying repeated infiltration attempts come from the Pakistani side, and asked Pakistan to investigate infiltration and smuggling networks, including possible involvement of its border forces. The bulletin describes the 17 December intruder as allegedly armed and carrying narcotics, with the body still in BSF custody. It does not include Pakistan's account.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/mea-summons-senior-pakistani-diplomat-over-repeated-cross-border-infiltration-attempts-along-international-border/",
-    category: "defence",
-    lean: "state-run",
-    date: "2026-12-20",
-    topic: "ferozepur-intruder-pakistan"
-  },
-  {
-    headline: "Karnataka CM D K Shivakumar calls Sonia Gandhi 'Raj Mata' of country, alleges BJP conspiracy over FIR",
-    blurb: "Deccan Herald reports that on 20 December Karnataka Chief Minister D K Shivakumar called the FIR against Sonia Gandhi a \"big conspiracy\" by the BJP and said Congress would stand behind her. The FIR was registered in Delhi after a court directed police to act on a complaint alleging her name was on electoral rolls in 1980 and 1983, before she became an Indian citizen on 30 April 1983. The court also criticised Delhi Police for not registering a case earlier. The allegation is part of a complaint, not a finding. The report carries no BJP response.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-calls-sonia-gandhi-raj-mata-alleges-bjp-conspiracy-over-fir-4261235",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "sonia-voter-roll"
-  },
-  {
-    headline: "Sonia Gandhi Voter Roll FIR: Singhvi Calls It 'Political Conspiracy', Questions Evidence",
-    blurb: "Outlook reports Congress lawyer Abhishek Manu Singhvi calling the FIR a \"political conspiracy\" on 20 December, saying no forged document has been produced and asking whether its timing is a coincidence or a diversion. The complaint, by advocate Vikas Tripathi, alleges her name was on New Delhi rolls in 1980-82 before citizenship in 1983. A magistrate directed police on 19 December to register the FIR, and a compliance report was due on 22 December. Jairam Ramesh separately alleged political vendetta. All of this is the Congress's position, and the allegation itself is unproven.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/sonia-gandhi-voter-roll-fir-singhvi-calls-it-political-conspiracy-questions-evidence",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "sonia-voter-roll"
-  },
-  {
-    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
-    blurb: "Deccan Herald, in a report dated 21 December, says Congress, Trinamool Congress, Samajwadi Party and DMK asked at the Lok Sabha Business Advisory Committee for a holiday on 24 December, the eve of Christmas, and the government did not agree. Parliamentary Affairs Minister Kiren Rijiju reportedly said it would set a bad precedent, and claimed there was precedent for sittings that day. Congress Chief Whip Kodikkunnil Suresh disputed this, saying no such sitting was held on Christmas Eve in his 35 years as an MP, and called the government \"anti-minority\". The same report says the Banking Governance Reforms Bill, which would allow up to 49 per cent foreign investment in public sector banks, is likely to go to the Standing Committee on Finance, though government managers had not confirmed this.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "parliament-christmas-eve"
-  },
-  {
-    headline: "Centre Lines Up Eight Bills For Winter Session, Turns Down Opposition's Christmas Eve Holiday Plea",
-    blurb: "Swarajya's news brief, dated 21 December, says Opposition leaders from Congress, SP, DMK and TMC asked at a Lok Sabha Business Advisory Committee meeting on Monday for 24 December off, saying MPs and secretariat staff would attend Christmas prayers. It says the government reportedly rejected the request, citing The Indian Express and sources, with Kiren Rijiju not agreeing. The brief frames the story around the seven-day Winter Session (21 to 30 December) and names six of the eight Bills lined up, including the Delhi laws Bill, the anti-doping Bill, the banking governance Bill and three GST amendment Bills. It carries no Opposition quote.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/news-brief/centre-lines-up-eight-bills-for-seven-day-winter-session-turns-down-oppositions-christmas-eve-holiday-plea",
-    category: "national",
-    lean: "right",
-    date: "2026-12-21",
-    topic: "parliament-christmas-eve"
-  },
-  {
-    headline: "MeitY Summons Meta Over Facebook, Instagram Post Takedowns: What Is The Dispute?",
-    blurb: "Outlook reports that the IT ministry summoned Meta officials on 22 December to explain takedowns and blockings of Facebook and Instagram posts, saying it had taken cognisance of them. The page cites Reuters figures that Meta restricted 5.44 million items in India in the first half of 2026, against 41,357 in the previous six months; Meta attributes the rise to automated detection of identical copies under Indian legal requirements, not to more government requests. Congress alleges Meta applied its rules unevenly to posts by its leaders and has challenged the automated takedown framework in court; Meta denies political favouritism. These are allegations, not findings. A separate dispute over WhatsApp barring rival AI assistants is also linked.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/meity-summons-meta-facebook-instagram-post-takedowns-india-bjp-it",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "meity-meta-takedowns"
-  },
-  {
     headline: "Everyone has right to celebrate religion; Bengal govt has made Christmas arrangements: CM Suvendu Adhikari",
     blurb: "Deccan Herald, carrying a PTI report, says Chief Minister Suvendu Adhikari told reporters at the state secretariat on 23 December that everyone in West Bengal has the right to follow and celebrate their religion, and that the government has arranged lighting, water and other facilities for Christmas at Park Street in Kolkata, as in earlier years. He said ministers and MLAs will stay away from Christmas events until rescue work at the Chinakuri mine ends. The report links his remarks to claims made last month by the Bengal Christian Council that churches were attacked at nine places; it notes that Kolkata Police has separately announced traffic restrictions for 24 and 25 December.",
     source: "Deccan Herald",
@@ -195,36 +45,6 @@ const STORIES = [
     topic: "parliament-winter-session"
   },
   {
-    headline: "Coal Ministry forms High-Level Committee to inquire into underground explosion at Chinakuri No.3 Colliery of Eastern Coalfields Limited in WB",
-    blurb: "Newsonair, the state broadcaster's news site, reports that the Coal Ministry has set up a high-level committee headed by former Secretary Shailesh Kumar Singh to establish the cause, nature and sequence of the underground explosion and the gas build-up that followed. The committee is to report within 15 days of being constituted. The report says Prime Minister Narendra Modi chaired a review of the rescue operations on arriving back from a four-nation tour, and puts the death toll at 42, with rescue continuing in methane and toxic gas. This is the government's own account of the response.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/coal-ministry-forms-high-level-committee-to-inquire-into-underground-explosion-at-chinakuri-no-3-colliery-of-eastern-coalfields-limited-in-wb/",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-18",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "No assurance, no security: Bengal's churches brace for Christmas of fear",
-    blurb: "National Herald quotes Herod Mallick of the Bangiyo Christiyo Pariseba as saying Christians have received no assurance despite meeting ministers and writing to the Chief Minister, and says he told it that a Moulali church warned it might cancel midnight mass. Arpan Rana of the West Bengal Christian Council is quoted on cancelled hall bookings. The piece cites India Hate Lab as recording at least 75 attacks between May and November, and the Pariseba as saying FIRs were filed in 21 of them. It also notes the state government is lighting up Bandel Church as part of promoting Christmas. These are the groups' claims, published before the Chief Minister's 23 December remarks.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/bengal-christians-christmas-security-threats-churches",
-    category: "states",
-    lean: "left",
-    date: "2026-12-18",
-    topic: "bengal-christmas-security"
-  },
-  {
-    headline: "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
-    blurb: "A PTI report on ThePrint says Coal and Mines Minister G Kishan Reddy announced a safety audit of all public and private mines, to be run by the Directorate General of Mines Safety with state governments. Reddy is quoted saying action will be decided against those responsible once rescue ends, and he asked parties not to politicise the tragedy. He answered criticism of private mine operators by pointing to coal block allocation before 2014 and said he would reply in detail later. The report also lists compensation announced for victim families, including Rs 97 lakh per family as stated by Chief Minister Suvendu Adhikari, and was filed when it put the toll at 33.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/3129550/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "asansol-mine-blast"
-  },
-  {
     headline: "Telangana Has 19% Fewer Names at the End of SIR",
     blurb: "The Wire reports that the final rolls notified on 22 December show about 2.7 crore voters in Telangana, against 3.38 crore before the Special Intensive Revision, a net fall of about 68 lakh or 19 per cent. It says 73.39 lakh names were struck off in the August draft as absent, shifted, dead or duplicate, about six lakh were added since, and only 10,704 of the removed names were restored. Chief Electoral Officer C Sudarshan Reddy is quoted saying the annual summary revision could not be held this year and will be notified next month, with the updated list due in March. The report carries no reaction from political parties.",
     source: "The Wire",
@@ -232,16 +52,6 @@ const STORIES = [
     category: "states",
     lean: "left",
     date: "2026-12-23",
-    topic: "sir-final-rolls"
-  },
-  {
-    headline: "Andhra Pradesh rolls shrink by 38.27 lakh after SIR; draft list puts count at 3.78 crore",
-    blurb: "The South First reports that Andhra Pradesh's electorate stands at 3,78,00,437 after the Special Intensive Revision, down by almost 38.27 lakh from 4,16,27,694 before it. The report says 44.89 lakh names were left out of the draft list (15.22 lakh deceased, 14.44 lakh permanently shifted, 7.37 lakh duplicates and 7.78 lakh untraceable) and 6.62 lakh were added afterwards. It notes women outnumber men by about 6.75 lakh. The piece quotes no officials or parties, and its own dates and list labels are not fully consistent, so the figures are as reported by the outlet.",
-    source: "The South First",
-    url: "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
     topic: "sir-final-rolls"
   },
   {
@@ -255,46 +65,6 @@ const STORIES = [
     topic: "delhi-colonies-protection-bill"
   },
   {
-    headline: "INDIA bloc rift threatens opposition unity ahead of Parliament's Winter Session",
-    blurb: "Deccan Herald reports that splits in the INDIA bloc over the delimitation Bills are expected to weaken opposition coordination in the Winter Session. At the all-party meetings, NCP(SP) and DMK leaders reportedly did not back demands raised by Congress, Trinamool and the Samajwadi Party, and RJD sent no representative. The report says NCP(SP) and RJD, whose MPs backed or cross-voted on the Bills, are seen by many within the bloc as deserving expulsion, but no decision has been taken, and the bloc will not hold its usual morning floor-leaders meetings until the matter is settled. The report carries no response from NCP(SP) or RJD.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/india-bloc-rift-threatens-opposition-unity-ahead-of-parliaments-winter-session-4261756",
-    category: "national",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "india-bloc-rift"
-  },
-  {
-    headline: "India engaging with world on its own terms: Jaishankar in Lok Sabha",
-    blurb: "The Tribune reports that External Affairs Minister S Jaishankar told the Lok Sabha on Monday that India engaged its partners during PM Modi's recent four-nation tour on its own terms and without diluting its autonomy, calling it the \"diplomacy of new Bharat\". The report quotes him as saying the visit to Canada was Modi's first bilateral trip there since 2015, and that a more fragmented global order requires India to broaden its partnerships. The report carries no opposition response; it notes only that Congress members protested during Commerce Minister Piyush Goyal's Rajya Sabha statement on the US, EU and Canada trade agreements.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/india-engaging-with-world-on-its-own-terms-jaishankar-in-lok-sabha/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "trade-deals-parliament"
-  },
-  {
-    headline: "If clarifications allowed, both would've been badly exposed: Congress on Jaishankar, Goyal statements",
-    blurb: "Deccan Herald reports that on 21 December Congress communications general secretary Jairam Ramesh said no questions or clarifications were allowed on the statements by External Affairs Minister S Jaishankar in the Lok Sabha and Commerce Minister Piyush Goyal in the Rajya Sabha on the recent trade agreements, and claimed both ministers would have been \"badly exposed\" had they been allowed. Ramesh also said the government had blocked a discussion on tribal land, forest and water rights, which led to the adjournments. The report carries no response from the ministers.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/if-clarifications-allowed-both-wouldve-been-badly-exposed-congress-on-jaishankar-goyal-statements-4262465",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "trade-deals-parliament"
-  },
-  {
-    headline: "India's trade agreements with US, EU and Canada are historic hat-trick in country's economic diplomacy",
-    blurb: "Newsonair reports that Commerce Minister Piyush Goyal made a suo motu statement in the Rajya Sabha on 21 December on India's recent trade agreements. It lists the sequence as the India-Canada CEPA negotiations concluded on 12 December, the India-US interim trade agreement negotiations substantially concluded on 14 December, and the India-EU Free Trade Agreement signed in Brussels on 16 December. Goyal said India has concluded ten trade agreements covering 39 countries in six years, linked to economies worth over $60 trillion. The report carries the government's account only and no opposition response.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/indias-trade-agreements-with-us-eu-and-canada-are-historic-hat-trick-in-countrys-economic-diplomacy-says-commerce-minister-piyush-goyal-in-rs/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-21",
-    topic: "trade-deals-parliament"
-  },
-  {
     headline: "Slum dwellers, unauthorised colonies get four-year relief from demolition",
     blurb: "The Tribune reports that the Rajya Sabha on 22 December passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, extending protection from punitive action for Delhi's slum dwellers, street vendors and unauthorised colonies from 31 December 2026 to 31 December 2030. Housing Minister Manohar Lal Khattar said a resurvey found 221 of 353 jhuggi dwellers eligible for rehabilitation, and promised resettlement within 3 to 5 km of existing sites. The report says Congress-led opposition parties walked out before his reply, and Congress chief whip Jairam Ramesh said seven amendments submitted by Ajay Maken were not accepted or listed, which he called undemocratic. It adds that MPs across parties questioned the repeated extensions and asked for a permanent mechanism.",
     source: "The Tribune",
@@ -302,16 +72,6 @@ const STORIES = [
     category: "national",
     lean: "center",
     date: "2026-12-23",
-    topic: "delhi-colonies-protection-bill"
-  },
-  {
-    headline: "Rajya Sabha clears bill extending protection to unauthorised Delhi colonies till 2030",
-    blurb: "The Pioneer reports that the Rajya Sabha passed the Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 on 22 December. It says the protection, which now runs to 31 December 2026, also covers hawkers and structures such as schools, religious and cultural institutions and agricultural godowns, and that the original Act was valid until 2014 and has been extended repeatedly. Minister Manohar Lal Khattar is quoted saying residents of jhuggis will be rehabilitated within 3 to 5 km of where they live and that four years are needed to finish road network plans, regulations and development plans. Members of several parties urged a permanent solution rather than temporary relief.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/delhi/rajya-sabha-delhi-unauthorised-colonies-protection-2030",
-    category: "national",
-    lean: "right",
-    date: "2026-12-22",
     topic: "delhi-colonies-protection-bill"
   },
   {
@@ -325,24 +85,84 @@ const STORIES = [
     topic: "rs-kharge-chair-remark"
   },
   {
-    headline: "FM Nirmala Sitharaman Introduces Three GST Amendment Bills in Lok Sabha",
-    blurb: "Deccan Chronicle reports that Finance Minister Nirmala Sitharaman introduced the Central, Integrated and Union Territory GST (Amendment) Bills, 2026, which give effect to decisions of the GST Council's 57th meeting on 8 October. They would omit Section 69 of the CGST Act, removing the power of arrest, and raise the prosecution threshold from Rs 1 crore to Rs 5 crore. They also set a Rs 10,000 minimum for GST notices, waive late fees for small taxpayers filing within the month of the due date, and limit inspections of vehicles in transit to officers of the origin and destination states. The report quotes two tax professionals, from Grant Thornton Bharat and EY India, welcoming the changes, and carries no reaction from opposition parties. Other reports differ on whether the bills were introduced on 21 or 22 December.",
+    headline: "LS Clears ₹1.57 Lakh Cr Supplementary Grants; FM Blames West Asia War Exigencies",
+    blurb: "Deccan Chronicle reports that the Lok Sabha passed the first batch of supplementary demands for grants for 2026-27 on 22 December, authorising additional spending of Rs 1.57 lakh crore, of which Rs 1.10 lakh crore is net cash outgo. The largest items it lists are about Rs 30,000 crore for renewable energy (mostly the PM Surya Ghar scheme), Rs 21,800 crore for fertiliser subsidies and Rs 13,600 crore for defence. Finance Minister Nirmala Sitharaman said the demands reflect the exigencies of the time, tied them to supply-chain disruption from the Middle East war, and rejected the suggestion that they show poor budget planning. Congress MP NK Premachandran argued they pointed to shortcomings in preparing the Budget.",
     source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/fm-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha-2016122",
+    url: "https://www.deccanchronicle.com/nation/ls-clears-157-lakh-cr-supplementary-grants-fm-blames-west-asia-war-exigencies-2016533",
     category: "economy",
     lean: "center",
-    date: "2026-12-21",
-    topic: "gst-amendment-bills"
+    date: "2026-12-22",
+    topic: "supplementary-grants"
   },
   {
-    headline: "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
-    blurb: "Republic World, carrying an ANI report, previews the three GST amendment bills ahead of their introduction. It quotes Finance Minister Sitharaman as saying the GST Council recommended removing arrest powers, while criminal prosecution remains available where there is criminality. It adds her statement that the Council will change tax rates only once a year, effective 1 April, and that its October meeting was about process reforms and changed no rates. The report lists the Council's October recommendations: a general penalty cut from Rs 25,000 to Rs 10,000, and removal of minimum-punishment provisions so that judges decide the sentence.",
-    source: "Republic World",
-    url: "https://www.republicworld.com/india/three-gst-reform-bills-to-be-introduced-in-lok-sabha-on-monday-2026-12-20-143732",
+    headline: "'Will return to Bangladesh any day from December 25 to 27': Sheikh Hasina announces homecoming",
+    blurb: "Deccan Herald reports that former Bangladesh PM Sheikh Hasina, who has been in exile in India since August 2024, said she could return between 25 and 27 December, according to a post by the Awami League; the paper does not independently verify her words. It notes that a special tribunal sentenced her to death in absentia in November 2025, that Dhaka has sought her extradition and that New Delhi says the request is being examined through a legal process. The report says Bangladesh has deployed extra security and given border-force officers magisterial powers amid unrest. The Week reports a Bangladesh PM aide's claim that she was stopped at the Petrapole border; that account is unconfirmed.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/world/asia/will-return-to-bangladesh-any-day-from-december-25-to-27-sheikh-hasina-announces-homecoming-4263172",
+    category: "world",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "hasina-return"
+  },
+  {
+    headline: "From 5 to 10 yr in jail: Anti-doping Bill sets tougher penalties for organised doping, drug trafficking",
+    blurb: "ThePrint explains the National Anti-Doping (Amendment) Bill, 2026, introduced in the Rajya Sabha to align the 2022 Act with the revised World Anti-Doping Code that takes effect on 1 January. A new chapter on offences would cover trafficking, selling, prescribing and administering banned substances, with up to five years in jail, or up to ten where athletes under 18, commercial activity or organised crime are involved. The Sports Ministry says athletes would not be penalised for a positive test alone unless personally involved in criminal activity. The report carries no Opposition reaction; Outlook's live blog says the Rajya Sabha passed the Bill on 23 December.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/from-5-to-10-yr-in-jail-anti-doping-bill-sets-tougher-penalties-for-organised-doping-drug-trafficking/3133291/",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "anti-doping-bill"
+  },
+  {
+    headline: "Modi govt proposes raising FDI ceiling for public sector banks up to 49%, overhaul of boards",
+    blurb: "ThePrint sets out what the Banking Corporate Governance Reforms Bill, 2026 contains. The foreign investment cap in public sector banks would go from 20 per cent to as much as 49 per cent, with the actual limit set by government notification, and any non-government investor seeking 5 per cent or more of a bank's capital or voting rights would need prior RBI approval. SBI's local boards would be abolished, its central board would need at least one woman independent director, and tenure limits for chairs, MDs and directors would be revised. The report quotes no party reaction.",
+    source: "ThePrint",
+    url: "https://theprint.in/economy/modi-govt-proposes-raising-fdi-ceiling-for-public-sector-banks-up-to-49-overhaul-of-boards/3133541/",
     category: "economy",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "banking-reforms-bill"
+  },
+  {
+    headline: "MeitY Summons Meta Over Facebook, Instagram Post Takedowns: What Is The Dispute?",
+    blurb: "Outlook reports that the IT ministry summoned Meta officials on 22 December to explain takedowns and blockings of Facebook and Instagram posts, saying it had taken cognisance of them. The page cites Reuters figures that Meta restricted 5.44 million items in India in the first half of 2026, against 41,357 in the previous six months; Meta attributes the rise to automated detection of identical copies under Indian legal requirements, not to more government requests. Congress alleges Meta applied its rules unevenly to posts by its leaders and has challenged the automated takedown framework in court; Meta denies political favouritism. These are allegations, not findings. A separate dispute over WhatsApp barring rival AI assistants is also linked.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/meity-summons-meta-facebook-instagram-post-takedowns-india-bjp-it",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "meity-meta-takedowns"
+  },
+  {
+    headline: "Andhra Pradesh rolls shrink by 38.27 lakh after SIR; draft list puts count at 3.78 crore",
+    blurb: "The South First reports that Andhra Pradesh's electorate stands at 3,78,00,437 after the Special Intensive Revision, down by almost 38.27 lakh from 4,16,27,694 before it. The report says 44.89 lakh names were left out of the draft list (15.22 lakh deceased, 14.44 lakh permanently shifted, 7.37 lakh duplicates and 7.78 lakh untraceable) and 6.62 lakh were added afterwards. It notes women outnumber men by about 6.75 lakh. The piece quotes no officials or parties, and its own dates and list labels are not fully consistent, so the figures are as reported by the outlet.",
+    source: "The South First",
+    url: "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "sir-final-rolls"
+  },
+  {
+    headline: "India engaging with world on its own terms: Jaishankar in Lok Sabha",
+    blurb: "The Tribune reports that External Affairs Minister S Jaishankar told the Lok Sabha on Monday that India engaged its partners during PM Modi's recent four-nation tour on its own terms and without diluting its autonomy, calling it the \"diplomacy of new Bharat\". The report quotes him as saying the visit to Canada was Modi's first bilateral trip there since 2015, and that a more fragmented global order requires India to broaden its partnerships. The report carries no opposition response; it notes only that Congress members protested during Commerce Minister Piyush Goyal's Rajya Sabha statement on the US, EU and Canada trade agreements.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/india-engaging-with-world-on-its-own-terms-jaishankar-in-lok-sabha/",
+    category: "world",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "trade-deals-parliament"
+  },
+  {
+    headline: "Rajya Sabha clears bill extending protection to unauthorised Delhi colonies till 2030",
+    blurb: "The Pioneer reports that the Rajya Sabha passed the Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 on 22 December. It says the protection, which now runs to 31 December 2026, also covers hawkers and structures such as schools, religious and cultural institutions and agricultural godowns, and that the original Act was valid until 2014 and has been extended repeatedly. Minister Manohar Lal Khattar is quoted saying residents of jhuggis will be rehabilitated within 3 to 5 km of where they live and that four years are needed to finish road network plans, regulations and development plans. Members of several parties urged a permanent solution rather than temporary relief.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/delhi/rajya-sabha-delhi-unauthorised-colonies-protection-2030",
+    category: "national",
     lean: "right",
-    date: "2026-12-20",
-    topic: "gst-amendment-bills"
+    date: "2026-12-22",
+    topic: "delhi-colonies-protection-bill"
   },
   {
     headline: "'Only Rescue Teams Allowed': CM Suvendu Adhikari Denies Rahul Gandhi Entry To Asansol Mine Site",
@@ -455,6 +275,76 @@ const STORIES = [
     topic: "up-cm-kamal"
   },
   {
+    headline: "FM Nirmala Sitharaman introduces first batch of Supplementary Demands for Grants for 2026-27 in LS",
+    blurb: "News On AIR, the All India Radio news service, reports that the Finance Minister introduced the first batch of supplementary demands on 21 December, seeking Parliament's approval for additional spending of 1.57 lakh crore rupees. It says more than 1.10 lakh crore rupees of this would be net cash outgo, with the remaining 47,274 crore rupees met through savings within ministries or enhanced receipts and recoveries. About 21,770 crore rupees is sought for fertiliser subsidies and other items. The report carries no Opposition reaction.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/fm-nirmala-sitharaman-introduces-first-batch-of-supplementary-demands-for-grants-for-2026-27-in-ls/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-21",
+    topic: "supplementary-grants"
+  },
+  {
+    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
+    blurb: "Deccan Herald reports that, according to sources, the Lok Sabha Business Advisory Committee agreed the Bill should go to the Standing Committee on Finance. The government has not officially confirmed this, and the Bill had not yet been introduced when the report was filed. The paper says bank unions and the Opposition have criticised the proposal. The same report records Parliamentary Affairs Minister Kiren Rijiju declining the Opposition's request for a holiday on 24 December.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "banking-reforms-bill"
+  },
+  {
+    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
+    blurb: "Deccan Herald, in a report dated 21 December, says Congress, Trinamool Congress, Samajwadi Party and DMK asked at the Lok Sabha Business Advisory Committee for a holiday on 24 December, the eve of Christmas, and the government did not agree. Parliamentary Affairs Minister Kiren Rijiju reportedly said it would set a bad precedent, and claimed there was precedent for sittings that day. Congress Chief Whip Kodikkunnil Suresh disputed this, saying no such sitting was held on Christmas Eve in his 35 years as an MP, and called the government \"anti-minority\". The same report says the Banking Governance Reforms Bill, which would allow up to 49 per cent foreign investment in public sector banks, is likely to go to the Standing Committee on Finance, though government managers had not confirmed this.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "parliament-christmas-eve"
+  },
+  {
+    headline: "Centre Lines Up Eight Bills For Winter Session, Turns Down Opposition's Christmas Eve Holiday Plea",
+    blurb: "Swarajya's news brief, dated 21 December, says Opposition leaders from Congress, SP, DMK and TMC asked at a Lok Sabha Business Advisory Committee meeting on Monday for 24 December off, saying MPs and secretariat staff would attend Christmas prayers. It says the government reportedly rejected the request, citing The Indian Express and sources, with Kiren Rijiju not agreeing. The brief frames the story around the seven-day Winter Session (21 to 30 December) and names six of the eight Bills lined up, including the Delhi laws Bill, the anti-doping Bill, the banking governance Bill and three GST amendment Bills. It carries no Opposition quote.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/news-brief/centre-lines-up-eight-bills-for-seven-day-winter-session-turns-down-oppositions-christmas-eve-holiday-plea",
+    category: "national",
+    lean: "right",
+    date: "2026-12-21",
+    topic: "parliament-christmas-eve"
+  },
+  {
+    headline: "If clarifications allowed, both would've been badly exposed: Congress on Jaishankar, Goyal statements",
+    blurb: "Deccan Herald reports that on 21 December Congress communications general secretary Jairam Ramesh said no questions or clarifications were allowed on the statements by External Affairs Minister S Jaishankar in the Lok Sabha and Commerce Minister Piyush Goyal in the Rajya Sabha on the recent trade agreements, and claimed both ministers would have been \"badly exposed\" had they been allowed. Ramesh also said the government had blocked a discussion on tribal land, forest and water rights, which led to the adjournments. The report carries no response from the ministers.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/if-clarifications-allowed-both-wouldve-been-badly-exposed-congress-on-jaishankar-goyal-statements-4262465",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "trade-deals-parliament"
+  },
+  {
+    headline: "India's trade agreements with US, EU and Canada are historic hat-trick in country's economic diplomacy",
+    blurb: "Newsonair reports that Commerce Minister Piyush Goyal made a suo motu statement in the Rajya Sabha on 21 December on India's recent trade agreements. It lists the sequence as the India-Canada CEPA negotiations concluded on 12 December, the India-US interim trade agreement negotiations substantially concluded on 14 December, and the India-EU Free Trade Agreement signed in Brussels on 16 December. Goyal said India has concluded ten trade agreements covering 39 countries in six years, linked to economies worth over $60 trillion. The report carries the government's account only and no opposition response.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/indias-trade-agreements-with-us-eu-and-canada-are-historic-hat-trick-in-countrys-economic-diplomacy-says-commerce-minister-piyush-goyal-in-rs/",
+    category: "economy",
+    lean: "state-run",
+    date: "2026-12-21",
+    topic: "trade-deals-parliament"
+  },
+  {
+    headline: "FM Nirmala Sitharaman Introduces Three GST Amendment Bills in Lok Sabha",
+    blurb: "Deccan Chronicle reports that Finance Minister Nirmala Sitharaman introduced the Central, Integrated and Union Territory GST (Amendment) Bills, 2026, which give effect to decisions of the GST Council's 57th meeting on 8 October. They would omit Section 69 of the CGST Act, removing the power of arrest, and raise the prosecution threshold from Rs 1 crore to Rs 5 crore. They also set a Rs 10,000 minimum for GST notices, waive late fees for small taxpayers filing within the month of the due date, and limit inspections of vehicles in transit to officers of the origin and destination states. The report quotes two tax professionals, from Grant Thornton Bharat and EY India, welcoming the changes, and carries no reaction from opposition parties. Other reports differ on whether the bills were introduced on 21 or 22 December.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/fm-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha-2016122",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "gst-amendment-bills"
+  },
+  {
     headline: "'Courts running Tamil Nadu': DMK chief M K Stalin launches broadside against TVK govt",
     blurb: "Deccan Herald reports that at a Christmas event in Chennai on 20 December, DMK president M K Stalin attacked Chief Minister C Joseph Vijay's seven-month-old TVK government, saying it came to power on a false image of change and that the courts are now effectively running it. He alleged that rules were bent to secure a no-objection certificate and CMDA approval for Vijay's Porur land; the report says TVK ministers deny any violation and that the DMK has asked the vigilance directorate to probe the NOC. Stalin also cited Madras High Court bail for a TVK MLA, falling GST revenue and the timing of Mettur dam water release; the report carries no government reply to those points.",
     source: "Deccan Herald",
@@ -505,6 +395,116 @@ const STORIES = [
     topic: "karnataka-special-session"
   },
   {
+    headline: "ED Conducts Searches at AAP Leader Deepak Bali's Residence in Jalandhar; He Says 'Everything is All Right'",
+    blurb: "Republic World, carrying an ANI report, covers the same ED searches from Jalandhar. Bali, AAP's Punjab general secretary, is quoted saying he is fine and that he stands for his party. The report relays unnamed officials' allegations, none of them tested in court: that Bali routed Punjab information department funds and cash was returned to the Chief Minister, that Kohli recommended around 25 transfers, and that events run by Bains were overbilled. AAP says the Centre is using the agency to pressure its members before the 2027 Punjab election. The report does not give a response from Chief Minister Bhagwant Mann, and its own dating of the searches is inconsistent (Friday or Saturday).",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/ed-conducts-searches-at-aap-leader-deepak-bali-s-residence-in-jalandhar-he-says-everything-is-all-right-2026-12-20-143737",
+    category: "states",
+    lean: "right",
+    date: "2026-12-20",
+    topic: "ed-punjab-aap"
+  },
+  {
+    headline: "400 units of free power, up to Rs 3,100 for women among Cong's 5 poll guarantees in Punjab",
+    blurb: "ThePrint, carrying PTI, reports that Congress president Mallikarjun Kharge announced five guarantees in Chandigarh on 20 December for the Punjab Assembly polls expected early next year: Rs 2,100 a month for women (Rs 3,100 for SC women), 400 free power units per family, a Rs 2,500 monthly pension for the elderly, widows and disabled people, 125 days of guaranteed work, and interest-free loans of up to Rs 25 lakh for young entrepreneurs. Party leaders Sachin Pilot, Pargat Singh, Partap Singh Bajwa and Charanjit Singh Channi were present. The report carries no reaction from AAP, BJP or the Akali Dal.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/400-units-of-free-power-up-to-rs-3100-for-women-among-congs-5-poll-guarantees-in-punjab/3131825/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "punjab-congress-guarantees"
+  },
+  {
+    headline: "Punjab elections: 400 units of free power, Rs 3,100 for SC women among Cong's 5 poll guarantees",
+    blurb: "National Herald adds the scheme names and Kharge's own words: he said the women's assistance \"will be a legal guarantee\" and that funds can be raised \"if one works prudently\". He also pointed to the shooting of Mohali Congress chief Kamal Kishore Sharma to question law and order under the AAP government, and Sachin Pilot called the state's publicity budget of Rs 2.3 crore a day wasteful. These are the Congress's claims. A fuller manifesto is promised later.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/punjab-elections-400-units-of-free-power-rs-3100-for-sc-women-among-congs-5-poll-guarantees",
+    category: "states",
+    lean: "left",
+    date: "2026-12-20",
+    topic: "punjab-congress-guarantees"
+  },
+  {
+    headline: "Punjab Polls 2027: Can Five Guarantees Put Congress Back In Power?",
+    blurb: "Outlook treats the guarantees as Congress's bid to compete with AAP on welfare. It notes Congress won 7 of 13 Lok Sabha seats in 2024 but only 18 seats in the 2022 Assembly polls against AAP's 92, and that a BJP-Akali Dal reunion would make the contest wider than two parties. It says AAP's own women's payment and 300-unit power offer are lower than what Congress now proposes, and reports Kharge accusing AAP of not delivering a promised Dalit deputy chief minister. No AAP response is quoted.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/elections/punjab-polls-2027-can-five-guarantees-put-congress-back-in-power",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "punjab-congress-guarantees"
+  },
+  {
+    headline: "India Summons Pakistani Diplomat After Armed Intruder Opens Fire On BSF Patrol Along Punjab Border",
+    blurb: "Swarajya reports India's account: the MEA summoned a senior Pakistani diplomat on 20 December over a 17 December incident in Ferozepur, where it says an armed intruder came about 180 metres into Indian territory and fired on a BSF patrol, which returned fire and killed him. India says a later search found about 4 kg of heroin, a firearm, Pakistani currency and a Pakistani ID card, and that Pakistan Rangers declined to identify the body or take custody of it. Pakistan's version, that the dead man was an unarmed farmer, is noted as rejected by the BSF.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/security/india-summons-pakistani-diplomat-after-armed-intruder-opens-fire-on-bsf-patrol-along-punjab-border",
+    category: "defence",
+    lean: "right",
+    date: "2026-12-20",
+    topic: "ferozepur-intruder-pakistan"
+  },
+  {
+    headline: "Pakistan and India summon diplomats over border incident",
+    blurb: "Al Jazeera sets out both governments' positions. India says the border keeps seeing infiltration attempts from the Pakistani side and wants smuggling networks investigated. Pakistan says it summoned India's deputy high commissioner to protest what it called unprovoked BSF firing near Kasur on 17 December, and says the dead man, a local farmer, had not crossed the border and was unarmed. The two accounts of what happened differ, and the report does not settle which is right.",
+    source: "Al Jazeera",
+    url: "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+    category: "world",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "ferozepur-intruder-pakistan"
+  },
+  {
+    headline: "India summons Pakistan diplomat over cross-border infiltration attempts",
+    blurb: "News On AIR carries the government line: the MEA delivered a strong demarche, saying repeated infiltration attempts come from the Pakistani side, and asked Pakistan to investigate infiltration and smuggling networks, including possible involvement of its border forces. The bulletin describes the 17 December intruder as allegedly armed and carrying narcotics, with the body still in BSF custody. It does not include Pakistan's account.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/mea-summons-senior-pakistani-diplomat-over-repeated-cross-border-infiltration-attempts-along-international-border/",
+    category: "defence",
+    lean: "state-run",
+    date: "2026-12-20",
+    topic: "ferozepur-intruder-pakistan"
+  },
+  {
+    headline: "Karnataka CM D K Shivakumar calls Sonia Gandhi 'Raj Mata' of country, alleges BJP conspiracy over FIR",
+    blurb: "Deccan Herald reports that on 20 December Karnataka Chief Minister D K Shivakumar called the FIR against Sonia Gandhi a \"big conspiracy\" by the BJP and said Congress would stand behind her. The FIR was registered in Delhi after a court directed police to act on a complaint alleging her name was on electoral rolls in 1980 and 1983, before she became an Indian citizen on 30 April 1983. The court also criticised Delhi Police for not registering a case earlier. The allegation is part of a complaint, not a finding. The report carries no BJP response.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-calls-sonia-gandhi-raj-mata-alleges-bjp-conspiracy-over-fir-4261235",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "sonia-voter-roll"
+  },
+  {
+    headline: "Sonia Gandhi Voter Roll FIR: Singhvi Calls It 'Political Conspiracy', Questions Evidence",
+    blurb: "Outlook reports Congress lawyer Abhishek Manu Singhvi calling the FIR a \"political conspiracy\" on 20 December, saying no forged document has been produced and asking whether its timing is a coincidence or a diversion. The complaint, by advocate Vikas Tripathi, alleges her name was on New Delhi rolls in 1980-82 before citizenship in 1983. A magistrate directed police on 19 December to register the FIR, and a compliance report was due on 22 December. Jairam Ramesh separately alleged political vendetta. All of this is the Congress's position, and the allegation itself is unproven.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/sonia-gandhi-voter-roll-fir-singhvi-calls-it-political-conspiracy-questions-evidence",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "sonia-voter-roll"
+  },
+  {
+    headline: "INDIA bloc rift threatens opposition unity ahead of Parliament's Winter Session",
+    blurb: "Deccan Herald reports that splits in the INDIA bloc over the delimitation Bills are expected to weaken opposition coordination in the Winter Session. At the all-party meetings, NCP(SP) and DMK leaders reportedly did not back demands raised by Congress, Trinamool and the Samajwadi Party, and RJD sent no representative. The report says NCP(SP) and RJD, whose MPs backed or cross-voted on the Bills, are seen by many within the bloc as deserving expulsion, but no decision has been taken, and the bloc will not hold its usual morning floor-leaders meetings until the matter is settled. The report carries no response from NCP(SP) or RJD.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/india-bloc-rift-threatens-opposition-unity-ahead-of-parliaments-winter-session-4261756",
+    category: "national",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "india-bloc-rift"
+  },
+  {
+    headline: "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
+    blurb: "Republic World, carrying an ANI report, previews the three GST amendment bills ahead of their introduction. It quotes Finance Minister Sitharaman as saying the GST Council recommended removing arrest powers, while criminal prosecution remains available where there is criminality. It adds her statement that the Council will change tax rates only once a year, effective 1 April, and that its October meeting was about process reforms and changed no rates. The report lists the Council's October recommendations: a general penalty cut from Rs 25,000 to Rs 10,000, and removal of minimum-punishment provisions so that judges decide the sentence.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/three-gst-reform-bills-to-be-introduced-in-lok-sabha-on-monday-2026-12-20-143732",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-20",
+    topic: "gst-amendment-bills"
+  },
+  {
     headline: "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026",
     blurb: "The Press Information Bureau's release says Defence Minister Rajnath Singh chaired the all-party meeting at the Parliament House Annexe, convened by Parliamentary Affairs Minister Kiren Rijiju, with 45 leaders from 31 parties attending. It says the Winter Session starts on 21 December and is likely to end on 30 December, with seven sittings over ten days, and that eight items of government business (seven legislative, one financial) were tentatively identified. The release says leaders raised issues of national importance and Rijiju asked all parties to cooperate for smooth functioning. It does not list the issues raised; other reports differ on the attendance figures.",
     source: "PIB",
@@ -523,6 +523,46 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "lakshadweep-cargo"
+  },
+  {
+    headline: "Centre opens doors for Mekedatu dam: B Manickam Tagore",
+    blurb: "DT Next reports that Tamil Nadu Congress president B Manickam Tagore calls the Centre's clearance a betrayal of farmers and disputes that it is only a survey, while AIADMK's Edappadi K Palaniswami and PMK's Anbumani Ramadoss also criticise it, according to the report. Anbumani demands the permission be withdrawn and an all-party meeting be called. The Centre's approval is described as covering survey work only. Separately, Deccan Herald quotes Tamil Nadu Water Resources Minister N Anand saying the state will not allow construction and will pursue the matter legally.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/centre-opens-doors-for-mekedatu-dam-b-manickam-tagore",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "mekedatu-survey"
+  },
+  {
+    headline: "Caste survey likely to stir up a storm during 2-day special session of Karnataka legislature",
+    blurb: "Deccan Herald previews the two-day special session that opens in Bengaluru on 21 December. It says the Congress government and the BJP-JD(S) opposition are expected to clash over the unreleased caste survey report: Siddaramaiah says there is no stay on implementing it, while Chief Minister D K Shivakumar has taken a different line on its legal status, according to the paper. The BJP has warned of a statewide agitation from January 2027 unless the report is made public. Day one is slated for the Karnataka Asmite and Cultural Symbols Protection Bill and the State Symbols (Prevention of Improper Use) Bill; day two for a resolution rejecting the delimitation law, which the paper describes as largely symbolic since the President gave assent on 12 December.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/caste-survey-likely-to-stir-up-a-storm-during-2-day-special-session-of-karnataka-legislature-4261195",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "karnataka-special-session"
+  },
+  {
+    headline: "Chinakuri Blast Case: 'Missing CCTV footage and registers recovered', says Bengal CM Suvendu Adhikari",
+    blurb: "India.com reports from Asansol that Chief Minister Suvendu Adhikari visited the injured and held a review meeting on Saturday. As the report relays it, the number of workers listed as missing has risen from 58 to 62, and DNA samples have been taken from families so that bodies can be handed over once reports arrive. The CM is quoted indirectly as saying the original mine register has been recovered and will be checked against CCTV footage to count who was underground; the headline also mentions CCTV footage, but the text only describes the register. Police are reported to have arrested six of ten accused, including the operator company's managing director, with teams out of state for the rest; these are arrests, not findings of guilt. An ECL official says water is slowing recovery of bodies.",
+    source: "India.com",
+    url: "https://www.india.com/news/india/asansol-chinakuri-blast-mine-suvendu-adhikari-west-bengal-suvendu-adhikari-ndrf-agnimitra-paul-abodh-ghosh-thakur-amit-shah-8555037/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Centre Plans Bill To Raise Foreign Investment Limit In Public Sector Banks From 20 Per Cent To 49 Per Cent: Report",
+    blurb: "Swarajya, citing a Bloomberg report, says the Centre plans to lift the foreign investment cap in state-run banks to 49 per cent while keeping majority state ownership. It points out that private banks already allow up to 74 per cent foreign ownership, and that the Bill would amend the SBI Act, 1955 and the 1970 and 1980 bank nationalisation laws. It notes that Congress opposes the Bill and that Jairam Ramesh has warned it could lead to privatisation. We have found no left-labelled outlet on the Bill yet.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/world/centre-plans-bill-to-raise-foreign-investment-limit-in-public-sector-banks-from-20-per-cent-to-49-per-cent-report",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-19",
+    topic: "banking-reforms-bill"
   },
   {
     headline: "Pinarayi Vijayan seeks withdrawal of restrictions on cargo movement by Lakshadweep admn",
@@ -575,26 +615,6 @@ const STORIES = [
     topic: "mekedatu-survey"
   },
   {
-    headline: "Centre opens doors for Mekedatu dam: B Manickam Tagore",
-    blurb: "DT Next reports that Tamil Nadu Congress president B Manickam Tagore calls the Centre's clearance a betrayal of farmers and disputes that it is only a survey, while AIADMK's Edappadi K Palaniswami and PMK's Anbumani Ramadoss also criticise it, according to the report. Anbumani demands the permission be withdrawn and an all-party meeting be called. The Centre's approval is described as covering survey work only. Separately, Deccan Herald quotes Tamil Nadu Water Resources Minister N Anand saying the state will not allow construction and will pursue the matter legally.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/tamilnadu/centre-opens-doors-for-mekedatu-dam-b-manickam-tagore",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "mekedatu-survey"
-  },
-  {
-    headline: "Caste survey likely to stir up a storm during 2-day special session of Karnataka legislature",
-    blurb: "Deccan Herald previews the two-day special session that opens in Bengaluru on 21 December. It says the Congress government and the BJP-JD(S) opposition are expected to clash over the unreleased caste survey report: Siddaramaiah says there is no stay on implementing it, while Chief Minister D K Shivakumar has taken a different line on its legal status, according to the paper. The BJP has warned of a statewide agitation from January 2027 unless the report is made public. Day one is slated for the Karnataka Asmite and Cultural Symbols Protection Bill and the State Symbols (Prevention of Improper Use) Bill; day two for a resolution rejecting the delimitation law, which the paper describes as largely symbolic since the President gave assent on 12 December.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/caste-survey-likely-to-stir-up-a-storm-during-2-day-special-session-of-karnataka-legislature-4261195",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "karnataka-special-session"
-  },
-  {
     headline: "2020 Delhi Riots: Court Grants 4 Days' Interim Bail To Umar Khalid To Meet Ailing Mother",
     blurb: "Outlook reports that a Delhi court (Additional Sessions Judge Sameer Bajpai) on 19 December granted Umar Khalid four days' interim bail, 22 to 26 December, ahead of his mother's scheduled coronary angiogram on 23 December. Delhi Police opposed the longer period sought. Khalid, arrested in September 2020 in the UAPA 'larger conspiracy' case over the February 2020 Delhi riots, remains in custody otherwise; his regular bail pleas have been rejected so far and a challenge is pending in the Supreme Court. The page is inconsistent on how many days he had sought, and a detailed order was awaited.",
     source: "Outlook",
@@ -603,6 +623,56 @@ const STORIES = [
     lean: "center",
     date: "2026-12-19",
     topic: "delhi-riots-bail"
+  },
+  {
+    headline: "Kharge, Rahul write to PM Modi seeking debate on tribal rights and SIR during Winter Session",
+    blurb: "The Wire reports that Mallikarjun Kharge and Rahul Gandhi, the Leaders of Opposition in the Rajya Sabha and Lok Sabha, have jointly written to the Prime Minister. They link the demand for a tribal-rights debate to 20 years of the Forest Rights Act and 30 years of the PESA law, and ask for a detailed discussion on the Special Intensive Revision, which they allege has disenfranchised voters. The letter also cites remarks by the Union Home Minister that they read as readiness for deliberation. Kharge also posted it on X. The report notes no government response yet.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/kharge-rahul-write-to-pm-modi-seeking-debate-on-tribal-rights-and-sir-during-winter-session",
+    category: "national",
+    lean: "left",
+    date: "2026-12-19",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
+    blurb: "LiveLaw reports that a Supreme Court bench of Justices Aravind Kumar and Vipul M Pancholi, hearing on 17 December, stayed a Karnataka High Court order that had asked the SBI-led bank consortium to consider closing its recovery proceedings against Vijay Mallya. The Court issued notice on the banks' appeal against the High Court's 14 October judgment and barred the banks from liquidating the disputed United Breweries shares while the case is pending. The dispute stems from petitions by Diageo Holdings Netherlands BV over the pledged shares; the report gives no next hearing date.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/supreme-court-stays-karnataka-hc-order-directing-sbi-led-consortium-to-close-recovery-proceedings-against-vijay-mallya-563309",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-19",
+    topic: "mallya-recovery"
+  },
+  {
+    headline: "ED raids Punjab AAP leaders in FEMA probe; party calls it political vendetta",
+    blurb: "ThePrint, citing PTI, reports that the Enforcement Directorate searched 15 locations in Punjab on 18 December in a FEMA probe into what officials describe as suspicious foreign inward and outward transactions. The premises are linked to AAP candidates Deepak Bali and Nitin Kohli and to Mohali-based event manager Parminder Singh Bains. AAP called the searches political vendetta by the BJP and said Bali chairs the committee organising a party-sponsored religious event; the report says it could not confirm that this was the reason. The report carries no comment from the ED, BJP or Congress, and no finding against anyone.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/ed-raids-punjab-aap-leaders-in-fema-probe-party-calls-it-political-vendetta/3130596/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "ed-punjab-aap"
+  },
+  {
+    headline: "Coal Ministry forms High-Level Committee to inquire into underground explosion at Chinakuri No.3 Colliery of Eastern Coalfields Limited in WB",
+    blurb: "Newsonair, the state broadcaster's news site, reports that the Coal Ministry has set up a high-level committee headed by former Secretary Shailesh Kumar Singh to establish the cause, nature and sequence of the underground explosion and the gas build-up that followed. The committee is to report within 15 days of being constituted. The report says Prime Minister Narendra Modi chaired a review of the rescue operations on arriving back from a four-nation tour, and puts the death toll at 42, with rescue continuing in methane and toxic gas. This is the government's own account of the response.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/coal-ministry-forms-high-level-committee-to-inquire-into-underground-explosion-at-chinakuri-no-3-colliery-of-eastern-coalfields-limited-in-wb/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-18",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "No assurance, no security: Bengal's churches brace for Christmas of fear",
+    blurb: "National Herald quotes Herod Mallick of the Bangiyo Christiyo Pariseba as saying Christians have received no assurance despite meeting ministers and writing to the Chief Minister, and says he told it that a Moulali church warned it might cancel midnight mass. Arpan Rana of the West Bengal Christian Council is quoted on cancelled hall bookings. The piece cites India Hate Lab as recording at least 75 attacks between May and November, and the Pariseba as saying FIRs were filed in 21 of them. It also notes the state government is lighting up Bandel Church as part of promoting Christmas. These are the groups' claims, published before the Chief Minister's 23 December remarks.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/bengal-christians-christmas-security-threats-churches",
+    category: "states",
+    lean: "left",
+    date: "2026-12-18",
+    topic: "bengal-christmas-security"
   },
   {
     headline: "Supreme Court Forms 9-Member Commission To Probe Vantara's Animal Acquisitions Since Sept 2025, Welfare Of Animals",
@@ -635,16 +705,6 @@ const STORIES = [
     topic: "kamal-kishore-killing"
   },
   {
-    headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
-    blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
-    source: "Outlook India",
-    url: "https://www.outlookindia.com/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "banking-reforms-bill"
-  },
-  {
     headline: "Banking reforms bill a prelude to privatisation of PSU banks, alleges Congress",
     blurb: "PSU Watch reports that Congress communications chief Jairam Ramesh alleges the Banking Corporate Governance Reforms Bill is a precursor to privatising public sector banks, and links its timing to the India-US trade negotiations, which he calls one-sided. The All India Bank Employees' Association objects to foreign ownership, board restructuring and a possible end to employee and officer representation on boards, and has asked members to prepare for protests and strikes. The report says the Bill would raise the foreign investment ceiling from 20 to 49 per cent, with the 10 per cent voting-rights cap likely to stay, and that the final provisions are still awaited. A Rajya Sabha bulletin describes the aims as operational flexibility and better access to global capital.",
     source: "PSU Watch",
@@ -653,38 +713,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-18",
     topic: "banking-reforms-bill"
-  },
-
-
-  {
-    headline: "Chinakuri Blast Case: 'Missing CCTV footage and registers recovered', says Bengal CM Suvendu Adhikari",
-    blurb: "India.com reports from Asansol that Chief Minister Suvendu Adhikari visited the injured and held a review meeting on Saturday. As the report relays it, the number of workers listed as missing has risen from 58 to 62, and DNA samples have been taken from families so that bodies can be handed over once reports arrive. The CM is quoted indirectly as saying the original mine register has been recovered and will be checked against CCTV footage to count who was underground; the headline also mentions CCTV footage, but the text only describes the register. Police are reported to have arrested six of ten accused, including the operator company's managing director, with teams out of state for the rest; these are arrests, not findings of guilt. An ECL official says water is slowing recovery of bodies.",
-    source: "India.com",
-    url: "https://www.india.com/news/india/asansol-chinakuri-blast-mine-suvendu-adhikari-west-bengal-suvendu-adhikari-ndrf-agnimitra-paul-abodh-ghosh-thakur-amit-shah-8555037/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "Kharge, Rahul write to PM Modi seeking debate on tribal rights and SIR during Winter Session",
-    blurb: "The Wire reports that Mallikarjun Kharge and Rahul Gandhi, the Leaders of Opposition in the Rajya Sabha and Lok Sabha, have jointly written to the Prime Minister. They link the demand for a tribal-rights debate to 20 years of the Forest Rights Act and 30 years of the PESA law, and ask for a detailed discussion on the Special Intensive Revision, which they allege has disenfranchised voters. The letter also cites remarks by the Union Home Minister that they read as readiness for deliberation. Kharge also posted it on X. The report notes no government response yet.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/kharge-rahul-write-to-pm-modi-seeking-debate-on-tribal-rights-and-sir-during-winter-session",
-    category: "national",
-    lean: "left",
-    date: "2026-12-19",
-    topic: "parliament-winter-session"
-  },
-  {
-    headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
-    blurb: "LiveLaw reports that a Supreme Court bench of Justices Aravind Kumar and Vipul M Pancholi, hearing on 17 December, stayed a Karnataka High Court order that had asked the SBI-led bank consortium to consider closing its recovery proceedings against Vijay Mallya. The Court issued notice on the banks' appeal against the High Court's 14 October judgment and barred the banks from liquidating the disputed United Breweries shares while the case is pending. The dispute stems from petitions by Diageo Holdings Netherlands BV over the pledged shares; the report gives no next hearing date.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-stays-karnataka-hc-order-directing-sbi-led-consortium-to-close-recovery-proceedings-against-vijay-mallya-563309",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "mallya-recovery"
   },
   {
     headline: "Chhattisgarh Assembly vandalism: Involvement of Congress is 'clearly visible', says CM",
@@ -845,6 +873,26 @@ const STORIES = [
     lean: "right",
     date: "2026-12-18",
     topic: "sambhal-mosque-survey"
+  },
+  {
+    headline: "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
+    blurb: "A PTI report on ThePrint says Coal and Mines Minister G Kishan Reddy announced a safety audit of all public and private mines, to be run by the Directorate General of Mines Safety with state governments. Reddy is quoted saying action will be decided against those responsible once rescue ends, and he asked parties not to politicise the tragedy. He answered criticism of private mine operators by pointing to coal block allocation before 2014 and said he would reply in detail later. The report also lists compensation announced for victim families, including Rs 97 lakh per family as stated by Chief Minister Suvendu Adhikari, and was filed when it put the toll at 33.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/3129550/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
+    blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
+    source: "Outlook India",
+    url: "https://www.outlookindia.com/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "banking-reforms-bill"
   },
   {
     headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
@@ -1235,285 +1283,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "india-belgium"
-  },
-  {
-    headline: "Suvendu announces education reforms, says students will get tabs instead of mobiles",
-    blurb: "West Bengal Chief Minister Suvendu Adhikari said students will be given tablets in place of mobile phones, at an added cost of Rs 400 crore, and announced bicycles from class 8. He also alleged irregularities under the previous Trinamool government.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/suvendu-announces-education-reforms-says-students-will-get-tabs-instead-of-mobiles/3128392/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "bengal-education-reforms"
-  },
-  {
-    headline: "Amit Shah, SAD chief Sukhbir Badal discuss seat-sharing for Punjab Assembly polls",
-    blurb: "The Tribune reports that the two met for nearly two hours in New Delhi on 16 December about the 2027 Punjab election. It says the BJP may settle for 40 to 50 seats, against the 23 it traditionally contested with the Akalis, with a formal announcement likely only after the BJP National Executive meets on 19 and 20 December.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/amit-shah-sad-chief-sukhbir-badal-discuss-seat-sharing-for-punjab-assembly-polls/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "punjab-bjp-sad"
-  },
-  {
-    headline: "Plea In Supreme Court Seeks Verification Of 80 Lakh Suspected Duplicate Entries In Uttar Pradesh Draft Voter List",
-    blurb: "LiveLaw reports that activist Sandeep Pandey's petition cites a study claiming about 80 lakh entries in the draft roll fall into groups with similar details, and asks for confirmed duplicates to be removed before the final roll on 4 January. It notes the state's Chief Electoral Officer has said far fewer may prove to be actual duplicates. These are claims yet to be tested in court.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-verification-of-80-lakh-suspected-duplicate-entries-in-uttar-pradesh-draft-voter-list-562763",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "up-voter-rolls"
-  },
-  {
-    headline: "Madras HC grants bail to TVK MLA Arul Vignesh in sexual harassment case",
-    blurb: "The News Minute reports that the High Court gave conditional bail to the ruling party's Kallakurichi MLA, who was arrested on November 27 on a complaint by a woman IAS officer. He must stay in Tiruppur district for eight weeks and not contact her, and a special investigation team is to file its final report by December 22. These are accusations; no court has ruled on them.",
-    source: "The News Minute",
-    url: "https://www.thenewsminute.com/tamil-nadu/madras-hc-grants-bail-to-tvk-mla-arul-vignesh-in-sexual-harassment-case",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "tvk-mla-bail"
-  },
-  {
-    headline: "Bill to regulate clinical establishments passed in Maharashtra assembly",
-    blurb: "PTI's report on ThePrint says the Assembly passed a bill on registering and regulating nursing homes, maternity homes and day care centres, which Health Minister Prakash Abitkar said protects patients' rights. Congress MLA Amin Patel and the Samajwadi Party's Raees Shaikh argued it has gaps, including on treatment rates and grievance redress.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/bill-to-regulate-clinical-establishments-passed-in-maharashtra-assembly/3128656/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "maharashtra-clinical-bill"
-  },
-  {
-    headline: "Maharashtra Introduces Bill To Curb Harassment By Microfinance Firms, Proposes Up To 10 Years' Jail",
-    blurb: "ETV Bharat reports that a bill introduced in the Assembly would bar lenders and recovery agents from threats, assault, entering homes or seizing livelihood assets, and require lenders to register. Illegal recovery could draw up to 10 years in jail. It has been introduced, not passed.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/state/maharashtra-introduces-bill-to-curb-harassment-by-microfinance-firms-proposes-up-to-10-years-jail-enn26121609116",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "maharashtra-microfinance-bill"
-  },
-  {
-    headline: "Jharkhand Assembly Speaker chairs all-party meeting ahead of winter session",
-    blurb: "PTI's report on ThePrint says the session runs from December 17 to 23 and that a two-hour debate on the delimitation law, covering what it could mean for Jharkhand, is set for December 22. Opposition leader Babulal Marandi said the Business Advisory Committee would take the final call, and that his party would join if the debate goes ahead.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/jharkhand-assembly-speaker-chairs-all-party-meeting-ahead-of-winter-session/3128221/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delimitation"
-  },
-  {
-    headline: "Plea In Supreme Court Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed Through 'Defections & Coercion'",
-    blurb: "LiveLaw reports a petition by advocate Shailendra Mani Tripathi, who alleges the package passed with the help of defections and pressure on opposition MPs, and that the Speaker did not first decide pending disqualification pleas. He seeks an interim stay and a bar on forming the Delimitation Commission. These are the petitioner's claims; the court has not ruled on them.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delimitation"
-  },
-  {
-    headline: "Assembly winter session from Dec 21",
-    blurb: "The Hans India reports that Telangana's Assembly is likely to meet from 21 to 24 December and to adopt a resolution opposing delimitation, over concerns about the southern states' share of seats. The government had not announced the agenda when the report appeared.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/cities/hyderabad/assembly-winter-session-from-dec-21-1152027",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delimitation"
-  },
-  {
-    headline: "Hindu-Sikh or Gujarat-Punjab? OpIndia’s ground investigation uncovers 3 major revelations behind Visnagar controversy",
-    blurb: "OpIndia says residents it spoke to described the demolished structure as a Sikh family's makeshift place of worship on encroached land, not a public gurdwara, and said it had been removed before without controversy. The outlet links the current attention to Punjab's coming election. This is OpIndia's account and relies largely on unnamed residents.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/2026/12/hindu-sikh-or-gujarat-punjab-opindias-ground-investigation-uncovers-3-major-revelations-behind-visnagar-controversy/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-16",
-    topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "Punjab: Congress leader Kamal Kishore Sharma shot dead outside party office in Chandigarh",
-    blurb: "OpIndia reports that the Chandigarh SSP said the vehicle used in the attack had been identified and was being traced. Sharma's son had reportedly been warned by police days earlier about a possible threat. The motive and the attackers' identities had not been established.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/punjab-congress-leader-kamal-kishore-sharma-shot-dead-outside-party-office-in-chandigarh/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-16",
-    topic: "kamal-kishore-killing"
-  },
-  {
-    headline: "Mother of all deals: India, EU sign landmark Free Trade Agreement",
-    blurb: "Siasat reports that the agreement was signed in Brussels with Prime Minister Modi, European Council President Antonio Costa and Commission President Ursula von der Leyen present. Earlier in the day India and Belgium upgraded ties to a strategic partnership, according to the Ministry of External Affairs.",
-    source: "Siasat",
-    url: "https://www.siasat.com/mother-of-all-deals-india-eu-sign-landmark-free-trade-agreement-3602710/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "india-eu-fta"
-  },
-  {
-    headline: "Supreme Court Collegium Recommends P&H CJ Justice Ashwani Kumar Mishra As Judge Of Supreme Court",
-    blurb: "LiveLaw reports that the Collegium has recommended the Punjab and Haryana High Court Chief Justice, whose parent court is Allahabad, for elevation. It follows the recent law raising the Supreme Court's sanctioned strength from 34 to 38 judges.",
-    source: "LiveLaw",
-    url: "https://livelaw.in/top-stories/supreme-court-collegium-recommends-ph-cj-justice-ashwani-kumar-mishra-as-judge-of-supreme-court-562885",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "collegium-recommendation"
-  },
-  {
-    headline: "TMC moves to disqualify 21 MPs, including Kirti Azad, for backing delimitation bill",
-    blurb: "Scroll reports that the Mamata Banerjee-led faction filed the petitions with Speaker Om Birla against 20 rebel MPs and Kirti Azad for defying the party whip. The 20 had announced a merger with the Nationalist Citizens Party of India, which Mahua Moitra says the Speaker has not recognised.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097790/tmc-moves-to-disqualify-21-mps-including-kirti-azad-for-backing-delimitation-bill",
-    category: "national",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "tmc-disqualification"
-  },
-  {
-    headline: "Trinamool submits petitions seeking disqualification of 20 rebel MPs, Kirti Azad for defying whip on delimitation Bills",
-    blurb: "Deccan Herald adds that the new petitions invoke the Tenth Schedule clause on voting against party instructions, while an earlier petition accusing the 20 of voluntarily leaving the party is still pending. The report carries no response from the rebel MPs or the Speaker.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/trinamool-submits-petitions-seeking-disqualification-of-20-rebel-mps-kirti-azad-for-defying-whip-on-delimitation-bills-4256429",
-    category: "national",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "tmc-disqualification"
-  },
-  {
-    headline: "Punjab Assembly passes resolution on Gujarat gurdwara demolition amid stormy exchanges",
-    blurb: "The Tribune reports that the House unanimously condemned the demolition of the Visnagar gurdwara and the alleged sacrilege of the Guru Granth Sahib, sought a high-level inquiry and asked for the Gujarat Chief Minister's dismissal. BJP and Akali Dal MLAs were absent at the time of passage; two BJP MLAs and one Akali MLA had been taken into preventive custody outside.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/live-blog/punjab/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "visnagar-gurdwara"
-  },
-  {
-    headline: "SC declines interim bail to Umar Khalid, Sharjeel Imam; hearing shifted to January 11",
-    blurb: "Deccan Herald reports that the bench first fixed 8 January 2027 and then moved the hearing to 11 January because one judge would be unavailable. It will decide the pleas on merits without waiting for a larger-bench reference. Kapil Sibal said Khalid has been in custody over six years without charges being framed; the Solicitor General opposed interim relief.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/sc-declines-interim-bail-to-umar-khalid-sharjeel-imam-hearing-shifted-to-january-11-4256568",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delhi-riots-bail"
-  },
-  {
-    headline: "Delhi SIR: Supreme Court extends enumeration deadline for left-out voters to December 31",
-    blurb: "Bar and Bench reports that left-out Delhi voters now have until 31 December to submit forms under the electoral roll revision, with claims decided by 15 January and the final roll due on 31 January 2027. The Election Commission agreed to the timeline.",
-    source: "Bar and Bench",
-    url: "https://www.barandbench.com/news/delhi-sir-supreme-court-extends-enumeration-deadline-for-left-out-voters-to-december-31",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delhi-sir"
-  },
-  {
-    headline: "Jharkhand SIR deadline extended, final electoral roll to be published on 29 Dec",
-    blurb: "National Herald reports that the Election Commission gave Jharkhand seven more days at the request of the state's Chief Electoral Officer. Claims and objections must now be settled by 22 December, and 1,11,194 cases were still pending on 7 December.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/jharkhand-sir-deadline-extended-final-electoral-roll-to-be-published-on-29-december",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "jharkhand-sir"
-  },
-  {
-    headline: "Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027 due to drought, SIR, board exams",
-    blurb: "Bar and Bench reports that the court called this the final extension for the pending polls. The state had sought time until June, citing drought, the electoral roll revision, the census and board exams.",
-    source: "Bar and Bench",
-    url: "https://www.barandbench.com/news/litigation/supreme-court-extends-deadline-for-maharashtra-local-body-elections-to-april-30-2027-due-to-drought-sir-board-exams",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "maharashtra-local-polls"
-  },
-  {
-    headline: "TVK rejects DMK's irregularity charge over NOC for CM Vijay's property",
-    blurb: "DT Next reports that ministers from the ruling TVK denied any irregularity, saying the certificate was granted in February 2021 by the competent authorities after a court order, and invited the DMK to go to court. The DMK's account puts the grant this year; the two versions differ.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/tamilnadu/tvk-rejects-dmks-irregularity-charge-over-noc-for-cm-vijays-property",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "vijay-land-noc"
-  },
-  {
-    headline: "Bengal Mine Blast: Warnings of Severe Methane Levels Were Repeatedly Ignored, Say Workers",
-    blurb: "The Wire reports that workers say they warned managers about gas levels before the Chinakuri blast and no action was taken. It notes that headcounts given by the Coal Ministry and Eastern Coalfields do not match, and that the private operator and ECL had not responded.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/labour/asansol-kulti-bengal-mine-blast-methane-workers-warnings-death-toll",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "J&K LG Manoj Sinha's MLA Nominations Raise Serious Questions over Democracy, Constitutional Propriety",
-    blurb: "The Wire reports the National Conference's view that the nominations bypass the elected government and could shift the Assembly's numbers while a court challenge is pending. It also carries criticism from PDP leaders and Mirwaiz Umar Farooq over the absence of Muslim and Sikh nominees, and the BJP's defence.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/jk-lg-manoj-sinhas-mla-nominations-raise-serious-questions-over-democracy-constitutional-propriety",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "jk-nominated-mlas"
-  },
-  {
-    headline: "Puducherry Assembly ratifies delimitation amendment bill",
-    blurb: "News Today reports that a special sitting of the Union Territory's Assembly ratified the 132nd Amendment on 16 December and passed a supporting resolution. It says the House would grow from 30 seats to 45. A Union Territory's vote does not count towards the state ratification threshold.",
-    source: "News Today",
-    url: "https://newstodaynet.com/2026/12/16/puducherry-assembly-ratifies-delimitation-amendment-bill/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delimitation"
-  },
-  {
-    headline: "\"When you don't want to act, you cite a judgment\": Court pulls up Delhi Police in Sonia Gandhi electoral roll case",
-    blurb: "Organiser reports that a Rouse Avenue magistrate questioned why no FIR had been registered when police themselves said a cognisable offence was prima facie made out. The complaint alleges Sonia Gandhi was on the rolls before she became a citizen. She denies it, and the court has reserved its order.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/16/432873/law/when-you-dont-want-to-act-you-cite-a-judgment-court-pulls-up-delhi-police-in-sonia-gandhi-electoral-roll-case/",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-16",
-    topic: "sonia-voter-roll"
-  },
-  {
-    headline: "Manipur CM Convoy Ambush: NIA chargesheets five accused including three KNF-MC cadres",
-    blurb: "Organiser reports that the NIA has chargesheeted five people over the June 2024 ambush on the advance convoy of then Chief Minister N Biren Singh in Kangpokpi district, including three alleged Kuki National Front-Military Council cadres and two Assam Rifles personnel. The agency says its investigation is continuing.",
-    source: "Organiser",
-    url: "https://organiser.org/2026/12/16/432866/bharat/manipur/manipur-cm-convoy-ambush-nia-chargesheets-five-accused-including-three-knf-mc-cadres/",
-    category: "defence",
-    lean: "right",
-    date: "2026-12-16",
-    topic: "manipur-convoy-ambush"
-  },
-  {
-    headline: "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In Constitution's Preamble",
-    blurb: "A three-judge bench led by Chief Justice Surya Kant declined to entertain a petition against adding \"socialist\" and \"secular\" to the Preamble in 1976, LiveLaw reports. The bench noted that an identical challenge was dismissed in November 2024.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-dismisses-fresh-challenge-to-42nd-amendment-inserting-secular-socialist-in-constitutions-preamble-562779",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "preamble-challenge"
-  },
-  {
-    headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
-    blurb: "Scroll reports that President Trump said after the G20 summit that India would cut or remove tariffs on all US industrial goods, including cars, spend at least $500 billion on American products and buy almost all its coal from the US. These are his claims, and the deal's final text is not yet signed. Scroll notes that Commerce Minister Piyush Goyal has said the $500 billion purchase plan is not legally binding.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097780/trump-claims-india-agreed-to-reduce-eliminate-tariffs-on-all-us-industrial-goods",
-    category: "economy",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "india-us-trade"
   }
 ];
