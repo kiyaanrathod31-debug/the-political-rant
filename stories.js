@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "EC Announces January 7 Poll For 12 Uttar Pradesh Legislative Council Seats",
+    blurb: "Outlook, carrying a PTI report dated 16 December, says the Election Commission announced biennial elections to 12 seats in the Uttar Pradesh Legislative Council, with polling on 7 January 2027 and the process to be completed by 9 January. The seats fall vacant on 30 January 2027 when the sitting members' terms end, and the electors are the state's MLAs. Voting runs from 9 am to 4 pm with counting from 5 pm the same day. The report names outgoing members including Dara Singh Chauhan, Swatantra Dev Singh and Arvind Kumar Sharma, and gives no party-wise seat numbers. ANI reported that the notification was due on 21 December.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/ec-announces-january-7-poll-for-12-uttar-pradesh-legislative-council-seats",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "up-council-polls"
+  },
+  {
+    headline: "ECI announces 7 January polling for 12 UP Legislative Council seats",
+    blurb: "National Herald reports the nomination calendar for the same poll: notification on 21 December, last date for nominations 28 December, scrutiny on 29 December and withdrawals until 31 December. It says the 12 terms end on 30 January 2027 and that all 403 MLAs of the Assembly vote. The outlet frames the contest as an early test for the BJP-led NDA and the SP-led Opposition ahead of the 2027 Assembly elections. The report does not say which parties will field candidates.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/election-commission-of-india-announces-7-january-polling-for-12-up-legislative-council-seats",
+    category: "states",
+    lean: "left",
+    date: "2026-12-16",
+    topic: "up-council-polls"
+  },
+  {
+    headline: "Ritabrata Banerjee Hopeful ECI Will Assign TMC Symbol To Arup Roy",
+    blurb: "Asianet Newsable, carrying an ANI report, says the Election Commission held a joint hearing on 14 December on rival claims to the Trinamool Congress name and its Flowers and Grass symbol, between the faction led by Mamata Banerjee and the breakaway camp. Ritabrata Banerjee, the West Bengal Leader of Opposition, said his side expected the symbol to go to its faction and accused the other side of stalling over document storage devices. Kalyan Banerjee and Derek O'Brien of the Mamata camp said the Commission asked the other side to share all its documents and that the next hearing would be the final one. The report says both sides have had interim names and symbols since September; it describes no final order, and the faction's leader is named differently across reports.",
+    source: "Asianet Newsable",
+    url: "https://newsable.asianetnews.com/india/ritabrata-banerjee-hopeful-eci-will-assign-tmc-symbol-to-arup-roy-articleshow-2mlt0tt",
+    category: "national",
+    lean: "center",
+    date: "2026-12-14",
+    topic: "tmc-symbol-dispute"
+  },
+  {
     headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
     blurb: "Business Today reports that the Lok Sabha passed the CGST, IGST and UTGST amendment bills on 24 December, three days after they were introduced. As described in the report, GST officials would lose the power to arrest, prosecution would remain possible for evasion above Rs 5 crore, and the mandatory six-month minimum jail term for certain offences would go. It says Finance Minister Nirmala Sitharaman, in her reply, put a Rs 10,000 minimum on each GST notice and described a new Section 75(14), which would retrospectively validate show-cause notices issued from 1 July 2017, as a way to settle conflicting High Court rulings. The report records no Opposition remarks and does not say when the changes take effect or whether the Rajya Sabha has taken them up.",
     source: "Business Today",
