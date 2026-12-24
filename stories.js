@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Modi govt proposes raising FDI ceiling for public sector banks up to 49%, overhaul of boards",
+    blurb: "ThePrint sets out what the Banking Corporate Governance Reforms Bill, 2026 contains. The foreign investment cap in public sector banks would go from 20 per cent to as much as 49 per cent, with the actual limit set by government notification, and any non-government investor seeking 5 per cent or more of a bank's capital or voting rights would need prior RBI approval. SBI's local boards would be abolished, its central board would need at least one woman independent director, and tenure limits for chairs, MDs and directors would be revised. The report quotes no party reaction.",
+    source: "ThePrint",
+    url: "https://theprint.in/economy/modi-govt-proposes-raising-fdi-ceiling-for-public-sector-banks-up-to-49-overhaul-of-boards/3133541/",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "banking-reforms-bill"
+  },
+  {
+    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
+    blurb: "Deccan Herald reports that, according to sources, the Lok Sabha Business Advisory Committee agreed the Bill should go to the Standing Committee on Finance. The government has not officially confirmed this, and the Bill had not yet been introduced when the report was filed. The paper says bank unions and the Opposition have criticised the proposal. The same report records Parliamentary Affairs Minister Kiren Rijiju declining the Opposition's request for a holiday on 24 December.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "banking-reforms-bill"
+  },
+  {
+    headline: "Centre Plans Bill To Raise Foreign Investment Limit In Public Sector Banks From 20 Per Cent To 49 Per Cent: Report",
+    blurb: "Swarajya, citing a Bloomberg report, says the Centre plans to lift the foreign investment cap in state-run banks to 49 per cent while keeping majority state ownership. It points out that private banks already allow up to 74 per cent foreign ownership, and that the Bill would amend the SBI Act, 1955 and the 1970 and 1980 bank nationalisation laws. It notes that Congress opposes the Bill and that Jairam Ramesh has warned it could lead to privatisation. We have found no left-labelled outlet on the Bill yet.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/world/centre-plans-bill-to-raise-foreign-investment-limit-in-public-sector-banks-from-20-per-cent-to-49-per-cent-report",
+    category: "economy",
+    lean: "right",
+    date: "2026-12-19",
+    topic: "banking-reforms-bill"
+  },
+  {
     headline: "400 units of free power, up to Rs 3,100 for women among Cong's 5 poll guarantees in Punjab",
     blurb: "ThePrint, carrying PTI, reports that Congress president Mallikarjun Kharge announced five guarantees in Chandigarh on 20 December for the Punjab Assembly polls expected early next year: Rs 2,100 a month for women (Rs 3,100 for SC women), 400 free power units per family, a Rs 2,500 monthly pension for the elderly, widows and disabled people, 125 days of guaranteed work, and interest-free loans of up to Rs 25 lakh for young entrepreneurs. Party leaders Sachin Pilot, Pargat Singh, Partap Singh Bajwa and Charanjit Singh Channi were present. The report carries no reaction from AAP, BJP or the Akali Dal.",
     source: "ThePrint",
@@ -1185,36 +1215,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "india-belgium"
-  },
-  {
-    headline: "BJP MP disputes Chinakuri toll as picnic, film fest put Bengal govt under fire",
-    blurb: "National Herald reports on the political reaction in Bengal on 16 December, when it puts the toll at 18 against an official count of 58 workers trapped. It says BJP MP Dhullu Mahato, after visiting the mine, claimed more than 105 people were inside and sought a probe into alleged coal theft. It says Trinamool's Kunal Ghosh questioned the timing of the Speaker's announcement of a legislators' picnic, and that Chief Minister Suvendu Adhikari attended the Kolkata film festival opening, calling it a prior commitment and saying he would meet families afterwards. BJP's Locket Chatterjee is quoted as saying saving lives is the priority and there should be no politics.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/chinakuri-mine-disaster-bjp-mp-kolkata-film-festival-assembly-picnic",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "TMC's Derek O'Brien Says FCRA Bill Won't Be Passed In Winter Session, Links It To Goa Polls",
-    blurb: "A PTI report in ETV Bharat quotes the TMC MP predicting the foreign funding amendment will not pass in the session starting 21 December, which he links to BJP concern about Goa's elections. Opposition parties and Christian groups object to letting an authority take over assets of organisations that lose FCRA registration.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/state/tmc-derek-o-brien-says-fcra-bill-wont-be-passed-in-winter-session-links-it-to-goa-polls-enn26121605500",
-    category: "national",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "fcra-bill"
-  },
-  {
-    headline: "Bengal speaker’s conduct is ‘unfortunate’, says HC in fresh challenge to LoP appointment",
-    blurb: "Scroll reports that the Calcutta High Court made the remark on 15 December while hearing an MLA from Mamata Banerjee's TMC faction, who challenges Speaker Rathindra Bose's re-appointment of Ritabrata Banerjee as Leader of the Opposition. The court issued notice and has not decided the case.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097783/bengal-speakers-conduct-is-unfortunate-says-hc-in-fresh-challenge-to-lop-appointment",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "bengal-lop"
   },
   {
     headline: "Suvendu announces education reforms, says students will get tabs instead of mobiles",
