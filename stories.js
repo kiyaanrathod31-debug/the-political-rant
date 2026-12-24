@@ -5,6 +5,86 @@
 
 const STORIES = [
   {
+    headline: "400 units of free power, up to Rs 3,100 for women among Cong's 5 poll guarantees in Punjab",
+    blurb: "ThePrint, carrying PTI, reports that Congress president Mallikarjun Kharge announced five guarantees in Chandigarh on 20 December for the Punjab Assembly polls expected early next year: Rs 2,100 a month for women (Rs 3,100 for SC women), 400 free power units per family, a Rs 2,500 monthly pension for the elderly, widows and disabled people, 125 days of guaranteed work, and interest-free loans of up to Rs 25 lakh for young entrepreneurs. Party leaders Sachin Pilot, Pargat Singh, Partap Singh Bajwa and Charanjit Singh Channi were present. The report carries no reaction from AAP, BJP or the Akali Dal.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/400-units-of-free-power-up-to-rs-3100-for-women-among-congs-5-poll-guarantees-in-punjab/3131825/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "punjab-congress-guarantees"
+  },
+  {
+    headline: "Punjab elections: 400 units of free power, Rs 3,100 for SC women among Cong's 5 poll guarantees",
+    blurb: "National Herald adds the scheme names and Kharge's own words: he said the women's assistance \"will be a legal guarantee\" and that funds can be raised \"if one works prudently\". He also pointed to the shooting of Mohali Congress chief Kamal Kishore Sharma to question law and order under the AAP government, and Sachin Pilot called the state's publicity budget of Rs 2.3 crore a day wasteful. These are the Congress's claims. A fuller manifesto is promised later.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/punjab-elections-400-units-of-free-power-rs-3100-for-sc-women-among-congs-5-poll-guarantees",
+    category: "states",
+    lean: "left",
+    date: "2026-12-20",
+    topic: "punjab-congress-guarantees"
+  },
+  {
+    headline: "Punjab Polls 2027: Can Five Guarantees Put Congress Back In Power?",
+    blurb: "Outlook treats the guarantees as Congress's bid to compete with AAP on welfare. It notes Congress won 7 of 13 Lok Sabha seats in 2024 but only 18 seats in the 2022 Assembly polls against AAP's 92, and that a BJP-Akali Dal reunion would make the contest wider than two parties. It says AAP's own women's payment and 300-unit power offer are lower than what Congress now proposes, and reports Kharge accusing AAP of not delivering a promised Dalit deputy chief minister. No AAP response is quoted.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/elections/punjab-polls-2027-can-five-guarantees-put-congress-back-in-power",
+    category: "states",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "punjab-congress-guarantees"
+  },
+  {
+    headline: "India Summons Pakistani Diplomat After Armed Intruder Opens Fire On BSF Patrol Along Punjab Border",
+    blurb: "Swarajya reports India's account: the MEA summoned a senior Pakistani diplomat on 20 December over a 17 December incident in Ferozepur, where it says an armed intruder came about 180 metres into Indian territory and fired on a BSF patrol, which returned fire and killed him. India says a later search found about 4 kg of heroin, a firearm, Pakistani currency and a Pakistani ID card, and that Pakistan Rangers declined to identify the body or take custody of it. Pakistan's version, that the dead man was an unarmed farmer, is noted as rejected by the BSF.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/security/india-summons-pakistani-diplomat-after-armed-intruder-opens-fire-on-bsf-patrol-along-punjab-border",
+    category: "defence",
+    lean: "right",
+    date: "2026-12-20",
+    topic: "ferozepur-intruder-pakistan"
+  },
+  {
+    headline: "Pakistan and India summon diplomats over border incident",
+    blurb: "Al Jazeera sets out both governments' positions. India says the border keeps seeing infiltration attempts from the Pakistani side and wants smuggling networks investigated. Pakistan says it summoned India's deputy high commissioner to protest what it called unprovoked BSF firing near Kasur on 17 December, and says the dead man, a local farmer, had not crossed the border and was unarmed. The two accounts of what happened differ, and the report does not settle which is right.",
+    source: "Al Jazeera",
+    url: "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+    category: "world",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "ferozepur-intruder-pakistan"
+  },
+  {
+    headline: "India summons Pakistan diplomat over cross-border infiltration attempts",
+    blurb: "News On AIR carries the government line: the MEA delivered a strong demarche, saying repeated infiltration attempts come from the Pakistani side, and asked Pakistan to investigate infiltration and smuggling networks, including possible involvement of its border forces. The bulletin describes the 17 December intruder as allegedly armed and carrying narcotics, with the body still in BSF custody. It does not include Pakistan's account.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/mea-summons-senior-pakistani-diplomat-over-repeated-cross-border-infiltration-attempts-along-international-border/",
+    category: "defence",
+    lean: "state-run",
+    date: "2026-12-20",
+    topic: "ferozepur-intruder-pakistan"
+  },
+  {
+    headline: "Karnataka CM D K Shivakumar calls Sonia Gandhi 'Raj Mata' of country, alleges BJP conspiracy over FIR",
+    blurb: "Deccan Herald reports that on 20 December Karnataka Chief Minister D K Shivakumar called the FIR against Sonia Gandhi a \"big conspiracy\" by the BJP and said Congress would stand behind her. The FIR was registered in Delhi after a court directed police to act on a complaint alleging her name was on electoral rolls in 1980 and 1983, before she became an Indian citizen on 30 April 1983. The court also criticised Delhi Police for not registering a case earlier. The allegation is part of a complaint, not a finding. The report carries no BJP response.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-calls-sonia-gandhi-raj-mata-alleges-bjp-conspiracy-over-fir-4261235",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "sonia-voter-roll"
+  },
+  {
+    headline: "Sonia Gandhi Voter Roll FIR: Singhvi Calls It 'Political Conspiracy', Questions Evidence",
+    blurb: "Outlook reports Congress lawyer Abhishek Manu Singhvi calling the FIR a \"political conspiracy\" on 20 December, saying no forged document has been produced and asking whether its timing is a coincidence or a diversion. The complaint, by advocate Vikas Tripathi, alleges her name was on New Delhi rolls in 1980-82 before citizenship in 1983. A magistrate directed police on 19 December to register the FIR, and a compliance report was due on 22 December. Jairam Ramesh separately alleged political vendetta. All of this is the Congress's position, and the allegation itself is unproven.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/sonia-gandhi-voter-roll-fir-singhvi-calls-it-political-conspiracy-questions-evidence",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-20",
+    topic: "sonia-voter-roll"
+  },
+  {
     headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
     blurb: "Deccan Herald, in a report dated 21 December, says Congress, Trinamool Congress, Samajwadi Party and DMK asked at the Lok Sabha Business Advisory Committee for a holiday on 24 December, the eve of Christmas, and the government did not agree. Parliamentary Affairs Minister Kiren Rijiju reportedly said it would set a bad precedent, and claimed there was precedent for sittings that day. Congress Chief Whip Kodikkunnil Suresh disputed this, saying no such sitting was held on Christmas Eve in his 35 years as an MP, and called the government \"anti-minority\". The same report says the Banking Governance Reforms Bill, which would allow up to 49 per cent foreign investment in public sector banks, is likely to go to the Standing Committee on Finance, though government managers had not confirmed this.",
     source: "Deccan Herald",
@@ -1117,16 +1197,6 @@ const STORIES = [
     topic: "asansol-mine-blast"
   },
   {
-    headline: "Shillong byelection schedule awaits roll revision: Meghalaya CEO",
-    blurb: "UNI India reports that, according to Meghalaya's Chief Electoral Officer Dr B D R Tiwari, the Election Commission is expected to announce the Shillong parliamentary bypoll schedule after the ongoing Special Summary Revision of electoral rolls ends, and the state machinery is ready. The revision uses 1 January 2027 as the qualifying date, with claims and objections open from 1 to 31 December and to be disposed of by 14 January 2027. The poll date has not been announced.",
-    source: "UNI India",
-    url: "https://www.uniindia.com/east-india/politics-meghalaya-shillong-lok-sabha-bypoll/278849",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "shillong-bypoll"
-  },
-  {
     headline: "TMC's Derek O'Brien Says FCRA Bill Won't Be Passed In Winter Session, Links It To Goa Polls",
     blurb: "A PTI report in ETV Bharat quotes the TMC MP predicting the foreign funding amendment will not pass in the session starting 21 December, which he links to BJP concern about Goa's elections. Opposition parties and Christian groups object to letting an authority take over assets of organisations that lose FCRA registration.",
     source: "ETV Bharat",
@@ -1177,16 +1247,6 @@ const STORIES = [
     topic: "up-voter-rolls"
   },
   {
-    headline: "SC says RCI qualified special educators don't need to clear general TET for appointment",
-    blurb: "PTI's report on ThePrint says a bench of Justices Dipankar Datta and Sheel Nagu held that qualifications prescribed by the Rehabilitation Council of India are enough to appoint special educators for children with disabilities, and that the general Teacher Eligibility Test cannot be added as a requirement. The directions apply to all states and Union Territories, though those with a different legal framework may ask for clarification.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sc-says-rci-qualified-special-educators-dont-need-to-clear-general-tet-for-appointment/3128008/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "special-educators-tet"
-  },
-  {
     headline: "Madras HC grants bail to TVK MLA Arul Vignesh in sexual harassment case",
     blurb: "The News Minute reports that the High Court gave conditional bail to the ruling party's Kallakurichi MLA, who was arrested on November 27 on a complaint by a woman IAS officer. He must stay in Tiruppur district for eight weeks and not contact her, and a special investigation team is to file its final report by December 22. These are accusations; no court has ruled on them.",
     source: "The News Minute",
@@ -1215,16 +1275,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "maharashtra-microfinance-bill"
-  },
-  {
-    headline: "Kerala Cabinet approves comprehensive development package for Attappady",
-    blurb: "UNI reports that Chief Minister V D Satheesan said the Cabinet cleared a package for the tribal region of Attappady aimed at infant mortality and malnutrition among mothers and children, also covering healthcare, roads, electricity, land under the Forest Rights Act and schooling.",
-    source: "UNI India",
-    url: "https://www.uniindia.com/south-india/cabinet-kerala-decisions-16ms39/279536",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "kerala-attappady"
   },
   {
     headline: "Jharkhand Assembly Speaker chairs all-party meeting ahead of winter session",
@@ -1367,16 +1417,6 @@ const STORIES = [
     topic: "maharashtra-local-polls"
   },
   {
-    headline: "Supreme Court Refuses To Stay Azam Khan's Conviction In Dual PAN Card Case",
-    blurb: "LiveLaw reports that the court declined to stay the Samajwadi Party leader's conviction, and asked the Allahabad High Court to take up his revision plea in early January and try to decide it by the third week. Khan's concern is losing the chance to contest the coming Assembly elections.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-refuses-to-stay-azam-khans-conviction-in-dual-pan-card-case-562838",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "azam-khan-pan"
-  },
-  {
     headline: "TVK rejects DMK's irregularity charge over NOC for CM Vijay's property",
     blurb: "DT Next reports that ministers from the ruling TVK denied any irregularity, saying the certificate was granted in February 2021 by the competent authorities after a court order, and invited the DMK to go to court. The DMK's account puts the grant this year; the two versions differ.",
     source: "DT Next",
@@ -1405,46 +1445,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-16",
     topic: "jk-nominated-mlas"
-  },
-  {
-    headline: "CRPF withdraws order seeking caste details of Republic Day medal nominees",
-    blurb: "DT Next (PTI) reports that the force cancelled its 12 December message asking for the caste of personnel nominated for Republic Day medals, after criticism online and from Congress leader Adhir Ranjan Chowdhury.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/national/crpf-withdraws-order-seeking-caste-details-of-republic-day-medal-nominees",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "crpf-caste-medals"
-  },
-  {
-    headline: "India should not legalise crypto yet, says finance panel chief Bhartruhari Mahtab",
-    blurb: "ThePrint (PTI) reports that the chairman of Parliament's finance committee, a BJP MP, argued against legalising virtual digital assets for now. The committee has approved a draft report that it hopes to table in the Winter Session.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/india-should-not-legalise-crypto-yet-says-finance-panel-chief-bhartruhari-mahtab/3128199/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "crypto-regulation"
-  },
-  {
-    headline: "'How To Deal With Sexual Assault By Man On Man?': Supreme Court Asks Centre On Plea For Gender-Neutral Rape Law",
-    blurb: "LiveLaw reports that the Supreme Court sent a plea on the rape provision of the Bharatiya Nyaya Sanhita, which covers acts by a man against a woman, to the Solicitor General's office. The Chief Justice observed that a clear statute would be better than case-by-case interpretation, and that the call rests with Parliament.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/how-to-deal-with-sexual-assault-by-man-on-man-supreme-court-asks-centre-on-plea-for-gender-neutral-rape-law-562836",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "gender-neutral-rape-law"
-  },
-  {
-    headline: "ED Searches Against Subhash Chandra, Essel Group In Money Laundering Case",
-    blurb: "Outlook Business reports that the Enforcement Directorate searched 17 premises on 16 December, including Subhash Chandra's Delhi home, in a case arising from LIC Housing Finance's complaint of a Rs 1,322 crore loss. The agency alleges he submitted certificates inflating his net worth to secure loans. A company spokesperson said it was studying the matter.",
-    source: "Outlook Business",
-    url: "https://www.outlookbusiness.com/corporate/ed-searches-against-subhash-chandra-essel-group-in-money-laundering-case",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "essel-ed-searches"
   },
   {
     headline: "Puducherry Assembly ratifies delimitation amendment bill",
