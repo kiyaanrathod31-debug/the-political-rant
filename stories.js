@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Everyone has right to celebrate religion; Bengal govt has made Christmas arrangements: CM Suvendu Adhikari",
+    blurb: "Deccan Herald, carrying a PTI report, says Chief Minister Suvendu Adhikari told reporters at the state secretariat on 23 December that everyone in West Bengal has the right to follow and celebrate their religion, and that the government has arranged lighting, water and other facilities for Christmas at Park Street in Kolkata, as in earlier years. He said ministers and MLAs will stay away from Christmas events until rescue work at the Chinakuri mine ends. The report links his remarks to claims made last month by the Bengal Christian Council that churches were attacked at nine places; it notes that Kolkata Police has separately announced traffic restrictions for 24 and 25 December.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/everyone-has-right-to-celebrate-religion-bengal-govt-has-made-christmas-arrangements-cm-suvendu-adhikari-4265580",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "bengal-christmas-security"
+  },
+  {
+    headline: "JSW Group proposes Rs 45,000-crore EV hub, industrial park in Singur: Suvendu Adhikari",
+    blurb: "The Tribune reports that Chief Minister Suvendu Adhikari said JSW Group wrote to him proposing a Rs 45,000 crore integrated EV manufacturing facility, industrial park, healthcare hub, sports centre and township at Singur in Hooghly district, on the former Tata Nano site. Adhikari said the state plans to buy about 997 acres, mostly private land, at market rates with owners' consent and without compulsory acquisition. Reports differ on the first phase: the Tribune quotes Adhikari at Rs 23,000 crore, while The Week and Millennium Post carry Rs 25,000 crore. The Tribune carries no opposition reaction, and the figures are the Chief Minister's account, not a JSW statement.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/jsw-group-proposes-rs-45000-crore-ev-hub-industrial-park-in-singur-suvendu-adhikari",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "singur-jsw-ev-hub"
+  },
+  {
     headline: "Parliament LIVE | Parliament Passes Bill Extending Protection To Unauthorised Structures In Delhi Till 2030",
     blurb: "ETV Bharat's live blog for 23 December says the Lok Sabha held Question Hour without disruption on Wednesday, the first time this Winter Session, after days of Opposition protests over tribal rights. It quotes Union Minister Arjun Ram Meghwal as saying Parliament is likely to discuss tribal issues on 28 and 29 December, with exact dates still being finalised and the procedure to be decided by the Speaker and the Rajya Sabha Chairman. The blog also records Coal Minister G Kishan Reddy telling the Lok Sabha that the Chinakuri mine blast is being examined at three levels, and TMC and Congress MPs raising other issues. The page was only partly read, so later entries may differ.",
     source: "ETV Bharat",
@@ -23,6 +43,16 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-18",
     topic: "asansol-mine-blast"
+  },
+  {
+    headline: "No assurance, no security: Bengal's churches brace for Christmas of fear",
+    blurb: "National Herald quotes Herod Mallick of the Bangiyo Christiyo Pariseba as saying Christians have received no assurance despite meeting ministers and writing to the Chief Minister, and says he told it that a Moulali church warned it might cancel midnight mass. Arpan Rana of the West Bengal Christian Council is quoted on cancelled hall bookings. The piece cites India Hate Lab as recording at least 75 attacks between May and November, and the Pariseba as saying FIRs were filed in 21 of them. It also notes the state government is lighting up Bandel Church as part of promoting Christmas. These are the groups' claims, published before the Chief Minister's 23 December remarks.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/bengal-christians-christmas-security-threats-churches",
+    category: "states",
+    lean: "left",
+    date: "2026-12-18",
+    topic: "bengal-christmas-security"
   },
   {
     headline: "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
