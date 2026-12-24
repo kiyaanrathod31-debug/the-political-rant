@@ -1,9 +1,39 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 23 December 2026
+// Last updated: 24 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Parliament LIVE | Parliament Passes Bill Extending Protection To Unauthorised Structures In Delhi Till 2030",
+    blurb: "ETV Bharat's live blog for 23 December says the Lok Sabha held Question Hour without disruption on Wednesday, the first time this Winter Session, after days of Opposition protests over tribal rights. It quotes Union Minister Arjun Ram Meghwal as saying Parliament is likely to discuss tribal issues on 28 and 29 December, with exact dates still being finalised and the procedure to be decided by the Speaker and the Rajya Sabha Chairman. The blog also records Coal Minister G Kishan Reddy telling the Lok Sabha that the Chinakuri mine blast is being examined at three levels, and TMC and Congress MPs raising other issues. The page was only partly read, so later entries may differ.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507",
+    category: "national",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "parliament-winter-session"
+  },
+  {
+    headline: "Coal Ministry forms High-Level Committee to inquire into underground explosion at Chinakuri No.3 Colliery of Eastern Coalfields Limited in WB",
+    blurb: "Newsonair, the state broadcaster's news site, reports that the Coal Ministry has set up a high-level committee headed by former Secretary Shailesh Kumar Singh to establish the cause, nature and sequence of the underground explosion and the gas build-up that followed. The committee is to report within 15 days of being constituted. The report says Prime Minister Narendra Modi chaired a review of the rescue operations on arriving back from a four-nation tour, and puts the death toll at 42, with rescue continuing in methane and toxic gas. This is the government's own account of the response.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/coal-ministry-forms-high-level-committee-to-inquire-into-underground-explosion-at-chinakuri-no-3-colliery-of-eastern-coalfields-limited-in-wb/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-18",
+    topic: "asansol-mine-blast"
+  },
+  {
+    headline: "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
+    blurb: "A PTI report on ThePrint says Coal and Mines Minister G Kishan Reddy announced a safety audit of all public and private mines, to be run by the Directorate General of Mines Safety with state governments. Reddy is quoted saying action will be decided against those responsible once rescue ends, and he asked parties not to politicise the tragedy. He answered criticism of private mine operators by pointing to coal block allocation before 2014 and said he would reply in detail later. The report also lists compensation announced for victim families, including Rs 97 lakh per family as stated by Chief Minister Suvendu Adhikari, and was filed when it put the toll at 33.",
+    source: "ThePrint",
+    url: "https://theprint.in/india/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/3129550/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "asansol-mine-blast"
+  },
   {
     headline: "Telangana Has 19% Fewer Names at the End of SIR",
     blurb: "The Wire reports that the final rolls notified on 22 December show about 2.7 crore voters in Telangana, against 3.38 crore before the Special Intensive Revision, a net fall of about 68 lakh or 19 per cent. It says 73.39 lakh names were struck off in the August draft as absent, shifted, dead or duplicate, about six lakh were added since, and only 10,704 of the removed names were restored. Chief Electoral Officer C Sudarshan Reddy is quoted saying the annual summary revision could not be held this year and will be notified next month, with the updated list due in March. The report carries no reaction from political parties.",
@@ -415,16 +445,6 @@ const STORIES = [
     topic: "kamal-kishore-killing"
   },
   {
-    headline: "Bengal mine blast: 42 dead, rescue operations resume after 12 hrs",
-    blurb: "Siasat reports that the Centre announced a high-level panel on 18 December to establish the cause and sequence of events behind the Chinakuri No. 3 mine explosion near Kulti, and to examine whether safety protocols, gas monitoring and ventilation were adequate; findings are due within 15 days of its formation. The report puts the toll at 42, with 19 traced bodies still underground that day, and says police arrested two officials, whom it does not name. It says Left parties and trade unions blamed the Centre, the state government, Eastern Coalfields and private operators, and that families of trapped workers protested at the site.",
-    source: "Siasat",
-    url: "https://www.siasat.com/high-level-panel-to-probe-bengal-mine-blast-that-claimed-42-lives-3603482/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "asansol-mine-blast"
-  },
-  {
     headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
     blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
     source: "Outlook India",
@@ -465,16 +485,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-19",
     topic: "parliament-winter-session"
-  },
-  {
-    headline: "Asansol Coal Mine Blast: Rescue Teams Reach Deep Inside Mine In Search Of 20 Workers Feared Trapped, 34 Bodies Recovered Out Of 42",
-    blurb: "Free Press Journal, carrying a PTI report on 19 December, says rescuers have reached the areas of the Chinakuri mine where the remaining 20 workers are feared trapped, a week after the blast. It puts the number of bodies located at 42, of which 34 have been brought up, 11 of them overnight. A ventilation fan fault on Friday halted work for about 12 hours and led to protests by relatives before the search resumed. Unnamed officials say the aim is to recover everyone, but that conditions inside are not very favourable.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/india/asansol-coal-mine-blast-rescue-teams-reach-deep-inside-mine-in-search-of-20-workers-feared-trapped-34-bodies-recovered-out-of-42",
-    category: "national",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "asansol-mine-blast"
   },
   {
     headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
