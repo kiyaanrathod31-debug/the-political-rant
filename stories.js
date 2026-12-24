@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
+    blurb: "Deccan Herald, in a report dated 21 December, says Congress, Trinamool Congress, Samajwadi Party and DMK asked at the Lok Sabha Business Advisory Committee for a holiday on 24 December, the eve of Christmas, and the government did not agree. Parliamentary Affairs Minister Kiren Rijiju reportedly said it would set a bad precedent, and claimed there was precedent for sittings that day. Congress Chief Whip Kodikkunnil Suresh disputed this, saying no such sitting was held on Christmas Eve in his 35 years as an MP, and called the government \"anti-minority\". The same report says the Banking Governance Reforms Bill, which would allow up to 49 per cent foreign investment in public sector banks, is likely to go to the Standing Committee on Finance, though government managers had not confirmed this.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "parliament-christmas-eve"
+  },
+  {
+    headline: "Centre Lines Up Eight Bills For Winter Session, Turns Down Opposition's Christmas Eve Holiday Plea",
+    blurb: "Swarajya's news brief, dated 21 December, says Opposition leaders from Congress, SP, DMK and TMC asked at a Lok Sabha Business Advisory Committee meeting on Monday for 24 December off, saying MPs and secretariat staff would attend Christmas prayers. It says the government reportedly rejected the request, citing The Indian Express and sources, with Kiren Rijiju not agreeing. The brief frames the story around the seven-day Winter Session (21 to 30 December) and names six of the eight Bills lined up, including the Delhi laws Bill, the anti-doping Bill, the banking governance Bill and three GST amendment Bills. It carries no Opposition quote.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/news-brief/centre-lines-up-eight-bills-for-seven-day-winter-session-turns-down-oppositions-christmas-eve-holiday-plea",
+    category: "national",
+    lean: "right",
+    date: "2026-12-21",
+    topic: "parliament-christmas-eve"
+  },
+  {
+    headline: "MeitY Summons Meta Over Facebook, Instagram Post Takedowns: What Is The Dispute?",
+    blurb: "Outlook reports that the IT ministry summoned Meta officials on 22 December to explain takedowns and blockings of Facebook and Instagram posts, saying it had taken cognisance of them. The page cites Reuters figures that Meta restricted 5.44 million items in India in the first half of 2026, against 41,357 in the previous six months; Meta attributes the rise to automated detection of identical copies under Indian legal requirements, not to more government requests. Congress alleges Meta applied its rules unevenly to posts by its leaders and has challenged the automated takedown framework in court; Meta denies political favouritism. These are allegations, not findings. A separate dispute over WhatsApp barring rival AI assistants is also linked.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/meity-summons-meta-facebook-instagram-post-takedowns-india-bjp-it",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "meity-meta-takedowns"
+  },
+  {
     headline: "Everyone has right to celebrate religion; Bengal govt has made Christmas arrangements: CM Suvendu Adhikari",
     blurb: "Deccan Herald, carrying a PTI report, says Chief Minister Suvendu Adhikari told reporters at the state secretariat on 23 December that everyone in West Bengal has the right to follow and celebrate their religion, and that the government has arranged lighting, water and other facilities for Christmas at Park Street in Kolkata, as in earlier years. He said ministers and MLAs will stay away from Christmas events until rescue work at the Chinakuri mine ends. The report links his remarks to claims made last month by the Bengal Christian Council that churches were attacked at nine places; it notes that Kolkata Police has separately announced traffic restrictions for 24 and 25 December.",
     source: "Deccan Herald",
@@ -1455,36 +1485,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "preamble-challenge"
-  },
-  {
-    headline: "Tripura Begins Special Intensive Electoral Roll Revision After 21 Years, Final List Due April 7",
-    blurb: "The Sentinel reports that the revision of rolls for all 60 Assembly seats began on 15 December, the first intensive one since 2005. House-to-house visits start on 26 December, draft rolls are due on 1 February 2027 and final rolls on 7 April. The state has about 28.99 lakh electors.",
-    source: "The Sentinel",
-    url: "https://www.sentinelassam.com/north-east-india-news/tripura-news/tripura-begins-special-intensive-electoral-roll-revision-after-21-years-final-list-due-april-7",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "tripura-sir"
-  },
-  {
-    headline: "ECI announces 7 January polling for 12 UP Legislative Council seats",
-    blurb: "National Herald reports that the Election Commission has set 7 January 2027 for the biennial election to 12 seats in the Uttar Pradesh Legislative Council, with nominations closing on 28 December. MLAs elect these members, so Assembly strength decides the result.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/election-commission-of-india-announces-7-january-polling-for-12-up-legislative-council-seats",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "up-mlc-polls"
-  },
-  {
-    headline: "UP moves SC against order quashing journalist Satyam Verma's detention",
-    blurb: "National Herald reports that the Uttar Pradesh government filed an appeal in the Supreme Court on 15 December against the Allahabad High Court ruling that set aside Verma's detention under the National Security Act and ordered Rs 10 lakh compensation. The appeal had not yet been listed for hearing.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/up-moves-supreme-court-against-order-quashing-journalist-satyam-vermas-detention",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "noida-nsa"
   },
   {
     headline: "Trump claims India agreed to reduce, eliminate tariffs on all US industrial goods",
