@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
+    blurb: "Dawn reports that Abu Obaidha Arin, described as a political aide to Sheikh Hasina, told AFP on 23 December that she will return by land through the Benapole-Petrapole crossing on Saturday. In reply, Rashed Khan, political assistant to Bangladesh PM Tarique Rahman, said her return is not possible without valid travel documents and that she cannot enter between 25 and 27 December or later; the Bangladesh government has urged her to seek extradition from India if she is serious about returning. The report carries no response from the Indian government, and Daily Times, a Pakistani outlet, separately cites unnamed Indian officials saying she has made no attempt to leave India. None of these claims is independently confirmed.",
+    source: "Dawn",
+    url: "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land-aide",
+    category: "world",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "hasina-return"
+  },
+  {
     headline: "Sheikh Hasina Tried To Enter Bangladesh Through Petrapole Border But Was Turned Back, Claims Tarique Rahman's Aide",
     blurb: "Swarajya reports a Facebook post of 22 December by Md Rashed Khan, described as a political assistant to Bangladesh PM Tarique Rahman, claiming that Sheikh Hasina travelled from New Delhi to the Petrapole border and was turned back because she lacked valid travel documents. Khan also alleges that Awami League leaders had arranged for party workers to receive her. The report says these claims are not independently verified and carries no confirmation from Indian authorities or Hasina's representatives; the MEA is reported only as calling for peace in Bangladesh and describing extradition as a legal matter. Hasina has said she may return between 25 and 27 December.",
     source: "Swarajya",
