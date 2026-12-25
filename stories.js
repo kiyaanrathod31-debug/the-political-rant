@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Congress Cries Foul Over Debate, But Who Is Disrupting Parliament?",
+    blurb: "The Hans India, in a report dated 22 December, sets out the government-side answer to the opposition's complaint about the Winter Session. It says Lok Sabha Leader of Opposition Rahul Gandhi claimed two of his questions, on police action against students and on the silencing of activists, creators and the media, were blocked. Parliamentary Affairs Minister Kiren Rijiju is reported as saying Gandhi's microphone was never switched off and that he had kept the House waiting for over 90 minutes during the delimitation discussion, while BJP MPs accused Congress of playing the victim. Priyanka Gandhi Vadra is quoted saying opposition members are repeatedly denied a chance to raise public issues, naming Adivasi concerns in Chhattisgarh and Lakshadweep. The piece notes she did not directly say why the House was being disrupted; the framing in its headline is the outlet's own.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/amp/news/national/congress-cries-foul-over-debate-but-who-is-disrupting-parliament-1154428",
+    category: "national",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Delhi HC directs AAP to remove social media posts targeting CM Rekha Gupta",
     blurb: "Deccan Herald, carrying a PTI report dated 22 December, says Justice Manoj Jain of the Delhi High Court passed an interim order on 21 December directing the Aam Aadmi Party to take down four posts from its X and Instagram handles within 24 hours. Chief Minister Rekha Gupta has sued for a permanent injunction against AI-generated images and videos of her posted by AAP accounts, and her counsel says the new posts are virtually the same as earlier ones. The report says the court observed that criticising government policy is allowed but that the portrayal could not be called permissible political satire. It adds that a 6 November order had already directed removal of AI videos the court called defamatory. AAP's counsel sought an adjournment to take instructions, and the report gives no AAP position on the merits or a next hearing date.",
     source: "Deccan Herald",
