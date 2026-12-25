@@ -1,9 +1,59 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 24 December 2026
+// Last updated: 25 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Delhi HC directs AAP to remove social media posts targeting CM Rekha Gupta",
+    blurb: "Deccan Herald, carrying a PTI report dated 22 December, says Justice Manoj Jain of the Delhi High Court passed an interim order on 21 December directing the Aam Aadmi Party to take down four posts from its X and Instagram handles within 24 hours. Chief Minister Rekha Gupta has sued for a permanent injunction against AI-generated images and videos of her posted by AAP accounts, and her counsel says the new posts are virtually the same as earlier ones. The report says the court observed that criticising government policy is allowed but that the portrayal could not be called permissible political satire. It adds that a 6 November order had already directed removal of AI videos the court called defamatory. AAP's counsel sought an adjournment to take instructions, and the report gives no AAP position on the merits or a next hearing date.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/delhi/delhi-hc-directs-aap-to-remove-social-media-posts-targeting-cm-rekha-gupta-4263431",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "delhi-hc-aap-rekha-posts"
+  },
+  {
+    headline: "Allahabad High Court: Peaceful Demonstrations Are A Fundamental Right; Temporary Traffic Disruption Is No Ground For NSA Detention",
+    blurb: "LiveLaw reports that a bench of Justices Atul Sreedharan and Achal Sachdev set aside a National Security Act detention order passed by the Kasganj District Magistrate on 19 May 2026 and directed the detainee's release unless he is wanted in another case. The State had cited processions, including one said to have blocked a national highway for about two hours, and did not allege violence. The report says the court held that a peaceful procession is an exercise of the right to demonstrate, that a traffic jam is a law-and-order matter that can be prosecuted under the BNS rather than a public-order ground for preventive detention, and that the grounds were vague and the delay unexplained. The report does not carry a State response.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-peaceful-protest-traffic-disruption-nsa-detention-563613",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "allahabad-hc-nsa-protest"
+  },
+  {
+    headline: "Any act overstepping law unacceptable, says CPI on Tamil Nadu CM Vijay's NOC row",
+    blurb: "Deccan Herald, carrying a PTI report dated 18 December, quotes CPI state secretary M Veerapandian saying the party finds any act that oversteps authority or breaks the law unacceptable, that it would welcome action under the law if wrongdoing is found, and that the facts would emerge in court. The CPI supports the TVK government from outside. The report notes the DMK has sought an FIR through a vigilance complaint over the housing board clearance for Chief Minister Vijay's Porur property, and that TVK leaders rejected the DMK's claims. This piece adds the reaction of a supporting party; it does not settle whether any rule was broken.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/tamil-nadu/any-act-overstepping-law-unacceptable-says-cpi-on-tamil-nadu-cm-vijays-noc-row-4259140",
+    category: "states",
+    lean: "center",
+    date: "2026-12-18",
+    topic: "vijay-porur-noc"
+  },
+  {
+    headline: "Madras HC questions fast-tracking of NOC for CM Vijay's mall project",
+    blurb: "The News Minute reports, in a piece dated 17 December, that Justice N Senthilkumar of the Madras High Court said the Tamil Nadu Housing Board clearance for Chief Minister C Joseph Vijay's property appears to have been expedited. The remark came while hearing a petition from a different property owner, whose plea the court disposed of by asking the Greater Chennai Corporation to consider it within three months. The court said it saw no material showing the board's required process was followed, and the board's counsel did not say why this application moved faster than about 34,000 others reported to be pending. The court said it would not examine allegations against the Chief Minister because he was not a party. The report carries no TVK or government response.",
+    source: "The News Minute",
+    url: "https://www.thenewsminute.com/tamil-nadu/madras-hc-questions-fast-tracking-of-noc-for-cm-vijays-mall-project",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-17",
+    topic: "vijay-porur-noc"
+  },
+  {
+    headline: "DMK Alleges Irregularities in NOC to Vijay's Property; Demands Probe",
+    blurb: "Deccan Chronicle, carrying a PTI report from 16 December, says the DMK alleges irregularities in the housing board's no-objection certificate for a Chennai property registered to Chief Minister Vijay, saying an application from 2018 was cleared within 22 days of his taking office while about 33,000 others were pending. The party's legal affairs secretary NR Elango said it wants an independent investigation, and the DMK has complained to the state's vigilance directorate. These are the DMK's allegations and the report does not establish them. It carries no immediate response from the TVK; a separate report says TVK ministers rejected the charge the same day.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/dmk-alleges-irregularities-in-noc-to-vijays-property-demands-probe-2014463",
+    category: "states",
+    lean: "center",
+    date: "2026-12-16",
+    topic: "vijay-porur-noc"
+  },
   {
     headline: "EC Announces January 7 Poll For 12 Uttar Pradesh Legislative Council Seats",
     blurb: "Outlook, carrying a PTI report dated 16 December, says the Election Commission announced biennial elections to 12 seats in the Uttar Pradesh Legislative Council, with polling on 7 January 2027 and the process to be completed by 9 January. The seats fall vacant on 30 January 2027 when the sitting members' terms end, and the electors are the state's MLAs. Voting runs from 9 am to 4 pm with counting from 5 pm the same day. The report names outgoing members including Dara Singh Chauhan, Swatantra Dev Singh and Arvind Kumar Sharma, and gives no party-wise seat numbers. ANI reported that the notification was due on 21 December.",
