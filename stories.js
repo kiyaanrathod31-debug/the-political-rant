@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Punjab and Haryana High Court stays Mawan Dheeyan Satkar Yojana, 'Video Banao, Inaam Pao' scheme",
+    blurb: "Zee News reports that the Punjab and Haryana High Court on 24 December issued an interim stay on the Punjab government's Mawan Dheeyan Satkar Yojana (cash support for women) and an associated video-prize contest, on a petition by the Sanjha Mulazam Manch employees' association. Justice Sandeep Moudgil is reported to have questioned spending of about Rs 12,000 crore a year on welfare schemes while employees' and pensioners' dues are pending; the state's counsel argued that the Supreme Court is already hearing the same issue. The written order was still awaited, and the report notes the next instalment was due on 1 January. The ruling AAP said it would decide its next step after reading the order and accused the BJP, Congress and Akali Dal of opposing the scheme.",
+    source: "Zee News",
+    url: "https://english.zeenews.com/india/article-punjab-haryana-high-court-stays-mawan-dheeyan-satkar-yojana-video-prize-scheme-3165768",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "punjab-hc-women-scheme"
+  },
+  {
+    headline: "Himachal Pradesh Cabinet's big decisions: 2,000-plus jobs, more MBBS seats, construction ban in Shimla",
+    blurb: "India TV reports that the Himachal Pradesh Cabinet, chaired by CM Sukhvinder Singh Sukhu, met over three consecutive days because its agenda of more than 125 items could not be finished. As reported, it approved filling over 2,000 vacant posts, 50 additional MBBS seats each at IGMC Shimla and Tanda (subject to Medical Council approval), 562 junior basic teacher posts for remote schools, and a ban on new construction in Shimla's green and core areas, with already approved plans allowed to proceed. Industries Minister Harshwardhan Chauhan answered criticism of the long meeting from Leader of Opposition Jairam Thakur, who has questioned it.",
+    source: "India TV",
+    url: "https://www.indiatvnews.com/news/india/himachal-pradesh-cabinet-big-decisions-2-000-plus-jobs-more-mbbs-seats-construction-ban-in-shimla-2026-12-24-1062737",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "himachal-cabinet-shimla-ban"
+  },
+  {
     headline: "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
     blurb: "Dawn reports that Abu Obaidha Arin, described as a political aide to Sheikh Hasina, told AFP on 23 December that she will return by land through the Benapole-Petrapole crossing on Saturday. In reply, Rashed Khan, political assistant to Bangladesh PM Tarique Rahman, said her return is not possible without valid travel documents and that she cannot enter between 25 and 27 December or later; the Bangladesh government has urged her to seek extradition from India if she is serious about returning. The report carries no response from the Indian government, and Daily Times, a Pakistani outlet, separately cites unnamed Indian officials saying she has made no attempt to leave India. None of these claims is independently confirmed.",
     source: "Dawn",
