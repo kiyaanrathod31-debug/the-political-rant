@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Sheikh Hasina Tried To Enter Bangladesh Through Petrapole Border But Was Turned Back, Claims Tarique Rahman's Aide",
+    blurb: "Swarajya reports a Facebook post of 22 December by Md Rashed Khan, described as a political assistant to Bangladesh PM Tarique Rahman, claiming that Sheikh Hasina travelled from New Delhi to the Petrapole border and was turned back because she lacked valid travel documents. Khan also alleges that Awami League leaders had arranged for party workers to receive her. The report says these claims are not independently verified and carries no confirmation from Indian authorities or Hasina's representatives; the MEA is reported only as calling for peace in Bangladesh and describing extradition as a legal matter. Hasina has said she may return between 25 and 27 December.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/world/sheikh-hasina-tried-to-enter-bangladesh-through-petrapole-border-but-was-turned-back-claims-tarique-rahmans-aide",
+    category: "world",
+    lean: "right",
+    date: "2026-12-23",
+    topic: "hasina-return"
+  },
+  {
     headline: "Parliament LIVE: Lok Sabha passes GST law amendments; changes effective from 2027",
     blurb: "The Federal's live blog records the Lok Sabha passing the three GST amendment Bills by voice vote on 24 December. As reported, the changes end tax officers' power of arrest, raise the prosecution threshold to Rs 5 crore and set a Rs 10,000 minimum for show-cause notices; the CGST and UT GST changes take effect on 1 April 2027. Finance Minister Sitharaman defended the move as a reform and accused INDIA bloc parties of opposing simplification they had sought, according to the blog. Opposition MPs raised concerns about traders and the working of GST appellate tribunals, and AIMIM's Asaduddin Owaisi called the legislation a New Year gift for large businesses.",
     source: "The Federal",
