@@ -1,9 +1,69 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 24 December 2026
+// Last updated: 25 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Parliament LIVE: Lok Sabha passes GST law amendments; changes effective from 2027",
+    blurb: "The Federal's live blog records the Lok Sabha passing the three GST amendment Bills by voice vote on 24 December. As reported, the changes end tax officers' power of arrest, raise the prosecution threshold to Rs 5 crore and set a Rs 10,000 minimum for show-cause notices; the CGST and UT GST changes take effect on 1 April 2027. Finance Minister Sitharaman defended the move as a reform and accused INDIA bloc parties of opposing simplification they had sought, according to the blog. Opposition MPs raised concerns about traders and the working of GST appellate tribunals, and AIMIM's Asaduddin Owaisi called the legislation a New Year gift for large businesses.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/news/parliament-winter-session-2026-live-lok-sabha-to-take-up-three-gst-amendment-bills-267264",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "gst-amendment-bills"
+  },
+  {
+    headline: "BJP govt denying TMC permission to hold public meetings in Bengal: Mamata",
+    blurb: "The Hans India, carrying a PTI report, says former chief minister Mamata Banerjee told a Christmas gathering at her Kalighat residence on 24 December that the TMC has applied for but been refused permission for public meetings and rallies. She also said she was denied permission to visit the Chinakuri coal mine. These are her claims; the report carries no response from the state government, police or BJP. She also called for religious harmony.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/kolkata/bjp-govt-denying-tmc-permission-to-hold-public-meetings-in-bengal-mamata-1155389",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "bengal-christmas-security"
+  },
+  {
+    headline: "Indian economy remains resilient in Q3, but inflationary pressures becoming broad-based: RBI Bulletin",
+    blurb: "The Tribune carries an ANI report on the RBI's December Bulletin, released on 24 December. The bulletin describes the economy as resilient, with momentum continuing, but says price pressures have become more entrenched and broad-based, with inflation above the upper tolerance level. It notes that the Monetary Policy Committee raised the policy rate by 50 basis points and kept a calibrated tightening stance, and that global liquidity is tightening. The Tribune says it does not vouch for the syndicated copy; we have not checked the original bulletin for any author-views disclaimer.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/indian-economy-remains-resilient-in-q3-but-inflationary-pressures-becoming-broad-based-rbi-bulletin",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "rbi-mpc-minutes"
+  },
+  {
+    headline: "'DMK will fight to uphold social justice': MK Stalin on HC verdict scrapping Christian quota",
+    blurb: "The News Minute reports that DMK president M K Stalin, reacting to the Madras High Court ruling of 22 December, said he was shocked by it and argued the state had not placed adequate data or historical records before the court. He urged the TVK government to appeal at once and said the DMK would appeal on its own if it does not. He also accused Chief Minister C Joseph Vijay of focusing on public events over legal duties. VCK's D Ravikumar and Congress's S Peter Alphonse also criticised the verdict, per the report, which carries no official response from the state government.",
+    source: "The News Minute",
+    url: "https://www.thenewsminute.com/tamil-nadu/dmk-will-fight-to-uphold-social-justice-mk-stalin-on-hc-verdict-scrapping-christian-quota",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "madras-hc-christian-quota"
+  },
+  {
+    headline: "CM Vijay to chair Cabinet meet on December 24",
+    blurb: "DT Next says that, according to sources, the Tamil Nadu Cabinet meeting on 24 December under Chief Minister C Joseph Vijay was set to take up the proposed Pongal gift hamper, approvals for industrial projects, the Mekedatu issue and convening the Assembly for the Governor's address. The Mekedatu item follows Karnataka receiving permission for preliminary survey work. The report does not give the outcome of the meeting; what the Cabinet decided is yet to be confirmed from our sources.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/cm-vijay-to-chair-cabinet-meet-on-december-24",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "mekedatu-survey"
+  },
+  {
+    headline: "No religious guru or Chief Minister accompanied CJI Surya Kant on Tirupati visit, Supreme Court issues clarification",
+    blurb: "Deccan Herald reports that the Supreme Court, in a press release on 24 December, called some media reports that a religious guru and a Chief Minister accompanied Chief Justice Surya Kant on his Tirupati visit 'totally misleading, baseless and contrary to record'. The Court says the visit was private, with his wife, and that he was accompanied by Andhra Pradesh High Court Chief Justice Lisa Gill, a senior High Court judge, district judiciary members and temple trust officials. The release does not name the outlets concerned.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/supreme-court-rebuts-reports-of-religious-guru-chief-minister-accompanying-cji-on-tirupati-visit-4266198",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "cji-tirupati-visit"
+  },
   {
     headline: "Modi govt proposes raising FDI ceiling for public sector banks up to 49%, overhaul of boards",
     blurb: "ThePrint sets out what the Banking Corporate Governance Reforms Bill, 2026 contains. The foreign investment cap in public sector banks would go from 20 per cent to as much as 49 per cent, with the actual limit set by government notification, and any non-government investor seeking 5 per cent or more of a bank's capital or voting rights would need prior RBI approval. SBI's local boards would be abolished, its central board would need at least one woman independent director, and tenure limits for chairs, MDs and directors would be revised. The report quotes no party reaction.",
@@ -1217,16 +1277,6 @@ const STORIES = [
     topic: "india-belgium"
   },
   {
-    headline: "Suvendu announces education reforms, says students will get tabs instead of mobiles",
-    blurb: "West Bengal Chief Minister Suvendu Adhikari said students will be given tablets in place of mobile phones, at an added cost of Rs 400 crore, and announced bicycles from class 8. He also alleged irregularities under the previous Trinamool government.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/suvendu-announces-education-reforms-says-students-will-get-tabs-instead-of-mobiles/3128392/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "bengal-education-reforms"
-  },
-  {
     headline: "Amit Shah, SAD chief Sukhbir Badal discuss seat-sharing for Punjab Assembly polls",
     blurb: "The Tribune reports that the two met for nearly two hours in New Delhi on 16 December about the 2027 Punjab election. It says the BJP may settle for 40 to 50 seats, against the 23 it traditionally contested with the Akalis, with a formal announcement likely only after the BJP National Executive meets on 19 and 20 December.",
     source: "The Tribune",
@@ -1267,16 +1317,6 @@ const STORIES = [
     topic: "maharashtra-clinical-bill"
   },
   {
-    headline: "Maharashtra Introduces Bill To Curb Harassment By Microfinance Firms, Proposes Up To 10 Years' Jail",
-    blurb: "ETV Bharat reports that a bill introduced in the Assembly would bar lenders and recovery agents from threats, assault, entering homes or seizing livelihood assets, and require lenders to register. Illegal recovery could draw up to 10 years in jail. It has been introduced, not passed.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/state/maharashtra-introduces-bill-to-curb-harassment-by-microfinance-firms-proposes-up-to-10-years-jail-enn26121609116",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "maharashtra-microfinance-bill"
-  },
-  {
     headline: "Jharkhand Assembly Speaker chairs all-party meeting ahead of winter session",
     blurb: "PTI's report on ThePrint says the session runs from December 17 to 23 and that a two-hour debate on the delimitation law, covering what it could mean for Jharkhand, is set for December 22. Opposition leader Babulal Marandi said the Business Advisory Committee would take the final call, and that his party would join if the debate goes ahead.",
     source: "ThePrint",
@@ -1295,26 +1335,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-16",
     topic: "delimitation"
-  },
-  {
-    headline: "Assembly winter session from Dec 21",
-    blurb: "The Hans India reports that Telangana's Assembly is likely to meet from 21 to 24 December and to adopt a resolution opposing delimitation, over concerns about the southern states' share of seats. The government had not announced the agenda when the report appeared.",
-    source: "Hans India",
-    url: "https://www.thehansindia.com/news/cities/hyderabad/assembly-winter-session-from-dec-21-1152027",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "delimitation"
-  },
-  {
-    headline: "Hindu-Sikh or Gujarat-Punjab? OpIndia’s ground investigation uncovers 3 major revelations behind Visnagar controversy",
-    blurb: "OpIndia says residents it spoke to described the demolished structure as a Sikh family's makeshift place of worship on encroached land, not a public gurdwara, and said it had been removed before without controversy. The outlet links the current attention to Punjab's coming election. This is OpIndia's account and relies largely on unnamed residents.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/2026/12/hindu-sikh-or-gujarat-punjab-opindias-ground-investigation-uncovers-3-major-revelations-behind-visnagar-controversy/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-16",
-    topic: "visnagar-gurdwara"
   },
   {
     headline: "Punjab: Congress leader Kamal Kishore Sharma shot dead outside party office in Chandigarh",
@@ -1353,16 +1373,6 @@ const STORIES = [
     url: "https://scroll.in/latest/1097790/tmc-moves-to-disqualify-21-mps-including-kirti-azad-for-backing-delimitation-bill",
     category: "national",
     lean: "left",
-    date: "2026-12-16",
-    topic: "tmc-disqualification"
-  },
-  {
-    headline: "Trinamool submits petitions seeking disqualification of 20 rebel MPs, Kirti Azad for defying whip on delimitation Bills",
-    blurb: "Deccan Herald adds that the new petitions invoke the Tenth Schedule clause on voting against party instructions, while an earlier petition accusing the 20 of voluntarily leaving the party is still pending. The report carries no response from the rebel MPs or the Speaker.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/trinamool-submits-petitions-seeking-disqualification-of-20-rebel-mps-kirti-azad-for-defying-whip-on-delimitation-bills-4256429",
-    category: "national",
-    lean: "center",
     date: "2026-12-16",
     topic: "tmc-disqualification"
   },
