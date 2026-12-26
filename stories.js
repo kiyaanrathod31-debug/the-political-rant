@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Rahul defends 'traitor' jibe after Akhilesh's objection, SP chief says 'no villain greater than circumstances'",
+    blurb: "Deccan Herald reports that Samajwadi Party chief Akhilesh Yadav objected to Congress describing the RJD, DMK and NCP(SP) as traitors for backing the delimitation Bills, and that he reportedly raised it with Mallikarjun Kharge and Priyanka Gandhi during Monday's seat-sharing talks. Asked in Rajkot, Akhilesh said circumstances matter more than individuals. On 24 December Rahul Gandhi said he does not care what others think and will use the word again, and Priyanka Gandhi said Congress would keep calling out what it sees as wrong. The paper adds that three of four RJD Lok Sabha members and the DMK backed the Bills, and that some Congress leaders in Maharashtra and Bihar reportedly want the RJD and NCP(SP) out of the INDIA bloc.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/uttar-pradesh/dont-care-what-others-think-rahul-gandhi-defends-traitor-remark-after-akhilesh-yadavs-objection-says-he-will-use-the-word-again-4266214",
+    category: "national",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "rahul-traitor-remark"
+  },
+  {
+    headline: "There are only two sides: Rahul Gandhi doubles down on 'traitor' remark",
+    blurb: "National Herald reports that Lok Sabha Leader of Opposition Rahul Gandhi defended his use of the word \"gaddar\" for opposition leaders who backed the delimitation-linked amendment Bill. It quotes him framing the contest as one between what he calls the Adani-Modi-RSS combine and the forces of resistance, with no middle ground, and saying those who are bought, suppressed, threatened or fence-sitting deserve the label. Priyanka Gandhi Vadra said the party will keep calling out those who act against the Constitution, while Congress MP Karti Chidambaram said betrayal should be called out but personal name-calling can be avoided. The report counts seven of eight NCP(SP) and three of four RJD Lok Sabha members among those who voted for the Bills.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/rahul-gandhi-traitor-remark-delimitation-bills",
+    category: "national",
+    lean: "left",
+    date: "2026-12-24",
+    topic: "rahul-traitor-remark"
+  },
+  {
+    headline: "AAP's Sanjay Singh questions Rahul Gandhi's 'traitor' remark, cites Congress defections",
+    blurb: "A PTI report on The Hans India says AAP Rajya Sabha MP Sanjay Singh criticised Rahul Gandhi's labelling of opposition leaders who backed the delimitation-linked Bills as traitors. Singh pointed to Congress MLAs who switched parties in Goa, Uttarakhand, Madhya Pradesh, Karnataka and Arunachal Pradesh and asked whether they were traitors or were pressured by the ED and CBI, which is his own claim and not established in the report. He said AAP had opposed those who supported the Bill but that labelling everyone this way was wrong.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/news/cities/new-delhi/aaps-sanjay-singh-questions-rahul-gandhis-traitor-remark-cites-congress-defections-1155327",
+    category: "national",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "rahul-traitor-remark"
+  },
+  {
     headline: "Karnataka passes Bill, gives its symbols a legal shield",
     blurb: "Deccan Herald reports that the Karnataka Assembly unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill on 22 December, giving legal recognition to the state flag, emblem and anthem, with penalties of up to Rs 50,000 and up to six months in jail for improper use. Chief Minister D K Shivakumar said it follows the central Emblems and Names (Prevention of Improper Use) Act, 1950, and that the Kannada flag would remain subordinate to the National Flag. Leader of the Opposition R Ashoka welcomed the Bill but called it only a beginning, and BJP MLA S Suresh Kumar asked whether it could withstand judicial scrutiny. The report does not say when it takes effect.",
     source: "Deccan Herald",
@@ -223,26 +253,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "vijay-porur-noc"
-  },
-  {
-    headline: "DMK Alleges Irregularities in NOC to Vijay's Property; Demands Probe",
-    blurb: "Deccan Chronicle, carrying a PTI report from 16 December, says the DMK alleges irregularities in the housing board's no-objection certificate for a Chennai property registered to Chief Minister Vijay, saying an application from 2018 was cleared within 22 days of his taking office while about 33,000 others were pending. The party's legal affairs secretary NR Elango said it wants an independent investigation, and the DMK has complained to the state's vigilance directorate. These are the DMK's allegations and the report does not establish them. It carries no immediate response from the TVK; a separate report says TVK ministers rejected the charge the same day.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/dmk-alleges-irregularities-in-noc-to-vijays-property-demands-probe-2014463",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "vijay-porur-noc"
-  },
-  {
-    headline: "ECI announces 7 January polling for 12 UP Legislative Council seats",
-    blurb: "National Herald reports the nomination calendar for the same poll: notification on 21 December, last date for nominations 28 December, scrutiny on 29 December and withdrawals until 31 December. It says the 12 terms end on 30 January 2027 and that all 403 MLAs of the Assembly vote. The outlet frames the contest as an early test for the BJP-led NDA and the SP-led Opposition ahead of the 2027 Assembly elections. The report does not say which parties will field candidates.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/election-commission-of-india-announces-7-january-polling-for-12-up-legislative-council-seats",
-    category: "states",
-    lean: "left",
-    date: "2026-12-16",
-    topic: "up-council-polls"
   },
   {
     headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
@@ -1494,34 +1504,4 @@ const STORIES = [
     date: "2026-12-17",
     topic: "aap-rs-rebels"
   },
-  {
-    headline: "CM Suvendu Adhikari rejects Akhilesh Yadav’s OBC quota claim",
-    blurb: "The News Mill reports that the West Bengal Chief Minister's Office called Akhilesh Yadav's post \"fabricated and malicious\" and said a legal notice is being sent. It said the change follows the Calcutta High Court striking down classes added to the OBC list after 2010, and that a new OBC survey will run from 7 January to 31 March 2027.",
-    source: "The News Mill",
-    url: "https://thenewsmill.com/2026/12/cm-suvendu-adhikari-rejects-akhilesh-yadavs-obc-quota-claim/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "bengal-obc-quota"
-  },
-  {
-    headline: "India, EU Sign Free Trade Deal",
-    blurb: "The Wire reports that the pact signed in Brussels is not yet in force: it needs the European Parliament's approval and clearance from India's Union cabinet. It says India has kept dairy and cereals out of the concessions while cutting car tariffs under an annual quota, and notes that the two sides' headline percentages measure different things.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
-    category: "world",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "india-eu-fta"
-  },
-  {
-    headline: "India, Belgium elevate relations to strategic partnership; ink pacts on counter-terrorism, mobility",
-    blurb: "PTI's report on ThePrint says Modi and Belgian Prime Minister Bart De Wever met in Brussels and that eight agreements followed, including a letter of intent for a joint working group on counter-terrorism. Talks on a migration and mobility pact were concluded, and Belgium joined the India-led Indo-Pacific Oceans Initiative.",
-    source: "ThePrint",
-    url: "https://theprint.in/world/india-belgium-elevate-relations-to-strategic-partnership-ink-pacts-on-counter-terrorism-mobility/3128864/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "india-belgium"
-  }
 ];
