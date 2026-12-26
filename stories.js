@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "Karnataka passes Bill, gives its symbols a legal shield",
+    blurb: "Deccan Herald reports that the Karnataka Assembly unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill on 22 December, giving legal recognition to the state flag, emblem and anthem, with penalties of up to Rs 50,000 and up to six months in jail for improper use. Chief Minister D K Shivakumar said it follows the central Emblems and Names (Prevention of Improper Use) Act, 1950, and that the Kannada flag would remain subordinate to the National Flag. Leader of the Opposition R Ashoka welcomed the Bill but called it only a beginning, and BJP MLA S Suresh Kumar asked whether it could withstand judicial scrutiny. The report does not say when it takes effect.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/karnataka-gives-its-symbols-a-legal-shield-4262960",
+    category: "states",
+    lean: "center",
+    date: "2026-12-22",
+    topic: "karnataka-state-symbols"
+  },
+  {
+    headline: "Karnataka state flag | BJP leader Bommai questions 'Satyamev Jayate' in Hindi; CM Shivakumar promises Kannada script fix",
+    blurb: "Deccan Herald reports that BJP MP and former chief minister Basavaraj Bommai, while backing the flag's official status, asked on 22 December why 'Satyamev Jayate' on the state flag is written in Hindi and said the text should be wholly in Kannada. Chief Minister D K Shivakumar said on Tuesday that the government will amend the Bill so the words appear in Kannada script instead of Devanagari, saying a suggestion in the Legislative Council prompted this. The report describes the amendment as a minor one and does not give a timeline.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/karnataka-state-flag-bjp-leader-bommai-questions-satyamev-jayate-in-hindi-cm-shivakumar-promises-kannada-script-fix-4263898",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "karnataka-state-symbols"
+  },
+  {
     headline: "Awami League Sets December 28 for Hasina Return; Dhaka Brands It ‘Deception’",
     blurb: "The Wire reports that the banned Awami League said in a statement on 25 December that Sheikh Hasina would return on the morning of 28 December through the Benapole land port, and asked supporters to gather in Jashore's Sharsha upazila; the party did not say how she would enter without valid travel documents. Saidur Rahman, press minister at the Bangladesh High Commission in New Delhi, called the date a \"blatant deception\" and said she holds no valid passport or permit. He added that law enforcement would act if she crosses illegally. The report records no new comment from the Indian government on the 28 December date and notes that Border Guard Bangladesh has stepped up checks along the border.",
     source: "The Wire",
