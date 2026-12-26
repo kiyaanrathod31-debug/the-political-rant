@@ -1,9 +1,59 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 25 December 2026
+// Last updated: 26 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Awami League Sets December 28 for Hasina Return; Dhaka Brands It ‘Deception’",
+    blurb: "The Wire reports that the banned Awami League said in a statement on 25 December that Sheikh Hasina would return on the morning of 28 December through the Benapole land port, and asked supporters to gather in Jashore's Sharsha upazila; the party did not say how she would enter without valid travel documents. Saidur Rahman, press minister at the Bangladesh High Commission in New Delhi, called the date a \"blatant deception\" and said she holds no valid passport or permit. He added that law enforcement would act if she crosses illegally. The report records no new comment from the Indian government on the 28 December date and notes that Border Guard Bangladesh has stepped up checks along the border.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/south-asia/awami-league-sets-december-28-for-hasina-return-dhaka-brands-it-deception",
+    category: "world",
+    lean: "left",
+    date: "2026-12-25",
+    topic: "hasina-return"
+  },
+  {
+    headline: "Lakshadweep unrest: All you need to know about the controversy",
+    blurb: "OpIndia's explainer of 24 December carries the Lakshadweep administration's side of the cargo dispute. It reports that the administration says there is no blanket ban, that the vessel-permit rule of 3 September exists because private cargo vessels had no authorisation or record-keeping system, and that construction material moves once approvals are obtained. The administration and District Collector Shivam Chandra are quoted calling shortage reports incorrect and misleading, and saying unloading was obstructed by strikes and political pressure. The piece also sets out claims by Rahul Gandhi, Priyanka Gandhi Vadra and Lakshadweep MP Hamdullah Sayeed, which the Congress leaders make and the administration disputes.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/congress-led-opposition-lakshadweep-unrest-modi-govt/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-24",
+    topic: "lakshadweep-cargo"
+  },
+  {
+    headline: "After Sweeping Deletions, Over 12 Lakh Voters Added to Gujarat’s Draft Rolls Ahead of 2027 Polls",
+    blurb: "The Wire, citing a report in The Indian Express, says more than 12 lakh voters have been added to Gujarat's draft electoral rolls ahead of the 2027 Assembly elections, over 81 per cent of them through Form 6. It puts the draft electorate published on 27 November at 4,48,77,288 and says the earlier SIR phase recorded 68.12 lakh deletions, which it describes as the highest net deletion among participating states. The Wire links the surge to the Election Commission dropping a disputed mandatory declaration from the online Form 6. Final rolls are due on 18 January 2027; analysts quoted by the outlet say large swings in rolls can matter in close contests.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/after-sweeping-deletions-over-12-lakh-voters-added-to-gujarats-draft-rolls-ahead-of-2027-polls",
+    category: "national",
+    lean: "left",
+    date: "2026-12-24",
+    topic: "sir-final-rolls"
+  },
+  {
+    headline: "Lakshadweep cargo row: Rahul Gandhi demands immediate restoration of supplies",
+    blurb: "National Herald, with PTI inputs, reports that Lok Sabha Leader of Opposition Rahul Gandhi urged the Centre on 22 December to withdraw what he calls cargo restrictions on Lakshadweep and restore supplies, alleging shut businesses and arrests of protesting residents. A 12-hour hartal was held on Androth the same day, and Kerala's Pinarayi Vijayan raised concerns about perishables and about 20,000 cargo-linked jobs. The report also records the administration's reply: District Collector Shivam Chandra called shortage reports incorrect and misleading, said regulations from September 2026 aim at security and orderly transport, and said 18 vessels were cleared to sail between 15 and 18 December.",
+    source: "National Herald",
+    url: "https://nationalheraldindia.com/national/lakshadweep-cargo-row-rahul-gandhi-demands-immediate-restoration-of-supplies",
+    category: "states",
+    lean: "left",
+    date: "2026-12-22",
+    topic: "lakshadweep-cargo"
+  },
+  {
+    headline: "'Don't act like my mother-in-law': Delhi CM slams AAP over comments on her attire",
+    blurb: "Deccan Herald, carrying a PTI report, says Delhi Chief Minister Rekha Gupta spoke in the Assembly on 23 December during a discussion on two CAG reports, one on disaster management. She accused the previous AAP government of neglecting disaster management, fire services and civic infrastructure, and rejected criticism of her clothes at a building-collapse site. Gupta also said an 18-company State Disaster Response Force had been approved and that Delhi has 66 fire stations against a need for 120; these figures are her statements and are not independently verified in the report. The article carries no response from AAP.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/dl-cm-cag-aap-4265346",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "delhi-winter-session"
+  },
   {
     headline: "Punjab and Haryana High Court stays Mawan Dheeyan Satkar Yojana, 'Video Banao, Inaam Pao' scheme",
     blurb: "Zee News reports that the Punjab and Haryana High Court on 24 December issued an interim stay on the Punjab government's Mawan Dheeyan Satkar Yojana (cash support for women) and an associated video-prize contest, on a petition by the Sanjha Mulazam Manch employees' association. Justice Sandeep Moudgil is reported to have questioned spending of about Rs 12,000 crore a year on welfare schemes while employees' and pensioners' dues are pending; the state's counsel argued that the Supreme Court is already hearing the same issue. The written order was still awaited, and the report notes the next instalment was due on 1 January. The ruling AAP said it would decide its next step after reading the order and accused the BJP, Congress and Akali Dal of opposing the scheme.",
@@ -165,16 +215,6 @@ const STORIES = [
     topic: "vijay-porur-noc"
   },
   {
-    headline: "EC Announces January 7 Poll For 12 Uttar Pradesh Legislative Council Seats",
-    blurb: "Outlook, carrying a PTI report dated 16 December, says the Election Commission announced biennial elections to 12 seats in the Uttar Pradesh Legislative Council, with polling on 7 January 2027 and the process to be completed by 9 January. The seats fall vacant on 30 January 2027 when the sitting members' terms end, and the electors are the state's MLAs. Voting runs from 9 am to 4 pm with counting from 5 pm the same day. The report names outgoing members including Dara Singh Chauhan, Swatantra Dev Singh and Arvind Kumar Sharma, and gives no party-wise seat numbers. ANI reported that the notification was due on 21 December.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/ec-announces-january-7-poll-for-12-uttar-pradesh-legislative-council-seats",
-    category: "states",
-    lean: "center",
-    date: "2026-12-16",
-    topic: "up-council-polls"
-  },
-  {
     headline: "ECI announces 7 January polling for 12 UP Legislative Council seats",
     blurb: "National Herald reports the nomination calendar for the same poll: notification on 21 December, last date for nominations 28 December, scrutiny on 29 December and withdrawals until 31 December. It says the 12 terms end on 30 January 2027 and that all 403 MLAs of the Assembly vote. The outlet frames the contest as an early test for the BJP-led NDA and the SP-led Opposition ahead of the 2027 Assembly elections. The report does not say which parties will field candidates.",
     source: "National Herald",
@@ -183,16 +223,6 @@ const STORIES = [
     lean: "left",
     date: "2026-12-16",
     topic: "up-council-polls"
-  },
-  {
-    headline: "Ritabrata Banerjee Hopeful ECI Will Assign TMC Symbol To Arup Roy",
-    blurb: "Asianet Newsable, carrying an ANI report, says the Election Commission held a joint hearing on 14 December on rival claims to the Trinamool Congress name and its Flowers and Grass symbol, between the faction led by Mamata Banerjee and the breakaway camp. Ritabrata Banerjee, the West Bengal Leader of Opposition, said his side expected the symbol to go to its faction and accused the other side of stalling over document storage devices. Kalyan Banerjee and Derek O'Brien of the Mamata camp said the Commission asked the other side to share all its documents and that the next hearing would be the final one. The report says both sides have had interim names and symbols since September; it describes no final order, and the faction's leader is named differently across reports.",
-    source: "Asianet Newsable",
-    url: "https://newsable.asianetnews.com/india/ritabrata-banerjee-hopeful-eci-will-assign-tmc-symbol-to-arup-roy-articleshow-2mlt0tt",
-    category: "national",
-    lean: "center",
-    date: "2026-12-14",
-    topic: "tmc-symbol-dispute"
   },
   {
     headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
