@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "No More Free Run For Big Tech? Govt Proposes Sweeping Online Safety Rules",
+    blurb: "Republic World reports that after the Union Cabinet meeting on 24 December, Minister Ashwini Vaishnaw released an online consultation paper seeking public views on defining deepfakes and cyber harassment. The outlet's framing is that platforms are being pushed to take responsibility rather than act as passive intermediaries; it quotes Vaishnaw as saying 'it cannot be that the platform says we are just a platform' and reports him calling for prompt removal of harmful content, criminal action against offenders and stronger grievance channels. The cybercrime figures he cited are his own and are not independently checked in the report. The page does not give a consultation deadline or any penalties, and describes a consultation, not final rules.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/no-more-free-run-for-big-tech-govt-proposes-sweeping-online-safety-rules-2026-12-24-144037",
+    category: "national",
+    lean: "right",
+    date: "2026-12-24",
+    topic: "online-safety-consultation"
+  },
+  {
+    headline: "'Revenge porn, deepfakes, digital arrest': Govt flags women, children under top cyber crime risk groups, starts online safety consultations",
+    blurb: "Deccan Herald reports that IT Minister Ashwini Vaishnaw said on 24 December that the government has begun consultations on protecting people from online harm, naming children, women and senior citizens as the groups most at risk. He said about two crore children had faced sexual abuse online and that he wants child grooming made a criminal offence. For senior citizens he pointed to 'digital arrest' scams, citing NCRB figures of about 66 lakh complaints and losses of roughly Rs 55,000 crore. The paper also reports Meta's statement that it acted on 5.3 million pieces of child sexual exploitation content in India between January and June 2026. It gives no dates or format for the consultations and carries no opposition reaction.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/revenge-porn-deepfakes-digital-arrest-govt-flags-women-children-under-top-cyber-crime-risk-groups-starts-online-safety-consultations-4266505",
+    category: "national",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "online-safety-consultation"
+  },
+  {
     headline: "BRS shifts strategy, puts treasury benches on toes",
     blurb: "Telangana Today reports that the BRS has moved from confrontational protests to a restrained, issue-focused approach in the ongoing Telangana Assembly session, following directions from party chief K Chandrashekhar Rao, with its legislators avoiding disruptions and using debates to question the Congress government. Issues it lists include the Six Guarantees, farmers' problems, irrigation and drinking water disputes, drought, unemployment and about Rs 8,000 crore in pending fee reimbursement dues. The paper says BRS members objected to remarks by Roads and Buildings Minister Komatireddy Venkat Reddy about former minister G Jagadish Reddy and returned to their seats after the Speaker assured the remarks would be expunged, and that a discussion on El Nino and drought relief was put off to Monday. The report carries the BRS side of the strategy; it has no government response.",
     source: "Telangana Today",
