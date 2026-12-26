@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "BRS shifts strategy, puts treasury benches on toes",
+    blurb: "Telangana Today reports that the BRS has moved from confrontational protests to a restrained, issue-focused approach in the ongoing Telangana Assembly session, following directions from party chief K Chandrashekhar Rao, with its legislators avoiding disruptions and using debates to question the Congress government. Issues it lists include the Six Guarantees, farmers' problems, irrigation and drinking water disputes, drought, unemployment and about Rs 8,000 crore in pending fee reimbursement dues. The paper says BRS members objected to remarks by Roads and Buildings Minister Komatireddy Venkat Reddy about former minister G Jagadish Reddy and returned to their seats after the Speaker assured the remarks would be expunged, and that a discussion on El Nino and drought relief was put off to Monday. The report carries the BRS side of the strategy; it has no government response.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/brs-shifts-strategy-puts-treasury-benches-on-toes",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "telangana-winter-session"
+  },
+  {
     headline: "TN govt clears industrial projects worth Rs 97,060 Cr, ratifies cancellation of Parandur airport",
     blurb: "PTI, carried by The Federal, reports that the Tamil Nadu Cabinet on 24 December approved 17 industrial investment proposals worth Rs 97,060.13 crore, which the state projects will create 40,335 jobs, with incentives and concessions of Rs 54,783.64 crore. The Cabinet also ratified the cancellation of the Parandur greenfield airport project; Public Works Minister Aadhav Arjuna said it was done in farmers' interest and credited Chief Minister Vijay, who had announced it in the Assembly. The report says investment MoUs worth Rs 1,73,851.91 crore have been signed since the TVK government took office in May. Separately, Arjuna criticised Leader of the Opposition Udhayanidhi Stalin over remarks about a Congress MLA; the report carries only the minister's side.",
     source: "The Federal",
@@ -1473,45 +1483,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "congress-saharanpur"
-  },
-  {
-    headline: "Raj Panchayat election results: Cong leads in Karauli with 77 seats; results declared for 177 of 194 wards",
-    blurb: "Counting on 17 December covered the four districts that voted separately. In a partial Karauli count of panchayat samiti wards, IANS put Congress on 77, independents on 68, BJP on 24 and BSP on 7. These are not final figures.",
-    source: "Punjab Kesari",
-    url: "https://english.punjabkesari.com/india/karauli-panchayat-election-results-2026-congress-leads-with-77-seats-results-declared-for-177-of-194-wards",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "rajasthan-panchayat-polls"
-  },
-  {
-    headline: "Supreme Court issues notices to Tamil Nadu Speaker, six MLAs on plea challenging acceptance of their resignations",
-    blurb: "An AIADMK petition challenges a Madras High Court ruling that upheld the Speaker's acceptance of six resignations. The legislators were elected on AIADMK tickets and later joined the TVK. A bench led by the Chief Justice sought replies within three weeks.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/supreme-court-issues-notices-to-tamil-nadu-speaker-six-mlas-on-plea-challenging-acceptance-of-their-resignations-4257666",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "tn-mla-resignations"
-  },
-  {
-    headline: "Supreme Court Clarifies Powers Of State Human Rights Commissions : Can't Entertain Private Disputes; Recommendations Not Binding",
-    blurb: "A two-judge bench held that the commissions may inquire into rights violations by private persons in some circumstances but cannot take up private disputes. Their recommendations do not bind, though they can approach a constitutional court if one is ignored.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-clarifies-powers-of-state-human-rights-commissions-cant-entertain-private-disputes-recommendations-not-binding-563011",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "shrc-powers"
-  },
-  {
-    headline: "Kamal Kishore murder: Police close in on shooters; had warned Congress leader, son of threat days before killing",
-    blurb: "The Tribune reports that police have detained a person they describe as a close aide of the suspected attackers and are treating personal rivalry as the main suspected motive, while checking other theories. Police say Sharma and his son were warned days earlier. Congress leader K C Venugopal alleges police already knew he was being followed.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/chandigarh/kamal-kishore-murder-police-close-in-on-shooters-had-warned-congress-leader-son-of-threat-days-before-killing/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "kamal-kishore-killing"
   },
 ];
