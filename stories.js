@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "TN govt clears industrial projects worth Rs 97,060 Cr, ratifies cancellation of Parandur airport",
+    blurb: "PTI, carried by The Federal, reports that the Tamil Nadu Cabinet on 24 December approved 17 industrial investment proposals worth Rs 97,060.13 crore, which the state projects will create 40,335 jobs, with incentives and concessions of Rs 54,783.64 crore. The Cabinet also ratified the cancellation of the Parandur greenfield airport project; Public Works Minister Aadhav Arjuna said it was done in farmers' interest and credited Chief Minister Vijay, who had announced it in the Assembly. The report says investment MoUs worth Rs 1,73,851.91 crore have been signed since the TVK government took office in May. Separately, Arjuna criticised Leader of the Opposition Udhayanidhi Stalin over remarks about a Congress MLA; the report carries only the minister's side.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/states/south/tamil-nadu/tn-govt-clears-industrial-projects-worth-rs-97060-cr-ratifies-cancellation-of-parandur-airport-267332",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "tn-cabinet-investments"
+  },
+  {
     headline: "Rahul defends 'traitor' jibe after Akhilesh's objection, SP chief says 'no villain greater than circumstances'",
     blurb: "Deccan Herald reports that Samajwadi Party chief Akhilesh Yadav objected to Congress describing the RJD, DMK and NCP(SP) as traitors for backing the delimitation Bills, and that he reportedly raised it with Mallikarjun Kharge and Priyanka Gandhi during Monday's seat-sharing talks. Asked in Rajkot, Akhilesh said circumstances matter more than individuals. On 24 December Rahul Gandhi said he does not care what others think and will use the word again, and Priyanka Gandhi said Congress would keep calling out what it sees as wrong. The paper adds that three of four RJD Lok Sabha members and the DMK backed the Bills, and that some Congress leaders in Maharashtra and Bihar reportedly want the RJD and NCP(SP) out of the INDIA bloc.",
     source: "Deccan Herald",
