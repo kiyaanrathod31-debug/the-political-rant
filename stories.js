@@ -35,6 +35,46 @@ const STORIES = [
     topic: "rahul-traitor-remark"
   },
   {
+    headline: "'Our alliance is over with RJD': Bihar Congress chief says 'party will go solo in state'",
+    blurb: "India TV reports that Bihar Congress president Rajesh Ram said the state unit has ended its alliance with the RJD and will contest alone, after an organisational meeting in Patna with all 38 district presidents and party observers passed a resolution that has been sent to the central leadership. Ram links the move to the RJD's stand on delimitation and says Rahul Gandhi had hinted the alliance was over. The party plans a statewide yatra from 15 January. State RJD president Mangani Lal Mandal replied that Congress cannot decide who belongs to the Mahagathbandhan and has little base in Bihar, while the BJP's Shailendra said Rahul Gandhi has no standing in Bihar without the RJD. The report does not carry a Congress central leadership decision.",
+    source: "India TV",
+    url: "https://www.indiatvnews.com/bihar/news-our-alliance-is-over-with-rjd-bihar-congress-chief-says-party-will-go-solo-in-state-latest-updates-2026-12-23-1062674",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "bihar-congress-rjd-split"
+  },
+  {
+    headline: "Bihar: Congress snaps ties with RJD, clears stance on alliance with Jan Suraaj Party",
+    blurb: "The Week reports that Bihar Congress will contest the next elections alone, ending its alliance with the RJD, with Rajesh Ram announcing it before a key party meeting. It says the decision followed a report from observer and Rajya Sabha MP Randeep Singh Surjewala, and that Congress had sought action against the three RJD MPs who voted for the delimitation Bill in the Lok Sabha, among them Misa Bharti. Ram dismissed talk of an alliance with Prashant Kishor's Jan Suraaj Party. The RJD had not officially reacted when the report was published; Mangani Lal Mandal is quoted saying the split would not affect the RJD and that Congress has no mandate in Bihar. The outlet is not yet in the site's outlet map; its lean label is provisional.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/23/bihar-congress-snaps-ties-with-rjd-clears-stance-on-alliance-with-jan-suraaj-party.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "bihar-congress-rjd-split"
+  },
+  {
+    headline: "Jharkhand Assembly passes resolution against 132nd Amendment Bill",
+    blurb: "UNI reports that the Jharkhand Assembly passed a resolution opposing the Constitution (132nd Amendment) Bill, 2026 on Tuesday, the fourth day of its winter session, after a special discussion on delimitation, amid repeated disruptions. The same session approved a second supplementary budget of Rs 7,841.21 crore and passed five Bills. The visible part of the report does not say who moved the resolution or the vote margin, and Amar Ujala words the outcome differently as a rejection of the ratification proposal. Neither report describes a legal effect on the law.",
+    source: "UNI",
+    url: "https://www.uniindia.com/east-india/politics-jharkhand-assembly-132nd-amendment-bill/286529",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "jharkhand-delimitation-resolution"
+  },
+  {
+    headline: "झारखंड: विधानसभा में परिसीमन प्रस्ताव खारिज, भाजपा का आरोप- महिलाओं के प्रतिनिधित्व पर सरकार ने लगाया ब्रेक",
+    blurb: "Amar Ujala reports that the Jharkhand Assembly rejected by voice vote a proposal to ratify the Constitution (132nd Amendment) Bill, 2026, which links delimitation to women's reservation; it does not say who moved it. BJP spokesperson Pratul Shahdeo called it a black chapter, said the Bill is already law so the state's consent has no meaning, and claimed the government wants to block a rise in women's seats. JMM spokesperson Manoj Pandey defended the move, saying a seat increase makes sense only if it is proportionate, that no assurance has been given on tribal seats, and demanded an impartial delimitation commission. These are party claims, not findings. The outlet is not yet in the site's outlet map; its lean label is provisional.",
+    source: "Amar Ujala",
+    url: "https://www.amarujala.com/jharkhand/jharkhand-assembly-rejects-delimitation-bill-bjp-jmm-political-war-2026-12-23",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "jharkhand-delimitation-resolution"
+  },
+  {
     headline: "Karnataka passes Bill, gives its symbols a legal shield",
     blurb: "Deccan Herald reports that the Karnataka Assembly unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill on 22 December, giving legal recognition to the state flag, emblem and anthem, with penalties of up to Rs 50,000 and up to six months in jail for improper use. Chief Minister D K Shivakumar said it follows the central Emblems and Names (Prevention of Improper Use) Act, 1950, and that the Kannada flag would remain subordinate to the National Flag. Leader of the Opposition R Ashoka welcomed the Bill but called it only a beginning, and BJP MLA S Suresh Kumar asked whether it could withstand judicial scrutiny. The report does not say when it takes effect.",
     source: "Deccan Herald",
@@ -1245,16 +1285,6 @@ const STORIES = [
     topic: "mva-ncp-split"
   },
   {
-    headline: "Mohali Congress Chief's Murder Revives Militancy Era Fears, Puts AAP, BJP in the Dock Ahead of Polls",
-    blurb: "The Wire looks at the political fallout of Kamal Kishore Sharma's killing. The Congress and Akali Dal blame the state government, AAP points at the BJP-run Centre, and analysts quoted by the outlet link it to worries about gang violence before the Punjab election. No motive has been established.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/mohali-congress-chiefs-murder-revives-militancy-era-fears-puts-aap-bjp-in-the-dock-ahead-of-polls",
-    category: "states",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "kamal-kishore-killing"
-  },
-  {
     headline: "Rupee slides further despite India-EU trade deal optimism",
     blurb: "National Herald reports that the rupee closed at 92.2925 to the dollar on 17 December, down about 20 paise, its second straight fall. It cites higher crude oil prices, a stronger dollar and company demand for dollars.",
     source: "National Herald",
@@ -1465,16 +1495,6 @@ const STORIES = [
     topic: "shrc-powers"
   },
   {
-    headline: "Defence Ministry Revises Financial Powers to Expedite Procurement",
-    blurb: "Defence Minister Rajnath Singh released revised financial delegation rules that take effect on 21 December. The Secretary of Military Affairs can clear up to Rs 1,000 crore in areas such as ammunition and fuel.",
-    source: "Asianet Newsable",
-    url: "https://newsable.asianetnews.com/india/defence-ministry-revises-financial-powers-to-expedite-procurement-articleshow-17x1uz1",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "defence-financial-powers"
-  },
-  {
     headline: "Kamal Kishore murder: Police close in on shooters; had warned Congress leader, son of threat days before killing",
     blurb: "The Tribune reports that police have detained a person they describe as a close aide of the suspected attackers and are treating personal rivalry as the main suspected motive, while checking other theories. Police say Sharma and his son were warned days earlier. Congress leader K C Venugopal alleges police already knew he was being followed.",
     source: "The Tribune",
@@ -1483,25 +1503,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "kamal-kishore-killing"
-  },
-  {
-    headline: "Tamil Nadu CM Vijay hands over SUVs to MLAs; DMK and Left decline",
-    blurb: "The News Mill reports that Chief Minister C Joseph Vijay began handing official vehicles to the legislators willing to take them on 17 December. The government says they help MLAs reach rural areas; DMK and Left members declined, citing the state's debt, and Opposition Leader Udhayanidhi Stalin accused the government of hypocrisy.",
-    source: "The News Mill",
-    url: "https://thenewsmill.com/2026/12/tamil-nadu-cm-vijay-hands-over-suvs-to-mlas-dmk-and-left-decline/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "tn-mla-cars"
-  },
-  {
-    headline: "SC declines AAP plea to bind rebels to party whip",
-    blurb: "PTI's report in The Tribune says the Supreme Court would not order seven Rajya Sabha members who moved from AAP to the BJP to follow AAP's whip while their disqualification is pending. It asked the Rajya Sabha secretariat to reply to Sanjay Singh's plea and will take the matter up after that.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/punjab/sc-declines-aap-plea-to-bind-rebels-to-party-whip/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "aap-rs-rebels"
   },
 ];
