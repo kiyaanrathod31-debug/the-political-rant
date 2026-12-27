@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "Chandigarh's split verdict: BJP wins the seats, Congress wins the vote share",
+    blurb: "The Federal reports that in Chandigarh's municipal corporation count on 26 December, BJP won 17 of the 33 wards it contested and ally SAD one of two, giving the alliance 18, against Congress 12, AAP 2 (down from 14 in 2021) and two independents, with Ward 19 pending and set for a re-poll on 27 December. It puts vote share at Congress 33.84%, BJP 32.66% and AAP 18.34%, on turnout of 75.30%. Congress MP Manish Tewari says the opposition combined has 17 wards to the alliance's 18; BJP leaders credit governance and say Punjab is next. The report does not name a mayor.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/states/north/punjab/chandigarh-civic-polls-bjp-sad-sweep-aap-suffers-setback-267586",
+    category: "states",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "chandigarh-mc-polls"
+  },
+  {
+    headline: "Odisha law panel backs Uniform Civil Code",
+    blurb: "The Hans India reports that the Odisha State Law Commission, chaired by retired High Court judge Biswanath Rath, has submitted a report and draft UCC bill to the state Law Department's Principal Secretary after a six-month process. The draft reportedly sets marriage ages of 21 for men and 18 for women, registration of marriages and live-in relationships, equal inheritance for sons and daughters, and an exemption for certain tribal communities. Justice Rath cites Article 44 and says the lack of consensus has delayed the process. The report carries no reaction from parties, and the draft is a commission proposal, not law.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/odisha/odisha-law-panel-backs-uniform-civil-code-1155889",
+    category: "states",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "odisha-ucc-panel"
+  },
+  {
+    headline: "Former Supreme Court Judge Justice Pankaj Mithal Appointed Uttar Pradesh Lokayukta",
+    blurb: "LiveLaw reports that the Uttar Pradesh government issued a notification on 26 December appointing Justice Pankaj Mithal, who retired from the Supreme Court on 16 June 2026, as the state's Lokayukta under the Uttar Pradesh Lokayukta and Up-Lokayuktas Act, 1975. The Governor made the appointment for five years from when he takes charge or until he turns 70, whichever is earlier. The report mentions no reactions or controversy.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/justice-pankaj-mithal-appointed-uttar-pradesh-lokayukta-564160",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "up-lokayukta-mithal"
+  },
+  {
+    headline: "CM Shivakumar warns of legal action against striking Anganwadi workers",
+    blurb: "The Week, carrying PTI, reports that Karnataka CM D K Shivakumar said on 25 December the government would take legal action if Anganwadi workers continued their strike, which began at Freedom Park in Bengaluru on 16 December. He promised sympathetic consideration of their demands in the coming Budget, alleged that some officials were instigating the agitation and said the Centre has not raised honorariums in nine years. The workers' listed demands include a Rs 23,000 monthly honorarium, regularisation, pension and written assurances. The report does not confirm whether the protest has ended.",
+    source: "The Week",
+    url: "https://www.theweek.in/wire-updates/national/2026/12/25/cm-shivakumar-warns-of-legal-action-against-striking-anganwadi-workers.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "karnataka-anganwadi-strike"
+  },
+  {
     headline: "Official record confirms nine opposition MPs voted for women's quota bill",
     blurb: "Deccan Herald reports that the Lok Sabha Secretariat's official division list shows nine opposition and independent MPs voted for the Constitution (132nd Amendment) Bill, 2026, which passed 363 to 166 on 1 December. It names RJD's Misha Bharti, Surendra Prasad Yadav and Abhay Kumar Sinha, TMC's Kirti Azad, AAP's Malvinder Singh Kang and four independents. Pappu Yadav and Engineer Rashid say they voted against the bill despite the record, and Misha Bharti first denied backing it before saying she supported the women's cause. The report says AIMIM's Asaduddin Owaisi abstained. Several members dispute the tally.",
     source: "Deccan Herald",
@@ -1463,45 +1503,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-17",
     topic: "journalists-scst-fir"
-  },
-  {
-    headline: "Yogi Under Pressure? Sanjay Nishad Reminds Adityanath Of His Unfulfilled 'Nishad Reservation' Promise",
-    blurb: "Outlook reports that UP Fisheries Minister and Nishad Party chief Sanjay Nishad skipped the 17 December Cabinet meeting, citing health, as community members marched for Scheduled Caste status. Police barricaded the route to the Assembly and detained several supporters. Nishad had said a day earlier, after meeting the Chief Minister, that his party remains in the NDA.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/elections/up-assembly-elections-sanjay-nishad-sc-statusprotest-march-akhilesh-yadav-nda",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "up-nishad-protest"
-  },
-  {
-    headline: "UP govt presents 2nd supplementary budget; special focus on women's welfare, farmers (Lead)",
-    blurb: "IANS reports that Finance Minister Suresh Khanna tabled a second supplementary budget of Rs 80,446.96 crore on 17 December. The largest share, Rs 60,325 crore, is for the CM Kamal Yojana, and Rs 12,500 crore goes to the Kisan Kalyan Yojana.",
-    source: "Social News XYZ",
-    url: "https://www.socialnews.xyz/2026/12/17/up-govt-presents-second-supplementary-budget-special-focus-on-womens-welfare-farmers-lead",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "up-supplementary-budget"
-  },
-  {
-    headline: "BSP Candidate List: Mayawati's Party Releases Second List For UP Elections 2027",
-    blurb: "Oneindia reports that the BSP named a second batch of 25 candidates for the 2027 Uttar Pradesh election on 17 December, taking its declared seats to 50. Mayawati says the party will contest on its own, without an alliance.",
-    source: "Oneindia",
-    url: "https://www.oneindia.com/india/bsp-candidate-list-mayawatis-party-releases-second-list-for-up-elections-2027-8291921.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "up-bsp-candidates"
-  },
-  {
-    headline: "BJP stages protest on first day of Jharkhand Assembly's Winter Session; raises jobs, recruitment issues",
-    blurb: "IANS reports that BJP legislators protested outside the Assembly as the winter session opened on 17 December. They accused the Hemant Soren government of breaking promises to job aspirants and demanded a CBI inquiry into recruitment matters, and also raised paddy payments and law and order.",
-    source: "Social News XYZ",
-    url: "https://www.socialnews.xyz/2026/12/17/bjp-stages-protest-on-first-day-of-jharkhand-assemblys-winter-session-raises-jobs-recruitment-issues/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "jharkhand-winter-session"
   }
 ];
