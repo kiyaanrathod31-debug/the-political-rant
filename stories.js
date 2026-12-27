@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "2026 in politics: Gen Z shakes govt, delimitation splits opposition bloc",
+    blurb: "A PTI year-end review carried by Business Standard on 27 December frames 2026 as a BJP recovery after its 2024 Lok Sabha setbacks, with the party taking West Bengal and consolidating Assam. It lists the delimitation-linked women's reservation amendments, saying the Lok Sabha vote for them rose from 298 in April to 363 in December, and a run of opposition splits, among them the Congress-DMK break, a Bihar Congress resolution ending ties with the RJD and the DMK leaving the INDIA bloc. It also notes the Congress-led UDF win in Kerala. The closing view that the BJP enters 2027 with a psychological edge over a weakened opposition is PTI's own assessment. It is a review, not a news event, and the piece itself says its text comes from a syndicated feed.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/politics/2026-in-politics-gen-z-shakes-govt-delimitation-splits-opposition-bloc-126122700153_1.html",
+    category: "national",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "year-end-politics-2026"
+  },
+  {
     headline: "Several Workers Feared Trapped After Blast At Illegal Rat-Hole Coal Mine In Meghalaya",
     blurb: "Outlook reports that a blast hit an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills on 24 December, with several workers from Assam's Barak Valley believed to be trapped underground. East Jaintia Hills Deputy Commissioner Manish Kumar told ANI a blast at an illegal mine is confirmed and police would file an FIR. No deaths are confirmed and headcounts are yet to be verified, with steep, isolated terrain slowing rescue. The report quotes no statement from the state government.",
     source: "Outlook",
@@ -1493,15 +1503,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-17",
     topic: "rupee"
-  },
-  {
-    headline: "‘Honest govt or govt of thieves?’: Priyanka asks UP voters to choose",
-    blurb: "National Herald reports on Priyanka Gandhi Vadra's speech at the Saharanpur rally. She criticised the Centre over prices and the proposed US trade deal, and made allegations about exam paper leaks, adulterated fertiliser and voter list deletions.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/priyanka-gandhi-saharanpur-rally-bjp-rahul-gandhi-uttar-pradesh-assembly-election",
-    category: "states",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "congress-saharanpur"
   }
 ];
