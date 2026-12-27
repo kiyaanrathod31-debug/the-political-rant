@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+    blurb: "Al Jazeera reports that Bangladesh's BNP-led government says Sheikh Hasina must come back through the legal process and that she would be arrested on arrival, and that it has deployed Border Guard Bangladesh platoons and thousands of security personnel. The Awami League has announced a 48-hour nationwide lockdown with welcome processions for the weekend. The report notes that her aide said she would cross at Benapole-Petrapole on Saturday while her spokesperson said that did not reflect her official position, so the date remains unconfirmed. India's Foreign Ministry spokesperson Randhir Jaiswal said she would need travel documents from Bangladesh and that the extradition request is subject to a legal process with no timeframe.",
+    source: "Al Jazeera",
+    url: "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+    category: "world",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "hasina-return"
+  },
+  {
+    headline: "Rajasthan govt websites taken offline after suspected ransomware threat",
+    blurb: "In a PTI report carried by The Week, several Rajasthan government websites, including those of the state government and the Assembly, were inaccessible on 24 December after a suspected ransomware attack. The state's IT department says its cybersecurity team spotted early indicators at the Bhamashah State Data Centre and shut systems down, which it says averted data loss. Officials say the sites are being restored in phases after security checks; the report calls the attack suspected and does not say whether restoration is complete.",
+    source: "The Week",
+    url: "https://www.theweek.in/wire-updates/national/2026/12/24/rajasthan-govt-websites-taken-offline-after-suspected-ransomware-threat.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "rajasthan-websites-ransomware"
+  },
+  {
+    headline: "ED moves Delhi High Court challenging Congress MP Karti Chidambaram's discharge in Chinese visa money laundering case",
+    blurb: "Newsonair reports that the Enforcement Directorate has asked the Delhi High Court to set aside the special court's 15 December order discharging Congress MP Karti Chidambaram and others, saying the order had anomalies. Justice Sachin Datta will hear the plea on 4 January. The report sets out the ED's allegations: that Rs 50 lakh was paid in 2011 to secure additional visas for Chinese nationals and routed through a Mumbai firm. These are the agency's claims, not findings by a court, and the page carries no response from Karti Chidambaram or the reasoning behind the discharge.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/ed-moves-delhi-high-court-challenging-congress-mp-karti-chidambarams-discharge-in-chinese-visa-money-laundering-case/",
+    category: "courts",
+    lean: "state-run",
+    date: "2026-12-24",
+    topic: "karti-ed-appeal"
+  },
+  {
     headline: "Punjab Assembly polls 2027 | AAP announces final list of 7 candidates, fields CM Mann's OSD Rajbir Ghuman from Sangrur",
     blurb: "Carrying a PTI report from Chandigarh, Deccan Herald says the Aam Aadmi Party named its last seven nominees on 23 December, which completes its candidates for all 117 Punjab Assembly seats ahead of the elections due early next year. Rajbir Singh Ghuman, who is an officer on special duty to Chief Minister Bhagwant Mann, gets Sangrur. The report says five sitting MLAs were left out of this list but does not name them, and it carries no reaction from other parties.",
     source: "Deccan Herald",
@@ -1473,35 +1503,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "chhattisgarh-assembly-breach"
-  },
-  {
-    headline: "India-US trade deal negotiated in an absolutely friendly, cordial atmosphere: Goyal",
-    blurb: "Speaking in Brussels, Commerce Minister Piyush Goyal rejected reports that the India-US talks had come close to collapse, PTI reports via ThePrint. He said GM crops and dairy were protected, and that farm goods India already imports were given quotas or a margin of preference.",
-    source: "ThePrint",
-    url: "https://theprint.in/economy/india-us-trade-deal-negotiated-in-an-absolutely-friendly-cordial-atmosphere-goyal/3129398/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "india-us-trade"
-  },
-  {
-    headline: "West Bengal says will review security threat to Abhishek Banerjee; Supreme Court asks Calcutta HC to reconsider Banerjee's plea",
-    blurb: "Bar and Bench reports that the Supreme Court revived Banerjee's petition in the Calcutta High Court, to be listed on 21 December, after the state said it would reassess the threat to him within two days. The top court did not decide the merits of the cut in his security.",
-    source: "Bar and Bench",
-    url: "https://www.barandbench.com/news/litigation/west-bengal-says-will-review-security-threat-to-abhishek-banerjee-supreme-court-asks-calcutta-hc-to-reconsider-banerjees-plea",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "tmc-convoy"
-  },
-  {
-    headline: "Bikramaditya Rai lifts indefinite bandh in Darj, admitted to hosp",
-    blurb: "Millennium Post reports that Bikramaditya Rai, on hunger strike for Gorkhaland, called off the indefinite bandh on the evening of its first day, 16 December. He cited the High Court's direction and requests to spare the tourist season, and said the call had been meant to make the MP and MLAs accountable.",
-    source: "Millennium Post",
-    url: "https://www.millenniumpost.in/bengal/bikramaditya-rai-lifts-indefinite-bandh-in-darj-admitted-to-hosp-687220",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "darjeeling-bandh"
   },
 ];
