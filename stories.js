@@ -1,9 +1,69 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 26 December 2026
+// Last updated: 27 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Punjab Assembly polls 2027 | AAP announces final list of 7 candidates, fields CM Mann's OSD Rajbir Ghuman from Sangrur",
+    blurb: "Carrying a PTI report from Chandigarh, Deccan Herald says the Aam Aadmi Party named its last seven nominees on 23 December, which completes its candidates for all 117 Punjab Assembly seats ahead of the elections due early next year. Rajbir Singh Ghuman, who is an officer on special duty to Chief Minister Bhagwant Mann, gets Sangrur. The report says five sitting MLAs were left out of this list but does not name them, and it carries no reaction from other parties.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/punjab/punjab-assembly-polls-2027-aap-announces-final-list-of-7-candidates-fields-cm-manns-osd-rajbir-ghuman-from-sangrur-4265285",
+    category: "states",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "punjab-aap-final-list"
+  },
+  {
+    headline: "AAP Releases Final List Of 7 Candidates For Punjab Polls, Bhagwant Mann's OSD Gets Sangrur Ticket",
+    blurb: "Republic World lists the seven final-round names, including Navtej Singh Cheema for Sultanpur Lodhi, Principal Budh Ram for Budhlada and Shaminder Singh Khinda for Firozpur City, and traces how the party rolled out its candidates in four lists since 31 October. It recalls that AAP won 92 of 117 seats in 2022, with Congress at 18. The page reports no dropped candidates and no reaction from rivals.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/aap-releases-final-list-of-7-candidates-for-punjab-polls-bhagwant-mann-s-osd-gets-sangrur-ticket-2026-12-23-143981",
+    category: "states",
+    lean: "right",
+    date: "2026-12-23",
+    topic: "punjab-aap-final-list"
+  },
+  {
+    headline: "Calcutta High Court orders enhancement of TMC MP Abhishek Banerjee's security cover to Y-category",
+    blurb: "Deccan Herald reports that Justice Krishna Rao of the Calcutta High Court directed on 24 December that Abhishek Banerjee's security be raised to Y-category, after it had been cut to X-category following the change of government in West Bengal. Banerjee told the court he had faced seven to eight violent attacks since the downgrade, and his lawyer described a 12 December attack by a mob of 40 to 50 people at Joka. The court observed that his request for more cover had not been properly considered. The report carries no response from the state.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/west-bengal/calcutta-high-court-orders-enhancement-of-tmc-mp-abhishek-banerjees-security-cover-to-y-category-4266382",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "tmc-convoy"
+  },
+  {
+    headline: "Tamil Nadu: Madras HC orders forensic audit of seven major temples, appoints panel headed by retired judge",
+    blurb: "Organiser reports that a Madras High Court Division Bench order of 22 December sets up a supervisory committee led by retired judge M Sathyanarayanan to oversee a forensic audit of seven temples, among them Rameswaram, Tiruchendur and Tiruvannamalai, with the audit due by 30 January 2027. It says the court found past auditing had not been done properly, citing about 18.69 lakh audit objections as of February 2023, of which about 2.77 lakh were settled. The article leans towards the petitioner, activist T R Ramesh, who calls the order a breakthrough, and records no response from the state government.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/24/434429/bharat/tamil-nadu-madras-hc-orders-forensic-audit-of-seven-major-temples-appoints-panel-headed-by-retired-judge/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-24",
+    topic: "madras-hc-temple-audit"
+  },
+  {
+    headline: "Allahabad HC Restores PCS-2024, PCS-2025 And APO-2025 Results, Allows UPPSC Appeals",
+    blurb: "Outlook reports that an Allahabad High Court Division Bench allowed the UP Public Service Commission's appeals on 24 December, setting aside a single judge's orders that had quashed the PCS-2024 final result and the PCS-2025 and APO-2025 prelims. The single judge had held that meritorious reserved-category candidates must be adjusted against unreserved seats at every stage; the Commission argued that such migration is allowed only at final selection. The report notes that only the operative part was read out and the detailed judgment is yet to be pronounced.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/allahabad-hc-restores-pcs-2024-pcs-2025-and-apo-2025-results-allows-uppsc-appeals",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "uppsc-reservation-ruling"
+  },
+  {
+    headline: "Those Managing Public Temple Can't Exclude Devotees From Worship On Grounds Of Caste Or Community: Madras High Court",
+    blurb: "LiveLaw reports that Justice K Govindarajan Thilakavadi of the Madurai Bench held that five Sivaganga district temples are public because they are under HR&CE control, so no community can claim an exclusive right to run festivals there. The petitioner alleged that members of one community were kept out of a festival and that a raised platform was used in a discriminatory way; the private respondents said the temples were not public. The court asked HR&CE officials to ensure no eligible devotee is excluded and told the Collector to examine the untouchability allegations, and left the ownership of the platform to be settled on title records.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-temple-management-private-persons-no-right-exclude-devotees-worshipping-563998",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "madras-hc-temple-worship-caste"
+  },
   {
     headline: "No More Free Run For Big Tech? Govt Proposes Sweeping Online Safety Rules",
     blurb: "Republic World reports that after the Union Cabinet meeting on 24 December, Minister Ashwini Vaishnaw released an online consultation paper seeking public views on defining deepfakes and cyber harassment. The outlet's framing is that platforms are being pushed to take responsibility rather than act as passive intermediaries; it quotes Vaishnaw as saying 'it cannot be that the platform says we are just a platform' and reports him calling for prompt removal of harmful content, criminal action against offenders and stronger grievance channels. The cybercrime figures he cited are his own and are not independently checked in the report. The page does not give a consultation deadline or any penalties, and describes a consultation, not final rules.",
@@ -1443,65 +1503,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "darjeeling-bandh"
-  },
-  {
-    headline: "SC Collegium recommends appointment of advocates, judicial officers as judges of 8 HCs",
-    blurb: "PTI reports via ThePrint that the Collegium headed by Chief Justice Surya Kant recommended new judges for eight High Courts, including 15 advocates for Allahabad, seven for Delhi, and seven advocates and three judicial officers for Punjab and Haryana. These are recommendations, not yet appointments.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/sc-collegium-recommends-appointment-of-advocates-judicial-officers-as-judges-of-8-hcs/3129484/",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "hc-judge-appointments"
-  },
-  {
-    headline: "One killed as fire breaks out in Kolkata building housing Bengal CEO's office; 5 rescued (Lead)",
-    blurb: "A fire on the morning of 17 December hit the 12-storey Shipping Corporation building on Strand Road, which also houses the state's Chief Electoral Officer. IANS reports one death, confirmed by hospital officials, and five people rescued. Officials said no EVMs are kept there but important documents are. The fire minister said a short circuit was possible and a forensic inquiry would establish the cause.",
-    source: "Social News XYZ",
-    url: "https://www.socialnews.xyz/2026/12/17/one-killed-as-fire-breaks-out-in-kolkata-building-housing-bengal-ceos-office-5-rescued-lead",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "kolkata-ceo-office-fire"
-  },
-  {
-    headline: "ED raids nine locations in Kerala over alleged fraud linked to proposed Messi visit",
-    blurb: "The Enforcement Directorate searched nine places on 17 December in a money laundering case over the plan to bring Lionel Messi to Kerala, National Herald reports. They included the office of Reporter Broadcasting Corporation and the home of former sports minister V Abdurahiman. The agency is examining sponsorship money, foreign remittances and the handover of a Kochi stadium; none of the allegations has been proved.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/enforcement-directorate-raids-nine-locations-in-kerala-over-alleged-fraud-linked-to-proposed-messi-visit",
-    category: "states",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "messi-kerala-ed"
-  },
-  {
-    headline: "CPI(M) in Keralam opposes ED search at locations linked to Abdurahiman",
-    blurb: "CPI(M) state secretary M V Govindan called the allegation over the cancelled football event politically motivated and said the party would oppose the Enforcement Directorate's move legally and politically, PTI reports.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/cpim-in-keralam-opposes-ed-search-at-locations-linked-to-abdurahiman/3129142",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "messi-kerala-ed"
-  },
-  {
-    headline: "\"Deeply worrisome\": India condemns attack on Chinese bulk carrier in Gulf of Aden; two Indians feared missing",
-    blurb: "The foreign ministry condemned a 16 December strike by an unidentified projectile on the Chinese-flagged carrier off Djibouti, which sank. Shipping Minister Sarbananda Sonowal said 19 of 23 crew were rescued and four, including two Indians, were missing. The Indian Navy and the embassy are helping with the search.",
-    source: "The Tribune",
-    url: "https://tribuneindia.com/news/commercial-shipping-attacks/deeply-worrisome-india-condemns-attack-on-chinese-bulk-carrier-in-gulf-of-aden-two-indians-feared-missing",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "gulf-of-aden-attack"
-  },
-  {
-    headline: "Rahul says Trump has Modi’s ‘janampatri’, claims US trade deal signed under pressure",
-    blurb: "At the Congress rally in Saharanpur, Rahul Gandhi alleged that Prime Minister Modi accepted the trade deal under pressure from US President Donald Trump and is holding back details until after elections. He claimed the deal would hurt farmers and small traders.",
-    source: "The Federal",
-    url: "https://thefederal.com/elections-2027/rahul-says-trump-has-modis-janampatri-claims-us-fta-signed-under-pressure-266495",
-    category: "national",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "congress-saharanpur"
   },
 ];
