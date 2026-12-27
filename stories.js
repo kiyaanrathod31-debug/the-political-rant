@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Karnataka, Kerala CMs confirm attendance at Vijay's 1st Vetri Pongal",
+    blurb: "Deccan Chronicle reports that the Tamil Nadu government led by the TVK is organising a three-day Vetri Pongal Thiruvizha in Madurai from 12 to 14 January, its first Pongal in office, with about Rs 38 crore being spent. It says Karnataka Chief Minister D K Shivakumar has confirmed he will attend the inaugural function on 12 January, citing the states' shared cultural ties in his letter, and that Kerala Chief Minister V D Satheesan's participation is confirmed, with no day given. Andhra Pradesh, Telangana and Puducherry chief ministers are among those invited; the report says sources suggest PM Narendra Modi may attend the closing function on 14 January, which officials have not confirmed. It carries no party reactions.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/southern-states/tamil-nadu/karnataka-kerala-cms-confirm-attendance-at-vijays-1st-vetri-pongal-2017597",
+    category: "states",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "tn-vetri-pongal"
+  },
+  {
     headline: "2026 in politics: Gen Z shakes govt, delimitation splits opposition bloc",
     blurb: "A PTI year-end review carried by Business Standard on 27 December frames 2026 as a BJP recovery after its 2024 Lok Sabha setbacks, with the party taking West Bengal and consolidating Assam. It lists the delimitation-linked women's reservation amendments, saying the Lok Sabha vote for them rose from 298 in April to 363 in December, and a run of opposition splits, among them the Congress-DMK break, a Bihar Congress resolution ending ties with the RJD and the DMK leaving the INDIA bloc. It also notes the Congress-led UDF win in Kerala. The closing view that the BJP enters 2027 with a psychological edge over a weakened opposition is PTI's own assessment. It is a review, not a news event, and the piece itself says its text comes from a syndicated feed.",
     source: "Business Standard",
