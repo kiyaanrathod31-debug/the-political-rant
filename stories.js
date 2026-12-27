@@ -5,6 +5,36 @@
 
 const STORIES = [
   {
+    headline: "Official record confirms nine opposition MPs voted for women's quota bill",
+    blurb: "Deccan Herald reports that the Lok Sabha Secretariat's official division list shows nine opposition and independent MPs voted for the Constitution (132nd Amendment) Bill, 2026, which passed 363 to 166 on 1 December. It names RJD's Misha Bharti, Surendra Prasad Yadav and Abhay Kumar Sinha, TMC's Kirti Azad, AAP's Malvinder Singh Kang and four independents. Pappu Yadav and Engineer Rashid say they voted against the bill despite the record, and Misha Bharti first denied backing it before saying she supported the women's cause. The report says AIMIM's Asaduddin Owaisi abstained. Several members dispute the tally.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/official-record-corroborates-nine-opposition-mps-voted-for-womens-quota-bill-home-4268591",
+    category: "national",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "lok-sabha-cross-voting"
+  },
+  {
+    headline: "MNS workers attack BJP spokesperson Navnath Ban's office in Mumbai",
+    blurb: "Deccan Herald, carrying PTI, reports that police said MNS workers vandalised the Mankhurd office of BJP spokesperson Navnath Ban on 25 December, and that BJP supporters then attacked a library run by the local MNS branch in Andheri. It links the clashes to Raj Thackeray's criticism of RSS chief Mohan Bhagwat's remarks on family size. MNS leader Sandeep Deshpande says the Andheri site was a library, not a party office, and Mumbai BJP chief Ameet Satam, whose own office was vandalised a day earlier, calls the MNS's actions cowardly. The report mentions no arrests or FIRs.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/maharashtra/mns-workers-attack-bjp-spokesperson-navnath-bans-office-in-mumbai-4267553",
+    category: "states",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "bjp-mns-clash"
+  },
+  {
+    headline: "West Bengal to shut 464 unregistered madrassas over documentation and registration issues",
+    blurb: "The Week reports that the West Bengal government has issued closure notices to 212 more unregistered madrassas, taking the total slated for closure to 464 after 252 in an earlier round in August. It says a Minority Affairs and Madrasah Education Department survey covered 4,987 institutions in 22 districts, found irregularities at 223 and sent them show-cause notices, with 212 receiving closure notices after hearings. The article says verification is continuing and serious irregularities will be handled under due process, and it reports no reaction from affected institutions or parties. Other outlets cite a different count, so figures may vary.",
+    source: "The Week",
+    url: "https://www.theweek.in/news/india/2026/12/24/west-bengal-to-shut-464-unregistered-madrassas-over-documentation-and-registration-issues.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "bengal-madrasa-closures"
+  },
+  {
     headline: "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
     blurb: "Al Jazeera reports that Bangladesh's BNP-led government says Sheikh Hasina must come back through the legal process and that she would be arrested on arrival, and that it has deployed Border Guard Bangladesh platoons and thousands of security personnel. The Awami League has announced a 48-hour nationwide lockdown with welcome processions for the weekend. The report notes that her aide said she would cross at Benapole-Petrapole on Saturday while her spokesperson said that did not reflect her official position, so the date remains unconfirmed. India's Foreign Ministry spokesperson Randhir Jaiswal said she would need travel documents from Bangladesh and that the extradition request is subject to a legal process with no timeframe.",
     source: "Al Jazeera",
@@ -1385,16 +1415,6 @@ const STORIES = [
     topic: "maharashtra-sir"
   },
   {
-    headline: "Is Raising Tribal Issues ‘Naxalism’, Ask Protesters After Chhattisgarh CM’s ‘Dimagi Naxal’ Remark",
-    blurb: "The Wire reports protest organisers' answer to the Chief Minister: a Sarv Adivasi Samaj leader asked how raising community problems makes them Naxals, condemned the vandalism and blamed outsiders for it. He said the group will give a government committee one month before the next phase of its agitation.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/is-raising-tribal-issues-naxalism-ask-protesters-after-chhattisgarh-cms-dimagi-naxal-remark",
-    category: "states",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "chhattisgarh-assembly-breach"
-  },
-  {
     headline: "\"Keen to have alliance with Samajwadi to defeat BJP in UP\": Venugopal on seat-sharing talks with SP",
     blurb: "An ANI report on India Gazette quotes Congress general secretary K C Venugopal saying the party wants the alliance, and UP in-charge Rajendra Pal Gautam saying talks between top leaders are under way. The Congress is also inviting ticket applications for all 403 seats from 18 to 24 December. No seat deal had been announced.",
     source: "India Gazette",
@@ -1455,16 +1475,6 @@ const STORIES = [
     topic: "up-nishad-protest"
   },
   {
-    headline: "UP minister leads protests against own government demanding SC reservation for Nishad community",
-    blurb: "Scroll reports that protesters clashed with police while trying to cross barricades towards the Assembly. Nishad and his son accused police of stopping them from raising the issue, and the son said several party workers were put under house arrest beforehand. Officials asked for two days to study the party's documents, and SP chief Akhilesh Yadav backed the protesters.",
-    source: "Scroll",
-    url: "https://scroll.in/latest/1097814/up-minister-leads-protests-against-own-government-demanding-sc-reservation-for-nishad-community",
-    category: "states",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "up-nishad-protest"
-  },
-  {
     headline: "UP govt presents 2nd supplementary budget; special focus on women's welfare, farmers (Lead)",
     blurb: "IANS reports that Finance Minister Suresh Khanna tabled a second supplementary budget of Rs 80,446.96 crore on 17 December. The largest share, Rs 60,325 crore, is for the CM Kamal Yojana, and Rs 12,500 crore goes to the Kisan Kalyan Yojana.",
     source: "Social News XYZ",
@@ -1493,15 +1503,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "jharkhand-winter-session"
-  },
-  {
-    headline: "Post-Assembly unrest, Chhattisgarh govt grants district collectors NSA detention powers for 3 months",
-    blurb: "PTI's report in Deccan Herald says district magistrates in all 33 districts have been authorised to order preventive detention under the National Security Act from 1 January to 31 March 2027. The Home Department notification cites reports of possible threats to communal harmony and law and order.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/chhattisgarh/post-assembly-unrest-chhattisgarh-govt-grants-district-collectors-nsa-detention-powers-for-3-months-4257212",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "chhattisgarh-assembly-breach"
-  },
+  }
 ];
