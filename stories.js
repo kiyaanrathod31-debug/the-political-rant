@@ -5,6 +5,16 @@
 
 const STORIES = [
   {
+    headline: "Several Workers Feared Trapped After Blast At Illegal Rat-Hole Coal Mine In Meghalaya",
+    blurb: "Outlook reports that a blast hit an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills on 24 December, with several workers from Assam's Barak Valley believed to be trapped underground. East Jaintia Hills Deputy Commissioner Manish Kumar told ANI a blast at an illegal mine is confirmed and police would file an FIR. No deaths are confirmed and headcounts are yet to be verified, with steep, isolated terrain slowing rescue. The report quotes no statement from the state government.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/meghalaya-mine-blast-news-illegal-thangsko-coal-mine-several-workers-trapped",
+    category: "states",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "meghalaya-coal-mine-blast"
+  },
+  {
     headline: "Chandigarh's split verdict: BJP wins the seats, Congress wins the vote share",
     blurb: "The Federal reports that in Chandigarh's municipal corporation count on 26 December, BJP won 17 of the 33 wards it contested and ally SAD one of two, giving the alliance 18, against Congress 12, AAP 2 (down from 14 in 2021) and two independents, with Ward 19 pending and set for a re-poll on 27 December. It puts vote share at Congress 33.84%, BJP 32.66% and AAP 18.34%, on turnout of 75.30%. Congress MP Manish Tewari says the opposition combined has 17 wards to the alliance's 18; BJP leaders credit governance and say Punjab is next. The report does not name a mayor.",
     source: "The Federal",
@@ -1493,15 +1503,5 @@ const STORIES = [
     lean: "left",
     date: "2026-12-17",
     topic: "congress-saharanpur"
-  },
-  {
-    headline: "SC offers interim protection to journalists booked under SC/ST Act on Delhi Police ACP’s complaint",
-    blurb: "Newslaundry reports that the Supreme Court on 17 December barred coercive action until 4 January and asked the Delhi High Court to hear the plea for interim relief. One of the journalists calls the FIR retaliation for her own complaint against the officer; a police report disputes her account. The court has not ruled on either claim.",
-    source: "Newslaundry",
-    url: "https://newslaundry.com/2026/12/17/sc-offers-interim-protection-to-journalists-booked-under-scst-act-on-delhi-police-acps-complaint",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "journalists-scst-fir"
   }
 ];
