@@ -6,6 +6,26 @@
 const STORIES = [
 
   {
+    headline: "Sheikh Hasina Return LIVE: Ousted PM Heads To Kolkata As Awami League Announces 48-Hour Bangladesh Shutdown",
+    blurb: "Republic World's 28 December live blog reports that Sheikh Hasina went to the Petrapole immigration centre and was stopped from entering Bangladesh, then headed back towards Kolkata; the party then called a 48-hour shutdown. The blog quotes her as saying she will try again next month and calling the Bangladesh government illegal, which are her claims. It says a Bangladesh state minister maintained she can return only through extradition and would face arrest. It reports tighter border security, suspended trade at Benapole and an army deployment in Jashore, and says five explosions near a Benapole checkpoint had unclear causes. Reports of violence are attributed to its sources and the Awami League's claim that border guards fired on civilians is described as unverified. The blog says Indian authorities had not confirmed that she reached Kolkata.",
+    source: "Republic World",
+    url: "https://www.republicworld.com/india/sheikh-hasina-bangladesh-return-live-ex-pm-s-homecoming-plan-border-security-awami-league-mobilisation-and-latest-updates-live-news-2026-12-28-144227",
+    category: "world",
+    lean: "right",
+    date: "2026-12-28",
+    topic: "hasina-return"
+  },
+  {
+    headline: "Parliament Winter Session LIVE: Lok Sabha To Take Up Discussion On Tribal Rights Today; Vaishnaw To Move Railways Amendment Bill In RS",
+    blurb: "ETV Bharat's 28 December live blog says both Houses resumed after the Christmas break, with the Lok Sabha scheduled to open the tribal-rights discussion under Rule 193 and the Rajya Sabha due to take it up on 29 December. It reports Priyanka Gandhi saying the government takes tribal land for industrialists, and BJP's Nishikant Dubey linking tribal population decline in Santhal Pargana to delimitation; the blog says the figures were not verified. It also reports opposition slogans over an alleged anti-reservation remark by a former BJP MLA, which led to an adjournment, and Law Minister Arjun Ram Meghwal accusing the opposition of disruption. Nitin Gadkari introduced the National Highways (Amendment) Bill, 2026, and Congress's Manish Tewari objected to it. The blog does not report whether the Railways (Amendment) Bill was moved.",
+    source: "ETV Bharat",
+    url: "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-live-updates-december-28-lok-sabha-rajya-sabha-tribal-rights-railways-amendment-bill-debate-bjp-congress-nda-india-alliance-enn26122801155",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Congress mantra is 'to oppose everything', people won't bring them to power for 30 years: Amit Shah",
     blurb: "Deccan Herald reports that Union Home Minister Amit Shah, speaking at Sanand near Ahmedabad on 27 December while inaugurating and laying foundation stones for projects, said Congress 'operates on a mantra of opposing everything' and that voters will not return it to power for the next 30 years. Shah also said no part of India's agriculture has been opened to foreign traders and praised the trade deals signed on the Prime Minister's recent foreign tour, which he said give access to 29 countries; he also said Rahul Gandhi objects even to reservation for women in legislatures. These are Shah's claims. The report carries no response from Congress or Rahul Gandhi.",
     source: "Deccan Herald",
@@ -616,16 +636,6 @@ const STORIES = [
     topic: "singur-jsw-ev-hub"
   },
   {
-    headline: "Parliament LIVE | Parliament Passes Bill Extending Protection To Unauthorised Structures In Delhi Till 2030",
-    blurb: "ETV Bharat's live blog for 23 December says the Lok Sabha held Question Hour without disruption on Wednesday, the first time this Winter Session, after days of Opposition protests over tribal rights. It quotes Union Minister Arjun Ram Meghwal as saying Parliament is likely to discuss tribal issues on 28 and 29 December, with exact dates still being finalised and the procedure to be decided by the Speaker and the Rajya Sabha Chairman. The blog also records Coal Minister G Kishan Reddy telling the Lok Sabha that the Chinakuri mine blast is being examined at three levels, and TMC and Congress MPs raising other issues. The page was only partly read, so later entries may differ.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507",
-    category: "national",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "parliament-winter-session"
-  },
-  {
     headline: "Telangana Has 19% Fewer Names at the End of SIR",
     blurb: "The Wire reports that the final rolls notified on 22 December show about 2.7 crore voters in Telangana, against 3.38 crore before the Special Intensive Revision, a net fall of about 68 lakh or 19 per cent. It says 73.39 lakh names were struck off in the August draft as absent, shifted, dead or duplicate, about six lakh were added since, and only 10,704 of the removed names were restored. Chief Electoral Officer C Sudarshan Reddy is quoted saying the annual summary revision could not be held this year and will be notified next month, with the updated list due in March. The report carries no reaction from political parties.",
     source: "The Wire",
@@ -674,16 +684,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-22",
     topic: "supplementary-grants"
-  },
-  {
-    headline: "'Will return to Bangladesh any day from December 25 to 27': Sheikh Hasina announces homecoming",
-    blurb: "Deccan Herald reports that former Bangladesh PM Sheikh Hasina, who has been in exile in India since August 2024, said she could return between 25 and 27 December, according to a post by the Awami League; the paper does not independently verify her words. It notes that a special tribunal sentenced her to death in absentia in November 2025, that Dhaka has sought her extradition and that New Delhi says the request is being examined through a legal process. The report says Bangladesh has deployed extra security and given border-force officers magisterial powers amid unrest. The Week reports a Bangladesh PM aide's claim that she was stopped at the Petrapole border; that account is unconfirmed.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/world/asia/will-return-to-bangladesh-any-day-from-december-25-to-27-sheikh-hasina-announces-homecoming-4263172",
-    category: "world",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "hasina-return"
   },
   {
     headline: "From 5 to 10 yr in jail: Anti-doping Bill sets tougher penalties for organised doping, drug trafficking",
@@ -774,16 +774,6 @@ const STORIES = [
     lean: "right",
     date: "2026-12-22",
     topic: "madras-hc-christian-quota"
-  },
-  {
-    headline: "Parliament logjam ends as government agrees to discuss tribal issues",
-    blurb: "Deccan Herald reports that after two rounds of talks with opposition floor leaders on 22 December, the government agreed to a discussion on tribal issues, with the Lok Sabha to take it up on 28 December and the Rajya Sabha on 29 December, according to government sources. It says the Samajwadi Party, which wanted a debate on the Special Intensive Revision (SIR) on Monday, agreed to the tribal-rights discussion on Tuesday, and that opposition leaders say the government now wants SIR taken up later, possibly in the Budget Session. A senior minister is quoted, unnamed, as saying Congress is not entirely wrong to ask for the discussion. This supersedes the earlier reported offer to split SIR and tribal issues between the Houses.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/parliament-logjam-ends-as-government-agrees-to-discuss-tribal-issues-4264304",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "parliament-winter-session"
   },
   {
     headline: "No need to discuss delimitation in Telangana Assembly, says Revanth Reddy",
@@ -1204,16 +1194,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-19",
     topic: "delhi-riots-bail"
-  },
-  {
-    headline: "Kharge, Rahul write to PM Modi seeking debate on tribal rights and SIR during Winter Session",
-    blurb: "The Wire reports that Mallikarjun Kharge and Rahul Gandhi, the Leaders of Opposition in the Rajya Sabha and Lok Sabha, have jointly written to the Prime Minister. They link the demand for a tribal-rights debate to 20 years of the Forest Rights Act and 30 years of the PESA law, and ask for a detailed discussion on the Special Intensive Revision, which they allege has disenfranchised voters. The letter also cites remarks by the Union Home Minister that they read as readiness for deliberation. Kharge also posted it on X. The report notes no government response yet.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/kharge-rahul-write-to-pm-modi-seeking-debate-on-tribal-rights-and-sir-during-winter-session",
-    category: "national",
-    lean: "left",
-    date: "2026-12-19",
-    topic: "parliament-winter-session"
   },
   {
     headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
