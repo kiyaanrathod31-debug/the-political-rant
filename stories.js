@@ -6,6 +6,16 @@
 const STORIES = [
 
   {
+    headline: "The statement herein is not targeted at any group: Delhi court rejects Harsh Mander's FIR plea against Nishikant Dubey",
+    blurb: "Organiser's account of the Rouse Avenue court's 24 December order, reported four days later. It says Additional Chief Judicial Magistrate Vinod Joshi found that Dubey's April 2025 social-media reply to former CEC SY Quraishi did not make out the offences cited under the BNS. Organiser reports the court noted that the complaint left out part of Dubey's post, and that it relied on the Supreme Court's Imran Pratapgarhi ruling in treating the remarks as aimed at one person rather than a community. Mander had alleged the remarks were a 'coded message' promoting hostility towards Muslims; that is his claim, and the report says Delhi Police told the court the remarks were part of political discourse. The report is based on the article and the order it links, which we have not read separately.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/28/434972/law/the-statement-herein-is-not-targeted-at-any-group-delhi-court-rejects-harsh-manders-fir-plea-against-nishikant-dubey/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-28",
+    topic: "mander-dubey-fir"
+  },
+  {
     headline: "Rahul Gandhi says Adivasis are India's original inhabitants, objects to calling them 'Vanvasi'",
     blurb: "Deccan Herald (PTI) reports that in the Lok Sabha's debate on tribal rights on 28 December, Leader of the Opposition Rahul Gandhi said 'Vanvasi' is a category created by the RSS and that Adivasis see themselves as owners of forest, water and land. He also said about 1.5 lakh acres of Adivasi land had been given to one businessman, and described the recent tribal protest in Chhattisgarh as 'just the beginning'; these are his claims, and the report carries no response to the land figure. Parliamentary Affairs Minister Kiren Rijiju accused him of making false statements and insulting the tribal community, and treasury-bench MPs protested during the speech.",
     source: "Deccan Herald",
@@ -184,6 +194,26 @@ const STORIES = [
     lean: "center",
     date: "2026-12-27",
     topic: "year-end-politics-2026"
+  },
+  {
+    headline: "No FIR Against Nishikant Dubey Over Remarks On Former CEC Quraishi: Delhi Court",
+    blurb: "Outlook reports that a Delhi court dismissed activist Harsh Mander's application seeking an FIR against BJP MP Nishikant Dubey over X remarks made in April 2025 in reply to a post by former CEC SY Quraishi on the Waqf Amendment Act. The court said that even taken at face value the remarks did not attract the BNS sections cited, since they were directed at one person and not a religious community. Outlook adds that Delhi Police's action-taken report said the comments arose in public and political debate and disclosed no cognisable offence, while Mander said he had complained to the Hauz Khas police in April 2025 and got no action. Mander's description of the remarks as communally charged is his allegation.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/harsh-mander-complaint-nishikant-dubey-social-media-remarks-court",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "mander-dubey-fir"
+  },
+  {
+    headline: "'Bharat is a Hindu civilisation': Delhi court rejects Harsh Mander's plea seeking FIR against Assam CM Himanta Biswa Sarma",
+    blurb: "Organiser reports that the same Rouse Avenue court dismissed Harsh Mander's plea for an FIR against Assam Chief Minister Himanta Biswa Sarma over a 2 February 2025 election-rally speech in Delhi's Babarpur. Mander had argued the remarks vilified Muslims; that is his claim. Per Organiser, the court held the speech was aimed at then Delhi CM Arvind Kejriwal and was political criticism, found no cognisable offence, and said parts of it may have fallen short of the dignity expected of constitutional office-holders without amounting to an offence. It also reports that police found no material showing intent to promote religious enmity. Organiser's account is based on the order it links, which we have not read separately.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/25/434611/bharat/assam/bharat-is-a-hindu-civilisation-delhi-court-rejects-harsh-manders-plea-seeking-fir-against-assam-cm-himanta-biswa/amp/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-25",
+    topic: "mander-sarma-fir"
   },
   {
     headline: "Several Workers Feared Trapped After Blast At Illegal Rat-Hole Coal Mine In Meghalaya",
@@ -1464,36 +1494,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-18",
     topic: "modi-canada"
-  },
-  {
-    headline: "SC Rejects Bilkis Bano Convict's Review Plea, Calls Challenge an 'Afterthought'",
-    blurb: "The Wire reports that a Supreme Court bench of Justices MM Sundresh and Prasanna B Varale dismissed a review petition by Ramesh Rupabhai Chandana, one of the 11 men convicted in the Bilkis Bano case. The bench cited an inordinate delay of 1,431 days and found no grounds to revisit its January 2022 ruling that had upheld his conviction, calling the challenge an afterthought raised only after the Court set aside Gujarat's remission in January 2024. The 11 had been released in August 2022 under that remission.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/law/sc-rejects-bilkis-bano-convicts-review-plea-an-afterthought",
-    category: "courts",
-    lean: "left",
-    date: "2026-12-18",
-    topic: "bilkis-bano-review"
-  },
-  {
-    headline: "NHAI Can't Approve Multiple Toll Plazas Within 60 Km On Same Section & Direction Of National Highway : Supreme Court",
-    blurb: "LiveLaw reports that a Supreme Court bench of Justices Ujjal Bhuyan and Atul S Chandurkar held it impermissible to approve more than one toll plaza within 60 km on the same section and direction of a national highway under the National Highways Fee Rules, 2008. The Court rejected the Solicitor General's argument that a proviso to Rule 8(2) lets NHAI approve any number of plazas, saying an exception cannot dilute the main rule. The appeal arose from a J&K and Ladakh High Court judgment on the Lakhanpur, Thandi Khui and Bann plazas on the Pathankot-Udhampur stretch of NH-44. The report does not state the final disposition of the appeal.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/supreme-court/nhai-cant-approve-multiple-toll-plazas-within-60-km-on-same-section-direction-of-national-highway-supreme-court-563242",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "nhai-toll-plazas"
-  },
-  {
-    headline: "Essential Commodities Act | Supreme Court Strikes Down 2009 Law Excluding State-Advised Cane Price From Levy Sugar Price Fixation",
-    blurb: "LiveLaw reports that a Supreme Court bench of Justices Vikram Nath and Sandeep Mehta struck down provisions of the Essential Commodities (Amendment and Validation) Act, 2009, which had left state-advised and additional cane prices out of the calculation of levy sugar prices, along with a 2010 change to the Sugarcane (Control) Order, 1966. On the report's account, the Court found the 2009 change a disproportionate burden on mills that violated Articles 14 and 19(1)(g), and said Parliament may fix a defect a court has identified but cannot simply nullify a judgment. The petitions were filed by sugar mills, led by Bajaj Hindusthan. The authorities must now refix levy sugar prices for the crushing seasons concerned. The ruling was delivered on 17 December.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/supreme-court/essential-commodities-act-supreme-court-strikes-down-2009-law-excluding-state-advised-cane-price-from-levy-sugar-price-fixation-563126",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "sugar-levy-ruling"
   }
 ];
-
