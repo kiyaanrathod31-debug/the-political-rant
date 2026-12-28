@@ -6,6 +6,36 @@
 const STORIES = [
 
   {
+    headline: "As Rajasthan BJP completes three years in power, Cong calls its govt a 'failure'",
+    blurb: "The Hans India (PTI) reports that Rajasthan Congress chief Govind Singh Dotasra, speaking on 28 December, called the BJP government's three years 'a failure' and asked Chief Minister Bhajanlal Sharma to apologise for unfulfilled promises. Dotasra alleged corruption and neglect of public grievances, and said the government was misleading people through advertisements; these are his claims, and the report carries no government reply. Leader of Opposition Tikaram Jully raised concern that delimitation could reduce reserved assembly seats for SC and ST communities. The report also covers a Congress dispute in Karauli, where Dotasra said a suspended party leader had worked with the BJP in the zila pramukh election; the leader's side is not given.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/news/national/as-rajasthan-bjp-completes-three-years-in-power-cong-calls-its-govt-a-failure-1156842",
+    category: "states",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "rajasthan-bjp-three-years"
+  },
+  {
+    headline: "Congress Accuses BJP Of 'Topic Theft' Over Tribal Rights Discussion In Lok Sabha",
+    blurb: "Outlook covers the procedural row behind the 28 December debate. Congress general secretary K C Venugopal said the government refused the opposition's adjournment motion on tribal issues and then changed the subject of the agreed Rule 193 discussion. Deputy Leader Gaurav Gogoi said the day's list carried a 'Viksit Bharat' discussion proposed by a BJP MP in place of the opposition's motions, and called it 'topic theft'. He also alleged tribal activists face NSA and UAPA cases. These are Congress claims, and the report carries no BJP response.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/parliament-congress-topic-theft-tribal-rights-debate-lok-sabha-viksit-bharat",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "ls-tribal-debate"
+  },
+  {
+    headline: "Stalin taunts Tamil Nadu CM Vijay Over 'three files'; flags Cauvery rights",
+    blurb: "Deccan Herald (PTI inputs) reports that DMK president M K Stalin, in an X video on 25 December, said Chief Minister Vijay should open three policy files: reservation for converted Christians after a High Court ruling, the Governor's push on vice-chancellor search panels, and Cauvery water rights, where he pointed to the Centre's approval of a survey for Karnataka's proposed Mekedatu dam. Stalin said Vijay has stayed silent and accused the TVK government of failing to argue the reservation case well. Those are his claims; the report carries no response from the Tamil Nadu government.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/tamil-nadu/stalin-taunts-tamil-nadu-cm-vijay-over-three-files-flags-cauvery-rights-4267299",
+    category: "states",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "stalin-three-files"
+  },
+  {
     headline: "The statement herein is not targeted at any group: Delhi court rejects Harsh Mander's FIR plea against Nishikant Dubey",
     blurb: "Organiser's account of the Rouse Avenue court's 24 December order, reported four days later. It says Additional Chief Judicial Magistrate Vinod Joshi found that Dubey's April 2025 social-media reply to former CEC SY Quraishi did not make out the offences cited under the BNS. Organiser reports the court noted that the complaint left out part of Dubey's post, and that it relied on the Supreme Court's Imran Pratapgarhi ruling in treating the remarks as aimed at one person rather than a community. Mander had alleged the remarks were a 'coded message' promoting hostility towards Muslims; that is his claim, and the report says Delhi Police told the court the remarks were part of political discourse. The report is based on the article and the order it links, which we have not read separately.",
     source: "Organiser",
@@ -1464,35 +1494,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-18",
     topic: "parliament-winter-session"
-  },
-  {
-    headline: "SC Declines Plea To Discharge Congress MP Pawan Khera In Criminal Case Over Remarks On PM Modi",
-    blurb: "ETV Bharat reports that a Supreme Court bench of Justices PS Narasimha and Alok Aradhe rejected Congress leader Pawan Khera's plea seeking discharge and challenging the framing of charges over his February 2023 Mumbai press-conference remark that referred to the Prime Minister as \"Narendra Gautam Das Modi\". The trial court has been told to decide the case within eight months. The case stems from FIRs registered in Lucknow, Varanasi and Assam. Khera's counsel Abhishek Manu Singhvi argued that the Allahabad High Court had not examined the merits of his challenge. The report says the detailed judgment was to be uploaded later.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/bharat/supreme-court-declines-plea-to-discharge-congress-mp-pawan-khera-in-criminal-case-over-remarks-on-pm-modi-enn26121801759",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "pawan-khera-case"
-  },
-  {
-    headline: "SIR: Supreme Court asks West Bengal to revisit policy to deny welfare benefits to deleted voters",
-    blurb: "Bar and Bench reports that a bench led by CJI Surya Kant orally asked Solicitor General Tushar Mehta to advise West Bengal to reconsider an alleged policy of denying welfare benefits such as ration to voters deleted in the SIR, in light of the Court's Bihar SIR ruling; Mehta said he would examine it. Petitioners' counsel Prashant Bhushan cited the state PDS minister's 15 December Assembly statement that such people would not get ration, while Justice Joymalya Bagchi said an Assembly statement alone may not be actionable unless it causes actual deprivation. On appeals, the Election Commission has indicated tribunals would rise from 17 to about 72, and the bench asked it to approach the Calcutta High Court Chief Justice about more appointments. The matter is next listed on 4 January 2027.",
-    source: "Bar and Bench",
-    url: "https://www.barandbench.com/news/sir-supreme-court-asks-west-bengal-to-revisit-policy-to-deny-welfare-benefits-to-deleted-voters",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "bengal-sir"
-  },
-  {
-    headline: "India secures USD 250 bn FDI commitment from Canada under trade deal: Goyal",
-    blurb: "ThePrint (PTI) reports that Commerce Minister Piyush Goyal said India has secured a USD 250 billion FDI commitment from Canada, spread over 15 years, under the trade agreement whose negotiations were announced as concluded on 12 December; he said it would generate millions of jobs. The report says the investment chapter follows the EFTA model, under which India may take remedial measures, including clawing back tariff concessions, if the target is not met, with a three-year grace period described. Goyal also pointed to cooperation on critical minerals, mining, nuclear and clean energy, and a possible link between UPI and Canada's payment system. The agreement is to roll out next year.",
-    source: "ThePrint",
-    url: "https://theprint.in/economy/india-secures-usd-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal/3130585/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "modi-canada"
   }
 ];
