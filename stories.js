@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "Indian pacer Mohammed Shami joins Rashtriya Lok Dal",
+    blurb: "The Tribune, carrying an ANI report datelined Amroha, says the Rashtriya Lok Dal announced on 27 December on X that the cricketer had joined the party. RLD chief and Union Minister Jayant Chaudhary said the two had been in talks for several days. Shami said the party will decide which seat he contests and that he will share details later. The report says no contest is confirmed and mentions no reaction from other parties.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/sports/indian-pacer-mohammed-shami-joins-rashtriya-lok-dal",
+    category: "states",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "shami-joins-rld"
+  },
+  {
+    headline: "Rahul cites report of Bihar voters listed in UP",
+    blurb: "The Hans India reports that Rahul Gandhi cited a media report saying voters from Bihar are also registered in Uttar Pradesh, with registrations rising across 20 UP Assembly seats near the Bihar border. Gandhi called it another 'vote-theft scheme' that he alleges Chief Election Commissioner Gyanesh Kumar is running to help the BJP, and alleged BJP leaders, agents and booth-level officers are involved. The page carries no response from the BJP or the Election Commission.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/news/cities/new-delhi/rahul-cites-report-of-bihar-voters-listed-in-up-1156662",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "up-bihar-voters-rolls"
+  },
+  {
+    headline: "'Baseless Allegations': BJP Hits Back At Rahul Gandhi Over UP 'Vote Chori' Charge",
+    blurb: "Outlook reports that BJP spokesperson Tuhin Sinha rejected Rahul Gandhi's claim as false and unproven and said the Election Commission would respond. Outlook says Gandhi relied on a Dainik Bhaskar investigation that reported five electors with identical details on rolls in Valmikinagar (Bihar) and Khadda (UP); the article does not independently verify this. It adds that UP's electorate fell from 15.44 crore to 13.39 crore after the revision, with the final roll due on 4 January, and that the Samajwadi Party's claim of 50 lakh unverified additions has been rejected by UP's Chief Electoral Officer. The Election Commission had not responded at the time of publication.",
+    source: "Outlook",
+    url: "https://outlookindia.com/elections/baseless-allegations-bjp-hits-back-at-rahul-gandhi-over-up-vote-chori-charge",
+    category: "national",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "up-bihar-voters-rolls"
+  },
+  {
+    headline: "Sheikh Hasina is a highly respected person for us; will provide security to her till Bangla border if she visits Kolkata: Bengal CM Suvendu",
+    blurb: "Deccan Herald, carrying a PTI report from 27 December, says West Bengal Chief Minister Suvendu Adhikari told reporters the state would give adequate security up to the zero point if Hasina comes to Kolkata, adding that he did not know her route or where she would stay. The report says her flight and departure time had not been disclosed, that reports suggested a Delhi-Kolkata flight on Sunday and a road crossing at Petrapole-Benapole on Monday, and that the state police chief visited the border to review security. It mentions no reaction from the Centre.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/sheikh-hasina-is-a-highly-respected-person-for-us-will-provide-security-to-her-till-bangla-border-if-she-visits-kolkata-bengal-cm-suvendu-4268976",
+    category: "world",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "hasina-return"
+  },
+  {
     headline: "Kiren Rijiju challenges Congress ahead of Lok Sabha debate on tribal issues",
     blurb: "An ANI report carried by Asianet Newsable on 27 December says Parliamentary Affairs Minister Kiren Rijiju posted on X that Congress should be ready for a face-off in the Lok Sabha, where the tribal-issues discussion is set for 28 December, with the Rajya Sabha to take it up on 29 December. Rijiju says the government will set out what it calls the anti-tribal policies of Congress and will argue on tribal welfare rather than on rhetoric, while Congress has not responded in this report. The report links the debate to the 15 December Sarva Adivasi Samaj protest at the Chhattisgarh Assembly, where Chhattisgarh police arrested 21 people and restoring a 32 per cent quota was a main demand.",
     source: "Asianet Newsable",
@@ -1463,25 +1503,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-17",
     topic: "madras-hc-eviction"
-  },
-  {
-    headline: "Supreme Court bans construction across Ganga floodplains, tells states to remove illegal structures",
-    blurb: "Business Today reports that the court barred construction in the active, 25-year and 100-year floodplain zones of the Ganga and its tributaries. The 11 basin states must identify and remove unauthorised buildings, using satellite monitoring, and report on compliance.",
-    source: "Business Today",
-    url: "https://www.businesstoday.in/india/story/supreme-court-bans-construction-across-ganga-floodplains-tells-states-to-remove-illegal-structures-574117-2026-12-17",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "ganga-floodplain"
-  },
-  {
-    headline: "Maharashtra SIR Deadlines Extended, ECI Tells Supreme Court",
-    blurb: "LiveLaw reports that the Election Commission moved Maharashtra's enumeration form deadline to 31 December, with the final roll due on 31 January. A petitioner said about 2.07 crore names had been dropped as absent, shifted, dead or duplicate and only about 71,000 had applied to return. The court said it would consider further extensions if needed.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-maharashtra-sir-time-to-file-enumeration-forms-extended-logical-discrepancy-asdd-voters-further-extension-sought-563028",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "maharashtra-sir"
   }
 ];
