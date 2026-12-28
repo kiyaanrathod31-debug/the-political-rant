@@ -6,6 +6,66 @@
 const STORIES = [
 
   {
+    headline: "Rahul Gandhi says Adivasis are India's original inhabitants, objects to calling them 'Vanvasi'",
+    blurb: "Deccan Herald (PTI) reports that in the Lok Sabha's debate on tribal rights on 28 December, Leader of the Opposition Rahul Gandhi said 'Vanvasi' is a category created by the RSS and that Adivasis see themselves as owners of forest, water and land. He also said about 1.5 lakh acres of Adivasi land had been given to one businessman, and described the recent tribal protest in Chhattisgarh as 'just the beginning'; these are his claims, and the report carries no response to the land figure. Parliamentary Affairs Minister Kiren Rijiju accused him of making false statements and insulting the tribal community, and treasury-bench MPs protested during the speech.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/rahul-gandhi-says-adivasis-are-indias-original-inhabitants-objects-to-calling-them-vanvasi-4270075",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "ls-tribal-debate"
+  },
+  {
+    headline: "'Why Are You Saving Adani?' Rahul Gandhi Says in Lok Sabha, Accusing BJP of Handing Over Tribal Land",
+    blurb: "The Wire's account centres on Rahul Gandhi's allegations: that the government gave tribal land to the Adani group, which he said earns outsized profits that are then used for political purposes, and that the Adivasi belt is under attack. He named the Hasdeo Arand coal area in Chhattisgarh and the Great Nicobar project. The report presents these as his claims and does not verify them or carry a specific rebuttal. It adds that Rijiju said the BJP's tribal MPs are original Adivasis, treasury benches demanded an apology, and Speaker Om Birla asked him to stick to the tribal-rights topic.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/why-are-you-saving-adani-rahul-gandhi-says-in-lok-sabha-accusing-bjp-of-handing-over-tribal-land",
+    category: "national",
+    lean: "left",
+    date: "2026-12-28",
+    topic: "ls-tribal-debate"
+  },
+  {
+    headline: "Rijiju challenges Rahul Gandhi over Adani 1.5-lakh-acre tribal land claim in Lok Sabha",
+    blurb: "The Pioneer, carrying a PTI report, focuses on the government's reply. Kiren Rijiju asked Rahul Gandhi to authenticate his figures and place a verified list before the House, and said he should not hand out 'certificates' to tribal MPs. BJP MP Anurag Thakur objected, and Speaker Om Birla said claims cannot be made without facts. Gandhi had alleged that Adani's money was laundered through Dubai and used against opposition parties, and said 'this is a fact'; those remain his allegations. The report notes MPs must authenticate quoted documents in writing under House rules and does not say whether he did.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/rahul-gandhi-adani-tribal-land-claim-kiren-rijiju-lok-sabha-row",
+    category: "national",
+    lean: "right",
+    date: "2026-12-28",
+    topic: "ls-tribal-debate"
+  },
+  {
+    headline: "India's industrial production growth slips to 2.8% in November, Govt data shows",
+    blurb: "Deccan Herald (PTI) reports National Statistics Office data showing industrial output grew 2.8% in November 2026, against 14.2% in October, with mining and manufacturing weaker. Mining and quarrying fell 4.7% while electricity and gas supply grew 9.8%; 13 of 23 manufacturing groups expanded. April to November growth was 7.1%, up from 4.1% a year earlier. Consumer durables and non-durables both contracted. It is the eighth monthly reading under the new 2022-23 base series.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/business/indias-industrial-production-growth-slips-to-28-in-november-govt-data-shows-4270018",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "iip-november"
+  },
+  {
+    headline: "Govt asks Meta to fix its automated content takedowns from Facebook, Instagram: Report",
+    blurb: "New development on the MeitY-Meta row: Deccan Herald (PTI) reports, citing unnamed IT Ministry sources, that after meeting Meta representatives the ministry formally asked the company to fix its automated removal systems and that Meta will be given a time frame. The sources say the government objects to the volume of takedowns; Meta's transparency report says it restricted over 5.4 million items in India in January to June 2026 and that most were required under local law. The report is based on sources and carries no on-record statement from either side.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/govt-asks-meta-to-fix-its-automated-content-takedowns-from-facebook-instagram-report-4269976",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "meity-meta-takedowns"
+  },
+  {
+    headline: "'It has hurt the sentiments of Sanatanis': Bengal CM Suvendu reacts to 'King' row; opposes protests in cinemas",
+    blurb: "Deccan Herald (PTI) reports West Bengal Chief Minister Suvendu Adhikari said on 27 December that a Durga-themed fight scene in the film King hurt the sentiments of Sanatanis, but that he does not support protests inside cinema halls. Bajrang Dal members reportedly tore posters at multiplexes, and police said a Kolkata screening was halted and later resumed under protection. The report says Shah Rukh Khan and director Siddharth Anand stated on 26 December that the sequence had been removed.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/it-has-hurt-the-sentiments-of-sanatanis-bengal-cm-suvendu-reacts-to-king-row-opposes-protests-in-cinemas-4269032",
+    category: "states",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "bengal-king-film-row"
+  },
+  {
     headline: "Sing More Than Two Stanzas At Govt Events, Face Case: Tangadagi",
     blurb: "Deccan Chronicle reports that Karnataka minister Shivaraj Tangadagi, speaking to reporters in Koppal, said anyone singing more than the first two stanzas of Vande Mataram at state government programmes would face a case, and that officials who sang the full version at a Koppal event had been given one chance after being told the state's position. N. Ravikumar of the BJP said the party's members would sing the full version and dared the government to arrest them, while Council Opposition leader Chalavadi Narayanaswamy called the state order an administrative decision, not a law. The Centre favours the six-stanza version; the state's order limits official programmes to two.",
     source: "Deccan Chronicle",
@@ -1434,35 +1494,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-18",
     topic: "sugar-levy-ruling"
-  },
-  {
-    headline: "Karnataka cabinet passes resolution against delimitation law",
-    blurb: "Deccan Herald reports that Karnataka's Cabinet passed a resolution opposing the Centre's delimitation legislation while backing 33 per cent women's reservation, ahead of a two-day special legislature session on 21 and 22 December. Chief Minister D K Shivakumar said the government is opposed to delimitation but fully supports the quota. The paper says day two is set for the delimitation debate, where the government plans to move the ratification resolution and have it defeated to record the state's objections, and notes that this would not affect the law's validity. BJP MP Basavaraj Bommai called the Cabinet meeting futile and said the Delimitation Commission will carry the process forward.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/karnataka-cabinet-passes-resolution-against-delimitation-law-4258609",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "delimitation"
-  },
-  {
-    headline: "Supreme Court refuses to interfere with civil court order for Sambhal mosque survey, allows trial to proceed",
-    blurb: "A Supreme Court bench of Justices PS Narasimha and Alok Aradhe declined to disturb the civil court's order for a survey of Sambhal's Shahi Jama Masjid, in a suit that claims a Hindu temple was demolished to build it. The trial court is to hear all parties' objections to the Advocate Commissioner's report before considering it, and to decide separately, on its own merits, the application to reject the suit. The district administration must keep the peace. The mosque committee had argued that the survey was ordered and done within a day and repeated on about six hours' notice, which it said fuelled communal tension. The report gives little of the Court's reasoning.",
-    source: "Bar & Bench",
-    url: "https://www.barandbench.com/news/supreme-court-refuses-to-interfere-with-civil-court-order-for-sambhal-mosque-survey-allows-trial-to-proceed",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "sambhal-mosque-survey"
-  },
-  {
-    headline: "Explained: The timeline of Sambhal Jama Masjid dispute and the fight to reclaim the temple site",
-    blurb: "OpIndia's explainer, published after the Supreme Court declined to interfere with the survey order, sets out the dispute's timeline from the November 2024 suit by eight Hindu plaintiffs to the Allahabad High Court's May 2025 ruling upholding the survey. It reports that the trial court must hear all parties on the sealed Advocate Commissioner's report and decide for itself whether the suit is maintainable under the Places of Worship Act. The piece states the plaintiffs' claim that the mosque was built over a temple and calls the order a small victory for them; that is the outlet's framing. It says the survey report itself has not been made public.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/2026/12/jama-masjid-sambhal-dispute-hindus-fight-to-reclaim-temple-court-verdicts-timeline/",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-18",
-    topic: "sambhal-mosque-survey"
-  },
+  }
 ];
+
