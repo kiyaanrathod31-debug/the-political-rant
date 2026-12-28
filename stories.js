@@ -6,6 +6,26 @@
 const STORIES = [
 
   {
+    headline: "Sing More Than Two Stanzas At Govt Events, Face Case: Tangadagi",
+    blurb: "Deccan Chronicle reports that Karnataka minister Shivaraj Tangadagi, speaking to reporters in Koppal, said anyone singing more than the first two stanzas of Vande Mataram at state government programmes would face a case, and that officials who sang the full version at a Koppal event had been given one chance after being told the state's position. N. Ravikumar of the BJP said the party's members would sing the full version and dared the government to arrest them, while Council Opposition leader Chalavadi Narayanaswamy called the state order an administrative decision, not a law. The Centre favours the six-stanza version; the state's order limits official programmes to two.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/southern-states/karnataka/sing-more-than-two-stanzas-at-govt-events-face-case-tangadagi-2017823",
+    category: "states",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "karnataka-vande-mataram"
+  },
+  {
+    headline: "Criminal cases for singing Vande Mataram beyond two stanzas: Karnataka Minister",
+    blurb: "The Pioneer's report adds the political backdrop: Leader of the Opposition R. Ashoka asked whether Karnataka had an elected government or an 'East India Company regime' and accused it of authoritarianism, which is his claim. It notes the state's September order, which exempts events attended by the President, Vice-President, Prime Minister or Governor, and the Union Home Ministry's January direction for all six stanzas. Tangadagi is quoted saying a recent event where the full song was sung was not an official government function. A left-leaning outlet's account of this development was not found.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/page1/criminal-cases-for-singing-vande-mataram-beyond-two-stanzas-karnataka-minister",
+    category: "states",
+    lean: "right",
+    date: "2026-12-27",
+    topic: "karnataka-vande-mataram"
+  },
+  {
     headline: "Sheikh Hasina Return LIVE: Ousted PM Heads To Kolkata As Awami League Announces 48-Hour Bangladesh Shutdown",
     blurb: "Republic World's 28 December live blog reports that Sheikh Hasina went to the Petrapole immigration centre and was stopped from entering Bangladesh, then headed back towards Kolkata; the party then called a 48-hour shutdown. The blog quotes her as saying she will try again next month and calling the Bangladesh government illegal, which are her claims. It says a Bangladesh state minister maintained she can return only through extradition and would face arrest. It reports tighter border security, suspended trade at Benapole and an army deployment in Jashore, and says five explosions near a Benapole checkpoint had unclear causes. Reports of violence are attributed to its sources and the Awami League's claim that border guards fired on civilians is described as unverified. The blog says Indian authorities had not confirmed that she reached Kolkata.",
     source: "Republic World",
@@ -584,6 +604,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-22",
     topic: "allahabad-hc-nsa-protest"
+  },
+  {
+    headline: "Delhi springs 'surprise' as BJP appoints new Gujarat party president",
+    blurb: "Deccan Herald reports that the BJP named Ajay Brambhatt (also spelled Brahmbhatt), a general secretary from Nadiad in Kheda district, as its Gujarat state president on 21 December, replacing Jagdish Vishwakarma, whose tenure ended early; Vishwakarma had succeeded C R Paatil. The paper says party insiders described the choice as a surprise, and that the state unit did not circulate the central office's press release for hours. Gujarat's assembly election is due in 2027.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/ajaybhai-brambhatt-appointed-bjps-gujarat-chief-4262705",
+    category: "national",
+    lean: "center",
+    date: "2026-12-21",
+    topic: "gujarat-bjp-chief"
   },
   {
     headline: "Any act overstepping law unacceptable, says CPI on Tamil Nadu CM Vijay's NOC row",
