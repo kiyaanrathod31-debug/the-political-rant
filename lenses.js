@@ -5,6 +5,26 @@
 // ============================================================
 const LENSES = [
  {
+  id: "ls-tribal-debate",
+  title: "The Lok Sabha debate on tribal rights",
+  date: "2026-12-28",
+  summary: "On 28 December the Lok Sabha held a debate on tribal rights. Leader of the Opposition Rahul Gandhi's remarks, including on the word 'Vanvasi' and on tribal land, drew protests from the treasury benches. Here is how different outlets described it.",
+  agree: [
+    "Rahul Gandhi said 'Vanvasi' is a term the RSS popularised and that Adivasis are the original inhabitants.",
+    "Parliamentary Affairs Minister Kiren Rijiju objected to his remarks, and treasury-bench MPs protested.",
+    "Gandhi's claims about Adani and tribal land are his allegations; none of the reports verifies them."
+  ],
+  split: [
+    {q: "What is the focus?", a: "The Wire leads with Gandhi's question to the government over Adani and tribal land. The Pioneer, citing PTI, leads with Rijiju asking him to authenticate his figures."},
+    {q: "What did the Speaker say?", a: "The Wire reports Speaker Om Birla asked Gandhi to stick to the tribal-rights topic; The Pioneer reports the Speaker said claims cannot be made without facts."}
+  ],
+  voices: [
+    {kind:"outlet", lean:"left", source:"The Wire", line:"Headline: 'Why Are You Saving Adani?' Rahul Gandhi Says in Lok Sabha, Accusing BJP of Handing Over Tribal Land.", url:"https://m.thewire.in/article/politics/why-are-you-saving-adani-rahul-gandhi-says-in-lok-sabha-accusing-bjp-of-handing-over-tribal-land"},
+    {kind:"outlet", lean:"center", source:"Deccan Herald", line:"Headline: Rahul Gandhi says Adivasis are India's original inhabitants, objects to calling them 'Vanvasi'.", url:"https://www.deccanherald.com/india/rahul-gandhi-says-adivasis-are-indias-original-inhabitants-objects-to-calling-them-vanvasi-4270075"},
+    {kind:"outlet", lean:"right", source:"The Pioneer", line:"Headline: Rijiju challenges Rahul Gandhi over Adani 1.5-lakh-acre tribal land claim in Lok Sabha.", url:"https://dailypioneer.com/india/rahul-gandhi-adani-tribal-land-claim-kiren-rijiju-lok-sabha-row"}
+  ]
+ },
+ {
   id: "india-us-trade",
   title: "The India-US interim trade deal",
   date: "2026-12-15",
