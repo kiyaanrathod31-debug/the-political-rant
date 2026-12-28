@@ -32,6 +32,7 @@ const TRACKER = {
     {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Runs 21 to 30 December. Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December; the Rajya Sabha is expected to take up six Bills, The News Mill reports."},
     {title:"Parliament debate on tribal issues", date:"2026-12-28", end:"2026-12-29", note:"Deccan Herald reports, citing government sources, that the Lok Sabha will discuss tribal unrest on 28 December and the Rajya Sabha on 29 December."},
     {title:"Supreme Court: CEC and Election Commissioners appointment law", date:"2027-01-19", note:"A five-judge bench is hearing the challenge to the 2023 law."},
+    {title:"Supreme Court: challenge to the delimitation amendment", date:"2027-01-06", note:"Deccan Herald reported on 15 December that a bench led by CJI Surya Kant agreed to hear a petition by Priyanka Dwivedi challenging the amendment that raises the Lok Sabha to 850 seats and the Delimitation Act, 2026, and listed it for 6 January 2027. The petitioner argues it violates the basic structure; Justice Joymalya Bagchi said the Court is not a third chamber of Parliament."},
     {title:"Foreign Secretary changes", date:"2026-12-30", note:"Pavan Kapoor takes over from Vikram Misri."}
   ]
 };

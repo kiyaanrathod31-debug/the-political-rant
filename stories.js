@@ -4,6 +4,17 @@
 // ============================================================
 
 const STORIES = [
+
+  {
+    headline: "Congress mantra is 'to oppose everything', people won't bring them to power for 30 years: Amit Shah",
+    blurb: "Deccan Herald reports that Union Home Minister Amit Shah, speaking at Sanand near Ahmedabad on 27 December while inaugurating and laying foundation stones for projects, said Congress 'operates on a mantra of opposing everything' and that voters will not return it to power for the next 30 years. Shah also said no part of India's agriculture has been opened to foreign traders and praised the trade deals signed on the Prime Minister's recent foreign tour, which he said give access to 29 countries; he also said Rahul Gandhi objects even to reservation for women in legislatures. These are Shah's claims. The report carries no response from Congress or Rahul Gandhi.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/congress-mantra-is-to-oppose-everything-people-wont-bring-them-to-power-for-30-years-amit-shah-4269095",
+    category: "national",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "shah-congress-30-years"
+  },
   {
     headline: "Indian pacer Mohammed Shami joins Rashtriya Lok Dal",
     blurb: "The Tribune, carrying an ANI report datelined Amroha, says the Rashtriya Lok Dal announced on 27 December on X that the cricketer had joined the party. RLD chief and Union Minister Jayant Chaudhary said the two had been in talks for several days. Shami said the party will decide which seat he contests and that he will share details later. The report says no contest is confirmed and mentions no reaction from other parties.",
@@ -1115,6 +1126,16 @@ const STORIES = [
     topic: "asansol-mine-blast"
   },
   {
+    headline: "The sober reality of Modi's trade 'hat-trick'",
+    blurb: "An opinion piece in National Herald by Ashis Ray argues that the three trade agreements with Canada, the US and the EU are less significant than official messaging suggests. Ray writes that the US arrangement is an interim one in which India makes the main tariff cuts while the US offers a cap on duties, that the two governments' accounts of the purchase pledge differ, and that EU gains may be offset by rules such as the Carbon Border Adjustment Mechanism. He also cites critics who say the US deal opens Indian markets to American farm goods, which the government denies. These are the author's views, published before the Lok Sabha debate on the deals.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/opinion/india-us-trade-deal-fta-narendra-modi-donald-trump",
+    category: "opinion",
+    lean: "left",
+    date: "2026-12-19",
+    topic: "trade-deals-parliament"
+  },
+  {
     headline: "Centre Plans Bill To Raise Foreign Investment Limit In Public Sector Banks From 20 Per Cent To 49 Per Cent: Report",
     blurb: "Swarajya, citing a Bloomberg report, says the Centre plans to lift the foreign investment cap in state-run banks to 49 per cent while keeping majority state ownership. It points out that private banks already allow up to 74 per cent foreign ownership, and that the Bill would amend the SBI Act, 1955 and the 1970 and 1980 bank nationalisation laws. It notes that Congress opposes the Bill and that Jairam Ramesh has warned it could lead to privatisation. We have found no left-labelled outlet on the Bill yet.",
     source: "Swarajya",
@@ -1434,74 +1455,4 @@ const STORIES = [
     date: "2026-12-18",
     topic: "sambhal-mosque-survey"
   },
-  {
-    headline: "Centre to undertake safety audit of all mines across country: Union Minister Reddy",
-    blurb: "A PTI report on ThePrint says Coal and Mines Minister G Kishan Reddy announced a safety audit of all public and private mines, to be run by the Directorate General of Mines Safety with state governments. Reddy is quoted saying action will be decided against those responsible once rescue ends, and he asked parties not to politicise the tragedy. He answered criticism of private mine operators by pointing to coal block allocation before 2014 and said he would reply in detail later. The report also lists compensation announced for victim families, including Rs 97 lakh per family as stated by Chief Minister Suvendu Adhikari, and was filed when it put the toll at 33.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/centre-to-undertake-safety-audit-of-all-mines-across-country-union-minister-reddy/3129550/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "Govt To Introduce Bill To Align PSU Banks' Governance With Modern Global Standards",
-    blurb: "Outlook India, carrying PTI, reports that a Rajya Sabha bulletin lists the Banking Corporate Governance Reforms Bill, 2026 for the Winter Session. It would amend the Banking Companies Acts and the State Bank of India Act, with stated aims of reducing operational rigidities and widening access to global capital and technology. The report says the Bill is expected to raise the foreign investment limit in public sector banks from the current 20 per cent, but that is not yet confirmed, and it quotes no official. Its own text varies between saying the government 'will' and is 'likely to' introduce it.",
-    source: "Outlook India",
-    url: "https://www.outlookindia.com/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "CWG 2010 corruption case: Delhi court acquits 3 officials, cites serious and reasonable doubts",
-    blurb: "PTI reports that Special Judge Sanjay Jindal acquitted Ratan Bir Kalra, Sajith Abraham, Rajat Dogra, Vishal Ahuja and the firm Tristar Enterprises in the CBI case over lanyards bought for the 2010 Commonwealth Games. The CBI had alleged the bidding was manipulated. In a 130-page verdict the judge said the charges were not proved beyond reasonable doubt, that there was no direct evidence of an agreement between the accused, and that no demand for money was shown.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/delhi/cwg-2010-corruption-case-delhi-court-acquits-3-officials-cites-serious-and-reasonable-doubts",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "cwg-lanyard-acquittal"
-  },
-  {
-    headline: "CBI Court Acquits Five in 2010 Commonwealth Games Lanyard Tender Case; Says Conspiracy, Corruption Charges Not Proved",
-    blurb: "Republic World adds case detail: the contract was for 1.5 lakh accreditation lanyards, awarded at Rs 68.40 lakh against an estimate of Rs 70 lakh. The CBI had alleged forged test reports and experience certificates. The judge noted that the technical committee only made recommendations that higher authorities, who were not accused, reviewed and approved, that no financial loss to the Organising Committee was established, and that the CBI never tested the lanyards.",
-    source: "Republic World",
-    url: "https://www.republicworld.com/india/cbi-court-acquits-five-in-2010-commonwealth-games-lanyard-tender-case-says-conspiracy-corruption-charges-not-proved-2026-12-17-143555",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-17",
-    topic: "cwg-lanyard-acquittal"
-  },
-  {
-    headline: "Delhi High Court Orders Immediate Removal Of Illegal Encroachments From Active Yamuna Floodplains",
-    blurb: "ETV Bharat adds that the MCD, DDA and other agencies are to begin anti-encroachment drives and file status reports before the next hearing on 10 February 2027. It cites a DDA report putting illegal construction at about 1,593 hectares of Zone O, and names unauthorised settlements at Majnu ka Tila and Garhi Mandu among those covered. It says the area may be used only for recreation and essential public infrastructure.",
-    source: "ETV Bharat",
-    url: "https://www.etvbharat.com/en/state/delhi-high-court-orders-immediate-removal-of-illegal-encroachments-from-active-yamuna-floodplains-enn26121704845",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "yamuna-zone-o"
-  },
-  {
-    headline: "Madras HC Warns Tamil Nadu of President's Rule, CRPF Deployment Over Delayed Land Eviction",
-    blurb: "The Wire reports that Justice V. Lakshminarayanan warned on 17 December that he could look to Article 356 and order in the CRPF if police do not enforce a decades-old decree on about 6.5 acres in Kolathur, Chennai. The state said it had demolished six houses, that 250 to 300 stand on the land, and asked for more time, which the judge refused.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/law/madras-hc-warns-tamil-nadu-of-presidents-rule-crpf-deployment-over-delayed-land-eviction",
-    category: "states",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "madras-hc-eviction"
-  },
-  {
-    headline: "Madras High Court warns Tamil Nadu of President’s Rule, threatens CRPF deployment over failure to enforce court order",
-    blurb: "The Pioneer adds that the judge cited Articles 256 and 356, and summoned a city civil court judge because a stay order shown on the eCourts portal was missing from the physical file. The decree holder's counsel said only 4,400 square feet had been recovered. The matter was listed again for 18 December.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/law-justice/madras-high-court-warns-tamil-nadu-of-presidents-rule-threatens-crpf-deployment-over-failure-to-enforce-court-order",
-    category: "states",
-    lean: "right",
-    date: "2026-12-17",
-    topic: "madras-hc-eviction"
-  }
 ];
