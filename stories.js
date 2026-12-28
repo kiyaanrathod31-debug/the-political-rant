@@ -1,9 +1,19 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 27 December 2026
+// Last updated: 28 December 2026
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Kiren Rijiju challenges Congress ahead of Lok Sabha debate on tribal issues",
+    blurb: "An ANI report carried by Asianet Newsable on 27 December says Parliamentary Affairs Minister Kiren Rijiju posted on X that Congress should be ready for a face-off in the Lok Sabha, where the tribal-issues discussion is set for 28 December, with the Rajya Sabha to take it up on 29 December. Rijiju says the government will set out what it calls the anti-tribal policies of Congress and will argue on tribal welfare rather than on rhetoric, while Congress has not responded in this report. The report links the debate to the 15 December Sarva Adivasi Samaj protest at the Chhattisgarh Assembly, where Chhattisgarh police arrested 21 people and restoring a 32 per cent quota was a main demand.",
+    source: "Asianet Newsable",
+    url: "https://newsable.asianetnews.com/india/kiren-rijiju-challenges-congress-to-debate-tribal-welfare-policies-articleshow-laoc4kt",
+    category: "national",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "parliament-winter-session"
+  },
   {
     headline: "Karnataka, Kerala CMs confirm attendance at Vijay's 1st Vetri Pongal",
     blurb: "Deccan Chronicle reports that the Tamil Nadu government led by the TVK is organising a three-day Vetri Pongal Thiruvizha in Madurai from 12 to 14 January, its first Pongal in office, with about Rs 38 crore being spent. It says Karnataka Chief Minister D K Shivakumar has confirmed he will attend the inaugural function on 12 January, citing the states' shared cultural ties in his letter, and that Kerala Chief Minister V D Satheesan's participation is confirmed, with no day given. Andhra Pradesh, Telangana and Puducherry chief ministers are among those invited; the report says sources suggest PM Narendra Modi may attend the closing function on 14 January, which officials have not confirmed. It carries no party reactions.",
@@ -895,16 +905,6 @@ const STORIES = [
     topic: "parliament-winter-session"
   },
   {
-    headline: "Lok Sabha adjourned for day amid Opposition protest over tribal rights issue",
-    blurb: "ThePrint, carrying a PTI report, says the Lok Sabha was adjourned for the day on the first sitting of the Winter Session (21 December) after Opposition sloganeering forced repeated adjournments; the report says seven questions were taken up in Question Hour and External Affairs Minister S Jaishankar made a statement on the Prime Minister's recent visits abroad. Parliamentary Affairs Minister Kiren Rijiju said the government respects tribal rights and accused the Opposition of raising the issue for political gain, while Minister of State Arjun Ram Meghwal asked the Speaker to act against MPs he alleged threw papers at the Secretary General. Speaker Om Birla said the repeated disruptions appeared pre-planned. The report carries no direct Opposition statement, so their reply is yet to be heard on record here.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/3132499",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "parliament-winter-session"
-  },
-  {
     headline: "K'taka Assembly’s Special Session today: Cong to oppose delimitation, BJP-JD(S) flag all-male cabinet",
     blurb: "The Hawk, carrying an IANS report, says the Karnataka Legislature's two-day special sitting on 21 and 22 December lists the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, both already passed by Parliament. The Congress government plans to move a resolution opposing delimitation while saying it backs women's reservation in principle. The report says BJP leaders argue a state legislature cannot overturn a central law after presidential assent. New in this report: BJP and JD(S) plan to attack the government because no woman sits in the state Cabinet, and Leader of the Opposition R Ashoka says the Congress cannot champion women's empowerment without women in its own Cabinet.",
     source: "The Hawk",
@@ -1483,35 +1483,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-17",
     topic: "maharashtra-sir"
-  },
-  {
-    headline: "\"Keen to have alliance with Samajwadi to defeat BJP in UP\": Venugopal on seat-sharing talks with SP",
-    blurb: "An ANI report on India Gazette quotes Congress general secretary K C Venugopal saying the party wants the alliance, and UP in-charge Rajendra Pal Gautam saying talks between top leaders are under way. The Congress is also inviting ticket applications for all 403 seats from 18 to 24 December. No seat deal had been announced.",
-    source: "India Gazette",
-    url: "https://www.indiagazette.com/news/279509448/keen-to-have-alliance-with-samajwadi-to-defeat-bjp-in-up-venugopal-on-seat-sharing-talks-with-sp",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "sp-congress-up"
-  },
-  {
-    headline: "Maharashtra: Congress Leaders Seek Sharad Pawar's NCP (SP) Expulsion From MVA Over Delimitation Bill Stand",
-    blurb: "Free Press Journal reports that a Congress committee meeting in Nagpur unanimously resolved on 17 December to seek NCP (SP)'s removal from the Maha Vikas Aghadi for backing the delimitation amendment. The resolution goes to the AICC, and no final decision has been taken. The report carries no response from NCP (SP) to the resolution.",
-    source: "Free Press Journal",
-    url: "https://www.freepressjournal.in/mumbai/maharashtra-congress-leaders-seek-sharad-pawars-ncp-sp-expulsion-from-mva-over-delimitation-bill-stand",
-    category: "states",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "mva-ncp-split"
-  },
-  {
-    headline: "Rupee slides further despite India-EU trade deal optimism",
-    blurb: "National Herald reports that the rupee closed at 92.2925 to the dollar on 17 December, down about 20 paise, its second straight fall. It cites higher crude oil prices, a stronger dollar and company demand for dollars.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/business/rupee-falls-against-dollar-crude-oil-prices-december-17-2026",
-    category: "economy",
-    lean: "left",
-    date: "2026-12-17",
-    topic: "rupee"
   }
 ];
