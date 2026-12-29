@@ -46,6 +46,16 @@ const STORIES = [
     topic: "bengal-rubel-sheikh-encounter"
   },
   {
+    headline: "'Action raises questions over police's competence': Dilip Ghosh on death of truck driver in Nadia encounter",
+    blurb: "A PTI report carried by Deccan Herald says West Bengal minister and senior BJP leader Dilip Ghosh questioned the police action after truck driver Rubel Sheikh died in an encounter. Police say Sheikh, arrested over a school van crash in Nadia that killed three people, grabbed a service revolver and fired while being taken to hospital. Ghosh is quoted as saying an encounter 'can never be a benchmark in any civilised society' and asking how the accused escaped and why an encounter was carried out. The report puts the number killed in police firing since the BJP took office in May at seven. This is a criticism from inside the ruling party, separate from the opposition and transport-union reaction.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/action-raises-questions-over-polices-competence-dilip-ghosh-on-death-of-truck-driver-in-nadia-encounter-4268216",
+    category: "states",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "bengal-rubel-sheikh-encounter"
+  },
+  {
     headline: "Bengal transport strike over Rubel Sheikh's encounter death; HC, NHRC complaints filed",
     blurb: "National Herald reports that CITU, the CPI(M)-linked union, called a statewide transport strike for 29 December demanding a judicial inquiry and action against the officers involved. It says a petition in the Calcutta High Court seeks an impartial probe and an FIR against police, and that Congress leader Prasenjit Bose filed an NHRC complaint. The family alleges injuries on the body and wants a second post-mortem; Congress's Adhir Ranjan Chowdhury says police stopped him from visiting them. Transport Minister Arjun Singh said he was not concerned about the strike. These are allegations and demands by the parties named; the article carries no independent finding on how Sheikh died.",
     source: "National Herald",
@@ -194,6 +204,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-26",
     topic: "ec-sir-differences"
+  },
+  {
+    headline: "4.6 lakh narcotics cases pending, only 188 dedicated courts functioning: Supreme Court flags severe shortage",
+    blurb: "Deccan Herald reports on a Supreme Court order of 14 December from a three-judge bench led by Chief Justice Surya Kant. Citing an affidavit filed by the Centre, the report says about 4.6 lakh NDPS cases are pending and 188 of the 468 exclusive courts required are operational. The bench directed the Centre and states to close the gap and asked the Union government for a fresh status report. It also noted a shortage of NIA courts, especially in West Bengal, and asked the state to consider the Calcutta High Court's proposal for three more. The next hearing is on 25 January 2027.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/46-lakh-narcotics-cases-pending-only-188-dedicated-courts-functioning-supreme-court-flags-severe-shortage-4266506",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "sc-ndps-special-courts"
   },
   {
     headline: "SC stays Madras HC order on removal of encroachments in Kolathur",
@@ -1484,25 +1504,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-19",
     topic: "mahakumbh-report"
-  },
-  {
-    headline: "Maratha quota: Jarange launches fresh hunger strike, vows to continue till demands are met",
-    blurb: "ThePrint, carrying a PTI report, says activist Manoj Jarange began a fresh hunger strike at Patoda in Beed district on 19 December after leaving his village in Jalna. His demands include withdrawal of cases against Maratha protesters, clarity on Kunbi certificates tied to 58 lakh records, recognition of the Bombay and Hyderabad Gazettes, and compensation for families of those who died in the agitation. He says the state has stalled certificates, government resolutions and case withdrawals despite ministers' assurances in September, and that the three-month window has ended. The report carries no statement from the Maharashtra government.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/maratha-quota-jarange-launches-fresh-hunger-strike-vows-to-continue-till-demands-are-met/3131121/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "jarange-maratha-quota"
-  },
-  {
-    headline: "Mekedatu project: Wildlife panel clears survey for Karnataka reservoir",
-    blurb: "Deccan Herald reports that the Standing Committee of the National Board for Wildlife approved survey and investigation work for Karnataka's proposed Mekedatu reservoir at a 23 November meeting, with minutes made public this week. The minutes say the nod is not permission for construction or submergence and depends on the outcome of pending Supreme Court proceedings. Karnataka plans 20 boreholes inside the Cauvery Wildlife Sanctuary. The report says the Tamil Nadu government opposes the project, arguing it would affect downstream flows.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/wildlife-panel-gives-nod-to-karnatakas-mekedatu-project-survey-4260453",
-    category: "states",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "mekedatu-survey"
-  },
+  }
+
 ];
