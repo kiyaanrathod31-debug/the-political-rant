@@ -6,6 +6,66 @@
 const STORIES = [
 
   {
+    headline: "Manipur: 7 Nagas killed as suspected Kuki militants ambush and open fire at vehicles near Indo-Myanmar border",
+    blurb: "OpIndia's headline names suspected Kuki militants; the article itself calls them only 'suspected' and says no official confirmation of who carried out the attack has been given. It reports that seven people were killed on the evening of 28 December near Chahong Khunou junction in Kamjong, and that the Tangkhul Naga Long (TNL) blamed Kuki militants and said the attack raises questions about the Assam Rifles, which is TNL's claim. It adds that police say 109 check posts have been set up and have asked the public not to believe rumours or unverified videos.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/manipur-7-nagas-dead-kuki-militants/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-29",
+    topic: "manipur-kamjong-killings"
+  },
+  {
+    headline: "Deadly Manipur Ambush Kills 7 Naga Members, Including Civil Society Leaders And Village Guards In Kamjong",
+    blurb: "This Free Press Journal copy of an ANI feed says seven Tangkhul Naga people, part of a nine-member team of civil society and village guard representatives, were killed in Kamjong district. A Manipur Police Control Room note describes them as on a surveillance mission and puts the gunfire at around 5.25 pm near Phangel village; two survivors have hand injuries. The TNL Working Committee blames Kuki militants and says attackers could not have operated near an Assam Rifles camp without help, which is its allegation. The report names no suspects.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/deadly-manipur-ambush-kills-7-naga-members-including-civil-society-leaders-and-village-guards-in-kamjong",
+    category: "states",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "manipur-kamjong-killings"
+  },
+  {
+    headline: "'Condemnation not enough': Manipur MLA seeks action on death of 7 Nagas",
+    blurb: "National Herald reports that Ukhrul MLA Ram Muivah (NPF) urged the Union and state governments to take concrete action, saying the violence is more than a law-and-order matter. Former Chief Minister N Biren Singh condemned the killings on X and called for a crackdown. The report says the attackers are described only as suspected militants, that the injured count differs between sources (DGP Mukesh Singh told the Indian Express two were hurt), and that a Kuki man was shot dead in the same district on 24 December.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/seven-naga-men-killed-suspected-militant-ambush-manipur-kamjong-district",
+    category: "states",
+    lean: "left",
+    date: "2026-12-29",
+    topic: "manipur-kamjong-killings"
+  },
+  {
+    headline: "Indian seafarer killed in drone strike on Antigua & Barbuda-flagged vessel",
+    blurb: "Business Standard, carrying a PTI report, says Shipping Minister Sarbananda Sonowal announced on X that an Indian seafarer, Tudar Bellarmine Fernando, died after a drone attack on 28 December on MV Ocean Freedom, which carried 17 Indian seafarers. The vessel was diverted to Khor Fakkan in the UAE and arrangements are under way to bring his remains home. The report does not say where the ship was hit or who carried out the attack.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/amp/india-news/indian-seafarer-killed-in-drone-strike-on-antigua-barbuda-flagged-vessel-126122900202_1.html",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "mv-ocean-freedom-drone-strike"
+  },
+  {
+    headline: "Indian sailor dies after drone strike hits vessel carrying 17 Indians",
+    blurb: "The Pioneer's copy of the PTI report adds the minister's description of the government's response: Sarbananda Sonowal said the Centre is monitoring the situation and coordinating with local authorities and the ship's management company to speed repatriation of the seafarer's remains and ensure the crew's safety. Like the other report on the site, it does not identify who launched the drone.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/indian-seafarer-killed-drone-attack-mv-ocean-freedom",
+    category: "defence",
+    lean: "right",
+    date: "2026-12-29",
+    topic: "mv-ocean-freedom-drone-strike"
+  },
+  {
+    headline: "Hasina vows another return bid as Dhaka insists on extradition process",
+    blurb: "Business Standard (PTI) reports that Sheikh Hasina reached the Petrapole crossing in West Bengal on 28 December and was stopped from entering Bangladesh; she told reporters she will try again. A political assistant to Bangladesh PM Tarique Rahman said she will never return, and unnamed Bangladesh government sources said she would be accepted only under the extradition treaty. Unnamed Indian government sources said Dhaka had made an extradition request but she chose to return of her own free will, that she wrote to the Foreign Secretary on 24 December and entered India legally, and that India places no curbs on her because it is a democracy.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/politics/hasina-vows-another-return-bid-as-dhaka-insists-on-extradition-process-126122801204_1.html",
+    category: "world",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "hasina-return"
+  },
+  {
     headline: "Rajya Sabha passes Railways Amendment Bill, paving way for HSR framework",
     blurb: "Business Standard reports that the Rajya Sabha passed the Railways (Amendment) Bill, 2026 on 28 December. According to the report, the Bill provides a separate framework for high-speed rail, including a separate safety commissioner for bullet-train operations, fines for minor offences and jail terms for major ones, and a role for the NIA in the gravest cases of attempted train-wrecking. It also lets the Centre designate 'Notified Railways' exempt from the Railways Act and allows public-private partnerships and land pooling. Minister Ashwini Vaishnaw cited 15,771 stone-pelting cases against trains over 11 years. The report says opposition members wanted a parliamentary committee review and argued the exemptions open the way to privatisation; that is their claim.",
     source: "Business Standard",
@@ -46,6 +106,16 @@ const STORIES = [
     topic: "karnataka-drinking-water-priority"
   },
   {
+    headline: "SIR, differences within EC, preparations for seven Assembly polls to shape 2027",
+    blurb: "Deccan Herald, carrying a PTI year-ender dated 26 December, says the third phase of the Special Intensive Revision covered 16 states and 3 Union territories, and that draft rolls showed about 29.93 crore electors against about 35.5 crore at the 2024 Lok Sabha polls; the Election Commission attributes deletions to deaths, shifting and duplicates. It says a news report claimed two Election Commissioners objected at least 14 times to decisions taken without their approval; the commission acknowledged differing views but said its decisions were unanimous. Political parties have raised concerns about documentation and excluded voters.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/sir-differences-within-ec-preparations-for-seven-assembly-polls-to-shape-2027-4267986",
+    category: "national",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "ec-sir-differences"
+  },
+  {
     headline: "SC stays Madras HC order on removal of encroachments in Kolathur",
     blurb: "DT Next carries a PTI report that the Supreme Court on 24 December put an interim stay on a Madras High Court order to vacate over 200 houses on a disputed parcel in Kolathur, Chennai, by 4 January. A bench of Justices PS Narasimha and N Kotiswar Singh said no coercive steps will be taken against the petitioners until the next hearing on 6 January. The High Court had warned the Tamil Nadu government that it could consider President's rule over non-compliance with an earlier order. The land, about 6.7 acres, is claimed by a private litigant; the report says around 248 families have lived there for decades.",
     source: "DT Next",
@@ -55,7 +125,6 @@ const STORIES = [
     date: "2026-12-24",
     topic: "kolathur-sc-stay"
   },
-
   {
     headline: "As Rajasthan BJP completes three years in power, Cong calls its govt a 'failure'",
     blurb: "The Hans India (PTI) reports that Rajasthan Congress chief Govind Singh Dotasra, speaking on 28 December, called the BJP government's three years 'a failure' and asked Chief Minister Bhajanlal Sharma to apologise for unfulfilled promises. Dotasra alleged corruption and neglect of public grievances, and said the government was misleading people through advertisements; these are his claims, and the report carries no government reply. Leader of Opposition Tikaram Jully raised concern that delimitation could reduce reserved assembly seats for SC and ST communities. The report also covers a Congress dispute in Karauli, where Dotasra said a suspended party leader had worked with the BJP in the zila pramukh election; the leader's side is not given.",
@@ -665,16 +734,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-24",
     topic: "himachal-cabinet-shimla-ban"
-  },
-  {
-    headline: "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
-    blurb: "Dawn reports that Abu Obaidha Arin, described as a political aide to Sheikh Hasina, told AFP on 23 December that she will return by land through the Benapole-Petrapole crossing on Saturday. In reply, Rashed Khan, political assistant to Bangladesh PM Tarique Rahman, said her return is not possible without valid travel documents and that she cannot enter between 25 and 27 December or later; the Bangladesh government has urged her to seek extradition from India if she is serious about returning. The report carries no response from the Indian government, and Daily Times, a Pakistani outlet, separately cites unnamed Indian officials saying she has made no attempt to leave India. None of these claims is independently confirmed.",
-    source: "Dawn",
-    url: "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land-aide",
-    category: "world",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "hasina-return"
   },
   {
     headline: "Sheikh Hasina Tried To Enter Bangladesh Through Petrapole Border But Was Turned Back, Claims Tarique Rahman's Aide",
@@ -1445,65 +1504,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-18",
     topic: "vantara-commission"
-  },
-  {
-    headline: "Maharashtra legislature’s winter session concludes; Budget sitting from March 1",
-    blurb: "ThePrint, carrying PTI, reports that Maharashtra's two-week winter session in Nagpur ended on 18 December, with Governor Jishnu Dev Varma proroguing both Houses. It says the Houses ratified the Constitution (132nd Amendment) Bill linked to delimitation and women's reservation, which the report says would expand the Assembly from 288 to 432 seats, and passed legislation raising the punishment for exam paper leaks to up to 10 years in jail and a fine of up to Rs 10 crore. It also mentions Chief Minister Devendra Fadnavis's Rs 57,557 crore relief package for drought-hit farmers and says the Budget session begins in Mumbai on 1 March 2027.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/maharashtra-legislatures-winter-session-concludes-budget-sitting-from-march-1/3130678/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "maharashtra-winter-session"
-  },
-  {
-    headline: "Punjab Cong leader murder: 2 suspects held; Cong holds protest for justice to family",
-    blurb: "ThePrint, carrying PTI, reports that Chandigarh police said on 18 December that two suspects had been apprehended and were being questioned over the killing of Mohali Congress president Kamal Kishore Sharma, without giving details. Police had earlier named Akashdeep Pannu, who has prior criminal cases, as an accused and recovered the car used in the attack from Baddi in Himachal Pradesh; the report says police are probing multiple motives and does not say whether Pannu is among those held. Punjab Congress protested in Mohali for a second day: Balbir Singh Sidhu alleged police had prior intelligence of the threat, Amarinder Singh Raja Warring demanded Chief Minister Bhagwant Mann's resignation, and Sharma's wife asked for justice.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/punjab-cong-leader-murder-2-suspects-held-cong-holds-protest-for-justice-to-family/3130833/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "kamal-kishore-killing"
-  },
-  {
-    headline: "Banking reforms bill a prelude to privatisation of PSU banks, alleges Congress",
-    blurb: "PSU Watch reports that Congress communications chief Jairam Ramesh alleges the Banking Corporate Governance Reforms Bill is a precursor to privatising public sector banks, and links its timing to the India-US trade negotiations, which he calls one-sided. The All India Bank Employees' Association objects to foreign ownership, board restructuring and a possible end to employee and officer representation on boards, and has asked members to prepare for protests and strikes. The report says the Bill would raise the foreign investment ceiling from 20 to 49 per cent, with the 10 per cent voting-rights cap likely to stay, and that the final provisions are still awaited. A Rajya Sabha bulletin describes the aims as operational flexibility and better access to global capital.",
-    source: "PSU Watch",
-    url: "https://psuwatch.com/newsupdates/banking-reforms-bill-a-prelude-to-privatisation-of-psu-banks-alleges-congress",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "Chhattisgarh Assembly vandalism: Involvement of Congress is 'clearly visible', says CM",
-    blurb: "In this PTI report carried by Deccan Herald, Chief Minister Vishnu Deo Sai says he sees Congress involvement in the 15 December violence at the Assembly and suggests it could be part of an INDIA bloc effort against BJP and NDA governments. He also says people from neighbouring states took part and that former Naxalites cannot be ruled out, and that the investigation will establish who was responsible. Congress has not been named in any finding; these are the Chief Minister's statements. He says the Additional DGP (Intelligence) has been removed and action against other officials could follow, and rejects the tribal leaders' claim that their grievances went unheard. The report mentions no arrests or FIRs.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/chhattisgarh/vandalism-at-chhattisgarh-assembly-involvement-of-congress-is-clearly-visible-says-cm-4258662",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "chhattisgarh-assembly-breach"
-  },
-  {
-    headline: "Vandalism at Chhattisgarh Assembly: Congress blames government, forms probe committee",
-    blurb: "Deccan Herald, carrying a PTI report, says the state Congress held protests across Chhattisgarh, burning effigies of Chief Minister Vishnu Deo Sai and Home Minister Vijay Sharma. Congress's Malkit Singh Gaidu alleges the government failed to arrange adequate security despite having information about the Sarva Adivasi Samaj's gherao call, and says the two should take moral responsibility and resign. The party has formed a five-member committee headed by former minister Mohan Markam, asked to report within three days. The report carries no response from the state government.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/chhattisgarh/vandalism-at-chhattisgarh-assembly-congress-blames-government-forms-probe-committee-4258666",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "chhattisgarh-assembly-breach"
-  },
-  {
-    headline: "RBI minutes signal no immediate rate cuts amid elevated inflation",
-    blurb: "Newsonair reports on the minutes of the Monetary Policy Committee meeting of 2 to 4 December, released on 18 December. The committee voted 5 to 1 to raise the repo rate by 50 basis points to 6%. Governor Sanjay Malhotra is quoted as saying inflation is projected to ease gradually but stay above the 4% target. The report says future moves under the calibrated tightening stance will depend on data, meeting by meeting, and that the next meeting is on 3 to 5 February 2027.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/rbi-minutes-signal-no-immediate-rate-cuts-amid-elevated-inflation/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-18",
-    topic: "rbi-mpc-minutes"
   }
 ];
