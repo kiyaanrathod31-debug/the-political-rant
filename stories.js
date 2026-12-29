@@ -6,6 +6,16 @@
 const STORIES = [
 
   {
+    headline: "Kharge accuses Centre of weakening tribal rights, undermining Adivasi identity",
+    blurb: "This IANS report, carried by Telangana Today, covers the Rajya Sabha leg of the tribal-rights debate on 29 December. Leader of the Opposition Mallikarjun Kharge objected to the government's use of the term 'Vanvasi' and said it dilutes the identity that 'Adivasi' carries, which is his argument. He also claimed that safeguards on water, forest and land have eroded over the past 12 years and that weakening PESA, the Land Acquisition Act and the Forest Rights Act sparked protests. The article reports no government response.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/kharge-accuses-centre-of-weakening-tribal-rights-undermining-adivasi-identity",
+    category: "national",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "ls-tribal-debate"
+  },
+  {
     headline: "Manipur: 7 Nagas killed as suspected Kuki militants ambush and open fire at vehicles near Indo-Myanmar border",
     blurb: "OpIndia's headline names suspected Kuki militants; the article itself calls them only 'suspected' and says no official confirmation of who carried out the attack has been given. It reports that seven people were killed on the evening of 28 December near Chahong Khunou junction in Kamjong, and that the Tangkhul Naga Long (TNL) blamed Kuki militants and said the attack raises questions about the Assam Rifles, which is TNL's claim. It adds that police say 109 check posts have been set up and have asked the public not to believe rumours or unverified videos.",
     source: "OpIndia",
