@@ -6,6 +6,56 @@
 const STORIES = [
 
   {
+    headline: "Lok Sabha passes Anti-Doping Amendment Bill, criminalises organised doping activities",
+    blurb: "This IANS report, carried by Bhaskar English, says the Lok Sabha passed the National Anti-Doping (Amendment) Bill, 2026 by voice vote on 29 December after a debate. It describes a new chapter that would criminalise trafficking, selling, administering and advertising prohibited substances, with up to five years in jail and a Rs 2 lakh fine, rising to up to ten years where athletes under 18 are involved, plus search and seizure powers. Sports Minister Mansukh Mandaviya said the change is needed to match the revised WADA Code, effective 1 January 2027. The report says the Rajya Sabha had already approved it; other outlets give different dates for that vote. It does not describe any Opposition position.",
+    source: "Bhaskar English",
+    url: "https://bhaskarlive.in/others/lok-sabha-passes-anti-doping-amendment-bill-criminalises-organised-doping-activities-2184918",
+    category: "national",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "anti-doping-bill"
+  },
+  {
+    headline: "West Bengal CM Suvendu Adhikari warns of action against participants in truck strike",
+    blurb: "News On AIR reports that Chief Minister Suvendu Adhikari warned of 'stern action' against people who take part in the transport strike called for 29 December over the death of truck driver Rubel Sheikh in an alleged police encounter. It says Sheikh had been arrested after his truck hit a school vehicle at Kaliganj in Nadia district, killing three people including two children, and that the Chief Minister promised state support for the injured and bereaved families. It adds that the Calcutta High Court has reserved its judgment on a plea by Sheikh's brother for a fresh post-mortem and a Special Investigation Team. The report does not carry the family's or the Opposition's allegations.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/west-bengal-cm-suvendu-adhikari-warns-of-action-against-participants-in-truck-strike/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-27",
+    topic: "bengal-rubel-sheikh-encounter"
+  },
+  {
+    headline: "Bengal transport strike over Rubel Sheikh's encounter death; HC, NHRC complaints filed",
+    blurb: "National Herald reports that CITU, the CPI(M)-linked union, called a statewide transport strike for 29 December demanding a judicial inquiry and action against the officers involved. It says a petition in the Calcutta High Court seeks an impartial probe and an FIR against police, and that Congress leader Prasenjit Bose filed an NHRC complaint. The family alleges injuries on the body and wants a second post-mortem; Congress's Adhir Ranjan Chowdhury says police stopped him from visiting them. Transport Minister Arjun Singh said he was not concerned about the strike. These are allegations and demands by the parties named; the article carries no independent finding on how Sheikh died.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/bengal-transport-strike-over-rubel-sheikhs-encounter-death-hc-nhrc-complaints-filed",
+    category: "states",
+    lean: "left",
+    date: "2026-12-26",
+    topic: "bengal-rubel-sheikh-encounter"
+  },
+  {
+    headline: "7 police encounters in 7 months: How Suvendu govt is cracking down on criminals, restoring law and order in West Bengal",
+    blurb: "OpIndia's explainer presents the seven police-encounter deaths since the BJP government took office in May as tough action on crime, which is the outlet's framing. It lists the cases, including truck driver Rubel Sheikh in Nadia on 25 December, and relies mostly on police statements; police say Sheikh grabbed an officer's revolver. It quotes Chief Minister Suvendu Adhikari saying there is no place for goons and rapists in the state. The Opposition and Sheikh's family dispute the police account in other reports on this site.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/2026/12/west-bengal-suvebdu-adhikari-government-seven-encounters-seven-months-compilation/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-26",
+    topic: "bengal-rubel-sheikh-encounter"
+  },
+  {
+    headline: "Truck, bus drivers protest over encounter death in Bengal, govt increases state-run buses",
+    blurb: "This PTI report, carried by Deccan Herald, says private bus operators in several districts held a flash strike on 26 December after Rubel Sheikh was killed in an alleged police encounter. Police say he grabbed a service revolver and fired while being taken to hospital; he had been arrested over the 23 December school-van crash in Nadia that killed two children and the van driver. Transport Minister Arjun Singh said more government buses were put on the road. The West Bengal Bus and Minibus Owners Association demanded an independent inquiry, and CITU planned a march on 28 December.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/truck-bus-drivers-protest-over-encounter-death-in-bengal-govt-increases-state-run-buses-4268325",
+    category: "states",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "bengal-rubel-sheikh-encounter"
+  },
+  {
     headline: "Kharge accuses Centre of weakening tribal rights, undermining Adivasi identity",
     blurb: "This IANS report, carried by Telangana Today, covers the Rajya Sabha leg of the tribal-rights debate on 29 December. Leader of the Opposition Mallikarjun Kharge objected to the government's use of the term 'Vanvasi' and said it dilutes the identity that 'Adivasi' carries, which is his argument. He also claimed that safeguards on water, forest and land have eroded over the past 12 years and that weakening PESA, the Land Acquisition Act and the Forest Rights Act sparked protests. The article reports no government response.",
     source: "Telangana Today",
@@ -856,26 +906,6 @@ const STORIES = [
     topic: "gujarat-bjp-chief"
   },
   {
-    headline: "Any act overstepping law unacceptable, says CPI on Tamil Nadu CM Vijay's NOC row",
-    blurb: "Deccan Herald, carrying a PTI report dated 18 December, quotes CPI state secretary M Veerapandian saying the party finds any act that oversteps authority or breaks the law unacceptable, that it would welcome action under the law if wrongdoing is found, and that the facts would emerge in court. The CPI supports the TVK government from outside. The report notes the DMK has sought an FIR through a vigilance complaint over the housing board clearance for Chief Minister Vijay's Porur property, and that TVK leaders rejected the DMK's claims. This piece adds the reaction of a supporting party; it does not settle whether any rule was broken.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/tamil-nadu/any-act-overstepping-law-unacceptable-says-cpi-on-tamil-nadu-cm-vijays-noc-row-4259140",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "vijay-porur-noc"
-  },
-  {
-    headline: "Madras HC questions fast-tracking of NOC for CM Vijay's mall project",
-    blurb: "The News Minute reports, in a piece dated 17 December, that Justice N Senthilkumar of the Madras High Court said the Tamil Nadu Housing Board clearance for Chief Minister C Joseph Vijay's property appears to have been expedited. The remark came while hearing a petition from a different property owner, whose plea the court disposed of by asking the Greater Chennai Corporation to consider it within three months. The court said it saw no material showing the board's required process was followed, and the board's counsel did not say why this application moved faster than about 34,000 others reported to be pending. The court said it would not examine allegations against the Chief Minister because he was not a party. The report carries no TVK or government response.",
-    source: "The News Minute",
-    url: "https://www.thenewsminute.com/tamil-nadu/madras-hc-questions-fast-tracking-of-noc-for-cm-vijays-mall-project",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-17",
-    topic: "vijay-porur-noc"
-  },
-  {
     headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
     blurb: "Business Today reports that the Lok Sabha passed the CGST, IGST and UTGST amendment bills on 24 December, three days after they were introduced. As described in the report, GST officials would lose the power to arrest, prosecution would remain possible for evasion above Rs 5 crore, and the mandatory six-month minimum jail term for certain offences would go. It says Finance Minister Nirmala Sitharaman, in her reply, put a Rs 10,000 minimum on each GST notice and described a new Section 75(14), which would retrospectively validate show-cause notices issued from 1 July 2017, as a way to settle conflicting High Court rulings. The report records no Opposition remarks and does not say when the changes take effect or whether the Rajya Sabha has taken them up.",
     source: "Business Today",
@@ -1474,45 +1504,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-19",
     topic: "mallya-recovery"
-  },
-  {
-    headline: "ED raids Punjab AAP leaders in FEMA probe; party calls it political vendetta",
-    blurb: "ThePrint, citing PTI, reports that the Enforcement Directorate searched 15 locations in Punjab on 18 December in a FEMA probe into what officials describe as suspicious foreign inward and outward transactions. The premises are linked to AAP candidates Deepak Bali and Nitin Kohli and to Mohali-based event manager Parminder Singh Bains. AAP called the searches political vendetta by the BJP and said Bali chairs the committee organising a party-sponsored religious event; the report says it could not confirm that this was the reason. The report carries no comment from the ED, BJP or Congress, and no finding against anyone.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/ed-raids-punjab-aap-leaders-in-fema-probe-party-calls-it-political-vendetta/3130596/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "ed-punjab-aap"
-  },
-  {
-    headline: "Coal Ministry forms High-Level Committee to inquire into underground explosion at Chinakuri No.3 Colliery of Eastern Coalfields Limited in WB",
-    blurb: "Newsonair, the state broadcaster's news site, reports that the Coal Ministry has set up a high-level committee headed by former Secretary Shailesh Kumar Singh to establish the cause, nature and sequence of the underground explosion and the gas build-up that followed. The committee is to report within 15 days of being constituted. The report says Prime Minister Narendra Modi chaired a review of the rescue operations on arriving back from a four-nation tour, and puts the death toll at 42, with rescue continuing in methane and toxic gas. This is the government's own account of the response.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/coal-ministry-forms-high-level-committee-to-inquire-into-underground-explosion-at-chinakuri-no-3-colliery-of-eastern-coalfields-limited-in-wb/",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-18",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "No assurance, no security: Bengal's churches brace for Christmas of fear",
-    blurb: "National Herald quotes Herod Mallick of the Bangiyo Christiyo Pariseba as saying Christians have received no assurance despite meeting ministers and writing to the Chief Minister, and says he told it that a Moulali church warned it might cancel midnight mass. Arpan Rana of the West Bengal Christian Council is quoted on cancelled hall bookings. The piece cites India Hate Lab as recording at least 75 attacks between May and November, and the Pariseba as saying FIRs were filed in 21 of them. It also notes the state government is lighting up Bandel Church as part of promoting Christmas. These are the groups' claims, published before the Chief Minister's 23 December remarks.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/bengal-christians-christmas-security-threats-churches",
-    category: "states",
-    lean: "left",
-    date: "2026-12-18",
-    topic: "bengal-christmas-security"
-  },
-  {
-    headline: "Supreme Court Forms 9-Member Commission To Probe Vantara's Animal Acquisitions Since Sept 2025, Welfare Of Animals",
-    blurb: "LiveLaw reports that on 18 December a Supreme Court bench of Justices Prashant Kumar Mishra, Vijay Bishnoi and Shree Chandrashekhar, hearing a writ petition by the Karanartham Viramah Foundation against the Union of India and others, set up a nine-member commission chaired by former Supreme Court judge Jasti Chelameswar. It will examine animal acquisitions, imports, transfers, veterinary care, mortality records and alleged commercial activities at Vantara, limited to events after 15 September 2025, and may recommend civil, criminal or regulatory action. An interim report is due two weeks after its first meeting. Vantara's counsel argued the allegations concern transactions an earlier panel had already examined and lack specifics, and the Court recorded Vantara's undertaking not to seek fresh live-animal import permissions until June 2028. The Environment Ministry was told to provide staff and funds. The report carries no finding against anyone, and we found no left- or right-labelled coverage of this ruling to compare.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/supreme-court/supreme-court-forms-9-member-commission-to-probe-vantaras-animal-acquisitions-since-sept-2025-welfare-of-animals-563222",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "vantara-commission"
   }
 ];
