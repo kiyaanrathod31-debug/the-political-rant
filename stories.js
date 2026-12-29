@@ -6,6 +6,26 @@
 const STORIES = [
 
   {
+    headline: "Rajya Sabha passes Railways Amendment Bill, paving way for HSR framework",
+    blurb: "Business Standard reports that the Rajya Sabha passed the Railways (Amendment) Bill, 2026 on 28 December. According to the report, the Bill provides a separate framework for high-speed rail, including a separate safety commissioner for bullet-train operations, fines for minor offences and jail terms for major ones, and a role for the NIA in the gravest cases of attempted train-wrecking. It also lets the Centre designate 'Notified Railways' exempt from the Railways Act and allows public-private partnerships and land pooling. Minister Ashwini Vaishnaw cited 15,771 stone-pelting cases against trains over 11 years. The report says opposition members wanted a parliamentary committee review and argued the exemptions open the way to privatisation; that is their claim.",
+    source: "Business Standard",
+    url: "https://www.business-standard.com/india-news/rajya-sabha-passes-railways-amendment-bill-paving-way-for-hsr-framework-126122801273_1.html",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "railways-amendment-bill"
+  },
+  {
+    headline: "Demands For Parliamentary Committee Review, Flags of No Time Allotted in BAC Ignored as Rajya Sabha Passes Railways Bill",
+    blurb: "The Wire reports that the Rajya Sabha passed the Railways (Amendment) Bill by voice vote after about two hours of debate on 28 December, with Congress walking out at the start. It says Mallikarjun Kharge had written to the Chairman seeking referral to the Standing Committee, DMK's Tiruchi Siva objected that the Business Advisory Committee had allotted no time, and CPI(M)'s John Brittas said the Bill 'paves way for privatisation'; Jairam Ramesh noted it was not among the eight Bills announced at the all-party meeting. The report says Chairman C P Radhakrishnan cited precedents for taking up Bills without BAC time and said no committee referral was needed. Ashwini Vaishnaw said there would be no privatisation of the high-speed corridor and that farmers' land would not be taken; he called the opposition's claims misleading.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/government/rajya-sabha-passes-railways-bill-demands-of-opposition-ignored",
+    category: "national",
+    lean: "left",
+    date: "2026-12-28",
+    topic: "railways-amendment-bill"
+  },
+  {
     headline: "Kharge says Congress is 'bearer of India's intellectual heritage'; Rahul vows resistance against BJP-RSS",
     blurb: "Deccan Herald reports that at the party's 142nd Foundation Day event at Indira Bhawan in Delhi on 28 December, Congress president Mallikarjun Kharge described a 'battle of ideologies', said the BJP and RSS were attacking democracy and the Constitution, and opposed delimitation. Those are his claims; the report carries no BJP reply. Rahul Gandhi said on X that Congress was born as a movement of resistance and would not bow to the RSS, in power or out of it. The report notes the remarks came as Congress criticised allies RJD and NCP(SP) for voting with the government on the delimitation bills.",
     source: "Deccan Herald",
@@ -1485,25 +1505,5 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-18",
     topic: "rbi-mpc-minutes"
-  },
-  {
-    headline: "BJP National Executive to Discuss Women's Reservation, Trade Pacts",
-    blurb: "Deccan Chronicle previews the first meeting of the reconstituted BJP National Executive, to be held on 19 and 20 December at Guru Gobind Singh Indraprastha University's East Delhi campus. It describes it as the first such meeting since January 2023. Four resolutions are listed: a political resolution, trade deals with the US, Canada and the EU, the Nari Shakti Vandan Adhiniyam (33 per cent women's reservation) and economic reforms. The party will also plan for Assembly elections in Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur. About 361 delegates are expected. General secretary Sunil Bansal is quoted saying four resolutions will be tabled, and that Prime Minister Narendra Modi will address the concluding session on Sunday.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/politics/bjp-national-executive-to-discuss-womens-reservation-trade-pacts-2015335",
-    category: "national",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "bjp-executive"
-  },
-  {
-    headline: "Convene Assembly, address drought, crop loss in Cauvery delta: Stalin tells TN CM",
-    blurb: "The Week, carrying a PTI report, says DMK president MK Stalin wrote to Chief Minister C Joseph Vijay on 18 December asking for a special Assembly session on water stress and crop loss in the Cauvery delta. Citing a DMK panel's findings, he said paddy on about 6.27 lakh of 11.92 lakh cultivated acres is completely damaged and that Karnataka has not released water despite four directives from Cauvery regulators. His demands include drought relief of Rs 35,000 per acre, crop insurance payouts, loan waivers and a Supreme Court approach. The report carries no response from the state government.",
-    source: "The Week",
-    url: "https://www.theweek.in/wire-updates/national/2026/12/18/convene-assembly-address-drought-crop-loss-in-cauvery-delta-stalin-tells-tn-cm.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "tn-cauvery-delta"
-  },
+  }
 ];
