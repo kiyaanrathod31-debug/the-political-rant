@@ -6,6 +6,26 @@
 const STORIES = [
 
   {
+    headline: "Yogi Adityanath's 'kabristans will go to Pakistan' remark draws SP's ire",
+    blurb: "The Federal reports that at a BJP yatra rally in Banda on 28 December, UP Chief Minister Yogi Adityanath said the previous Samajwadi Party government spent money meant for temple repairs and youth tablets on boundary walls for graveyards, and that India does not need graveyards, which 'will go to Pakistan'. SP MP Ram Gopal Yadav questioned whether such a remark suits a chief minister, while Union Minister Giriraj Singh backed the sentiment, saying land used for graveyards could be put to other uses. The report records the statements of those named; the funding claim is Adityanath's and the article does not independently verify it.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/states/north/uttar-pradesh/yogi-adityanath-kabristans-pakistan-remark-ram-gopal-yadav-giriraj-singh-267831",
+    category: "states",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "yogi-kabristan-remark"
+  },
+  {
+    headline: "'India Does Not Need Graveyards, They Will Go To Pakistan': Adityanath",
+    blurb: "The Wire carries a PTI-sourced report on the Banda speech and places the remark in the headline, framing it as part of the BJP's campaign ahead of the 2027 Uttar Pradesh polls. It reports Adityanath alleging that the SP government spent public money on graveyard walls instead of temple repairs and tablets, and that it helped encroachers take land from the poor; these are his allegations, which the SP is not shown responding to in the piece. He also pledged to restore Kalinjar Fort and the Neelkanth Mahadev temple. SP MP Ram Gopal Yadav, speaking to IANS, questioned the remark and the Chief Minister's position on the state's Muslim population.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/india-does-not-need-graveyards-they-will-go-to-pakistan-adityanath",
+    category: "states",
+    lean: "left",
+    date: "2026-12-29",
+    topic: "yogi-kabristan-remark"
+  },
+  {
     headline: "Lok Sabha passes Anti-Doping Amendment Bill, criminalises organised doping activities",
     blurb: "This IANS report, carried by Bhaskar English, says the Lok Sabha passed the National Anti-Doping (Amendment) Bill, 2026 by voice vote on 29 December after a debate. It describes a new chapter that would criminalise trafficking, selling, administering and advertising prohibited substances, with up to five years in jail and a Rs 2 lakh fine, rising to up to ten years where athletes under 18 are involved, plus search and seizure powers. Sports Minister Mansukh Mandaviya said the change is needed to match the revised WADA Code, effective 1 January 2027. The report says the Rajya Sabha had already approved it; other outlets give different dates for that vote. It does not describe any Opposition position.",
     source: "Bhaskar English",
@@ -1485,24 +1505,4 @@ const STORIES = [
     date: "2026-12-19",
     topic: "mekedatu-survey"
   },
-  {
-    headline: "2020 Delhi Riots: Court Grants 4 Days' Interim Bail To Umar Khalid To Meet Ailing Mother",
-    blurb: "Outlook reports that a Delhi court (Additional Sessions Judge Sameer Bajpai) on 19 December granted Umar Khalid four days' interim bail, 22 to 26 December, ahead of his mother's scheduled coronary angiogram on 23 December. Delhi Police opposed the longer period sought. Khalid, arrested in September 2020 in the UAPA 'larger conspiracy' case over the February 2020 Delhi riots, remains in custody otherwise; his regular bail pleas have been rejected so far and a challenge is pending in the Supreme Court. The page is inconsistent on how many days he had sought, and a detailed order was awaited.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/2020-delhi-riots-court-grants-4-days-interim-bail-to-umar-khalid-to-meet-ailing-mother",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "delhi-riots-bail"
-  },
-  {
-    headline: "Supreme Court Stays Karnataka HC Order Directing SBI-Led Consortium To Close Recovery Proceedings Against Vijay Mallya",
-    blurb: "LiveLaw reports that a Supreme Court bench of Justices Aravind Kumar and Vipul M Pancholi, hearing on 17 December, stayed a Karnataka High Court order that had asked the SBI-led bank consortium to consider closing its recovery proceedings against Vijay Mallya. The Court issued notice on the banks' appeal against the High Court's 14 October judgment and barred the banks from liquidating the disputed United Breweries shares while the case is pending. The dispute stems from petitions by Diageo Holdings Netherlands BV over the pledged shares; the report gives no next hearing date.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/top-stories/supreme-court-stays-karnataka-hc-order-directing-sbi-led-consortium-to-close-recovery-proceedings-against-vijay-mallya-563309",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "mallya-recovery"
-  }
 ];
