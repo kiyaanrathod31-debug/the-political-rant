@@ -1,9 +1,40 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 28 December 2026
+// Last updated: 29 December 2026
 // ============================================================
 
 const STORIES = [
+
+  {
+    headline: "Kharge says Congress is 'bearer of India's intellectual heritage'; Rahul vows resistance against BJP-RSS",
+    blurb: "Deccan Herald reports that at the party's 142nd Foundation Day event at Indira Bhawan in Delhi on 28 December, Congress president Mallikarjun Kharge described a 'battle of ideologies', said the BJP and RSS were attacking democracy and the Constitution, and opposed delimitation. Those are his claims; the report carries no BJP reply. Rahul Gandhi said on X that Congress was born as a movement of resistance and would not bow to the RSS, in power or out of it. The report notes the remarks came as Congress criticised allies RJD and NCP(SP) for voting with the government on the delimitation bills.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/kharge-calls-congress-indias-intellectual-heritage-rahul-vows-resistance-against-bjp-rss-4269935",
+    category: "national",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "congress-foundation-day"
+  },
+  {
+    headline: "We cannot release water for agriculture, priority will be strictly for drinking water: CM Shivakumar",
+    blurb: "Deccan Herald reports that Karnataka Chief Minister D K Shivakumar, speaking in Mysuru on 28 December, ruled out releasing water for agriculture this season 'under prevailing circumstances', saying drinking water comes first. He said 50 to 60 borewells have dried up in every taluk, that no new borewells will be allowed this year except for drinking water, and that farmers in Belagavi and Raichur have voluntarily paused irrigation pumps for two hours a day. He also said he has written to the Prime Minister 11 times seeking an appointment to lead an all-party delegation on drought relief; the report carries no Union government response.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/we-cannot-release-water-for-agriculture-priority-will-be-strictly-for-drinking-water-cm-shivakumar-4270060",
+    category: "states",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "karnataka-drinking-water-priority"
+  },
+  {
+    headline: "SC stays Madras HC order on removal of encroachments in Kolathur",
+    blurb: "DT Next carries a PTI report that the Supreme Court on 24 December put an interim stay on a Madras High Court order to vacate over 200 houses on a disputed parcel in Kolathur, Chennai, by 4 January. A bench of Justices PS Narasimha and N Kotiswar Singh said no coercive steps will be taken against the petitioners until the next hearing on 6 January. The High Court had warned the Tamil Nadu government that it could consider President's rule over non-compliance with an earlier order. The land, about 6.7 acres, is claimed by a private litigant; the report says around 248 families have lived there for decades.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/chennai/sc-stays-madras-hc-order-on-removal-of-encroachments-in-kolathur",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "kolathur-sc-stay"
+  },
 
   {
     headline: "As Rajasthan BJP completes three years in power, Cong calls its govt a 'failure'",
@@ -1475,24 +1506,4 @@ const STORIES = [
     date: "2026-12-18",
     topic: "tn-cauvery-delta"
   },
-  {
-    headline: "Delhi Assembly passes resolution lauding PM Modi for ‘historic’ trade deals",
-    blurb: "The Hawk, carrying an IANS report, says Delhi Chief Minister Rekha Gupta tabled a resolution at the start of the Delhi Assembly's winter session congratulating Prime Minister Narendra Modi on signing trade deals with three major global economic markets within four days. Gupta said the deals open opportunities for Delhi's traders, MSMEs and startups and protect farmers' interests; according to her post on X, the House passed it unanimously. The report mentions applause from the treasury benches and carries no opposition reaction.",
-    source: "The Hawk",
-    url: "https://www.thehawk.in/news/india/delhi-assembly-passes-resolution-lauding-pm-modi-for-historic-trade-deals",
-    category: "states",
-    lean: "center",
-    date: "2026-12-18",
-    topic: "delhi-winter-session"
-  },
-  {
-    headline: "Kiren Rijiju Calls All-Party Meeting on December 20 Ahead of Parliament's Winter Session",
-    blurb: "Republic World carries an ANI report saying the Winter Session will run from 21 to 30 December after President Droupadi Murmu approved summoning both Houses, and that Parliamentary Affairs Minister Kiren Rijiju has called an all-party meeting for 20 December to seek cooperation for smooth functioning. The report lists six Bills the Rajya Sabha is likely to take up: an amendment extending the Delhi laws (special provisions) Act to December 2030, a National Anti-Doping amendment, the Banking Corporate Governance Reforms Bill and three GST amendment Bills. Congress MP K C Venugopal is quoted as saying \"Let us have a discussion\", and MP Pramod Tiwari as saying delimitation and the Asansol situation are among the issues. Rijiju said the Christmas holiday would be considered in scheduling.",
-    source: "Republic World",
-    url: "https://www.republicworld.com/india/kiren-rijiju-calls-all-party-meeting-on-december-20-ahead-of-parliament-s-winter-session-2026-12-18-143579",
-    category: "national",
-    lean: "right",
-    date: "2026-12-18",
-    topic: "parliament-winter-session"
-  }
 ];
