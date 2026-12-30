@@ -6,6 +6,26 @@
 const STORIES = [
 
   {
+    headline: "Pavan Kapoor assumes charge as Foreign Secretary, to serve until December 2028",
+    blurb: "The Tribune, citing ANI and the Ministry of External Affairs, reports that Pavan Kapoor took over as Foreign Secretary on 30 December, succeeding Vikram Misri, who has held the post since 15 July 2024. It says the Appointments Committee of the Cabinet extended Kapoor's service beyond his scheduled retirement age until 29 December 2028. He is a 1990-batch Indian Foreign Service officer who was most recently Deputy National Security Advisor. External Affairs Minister S Jaishankar is quoted bidding Misri farewell. The report carries no Opposition reaction.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/world/pavan-kapoor-assumes-charge-as-foreign-secretary-to-serve-until-december-2028",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "foreign-secretary-kapoor"
+  },
+  {
+    headline: "LS adjourned sine die after 12-hour discussion on tribal issues; records 141 pc productivity during Winter Session",
+    blurb: "The Hawk, carrying PTI copy, reports that the Lok Sabha was adjourned sine die on 30 December, ending the Winter Session that began on 21 December. Speaker Om Birla put the House's productivity at over 141 per cent, with seven sittings, about 52 hours of proceedings and seven Bills passed. The tribal rights debate, allotted eight hours, ran 12 hours 36 minutes with 70 members speaking. The page it was read from gives no Rajya Sabha figures or Opposition view of how the session went.",
+    source: "The Hawk",
+    url: "https://www.thehawk.in/news/india/ls-adjourned-sine-die-after-12-hour-discussion-on-tribal-issues-records-141-pc-productivity-during-winter-session",
+    category: "national",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Jharkhand's final roll: Over 2.30 crore voters",
     blurb: "Millennium Post reports that the Election Commission published Jharkhand's final electoral roll after the Special Intensive Revision, listing 2,30,44,379 voters against about 2.64 crore before the exercise, according to Chief Electoral Officer K Ravi Kumar. It gives the figures as 45,28,603 names removed and 10,67,211 added, with the draft roll of 5 August having shown 2.21 crore. Asked about Bangladeshi nationals, the CEO is quoted as saying his office does not compile such figures but that foreign nationals found on the rolls cannot be included. The report carries no reaction from political parties.",
     source: "Millennium Post",
@@ -1484,35 +1504,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "lakshadweep-cargo"
-  },
-  {
-    headline: "Centre opens doors for Mekedatu dam: B Manickam Tagore",
-    blurb: "DT Next reports that Tamil Nadu Congress president B Manickam Tagore calls the Centre's clearance a betrayal of farmers and disputes that it is only a survey, while AIADMK's Edappadi K Palaniswami and PMK's Anbumani Ramadoss also criticise it, according to the report. Anbumani demands the permission be withdrawn and an all-party meeting be called. The Centre's approval is described as covering survey work only. Separately, Deccan Herald quotes Tamil Nadu Water Resources Minister N Anand saying the state will not allow construction and will pursue the matter legally.",
-    source: "DT Next",
-    url: "https://www.dtnext.in/news/tamilnadu/centre-opens-doors-for-mekedatu-dam-b-manickam-tagore",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "mekedatu-survey"
-  },
-  {
-    headline: "Caste survey likely to stir up a storm during 2-day special session of Karnataka legislature",
-    blurb: "Deccan Herald previews the two-day special session that opens in Bengaluru on 21 December. It says the Congress government and the BJP-JD(S) opposition are expected to clash over the unreleased caste survey report: Siddaramaiah says there is no stay on implementing it, while Chief Minister D K Shivakumar has taken a different line on its legal status, according to the paper. The BJP has warned of a statewide agitation from January 2027 unless the report is made public. Day one is slated for the Karnataka Asmite and Cultural Symbols Protection Bill and the State Symbols (Prevention of Improper Use) Bill; day two for a resolution rejecting the delimitation law, which the paper describes as largely symbolic since the President gave assent on 12 December.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/caste-survey-likely-to-stir-up-a-storm-during-2-day-special-session-of-karnataka-legislature-4261195",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "karnataka-special-session"
-  },
-  {
-    headline: "Chinakuri Blast Case: 'Missing CCTV footage and registers recovered', says Bengal CM Suvendu Adhikari",
-    blurb: "India.com reports from Asansol that Chief Minister Suvendu Adhikari visited the injured and held a review meeting on Saturday. As the report relays it, the number of workers listed as missing has risen from 58 to 62, and DNA samples have been taken from families so that bodies can be handed over once reports arrive. The CM is quoted indirectly as saying the original mine register has been recovered and will be checked against CCTV footage to count who was underground; the headline also mentions CCTV footage, but the text only describes the register. Police are reported to have arrested six of ten accused, including the operator company's managing director, with teams out of state for the rest; these are arrests, not findings of guilt. An ECL official says water is slowing recovery of bodies.",
-    source: "India.com",
-    url: "https://www.india.com/news/india/asansol-chinakuri-blast-mine-suvendu-adhikari-west-bengal-suvendu-adhikari-ndrf-agnimitra-paul-abodh-ghosh-thakur-amit-shah-8555037/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "asansol-mine-blast"
   }
+
 ];
