@@ -2,7 +2,7 @@
 // TRACKER DATA — edit by hand as things change
 // ============================================================
 const TRACKER = {
-  updated: "29 Dec 2026",
+  updated: "30 Dec 2026",
   needed: 14,
   states: {
     // status: ratified | scheduled | rejected | undecided | unknown

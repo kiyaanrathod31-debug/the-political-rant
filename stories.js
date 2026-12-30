@@ -1,10 +1,60 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 29 December 2026
+// Last updated: 30 December 2026
 // ============================================================
 
 const STORIES = [
 
+  {
+    headline: "Parliament Approves Railways Amendment Bill, Paving Way for High-Speed Rail Framework",
+    blurb: "The Pioneer reports that the Lok Sabha passed the Railways (Amendment) Bill, 2026 by voice vote on the night of 29 December after nearly five hours of debate, a day after the Rajya Sabha cleared it. It says the Bill creates a separate legal framework for high-speed rail, gives the Railway Protection Force powers to investigate certain offences and levy civil penalties, and brings deliberate attempts to derail trains under the NIA Act, 2008. Railway Minister Ashwini Vaishnaw is reported as ruling out privatisation of the high-speed corridor and saying states' powers over electricity would not be affected. The piece reports no Opposition objections, though other reports on this site record Opposition demands for committee scrutiny in the Rajya Sabha. The Bill still needs the President's assent.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/india/parliament-passes-railways-amendment-bill-2026",
+    category: "national",
+    lean: "right",
+    date: "2026-12-29",
+    topic: "railways-amendment-bill"
+  },
+  {
+    headline: "Highways, motor vehicles reform bills sent to parliamentary panels amid objections",
+    blurb: "National Herald, with PTI inputs, reports that the National Highways (Amendment) Bill and the Motor Vehicles (Amendment) Bill, 2026 were introduced in the Lok Sabha on 28 December and referred to standing committees. Congress MP Manish Tewari questioned the Centre's competence and objected to provisions that would shift some adjudication from courts to executive authorities, and to Centre-level rules on aggregator licensing and a driver penalty-points system. Road Transport Minister Nitin Gadkari said the subject is on the Concurrent List, states were consulted, and the committee would hear suggestions.",
+    source: "National Herald",
+    url: "https://nationalheraldindia.com/national/highways-motor-vehicles-reform-bills-sent-to-parliamentary-panels-amid-objections",
+    category: "national",
+    lean: "left",
+    date: "2026-12-29",
+    topic: "highways-mv-bills"
+  },
+  {
+    headline: "Nitin Gadkari Refers Motor Vehicles And National Highways Amendment Bills To Standing Committees For Detailed Review",
+    blurb: "Swarajya's news brief concentrates on what the two Bills would change. The Motor Vehicles Bill would add a points system for licence holders, with cancellation possible past a limit, and give states three months to set conditions for ride-hailing aggregators, failing which Centre's guidelines would apply. The National Highways Bill would set time limits for land-acquisition compensation, including awards within nine months of the declaration, and create a central appellate authority. It records Gadkari asking for the referral so MPs and states can be heard, and Tewari's objection on judicial powers, without detailing other criticism.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/news-brief/nitin-gadkari-refers-motor-vehicles-and-national-highways-amendment-bills-to-standing-committees-for-detailed-review",
+    category: "national",
+    lean: "right",
+    date: "2026-12-29",
+    topic: "highways-mv-bills"
+  },
+  {
+    headline: "Drought relief row: Karnataka questions Centre's commitment to federalism",
+    blurb: "National Herald reports that Karnataka minister Priyank Kharge, speaking to reporters on 29 December, said the Centre had delayed drought relief and asked why the state should stay in the federal system if it is denied its entitlements. He claimed Chief Minister D K Shivakumar had written 11 letters without a reply, that the state has spent about Rs 2,223 crore of its own money, and that Karnataka may approach the Supreme Court. These are his claims; the article carries no response from the Centre.",
+    source: "National Herald",
+    url: "https://nationalheraldindia.com/national/drought-relief-row-karnataka-questions-centres-commitment-to-federalism",
+    category: "states",
+    lean: "left",
+    date: "2026-12-29",
+    topic: "karnataka-drought-relief"
+  },
+  {
+    headline: "Mallikarjun Kharge slams Centre for not releasing grants to drought-hit Karnataka",
+    blurb: "Deccan Herald reports that Mallikarjun Kharge, speaking in Kalaburagi on 25 December, said the Centre had not responded to pleas for drought grants for several states including Karnataka, and that he would write to the Prime Minister. He also said he would ask Maharashtra to release water from the Ujjani and Koyna reservoirs to Karnataka, and that states should help each other with drinking water. The article carries no reply from the Centre or other parties.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/mallikarjun-kharge-slams-centre-for-not-releasing-grants-to-drought-hit-karnataka-4267808",
+    category: "states",
+    lean: "center",
+    date: "2026-12-26",
+    topic: "karnataka-drought-relief"
+  },
   {
     headline: "Yogi Adityanath's 'kabristans will go to Pakistan' remark draws SP's ire",
     blurb: "The Federal reports that at a BJP yatra rally in Banda on 28 December, UP Chief Minister Yogi Adityanath said the previous Samajwadi Party government spent money meant for temple repairs and youth tablets on boundary walls for graveyards, and that India does not need graveyards, which 'will go to Pakistan'. SP MP Ram Gopal Yadav questioned whether such a remark suits a chief minister, while Union Minister Giriraj Singh backed the sentiment, saying land used for graveyards could be put to other uses. The report records the statements of those named; the funding claim is Adityanath's and the article does not independently verify it.",
@@ -1454,56 +1504,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "asansol-mine-blast"
-  },
-  {
-    headline: "The sober reality of Modi's trade 'hat-trick'",
-    blurb: "An opinion piece in National Herald by Ashis Ray argues that the three trade agreements with Canada, the US and the EU are less significant than official messaging suggests. Ray writes that the US arrangement is an interim one in which India makes the main tariff cuts while the US offers a cap on duties, that the two governments' accounts of the purchase pledge differ, and that EU gains may be offset by rules such as the Carbon Border Adjustment Mechanism. He also cites critics who say the US deal opens Indian markets to American farm goods, which the government denies. These are the author's views, published before the Lok Sabha debate on the deals.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/opinion/india-us-trade-deal-fta-narendra-modi-donald-trump",
-    category: "opinion",
-    lean: "left",
-    date: "2026-12-19",
-    topic: "trade-deals-parliament"
-  },
-  {
-    headline: "Centre Plans Bill To Raise Foreign Investment Limit In Public Sector Banks From 20 Per Cent To 49 Per Cent: Report",
-    blurb: "Swarajya, citing a Bloomberg report, says the Centre plans to lift the foreign investment cap in state-run banks to 49 per cent while keeping majority state ownership. It points out that private banks already allow up to 74 per cent foreign ownership, and that the Bill would amend the SBI Act, 1955 and the 1970 and 1980 bank nationalisation laws. It notes that Congress opposes the Bill and that Jairam Ramesh has warned it could lead to privatisation. We have found no left-labelled outlet on the Bill yet.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/world/centre-plans-bill-to-raise-foreign-investment-limit-in-public-sector-banks-from-20-per-cent-to-49-per-cent-report",
-    category: "economy",
-    lean: "right",
-    date: "2026-12-19",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "Pinarayi Vijayan seeks withdrawal of restrictions on cargo movement by Lakshadweep admn",
-    blurb: "ThePrint, carrying a PTI report, says Kerala Leader of Opposition Pinarayi Vijayan has asked for the Lakshadweep administration's cargo restrictions and a 90-day prohibitory order on Androth to be lifted, and for the Centre to step in. He alleges the administration has interfered with islanders' food habits, culture and land rights since 2021, that goods are spoiling and prices rising, and that about 20,000 cargo-dependent jobs are at risk; these are his claims, not findings. CPI(M) MLA P A Muhammad Riyas urged Chief Minister V D Satheesan to intervene, saying large volumes of goods are stuck at Beypore. The report says the administration cited town and country planning regulations for the curbs.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/pinarayi-vijayan-seeks-withdrawal-of-restrictions-on-cargo-movement-by-lakshadweep-admn/3131431/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "lakshadweep-cargo"
-  },
-  {
-    headline: "Cong seeks Yogi's resignation over Mahakumbh deaths, alleges cover-up",
-    blurb: "National Herald reports that UP Congress spokesperson Surendra Singh Rajput demanded Chief Minister Yogi Adityanath's resignation at a press conference on 19 December, a day after a commission report on the 29 January 2025 Mahakumbh stampede was tabled in the Assembly. Rajput alleges the government concealed the true toll and says the report's location-wise figures (15, six, five and ten deaths at other spots) show more deaths than the official 37; he also cites a BBC report on compensation and alleges some families signed false accounts. The paper says the report confirmed 37 deaths, blamed a sudden convergence of pilgrims and ruled out conspiracy or terrorism. The page carries no response from the state government or the BJP.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/cong-seeks-yogis-resignation-over-mahakumbh-deaths-alleges-cover-up",
-    category: "states",
-    lean: "left",
-    date: "2026-12-19",
-    topic: "mahakumbh-report"
-  },
-  {
-    headline: "Cong seeks Adityanath's resignation over Mahakumbh deaths, alleges cover-up",
-    blurb: "ThePrint, carrying a PTI report, describes the 235-page commission report tabled in the UP Assembly on 18 December: it confirms 37 deaths (30 at Sangam Nose, seven elsewhere), notes shortcomings in administrative oversight while praising coordination among departments, and recommends restricting sitting and belongings within 500 metres of the Sangam ghats and appointing a full-time mela officer. It then reports Congress's demand for the Chief Minister's resignation, which rests on Congress's own reading of the figures. The report carries no reaction from the state government or the BJP.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/cong-seeks-adityanaths-resignation-over-mahakumbh-deaths-alleges-cover-up/3131357/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-19",
-    topic: "mahakumbh-report"
   }
-
 ];
