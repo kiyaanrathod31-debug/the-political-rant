@@ -6,6 +6,27 @@
 const STORIES = [
 
   {
+    headline: "Pb HC orders CBI to probe 'irregularities'",
+    blurb: "The Hans India (PTI) reports that Justice Sandeep Moudgil of the Punjab and Haryana High Court has directed the CBI to hold a preliminary inquiry into alleged irregularities in the Punjab Civil Services (Executive) recruitment for the 2025 cycle, run by the Punjab Public Service Commission. The court had stayed the process on 19 November, after the Mains results of 4 November. The report says the bench called the CBI the most reliable agency for the task and wants its findings in a sealed envelope by the next hearing on 31 December. The article gives no specifics of the allegations and carries no response from the PPSC or the state government.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/news/national/pb-hc-orders-cbi-to-probe-irregularities-1156659",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "punjab-pcs-cbi-inquiry"
+  },
+  {
+    headline: "Punjab and Haryana High Court directs CBI probe into Punjab Civil Services recruitment",
+    blurb: "News On AIR carries a short report that the High Court has asked the CBI to examine the original records held in the court's custody and file a sealed-cover report by 31 December. It notes that the court dissolved an earlier six-member committee of advocates that had been set up to scrutinise the records, and that the bench said no further adjournments would be granted. It does not carry any reaction from the Punjab government or the opposition.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/punjab-and-haryana-high-court-directs-cbi-probe-into-punjab-civil-services-recruitment/",
+    category: "courts",
+    lean: "state-run",
+    date: "2026-12-27",
+    topic: "punjab-pcs-cbi-inquiry"
+  },
+
+  {
     headline: "Congress coordination panels: Party forms committees in Karnataka, Kerala, Telangana & Himachal",
     blurb: "Deccan Herald reports that Congress set up coordination committees in Karnataka, Kerala, Telangana and Himachal Pradesh on 29 December, each headed by the party's in-charge for the state and including the Chief Minister, state party president and senior leaders. The panels must meet at least monthly and report to party president Mallikarjun Kharge, and Kharge and Rahul Gandhi will meet each panel quarterly. Their remit includes discussing government policy, suggesting names for appointments to boards and corporations, and tracking manifesto delivery. The paper links the move to complaints in party-ruled states that Chief Ministers act without consulting the organisation. The report carries no direct quotes from leaders.",
     source: "Deccan Herald",
@@ -1484,26 +1505,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "sonia-voter-roll"
-  },
-  {
-    headline: "Sonia Gandhi Voter Roll FIR: Singhvi Calls It 'Political Conspiracy', Questions Evidence",
-    blurb: "Outlook reports Congress lawyer Abhishek Manu Singhvi calling the FIR a \"political conspiracy\" on 20 December, saying no forged document has been produced and asking whether its timing is a coincidence or a diversion. The complaint, by advocate Vikas Tripathi, alleges her name was on New Delhi rolls in 1980-82 before citizenship in 1983. A magistrate directed police on 19 December to register the FIR, and a compliance report was due on 22 December. Jairam Ramesh separately alleged political vendetta. All of this is the Congress's position, and the allegation itself is unproven.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/sonia-gandhi-voter-roll-fir-singhvi-calls-it-political-conspiracy-questions-evidence",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "sonia-voter-roll"
-  },
-  {
-    headline: "INDIA bloc rift threatens opposition unity ahead of Parliament's Winter Session",
-    blurb: "Deccan Herald reports that splits in the INDIA bloc over the delimitation Bills are expected to weaken opposition coordination in the Winter Session. At the all-party meetings, NCP(SP) and DMK leaders reportedly did not back demands raised by Congress, Trinamool and the Samajwadi Party, and RJD sent no representative. The report says NCP(SP) and RJD, whose MPs backed or cross-voted on the Bills, are seen by many within the bloc as deserving expulsion, but no decision has been taken, and the bloc will not hold its usual morning floor-leaders meetings until the matter is settled. The report carries no response from NCP(SP) or RJD.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/india-bloc-rift-threatens-opposition-unity-ahead-of-parliaments-winter-session-4261756",
-    category: "national",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "india-bloc-rift"
   },
 
 ];
