@@ -6,6 +6,36 @@
 const STORIES = [
 
   {
+    headline: "KTR slams Telangana delimitation resolution as 'unilateral'",
+    blurb: "Nation Press reports that the Telangana Assembly passed a resolution moved by Chief Minister A Revanth Reddy rejecting the delimitation legislation, declared carried by voice vote by the Speaker. BRS working president K T Rama Rao called it 'not unanimous but unilateral', said his microphone was cut off, and argued the resolution is futile because the President has already signed the law and it has been notified. He said the BRS backs 33 per cent women's reservation and alleged Congress is blocking Telangana's claim to more seats. The report says BJP members tore copies of the resolution and walked out. It carries no response from the Congress government or the Speaker.",
+    source: "Nation Press",
+    url: "https://www.nationpress.com/all/ktr-delimitation-resolution-was-unilateral",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "telangana-delimitation-resolution"
+  },
+  {
+    headline: "Punjab Explores Ways to Pay Women Despite High Court Stay",
+    blurb: "Rozana Spokesman reports, citing government sources, that Punjab is weighing three routes to pay about 84 lakh women their January instalment under the Mawan-Dhiyan scheme despite the High Court's interim stay: an urgent Supreme Court appeal, an ordinance, or a Cabinet meeting within two to three days before the model code of conduct applies. It says the government has received legal opinion that there are grounds for relief, and recalls that Chief Minister Bhagwant Mann said in a video message the payment would be made 'at any cost'. None of the options is confirmed yet; the report carries no Opposition or court response.",
+    source: "Rozana Spokesman",
+    url: "https://www.rozanaspokesman.com/news/punjab/301226/punjab-explores-ways-to-pay-women-despite-high-court-stay.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "punjab-hc-women-scheme"
+  },
+  {
+    headline: "AIADMK slams media curbs at Madurai Pongal festival venue",
+    blurb: "Nation Press reports that the AIADMK alleged on 30 December that media access to the Vetri Tamil Nadu Pongal venue in Madurai is restricted even though the event is publicly funded, and asked the government to explain. The party's IT wing, in a post on X, likened the alleged secrecy to a film shoot, a dig at Chief Minister C Joseph Vijay's cinema background, and cited a reported high-voltage line issue at the site. The festival is due on 12-14 January. The report says the TVK government's response was not available.",
+    source: "Nation Press",
+    url: "https://www.nationpress.com/national/aiadmk-flags-media-curbs-at-madurai-pongal-fest",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "tn-vetri-pongal"
+  },
+  {
     headline: "Pavan Kapoor assumes charge as Foreign Secretary, to serve until December 2028",
     blurb: "The Tribune, citing ANI and the Ministry of External Affairs, reports that Pavan Kapoor took over as Foreign Secretary on 30 December, succeeding Vikram Misri, who has held the post since 15 July 2024. It says the Appointments Committee of the Cabinet extended Kapoor's service beyond his scheduled retirement age until 29 December 2028. He is a 1990-batch Indian Foreign Service officer who was most recently Deputy National Security Advisor. External Affairs Minister S Jaishankar is quoted bidding Misri farewell. The report carries no Opposition reaction.",
     source: "The Tribune",
@@ -1386,26 +1416,6 @@ const STORIES = [
     topic: "ed-punjab-aap"
   },
   {
-    headline: "400 units of free power, up to Rs 3,100 for women among Cong's 5 poll guarantees in Punjab",
-    blurb: "ThePrint, carrying PTI, reports that Congress president Mallikarjun Kharge announced five guarantees in Chandigarh on 20 December for the Punjab Assembly polls expected early next year: Rs 2,100 a month for women (Rs 3,100 for SC women), 400 free power units per family, a Rs 2,500 monthly pension for the elderly, widows and disabled people, 125 days of guaranteed work, and interest-free loans of up to Rs 25 lakh for young entrepreneurs. Party leaders Sachin Pilot, Pargat Singh, Partap Singh Bajwa and Charanjit Singh Channi were present. The report carries no reaction from AAP, BJP or the Akali Dal.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/400-units-of-free-power-up-to-rs-3100-for-women-among-congs-5-poll-guarantees-in-punjab/3131825/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "punjab-congress-guarantees"
-  },
-  {
-    headline: "Punjab elections: 400 units of free power, Rs 3,100 for SC women among Cong's 5 poll guarantees",
-    blurb: "National Herald adds the scheme names and Kharge's own words: he said the women's assistance \"will be a legal guarantee\" and that funds can be raised \"if one works prudently\". He also pointed to the shooting of Mohali Congress chief Kamal Kishore Sharma to question law and order under the AAP government, and Sachin Pilot called the state's publicity budget of Rs 2.3 crore a day wasteful. These are the Congress's claims. A fuller manifesto is promised later.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/politics/punjab-elections-400-units-of-free-power-rs-3100-for-sc-women-among-congs-5-poll-guarantees",
-    category: "states",
-    lean: "left",
-    date: "2026-12-20",
-    topic: "punjab-congress-guarantees"
-  },
-  {
     headline: "Punjab Polls 2027: Can Five Guarantees Put Congress Back In Power?",
     blurb: "Outlook treats the guarantees as Congress's bid to compete with AAP on welfare. It notes Congress won 7 of 13 Lok Sabha seats in 2024 but only 18 seats in the 2022 Assembly polls against AAP's 92, and that a BJP-Akali Dal reunion would make the contest wider than two parties. It says AAP's own women's payment and 300-unit power offer are lower than what Congress now proposes, and reports Kharge accusing AAP of not delivering a promised Dalit deputy chief minister. No AAP response is quoted.",
     source: "Outlook",
@@ -1414,16 +1424,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-20",
     topic: "punjab-congress-guarantees"
-  },
-  {
-    headline: "India Summons Pakistani Diplomat After Armed Intruder Opens Fire On BSF Patrol Along Punjab Border",
-    blurb: "Swarajya reports India's account: the MEA summoned a senior Pakistani diplomat on 20 December over a 17 December incident in Ferozepur, where it says an armed intruder came about 180 metres into Indian territory and fired on a BSF patrol, which returned fire and killed him. India says a later search found about 4 kg of heroin, a firearm, Pakistani currency and a Pakistani ID card, and that Pakistan Rangers declined to identify the body or take custody of it. Pakistan's version, that the dead man was an unarmed farmer, is noted as rejected by the BSF.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/security/india-summons-pakistani-diplomat-after-armed-intruder-opens-fire-on-bsf-patrol-along-punjab-border",
-    category: "defence",
-    lean: "right",
-    date: "2026-12-20",
-    topic: "ferozepur-intruder-pakistan"
   },
   {
     headline: "Pakistan and India summon diplomats over border incident",
