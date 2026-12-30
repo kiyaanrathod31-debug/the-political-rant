@@ -6,6 +6,16 @@
 const STORIES = [
 
   {
+    headline: "Jharkhand's final roll: Over 2.30 crore voters",
+    blurb: "Millennium Post reports that the Election Commission published Jharkhand's final electoral roll after the Special Intensive Revision, listing 2,30,44,379 voters against about 2.64 crore before the exercise, according to Chief Electoral Officer K Ravi Kumar. It gives the figures as 45,28,603 names removed and 10,67,211 added, with the draft roll of 5 August having shown 2.21 crore. Asked about Bangladeshi nationals, the CEO is quoted as saying his office does not compile such figures but that foreign nationals found on the rolls cannot be included. The report carries no reaction from political parties.",
+    source: "Millennium Post",
+    url: "https://www.millenniumpost.in/big-stories/jharkhands-final-rollover-230-crore-voters-688882",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "jharkhand-final-roll"
+  },
+  {
     headline: "Parliament Approves Railways Amendment Bill, Paving Way for High-Speed Rail Framework",
     blurb: "The Pioneer reports that the Lok Sabha passed the Railways (Amendment) Bill, 2026 by voice vote on the night of 29 December after nearly five hours of debate, a day after the Rajya Sabha cleared it. It says the Bill creates a separate legal framework for high-speed rail, gives the Railway Protection Force powers to investigate certain offences and levy civil penalties, and brings deliberate attempts to derail trains under the NIA Act, 2008. Railway Minister Ashwini Vaishnaw is reported as ruling out privatisation of the high-speed corridor and saying states' powers over electricity would not be affected. The piece reports no Opposition objections, though other reports on this site record Opposition demands for committee scrutiny in the Rajya Sabha. The Bill still needs the President's assent.",
     source: "The Pioneer",
