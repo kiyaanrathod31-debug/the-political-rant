@@ -6,6 +6,16 @@
 const STORIES = [
 
   {
+    headline: "Congress coordination panels: Party forms committees in Karnataka, Kerala, Telangana & Himachal",
+    blurb: "Deccan Herald reports that Congress set up coordination committees in Karnataka, Kerala, Telangana and Himachal Pradesh on 29 December, each headed by the party's in-charge for the state and including the Chief Minister, state party president and senior leaders. The panels must meet at least monthly and report to party president Mallikarjun Kharge, and Kharge and Rahul Gandhi will meet each panel quarterly. Their remit includes discussing government policy, suggesting names for appointments to boards and corporations, and tracking manifesto delivery. The paper links the move to complaints in party-ruled states that Chief Ministers act without consulting the organisation. The report carries no direct quotes from leaders.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/congress-ruled-states-including-karnataka-get-coordination-committees-for-easier-sync-between-govts-and-party-4271626",
+    category: "national",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "congress-coordination-panels"
+  },
+  {
     headline: "KTR slams Telangana delimitation resolution as 'unilateral'",
     blurb: "Nation Press reports that the Telangana Assembly passed a resolution moved by Chief Minister A Revanth Reddy rejecting the delimitation legislation, declared carried by voice vote by the Speaker. BRS working president K T Rama Rao called it 'not unanimous but unilateral', said his microphone was cut off, and argued the resolution is futile because the President has already signed the law and it has been notified. He said the BRS backs 33 per cent women's reservation and alleged Congress is blocking Telangana's claim to more seats. The report says BJP members tore copies of the resolution and walked out. It carries no response from the Congress government or the Speaker.",
     source: "Nation Press",
@@ -1494,16 +1504,6 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-20",
     topic: "parliament-winter-session"
-  },
-  {
-    headline: "Food crunch in Lakshadweep sparks hartal, dhow owners plan court battle",
-    blurb: "Onmanorama reports that restrictions on cargo movement to Lakshadweep have left supply vessels stranded at Beypore and Mangaluru, and dhow owners plan to move the High Court. It says new rules barring private construction material made dhow runs commercially unviable, and a hartal was called on Androth island by the People's United Front. A Beypore port officer says several dhows have waited over ten days and about seven were allowed to sail in the past week; a union leader says cargo handling has almost stopped. The administration says the regulation is meant to ensure security and orderly cargo movement, that essential commodities are not restricted, and that 18 vessels were permitted to sail in three days from 15 December.",
-    source: "Onmanorama",
-    url: "https://www.onmanorama.com/news/kerala/2026/12/20/food-crunch-in-lakshadweep-sparks-hartal-dhow-owners-plan-court-battle.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "lakshadweep-cargo"
   }
 
 ];
