@@ -116,6 +116,16 @@ const STORIES = [
     topic: "karnataka-drought-relief"
   },
   {
+    headline: "West Bengal's revenue increased by ₹4000 crore in the last 6 months, fulfilled 60% of election promises: Suvendu Adhikari",
+    blurb: "OpIndia reports more of what Chief Minister Suvendu Adhikari said at the Good Governance Day event: he claimed that removing 'fake beneficiaries' from welfare schemes saved the state Rs 12,000-15,000 crore, that Rs 1,610 crore reached 33 lakh farmers under the Atal Krishak Samman Nidhi, and that old-age, widow and disability pensions were raised from Rs 1,000 to Rs 1,500. He also said GST collections rose 25 per cent and that the Anti-Corruption Branch has registered 45 cases since August. These are the Chief Minister's statements; the page carries no opposition reaction, and final figures are due only after the financial year ends.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/west-bengals-revenue-increased-by-₹4000-crores-in-the-last-6-months-fulfilled-60-of-election-promises-suvendu-adhikari/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-26",
+    topic: "bengal-suvendu-six-month-report"
+  },
+  {
     headline: "Mallikarjun Kharge slams Centre for not releasing grants to drought-hit Karnataka",
     blurb: "Deccan Herald reports that Mallikarjun Kharge, speaking in Kalaburagi on 25 December, said the Centre had not responded to pleas for drought grants for several states including Karnataka, and that he would write to the Prime Minister. He also said he would ask Maharashtra to release water from the Ujjani and Koyna reservoirs to Karnataka, and that states should help each other with drinking water. The article carries no reply from the Centre or other parties.",
     source: "Deccan Herald",
@@ -324,6 +334,16 @@ const STORIES = [
     lean: "center",
     date: "2026-12-26",
     topic: "ec-sir-differences"
+  },
+  {
+    headline: "Bengal's revenue has gone up by Rs 4,000 crore in 6 months, 60% of poll promises fulfilled: CM Suvendu",
+    blurb: "Deccan Herald, carrying a PTI report, says Chief Minister Suvendu Adhikari released a six-month performance report on 25 December, Good Governance Day, and claimed state revenue has risen by Rs 4,000 crore since his government took office in May. He said about 60 per cent of the BJP's poll promises have been fulfilled and promised a full revenue picture after 31 March. He also praised the police and described the state as benefiting from a 'double engine' government. The figures are the Chief Minister's own claims; the report carries no independent check or opposition response.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/bengals-revenue-has-gone-up-by-rs-4000-crore-in-6-months-60-of-poll-promises-fulfilled-cm-suvendu-4267541",
+    category: "states",
+    lean: "center",
+    date: "2026-12-25",
+    topic: "bengal-suvendu-six-month-report"
   },
   {
     headline: "4.6 lakh narcotics cases pending, only 188 dedicated courts functioning: Supreme Court flags severe shortage",
@@ -1485,25 +1505,5 @@ const STORIES = [
     date: "2026-12-20",
     topic: "india-bloc-rift"
   },
-  {
-    headline: "Three GST Reform Bills to be Introduced in Lok Sabha on Monday",
-    blurb: "Republic World, carrying an ANI report, previews the three GST amendment bills ahead of their introduction. It quotes Finance Minister Sitharaman as saying the GST Council recommended removing arrest powers, while criminal prosecution remains available where there is criminality. It adds her statement that the Council will change tax rates only once a year, effective 1 April, and that its October meeting was about process reforms and changed no rates. The report lists the Council's October recommendations: a general penalty cut from Rs 25,000 to Rs 10,000, and removal of minimum-punishment provisions so that judges decide the sentence.",
-    source: "Republic World",
-    url: "https://www.republicworld.com/india/three-gst-reform-bills-to-be-introduced-in-lok-sabha-on-monday-2026-12-20-143732",
-    category: "economy",
-    lean: "right",
-    date: "2026-12-20",
-    topic: "gst-amendment-bills"
-  },
-  {
-    headline: "Meeting with Leaders of All Political Parties in Parliament held today, the 20th December 2026",
-    blurb: "The Press Information Bureau's release says Defence Minister Rajnath Singh chaired the all-party meeting at the Parliament House Annexe, convened by Parliamentary Affairs Minister Kiren Rijiju, with 45 leaders from 31 parties attending. It says the Winter Session starts on 21 December and is likely to end on 30 December, with seven sittings over ten days, and that eight items of government business (seven legislative, one financial) were tentatively identified. The release says leaders raised issues of national importance and Rijiju asked all parties to cooperate for smooth functioning. It does not list the issues raised; other reports differ on the attendance figures.",
-    source: "PIB",
-    url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352096&reg=48&lang=2",
-    category: "national",
-    lean: "state-run",
-    date: "2026-12-20",
-    topic: "parliament-winter-session"
-  }
 
 ];
