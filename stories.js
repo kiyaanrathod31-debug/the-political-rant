@@ -4,7 +4,56 @@
 // ============================================================
 
 const STORIES = [
-
+  {
+    headline: "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
+    blurb: "LiveLaw reports that the Law Ministry notified the Delimitation Commission on 30 December under Section 3 of the Delimitation Act, 2026, with retired Supreme Court judge Satish Chandra Sharma as chairperson and Chief Election Commissioner Gyanesh Kumar as an ex-officio member, alongside the State Election Commissioners of the states concerned. Its tenure is two years from publication of the notification. The report also notes that Justice Sharma retired on 29 November and that his appointment follows earlier discussion of his son serving as standing counsel to the Election Commission.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443",
+    category: "national",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "delimitation-commission"
+  },
+  {
+    headline: "\u2018Pre-Cooked\u2019 Exercise: Opposition on Delimitation Panel Including Ex-SC Judge, CEC Gyanesh",
+    blurb: "The Wire reports opposition reactions to the new Delimitation Commission. It says Rahul Gandhi claimed the report is already prepared and would ensure a BJP win, and questioned the chairman over his son's role as counsel for the Election Commission; the Trinamool Congress called the formation 'brazen' and raised conflict-of-interest questions; the CPI(M) said including the CEC was unacceptable; RJD MP Manoj Kumar Jha asked whether the aim was to shrink every party's electoral space except the BJP; and Jairam Ramesh called the exercise a foregone conclusion. These are the parties' own claims, not findings.",
+    source: "The Wire",
+    url: "https://m.thewire.in/article/politics/pre-cooked-exercise-opposition-on-delimitation-panel",
+    category: "national",
+    lean: "left",
+    date: "2026-12-31",
+    topic: "delimitation-commission"
+  },
+  {
+    headline: "Modi govt constitutes Delimitation Commission, CEC Gyanesh Kumar part of the panel to redraw India's constituencies: Details",
+    blurb: "OpIndia describes the notification as the next step in implementing the delimitation and women's reservation laws. It reports that the Commission will use the 2011 Census, must publish draft proposals and hold public hearings before final orders, and that five Lok Sabha MPs and five MLAs per state will join as non-voting associate members. It quotes Law Minister Arjun Ram Meghwal calling the notification another important step. The report also says final orders will carry the force of law and cannot be challenged in court; that is the outlet's reading of the law.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/modi-govt-constitutes-delimitation-commission-cec-gyanesh-kumar-part-of-the-panel-to-redraw-indias-constituencies-details/",
+    category: "national",
+    lean: "right",
+    date: "2026-12-31",
+    topic: "delimitation-commission"
+  },
+  {
+    headline: "Assam CM Himanta Biswa Sarma slams Rahul Gandhi & Youth Congress over 'Insult' to 'Chutia' community, seeks apology",
+    blurb: "Organiser reports that Chief Minister Himanta Biswa Sarma demanded an unconditional apology from the Congress to the Chutia community over a Youth Congress social media post, since deleted, that allegedly used the community's name in a derogatory way. It says minister Pijush Hazarika warned of consequences and Sarma said police would act according to law. The report says the Congress had not issued any clarification. Only the Assam government's side is presented; no left-leaning outlet account has been verified yet.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/29/435299/bharat/assam/assam-cm-himanta-biswa-sarma-slams-rahul-gandhi-youth-congress-over-insult-to-chutia-community-seeks-apology/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-29",
+    topic: "assam-chutia-youth-congress-row"
+  },
+  {
+    headline: "Cauvery panel urges basin states to conserve water amid severe shortage, asks Karnataka to ensure prescribed releases",
+    blurb: "Deccan Herald reports that the Cauvery Water Regulation Committee met in New Delhi on 29 December and asked Karnataka to ensure the stipulated flow reaches Biligundlu for the rest of December and January, as per the tribunal award modified by the Supreme Court (7.35 TMC in December and 2.76 TMC in January in a normal year). Karnataka says it has complied with earlier directions and released extra water; Tamil Nadu says it faces a shortfall of 12.608 TMC and wants specific directions. The report does not state the committee's decision on Tamil Nadu's request.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/cauvery-panel-urges-basin-states-to-conserve-water-amid-severe-shortage-asks-karnataka-to-ensure-prescribed-releases-4271600",
+    category: "states",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "cauvery-cwrc-december"
+  },
   {
     headline: "Dec 30 Highlights: Akhilesh Pushes For Early SP-Congress Deal, Parliament Winter Session Ends Amid Opposition Criticism",
     blurb: "Outlook's live blog for 30 December says both Houses were adjourned sine die, ending a session that began on 21 December. It reports that the Opposition walked out during the tribal-issues debate, with Congress MP Pawan Khera saying its questions went unanswered, and that Trinamool MPs left the Rajya Sabha after a Rule 267 notice was declined. Congress's Rashid Alvi and Gaurav Gogoi criticised the short session; Union Minister Arjun Ram Meghwal claimed productivity of 146 per cent in the Lok Sabha and 119 per cent in the Rajya Sabha, and Kiren Rijiju accused Congress of walking out. These are the speakers' own claims. The blog also reports Akhilesh Yadav saying efforts to finalise the SP-Congress alliance were on.",
@@ -1444,85 +1493,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-22",
     topic: "delhi-colonies-protection-bill"
-  },
-  {
-    headline: "'Only Rescue Teams Allowed': CM Suvendu Adhikari Denies Rahul Gandhi Entry To Asansol Mine Site",
-    blurb: "Outlook reports that West Bengal Chief Minister Suvendu Adhikari said Lok Sabha Leader of the Opposition Rahul Gandhi is welcome in Asansol but will not be allowed inside the Chinakuri mine while recovery work continues, saying only Eastern Coalfields specialists, the disaster response force and the military may enter. Gandhi was reported to be planning a visit as early as Wednesday, and Adhikari said officials would arrange meetings with bereaved families. The report says Congress leader Adhir Ranjan Chowdhury was earlier stopped by police about three kilometres from the site. It gives the toll as 42 dead with 36 bodies retrieved, six still in the shaft, and says ten people have been arrested in the case. It carries no direct Congress statement on the restriction.",
-    source: "Outlook India",
-    url: "https://www.outlookindia.com/national/suvendu-adhikari-denies-rahul-gandhi-entry-bengal-coal-mine-blast-site",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "asansol-mine-blast"
-  },
-  {
-    headline: "Madras High Court Quashes Backward Class Reservation For Several Christian Communities, Protects Existing Employments",
-    blurb: "LiveLaw reports that a Madurai Bench of the Madras High Court (Justices GR Swaminathan and MD Sumathi) quashed ten entries in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016, which gave Backward Class or Most Backward Class status to several Christian communities and converts, in G Kodeeswaran v State of Tamil Nadu. The court held the inclusions were not backed by quantifiable data and did not meet the tests under Article 16(4). Appointments already made are not disturbed, but appointees can no longer claim backward-class status under the State list, and the TNPSC has been told to issue a corrigendum. The report carries no reaction from the state government or political parties, and it does not say whether an appeal has been filed.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "madras-hc-christian-quota"
-  },
-  {
-    headline: "Madras HC strikes down reservation for several Christian communities in Tamil Nadu's BC and MBC lists, says inclusion lacked quantifiable data",
-    blurb: "OpIndia's report on the 22 December ruling adds details of the court's reasoning: it says the bench rejected the state's argument that the entries were shielded by the Ninth Schedule, held that a survey must come before inclusion rather than after, and noted that some communities were added before the Ambasankar Commission reported. It also says the court rejected the argument that judicial review should be limited. The outlet frames the order as a correction of executive inclusions made without data and gives the state's defence only briefly. Existing appointments are protected, according to the report.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/madras-hc-strikes-down-reservation-for-several-christian-communities-in-tamil-nadus-bc-and-mbc-lists-says-inclusion-lacked-quantifiable-data/",
-    category: "courts",
-    lean: "right",
-    date: "2026-12-22",
-    topic: "madras-hc-christian-quota"
-  },
-  {
-    headline: "No need to discuss delimitation in Telangana Assembly, says Revanth Reddy",
-    blurb: "Telangana Today reports that Chief Minister A Revanth Reddy, asked on 22 December on the Assembly premises whether the state would bring a resolution on delimitation, said the Bill had already been passed in Parliament and notified in the gazette, so there was no need for discussion in the House. The paper notes that Congress-ruled Karnataka and Kerala have passed Assembly resolutions on the delimitation process and that a similar resolution had been expected in Telangana. It carries no reaction from the BRS or the BJP.",
-    source: "Telangana Today",
-    url: "https://telanganatoday.com/no-need-for-delimitation-debate-cm",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "delimitation"
-  },
-  {
-    headline: "Jharkhand Assembly witnesses repeated disruptions, passes several bills",
-    blurb: "UNI reports from Ranchi that on the fourth day of the winter session (22 December) proceedings were adjourned several times amid protests by treasury and opposition members, yet the House passed several government bills. It says the House also took up delimitation, which had a two-hour special discussion scheduled that day, and the detention of BJP Mahila Morcha workers. The part of the report available does not say what was said in the delimitation discussion or whether any resolution or vote followed, so the outcome is yet to be confirmed.",
-    source: "UNI",
-    url: "https://www.uniindia.com/east-india/politics-jharkhand-assembly-winter-session-22ca57/286496",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "delimitation"
-  },
-  {
-    headline: "Lok Sabha Adjourned Amid Opposition Protests Over Lakshadweep Issues",
-    blurb: "Asianet Newsable reports that the Lok Sabha was adjourned until 2 pm on 22 December amid continuous sloganeering by Opposition members, after government and Opposition leaders met at 10:30 am to try to break the deadlock. It says Congress MP Priyanka Gandhi Vadra joined Kerala UDF MPs, and Lakshadweep MP M Hamdullah Sayeed also protested, demanding essential commodities for the islands and objecting to restrictions on cargo movement. Sayeed said he also wanted to raise the imposition of central rule on Lakshadweep; the report does not give the administration's response.",
-    source: "Asianet Newsable",
-    url: "https://newsable.asianetnews.com/india/lok-sabha-adjourned-amid-opposition-protests-over-lakshadweep-issues-articleshow-6wzoa8x",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "lakshadweep-cargo"
-  },
-  {
-    headline: "Delhi Assembly suspends Atishi, five other AAP MLAs for remainder of Winter Session",
-    blurb: "ThePrint reports that the Delhi Assembly suspended Leader of Opposition Atishi and five other AAP MLAs (Punardeep Singh Sahni, Kuldeep Kumar, Zubair Ahmad, Somdatt and Sanjeev Jha) for the rest of the Winter Session. Per the report, the action came under Rule 277 on a resolution moved by Parliamentary Affairs Minister Parvesh Sahib Singh and passed by voice vote. Speaker Vijender Gupta said the members had disrupted proceedings, and that Atishi must apologise or explain her alleged remarks on respect for the Sikh Gurus in the next session. The report carries no AAP response, and the text and date line differ on whether the sitting was Monday or Tuesday.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/delhi-assembly-suspends-atishi-five-other-aap-mlas-for-remainder-of-winter-session/3133420/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "delhi-winter-session"
-  },
-  {
-    headline: "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
-    blurb: "The Prime Minister's Office release on the Press Information Bureau site says PM Narendra Modi took part in the Nari Samman Karyakram in Varanasi on 22 December and that the Uttar Pradesh government launched the CM Kamal Yojana there, with the PM releasing the first instalment of Rs 10,000. Each beneficiary is set to receive Rs 20,000 in total, and nearly three crore women are expected to benefit, per the release. The release quotes Modi saying 33 per cent of seats in the Lok Sabha and state assemblies will be reserved for women from 2029. It is a government release, so it carries the government's account only; the Samajwadi Party's earlier criticism of the scheme is covered in the other report on this event.",
-    source: "PIB",
-    url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353371&reg=48&lang=2",
-    category: "states",
-    lean: "state-run",
-    date: "2026-12-22",
-    topic: "up-cm-kamal"
-  },
+  }
 ];
