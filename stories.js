@@ -86,6 +86,16 @@ const STORIES = [
     topic: "kharge-hindu-dharma-remarks"
   },
   {
+    headline: "India says Hasina was free to leave, cites security concerns after failed return",
+    blurb: "The Federal reports that MEA spokesperson Randhir Jaiswal said on 29 December that Sheikh Hasina entered India legally and was free to stay or leave, that she wrote to the Foreign Secretary on 24 December saying she wished to return, and that India shared the letter with Dhaka. He cited recent arrests and gunfire and stone-pelting from the Bangladeshi side of the border as grounds for precautions, and acknowledged Dhaka's extradition request while saying she wishes to return of her own free will. Bangladesh's foreign ministry, which summoned Indian envoy Dinesh Trivedi, called the attempt a 'carefully staged event' allegedly facilitated by Indian authorities; that is Dhaka's allegation, and the report carries no Indian reply to it.",
+    source: "The Federal",
+    url: "https://thefederal.com/category/news/india-says-hasina-was-free-to-leave-cites-security-concerns-after-failed-return-267867",
+    category: "world",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "hasina-return"
+  },
+  {
     headline: "'Not appropriate': Om Birla pulls up Rahul Gandhi for making unsubstantiated allegations in Lok Sabha",
     blurb: "Deccan Herald reports that Lok Sabha Speaker Om Birla made a statement in the House saying Rahul Gandhi had made allegations against fellow MPs without prior notice, which he said breaks the House rules. Birla said Article 105 protects free speech in Parliament but only within the House's rules, and that repeatedly making unsubstantiated accusations is not appropriate. The report says the remarks followed Gandhi's allegations during the tribal-rights debate a day earlier, including his claim about tribal land and the Adani group. Parliamentary Affairs Minister Kiren Rijiju said NDA members would abide by the Speaker's decisions, while Congress members protested and walked out, led by Gaurav Gogoi.",
     source: "Deccan Herald",
