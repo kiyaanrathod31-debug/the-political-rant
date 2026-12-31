@@ -1,10 +1,60 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 30 December 2026
+// Last updated: 31 December 2026
 // ============================================================
 
 const STORIES = [
 
+  {
+    headline: "'Not appropriate': Om Birla pulls up Rahul Gandhi for making unsubstantiated allegations in Lok Sabha",
+    blurb: "Deccan Herald reports that Lok Sabha Speaker Om Birla made a statement in the House saying Rahul Gandhi had made allegations against fellow MPs without prior notice, which he said breaks the House rules. Birla said Article 105 protects free speech in Parliament but only within the House's rules, and that repeatedly making unsubstantiated accusations is not appropriate. The report says the remarks followed Gandhi's allegations during the tribal-rights debate a day earlier, including his claim about tribal land and the Adani group. Parliamentary Affairs Minister Kiren Rijiju said NDA members would abide by the Speaker's decisions, while Congress members protested and walked out, led by Gaurav Gogoi.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/not-appropriate-om-birla-pulls-up-rahul-gandhi-for-making-unsubstantiated-allegations-in-lok-sabha-4271005",
+    category: "national",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "birla-rahul-rebuke"
+  },
+  {
+    headline: "Is BJP buying women's votes for Rs 10,000 in Uttar Pradesh?",
+    blurb: "An opinion piece in Deccan Herald by Subhash Chandra Garg looks at the CM Kamal Yojana, under which the UP government plans Rs 20,000 for about three crore women in two instalments, the first Rs 10,000 having been released on 22 December. The author argues the payments are timed to win women's votes before the 2027 Assembly polls, as in Bihar in 2025, and says Prime Minister Modi had earlier criticised such handouts as freebies. The piece is the author's view; it carries no reply from the state government or the BJP.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/opinion/is-bjp-buying-womens-votes-for-rs-10000-in-uttar-pradesh-4270948",
+    category: "opinion",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "The value of women's votes in Uttar Pradesh",
+    blurb: "National Herald's ground report, by Nandlal Sharma, speaks to women in Ghaziabad, Lucknow, Varanasi and Bahraich about the CM Kamal Yojana, a cash scheme for women aged 18 to 60 that requires being on the electoral roll. The report frames the scheme as pre-election vote-buying and questions whether Rs 10,000 is enough against inflation. It quotes Congress's Supriya Shrinate as saying the second instalment depends on taking a bank loan, and notes the Samajwadi Party's promise of Rs 40,000 a year for women. It also reports that banking correspondent Sakhis are protesting in Lucknow over a support fund they describe as a loan. The state government's side is not covered.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/women-voters-uttar-pradesh-assembly-elections-cm-kamal-yojana-yogi-adityanath",
+    category: "states",
+    lean: "left",
+    date: "2026-12-27",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "Yogi Government Launches CM KAMAL Yojana, To Provide Rs 20,000 Financial Assistance And Interest-Free Loans To Three Crore Women",
+    blurb: "Swarajya's report on the scheme's launch lays out the government's design: about three crore women get Rs 10,000 to start an enterprise, then help securing interest-free, collateral-free bank loans of roughly Rs 5 lakh to Rs 10 lakh, with a further Rs 10,000 once a loan is sanctioned. It lists eligibility as women aged 18 to 60, one per family, registered as UP voters, with regular government employees excluded. The article puts the initial cost at about Rs 30,000 crore, rising to Rs 60,000 crore if all qualify for the second grant, and notes the launch comes ahead of the 2027 Assembly elections.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/politics/yogi-government-launches-cm-kamal-yojana-to-provide-rs-20000-financial-assistance-and-interest-free-loans-to-three-crore-women",
+    category: "states",
+    lean: "right",
+    date: "2026-12-11",
+    topic: "up-cm-kamal"
+  },
+  {
+    headline: "India advises citizens in Cuba to exercise caution following US strikes",
+    blurb: "This PTI report, carried by Deccan Herald, says the Indian Embassy in Cuba asked Indian nationals on 29 December to exercise utmost caution and restrict movement. It advised them to limit non-essential travel, avoid crowded places and keep travel documents current. The advisory follows US President Donald Trump's announcement on 28 December of a strike on what he described as Cuba's missile and drone programme; Cuban President Miguel Diaz-Canel said one person was injured and denied Cuba was building offensive weapons. The report does not say how many Indians are in Cuba.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/india-advises-citizens-in-cuba-to-exercise-caution-following-us-strikes-2-4271066",
+    category: "world",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "india-cuba-advisory"
+  },
   {
     headline: "Pb HC orders CBI to probe 'irregularities'",
     blurb: "The Hans India (PTI) reports that Justice Sandeep Moudgil of the Punjab and Haryana High Court has directed the CBI to hold a preliminary inquiry into alleged irregularities in the Punjab Civil Services (Executive) recruitment for the 2025 cycle, run by the Punjab Public Service Commission. The court had stayed the process on 19 November, after the Mains results of 4 November. The report says the bench called the CBI the most reliable agency for the task and wants its findings in a sealed envelope by the next hearing on 31 December. The article gives no specifics of the allegations and carries no response from the PPSC or the state government.",
@@ -1456,55 +1506,4 @@ const STORIES = [
     date: "2026-12-21",
     topic: "karnataka-special-session"
   },
-  {
-    headline: "ED Conducts Searches at AAP Leader Deepak Bali's Residence in Jalandhar; He Says 'Everything is All Right'",
-    blurb: "Republic World, carrying an ANI report, covers the same ED searches from Jalandhar. Bali, AAP's Punjab general secretary, is quoted saying he is fine and that he stands for his party. The report relays unnamed officials' allegations, none of them tested in court: that Bali routed Punjab information department funds and cash was returned to the Chief Minister, that Kohli recommended around 25 transfers, and that events run by Bains were overbilled. AAP says the Centre is using the agency to pressure its members before the 2027 Punjab election. The report does not give a response from Chief Minister Bhagwant Mann, and its own dating of the searches is inconsistent (Friday or Saturday).",
-    source: "Republic World",
-    url: "https://www.republicworld.com/india/ed-conducts-searches-at-aap-leader-deepak-bali-s-residence-in-jalandhar-he-says-everything-is-all-right-2026-12-20-143737",
-    category: "states",
-    lean: "right",
-    date: "2026-12-20",
-    topic: "ed-punjab-aap"
-  },
-  {
-    headline: "Punjab Polls 2027: Can Five Guarantees Put Congress Back In Power?",
-    blurb: "Outlook treats the guarantees as Congress's bid to compete with AAP on welfare. It notes Congress won 7 of 13 Lok Sabha seats in 2024 but only 18 seats in the 2022 Assembly polls against AAP's 92, and that a BJP-Akali Dal reunion would make the contest wider than two parties. It says AAP's own women's payment and 300-unit power offer are lower than what Congress now proposes, and reports Kharge accusing AAP of not delivering a promised Dalit deputy chief minister. No AAP response is quoted.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/elections/punjab-polls-2027-can-five-guarantees-put-congress-back-in-power",
-    category: "states",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "punjab-congress-guarantees"
-  },
-  {
-    headline: "Pakistan and India summon diplomats over border incident",
-    blurb: "Al Jazeera sets out both governments' positions. India says the border keeps seeing infiltration attempts from the Pakistani side and wants smuggling networks investigated. Pakistan says it summoned India's deputy high commissioner to protest what it called unprovoked BSF firing near Kasur on 17 December, and says the dead man, a local farmer, had not crossed the border and was unarmed. The two accounts of what happened differ, and the report does not settle which is right.",
-    source: "Al Jazeera",
-    url: "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
-    category: "world",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "ferozepur-intruder-pakistan"
-  },
-  {
-    headline: "India summons Pakistan diplomat over cross-border infiltration attempts",
-    blurb: "News On AIR carries the government line: the MEA delivered a strong demarche, saying repeated infiltration attempts come from the Pakistani side, and asked Pakistan to investigate infiltration and smuggling networks, including possible involvement of its border forces. The bulletin describes the 17 December intruder as allegedly armed and carrying narcotics, with the body still in BSF custody. It does not include Pakistan's account.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/mea-summons-senior-pakistani-diplomat-over-repeated-cross-border-infiltration-attempts-along-international-border/",
-    category: "defence",
-    lean: "state-run",
-    date: "2026-12-20",
-    topic: "ferozepur-intruder-pakistan"
-  },
-  {
-    headline: "Karnataka CM D K Shivakumar calls Sonia Gandhi 'Raj Mata' of country, alleges BJP conspiracy over FIR",
-    blurb: "Deccan Herald reports that on 20 December Karnataka Chief Minister D K Shivakumar called the FIR against Sonia Gandhi a \"big conspiracy\" by the BJP and said Congress would stand behind her. The FIR was registered in Delhi after a court directed police to act on a complaint alleging her name was on electoral rolls in 1980 and 1983, before she became an Indian citizen on 30 April 1983. The court also criticised Delhi Police for not registering a case earlier. The allegation is part of a complaint, not a finding. The report carries no BJP response.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/karnataka/karnataka-cm-d-k-shivakumar-calls-sonia-gandhi-raj-mata-alleges-bjp-conspiracy-over-fir-4261235",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-20",
-    topic: "sonia-voter-roll"
-  },
-
 ];
