@@ -6,6 +6,46 @@
 const STORIES = [
 
   {
+    headline: "Telangana Assembly adopts anti-delimitation resolution amid Opposition protests",
+    blurb: "Telangana Today reports that the Assembly adopted a resolution opposing the 132nd Constitutional Amendment, moved by Chief Minister A Revanth Reddy. It says he argued that a 50 per cent rise in Lok Sabha seats would favour larger northern states over the south, citing Uttar Pradesh and Kerala as examples. Speaker Gaddam Prasad Kumar declared it adopted by voice vote. The report does not say what legal effect the resolution has and notes only that the law had already been signed and notified. The Hans India, in a separate report, says the resolution has no bearing on the law, which President Murmu has already assented to.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/telangana-assembly-adopts-anti-delimitation-resolution-amid-opposition-protests",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "telangana-delimitation-resolution"
+  },
+  {
+    headline: "Ending an era of 'Appeasement'? Suvendu Adhikari unveils 90-day UCC push and cultural revival blueprint in Kolkata",
+    blurb: "Organiser's webdesk report covers Chief Minister Suvendu Adhikari's speech at the Gita recital at Kolkata's Brigade Parade Ground, which it says RSS chief Mohan Bhagwat attended. It reports him saying a Uniform Civil Code would come within three months, and comparing that to the end of Articles 370 and 35A in Jammu and Kashmir. It also reports him saying Vande Mataram would be made mandatory in schools, proposing Gita Bhavans, and setting a target of four crore participants for Ram Navami. The report quotes only Adhikari and carries no response from the opposition.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/30/435439/bharat/west-bengal/ending-an-era-of-appeasement-suvendu-adhikari-unveils-90-day-ucc-push-and-cultural-revival-blueprint-in-kolkata/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-30",
+    topic: "bengal-ucc-vande-mataram"
+  },
+  {
+    headline: "VHP Delegation Meets Karnataka Governor, Seeks Reconsideration of Five Government Decisions; Warns of Democratic Protest",
+    blurb: "Dainik Jagran English reports that a Vishva Hindu Parishad delegation led by international president Alok Kumar gave Governor Sudha Yadav a memorandum objecting to five decisions of the Congress government: the cow protection Bill, the repeal of the anti-conversion law, the public property Bill, the rule limiting Vande Mataram at official events to two stanzas, and a training tender open only to minority candidates. The VHP asked her to withhold assent to certain Bills until its objections are answered. The report carries no response from the state government.",
+    source: "Dainik Jagran English",
+    url: "https://english.dainikjagranmpcg.com/vhp-meets-karnataka-governor-over-five-government-decisions/article-55424",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "karnataka-conversion-cattle-bills"
+  },
+  {
+    headline: "Kharge Hindu Dharma Remarks Spark Political Row With BJP",
+    blurb: "India News Network reports that Congress president Mallikarjun Kharge, speaking in the Rajya Sabha debate on tribal welfare after Union minister Kiren Rijiju challenged him on Sanatan Dharma, said he still considers himself a Hindu but pointed to the treatment of women and of people deemed untouchable. BJP spokespersons CR Kesavan and Pradeep Bhandari criticised the remarks, and Kesavan alleged Congress objects to the full Vande Mataram because of its references to goddesses; these are their claims. The report says Congress had not yet issued a formal response.",
+    source: "India News Network",
+    url: "https://www.indianewsnetwork.com/en/kharge-hindu-dharma-remarks-spark-political-row-bjp-20261230",
+    category: "national",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "kharge-hindu-dharma-remarks"
+  },
+  {
     headline: "'Not appropriate': Om Birla pulls up Rahul Gandhi for making unsubstantiated allegations in Lok Sabha",
     blurb: "Deccan Herald reports that Lok Sabha Speaker Om Birla made a statement in the House saying Rahul Gandhi had made allegations against fellow MPs without prior notice, which he said breaks the House rules. Birla said Article 105 protects free speech in Parliament but only within the House's rules, and that repeatedly making unsubstantiated accusations is not appropriate. The report says the remarks followed Gandhi's allegations during the tribal-rights debate a day earlier, including his claim about tribal land and the Adani group. Parliamentary Affairs Minister Kiren Rijiju said NDA members would abide by the Speaker's decisions, while Congress members protested and walked out, led by Gaurav Gogoi.",
     source: "Deccan Herald",
@@ -26,6 +66,26 @@ const STORIES = [
     topic: "up-cm-kamal"
   },
   {
+    headline: "If you want to stay in West Bengal, you will have to say Vande Mataram: CM Suvendu",
+    blurb: "Deccan Herald carries a PTI report on Chief Minister Suvendu Adhikari's remarks at the Gita recital organised by the Sanatan Sanskriti Parishad. He said singing Vande Mataram is mandatory in every school including madrasas, and that some madrasas had played a recording instead. He also said a Uniform Civil Code would be introduced within three months and that Sharia law would not be allowed to operate in the state. The report separately notes that the government earlier made Vande Mataram compulsory in morning assemblies at madrasas. His claims about OBC entries and Sharia are his own and the report does not verify them. It carries no opposition reaction.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/if-you-want-to-stay-in-west-bengal-you-will-have-to-say-vande-mataram-cm-suvendu-4271445",
+    category: "states",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "bengal-ucc-vande-mataram"
+  },
+  {
+    headline: "Bengal mine blast: Rescue operations enter 15th day, 20 still feared trapped",
+    blurb: "Deccan Herald, carrying a PTI report, says rescue work at the Chinakuri colliery near Asansol entered its 15th day on 28 December after the 13 December explosion. It reports 42 deaths confirmed and 36 bodies recovered, with about 20 workers still feared trapped according to officials. Teams from ECL, Coal India, the Army and the NDRF are installing pumps to drain water. Coal Minister G Kishan Reddy reviewed the situation, ECL has started handing Rs 25 lakh cheques to kin of identified victims, and the report says families have confronted security staff over delays. No arrests are mentioned in this report.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-rescue-operations-enter-15th-day-20-still-feared-trapped-4269544",
+    category: "states",
+    lean: "center",
+    date: "2026-12-28",
+    topic: "chinakuri-mine-blast"
+  },
+  {
     headline: "The value of women's votes in Uttar Pradesh",
     blurb: "National Herald's ground report, by Nandlal Sharma, speaks to women in Ghaziabad, Lucknow, Varanasi and Bahraich about the CM Kamal Yojana, a cash scheme for women aged 18 to 60 that requires being on the electoral roll. The report frames the scheme as pre-election vote-buying and questions whether Rs 10,000 is enough against inflation. It quotes Congress's Supriya Shrinate as saying the second instalment depends on taking a bank loan, and notes the Samajwadi Party's promise of Rs 40,000 a year for women. It also reports that banking correspondent Sakhis are protesting in Lucknow over a support fund they describe as a loan. The state government's side is not covered.",
     source: "National Herald",
@@ -34,6 +94,56 @@ const STORIES = [
     lean: "left",
     date: "2026-12-27",
     topic: "up-cm-kamal"
+  },
+  {
+    headline: "Karnataka anti-conversion law: VHP urges Governor to withhold assent to repeal Bill",
+    blurb: "Deccan Herald reports that the VHP's Karnataka unit asked Governor Sudha Yadav to withhold assent to the Freedom of Religion (Repeal) Bill, 2026, which has passed the legislature, and to reserve it for the President. The VHP argues the 2022 law targets force, fraud and inducement and that the Constitution's Article 25 right is not absolute. The report says the Congress government holds the 2022 Act had a chilling effect on religious expression and charitable work. It does not say whether the Governor has acted on the Bill.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/karnataka/vhp-urges-governor-to-reserve-anti-conversion-repeal-bill-for-president-4265801",
+    category: "states",
+    lean: "center",
+    date: "2026-12-24",
+    topic: "karnataka-conversion-cattle-bills"
+  },
+  {
+    headline: "UP: SP-Cong seat-sharing talks near finish line as Priyanka meets Akhilesh",
+    blurb: "National Herald reports that Priyanka Gandhi Vadra met Samajwadi Party chief Akhilesh Yadav in Delhi on 23 December after a second round of talks the day before, and says a deal for the 2027 Uttar Pradesh polls looks close but numbers are not settled. Citing sources, it says Congress could end up with 60 to 70 seats, that Akhilesh first wanted to keep it near 26, and that Congress wants more Muslim-majority seats. These figures are unconfirmed. The paper also gives 2022 and 2024 results as background.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/samajwadi-party-congress-uttar-pradesh-assembly-elections-priyanka-gandhi-akhilesh-yadav",
+    category: "national",
+    lean: "left",
+    date: "2026-12-23",
+    topic: "up-sp-congress-seat-sharing"
+  },
+  {
+    headline: "UP Assembly Elections 2027 | Is Ram Gopal Yadav upset as Rajiv Rai takes charge of SP-Congress talks?",
+    blurb: "Deccan Herald reports on 23 December that SP leader Rajeev Rai said no concrete decision on seats had been reached, that talks were continuing, and that any decision would come before the NDA announces its own arrangements. Ram Gopal Yadav did not answer directly when asked when the alliance would be finalised. The headline asks whether he is upset, but the report does not quote him saying so. The paper says both sides described the talks as positive and that no agreement had been reached.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/up-assembly-elections-2027-is-ram-gopal-yadav-upset-as-rajiv-rai-takes-charge-of-sp-congress-talks-4265309",
+    category: "national",
+    lean: "center",
+    date: "2026-12-23",
+    topic: "up-sp-congress-seat-sharing"
+  },
+  {
+    headline: "Chinakuri mine blast: 34 bodies recovered, three more accused surrender",
+    blurb: "National Herald reports that 34 of 42 bodies had been recovered from the Chinakuri coal mine in Paschim Bardhaman by 19 December, with eight still underground. It says three more accused, including a person described as a company director linked to the mine, surrendered before an Asansol court, taking the number arrested to six, and that one of four sought earlier remains at large. Relatives protested after operations were halted for over 12 hours by a ventilation fault. The report also says the Centre ordered a nationwide mine safety audit. The charges are not detailed in the report.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/chinakuri-mine-blast-34-bodies-recovered-three-more-accused-surrender",
+    category: "states",
+    lean: "left",
+    date: "2026-12-19",
+    topic: "chinakuri-mine-blast"
+  },
+  {
+    headline: "How Suvendu govt came to the rescue of the families of victims affected by the West Bengal mine disaster",
+    blurb: "OpIndia reports on the compensation announced for families of the Chinakuri victims: Rs 97 lakh per deceased worker, which it breaks down, citing a journalist's post, as Rs 77 lakh from Coal India, Rs 8 lakh from the state disaster management department and Rs 12 lakh from the Chief Minister's Relief Fund. It also lists a job for one adult family member, children's education support and medical help, and says the state sought Army help after Chief Minister Suvendu Adhikari briefed Home Minister Amit Shah. Citing PTI, it says three people had been arrested by then.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/west-bengal-mine-disaster-suvendu-government-plan-of-action-details/",
+    category: "states",
+    lean: "right",
+    date: "2026-12-19",
+    topic: "chinakuri-mine-blast"
   },
   {
     headline: "Yogi Government Launches CM KAMAL Yojana, To Provide Rs 20,000 Financial Assistance And Interest-Free Loans To Three Crore Women",
@@ -75,7 +185,6 @@ const STORIES = [
     date: "2026-12-27",
     topic: "punjab-pcs-cbi-inquiry"
   },
-
   {
     headline: "Congress coordination panels: Party forms committees in Karnataka, Kerala, Telangana & Himachal",
     blurb: "Deccan Herald reports that Congress set up coordination committees in Karnataka, Kerala, Telangana and Himachal Pradesh on 29 December, each headed by the party's in-charge for the state and including the Chief Minister, state party president and senior leaders. The panels must meet at least monthly and report to party president Mallikarjun Kharge, and Kharge and Rahul Gandhi will meet each panel quarterly. Their remit includes discussing government policy, suggesting names for appointments to boards and corporations, and tracking manifesto delivery. The paper links the move to complaints in party-ruled states that Chief Ministers act without consulting the organisation. The report carries no direct quotes from leaders.",
@@ -1395,115 +1504,5 @@ const STORIES = [
     lean: "state-run",
     date: "2026-12-22",
     topic: "up-cm-kamal"
-  },
-  {
-    headline: "FM Nirmala Sitharaman introduces first batch of Supplementary Demands for Grants for 2026-27 in LS",
-    blurb: "News On AIR, the All India Radio news service, reports that the Finance Minister introduced the first batch of supplementary demands on 21 December, seeking Parliament's approval for additional spending of 1.57 lakh crore rupees. It says more than 1.10 lakh crore rupees of this would be net cash outgo, with the remaining 47,274 crore rupees met through savings within ministries or enhanced receipts and recoveries. About 21,770 crore rupees is sought for fertiliser subsidies and other items. The report carries no Opposition reaction.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/fm-nirmala-sitharaman-introduces-first-batch-of-supplementary-demands-for-grants-for-2026-27-in-ls/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-21",
-    topic: "supplementary-grants"
-  },
-  {
-    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
-    blurb: "Deccan Herald reports that, according to sources, the Lok Sabha Business Advisory Committee agreed the Bill should go to the Standing Committee on Finance. The government has not officially confirmed this, and the Bill had not yet been introduced when the report was filed. The paper says bank unions and the Opposition have criticised the proposal. The same report records Parliamentary Affairs Minister Kiren Rijiju declining the Opposition's request for a holiday on 24 December.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "banking-reforms-bill"
-  },
-  {
-    headline: "Bill on raising FDI in PSU banks to go to Parliamentary panel; no holiday for Parliament on Dec 24",
-    blurb: "Deccan Herald, in a report dated 21 December, says Congress, Trinamool Congress, Samajwadi Party and DMK asked at the Lok Sabha Business Advisory Committee for a holiday on 24 December, the eve of Christmas, and the government did not agree. Parliamentary Affairs Minister Kiren Rijiju reportedly said it would set a bad precedent, and claimed there was precedent for sittings that day. Congress Chief Whip Kodikkunnil Suresh disputed this, saying no such sitting was held on Christmas Eve in his 35 years as an MP, and called the government \"anti-minority\". The same report says the Banking Governance Reforms Bill, which would allow up to 49 per cent foreign investment in public sector banks, is likely to go to the Standing Committee on Finance, though government managers had not confirmed this.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/opposition-fails-to-get-assurance-on-referring-bank-fdi-bill-to-standing-committee-declaring-dec-24-holiday-4262402",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "parliament-christmas-eve"
-  },
-  {
-    headline: "Centre Lines Up Eight Bills For Winter Session, Turns Down Opposition's Christmas Eve Holiday Plea",
-    blurb: "Swarajya's news brief, dated 21 December, says Opposition leaders from Congress, SP, DMK and TMC asked at a Lok Sabha Business Advisory Committee meeting on Monday for 24 December off, saying MPs and secretariat staff would attend Christmas prayers. It says the government reportedly rejected the request, citing The Indian Express and sources, with Kiren Rijiju not agreeing. The brief frames the story around the seven-day Winter Session (21 to 30 December) and names six of the eight Bills lined up, including the Delhi laws Bill, the anti-doping Bill, the banking governance Bill and three GST amendment Bills. It carries no Opposition quote.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/news-brief/centre-lines-up-eight-bills-for-seven-day-winter-session-turns-down-oppositions-christmas-eve-holiday-plea",
-    category: "national",
-    lean: "right",
-    date: "2026-12-21",
-    topic: "parliament-christmas-eve"
-  },
-  {
-    headline: "If clarifications allowed, both would've been badly exposed: Congress on Jaishankar, Goyal statements",
-    blurb: "Deccan Herald reports that on 21 December Congress communications general secretary Jairam Ramesh said no questions or clarifications were allowed on the statements by External Affairs Minister S Jaishankar in the Lok Sabha and Commerce Minister Piyush Goyal in the Rajya Sabha on the recent trade agreements, and claimed both ministers would have been \"badly exposed\" had they been allowed. Ramesh also said the government had blocked a discussion on tribal land, forest and water rights, which led to the adjournments. The report carries no response from the ministers.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/if-clarifications-allowed-both-wouldve-been-badly-exposed-congress-on-jaishankar-goyal-statements-4262465",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "trade-deals-parliament"
-  },
-  {
-    headline: "India's trade agreements with US, EU and Canada are historic hat-trick in country's economic diplomacy",
-    blurb: "Newsonair reports that Commerce Minister Piyush Goyal made a suo motu statement in the Rajya Sabha on 21 December on India's recent trade agreements. It lists the sequence as the India-Canada CEPA negotiations concluded on 12 December, the India-US interim trade agreement negotiations substantially concluded on 14 December, and the India-EU Free Trade Agreement signed in Brussels on 16 December. Goyal said India has concluded ten trade agreements covering 39 countries in six years, linked to economies worth over $60 trillion. The report carries the government's account only and no opposition response.",
-    source: "Newsonair",
-    url: "https://newsonair.gov.in/indias-trade-agreements-with-us-eu-and-canada-are-historic-hat-trick-in-countrys-economic-diplomacy-says-commerce-minister-piyush-goyal-in-rs/",
-    category: "economy",
-    lean: "state-run",
-    date: "2026-12-21",
-    topic: "trade-deals-parliament"
-  },
-  {
-    headline: "FM Nirmala Sitharaman Introduces Three GST Amendment Bills in Lok Sabha",
-    blurb: "Deccan Chronicle reports that Finance Minister Nirmala Sitharaman introduced the Central, Integrated and Union Territory GST (Amendment) Bills, 2026, which give effect to decisions of the GST Council's 57th meeting on 8 October. They would omit Section 69 of the CGST Act, removing the power of arrest, and raise the prosecution threshold from Rs 1 crore to Rs 5 crore. They also set a Rs 10,000 minimum for GST notices, waive late fees for small taxpayers filing within the month of the due date, and limit inspections of vehicles in transit to officers of the origin and destination states. The report quotes two tax professionals, from Grant Thornton Bharat and EY India, welcoming the changes, and carries no reaction from opposition parties. Other reports differ on whether the bills were introduced on 21 or 22 December.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/fm-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha-2016122",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "gst-amendment-bills"
-  },
-  {
-    headline: "'Courts running Tamil Nadu': DMK chief M K Stalin launches broadside against TVK govt",
-    blurb: "Deccan Herald reports that at a Christmas event in Chennai on 20 December, DMK president M K Stalin attacked Chief Minister C Joseph Vijay's seven-month-old TVK government, saying it came to power on a false image of change and that the courts are now effectively running it. He alleged that rules were bent to secure a no-objection certificate and CMDA approval for Vijay's Porur land; the report says TVK ministers deny any violation and that the DMK has asked the vigilance directorate to probe the NOC. Stalin also cited Madras High Court bail for a TVK MLA, falling GST revenue and the timing of Mettur dam water release; the report carries no government reply to those points.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/tamil-nadu/courts-running-tamil-nadu-dmk-chief-m-k-stalin-launches-broadside-against-tvk-govt-4261877",
-    category: "states",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "stalin-tvk-attack"
-  },
-  {
-    headline: "UDF approves Excise Policy: 'Dry Day' will stay, 'diet liquor' will not be sold in bakeries and there'll be no more 3-star bars",
-    blurb: "Onmanorama reports that Kerala's UDF coalition approved a revised excise policy after dropping earlier ideas of scrapping the monthly dry day and selling low-alcohol drinks through bakeries and malls. Per the report there will be no new BEVCO outlets (289 now), three-star bar licences are capped with future bar licences limited to four- and five-star hotels, and new beer and wine parlours are allowed in areas notified by the Tourism Department. Renewal of the remaining three-star bar licences was left to the Cabinet, which meets online on 22 December. The report notes tourism-sector objection to a Rs 50,000 dry-day exemption fee and carries no reaction from parties outside the UDF.",
-    source: "Onmanorama",
-    url: "https://www.onmanorama.com/news/kerala/2026/12/21/udf-approves-revised-excise-policy.html",
-    category: "states",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "kerala-excise-policy"
-  },
-  {
-    headline: "Winter Session Off to Stormy Start as Opposition Demands Discussion on Chhattisgarh Tribal Rights, SIR",
-    blurb: "The Wire reports that on day one Rahul Gandhi, as Leader of the Opposition, gave notice of an adjournment motion on what it describes as the erosion of Adivasi rights over land, forests and self-governance, and that Opposition MPs raised slogans in the Lok Sabha. In the Rajya Sabha, the report says Mallikarjun Kharge was not allowed to raise the issue under Rule 267 and the Opposition walked out; Leader of the House J P Nadda is quoted as saying the Leader of Opposition would not be allowed to speak unless the Opposition listened, and Kharge accused Chairman C P Radhakrishnan of blocking a discussion. New in this report: Finance Minister Nirmala Sitharaman introduced three GST amendment Bills in the Lok Sabha, and the Business Advisory Committee had not yet set time for debates on SIR or the Asansol mine blast, per the report.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/politics/winter-session-off-to-stormy-start-as-opposition-demands-discussion-on-chhattisgarh-tribal-rights-sir",
-    category: "national",
-    lean: "left",
-    date: "2026-12-21",
-    topic: "parliament-winter-session"
-  },
-  {
-    headline: "K'taka Assembly’s Special Session today: Cong to oppose delimitation, BJP-JD(S) flag all-male cabinet",
-    blurb: "The Hawk, carrying an IANS report, says the Karnataka Legislature's two-day special sitting on 21 and 22 December lists the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, both already passed by Parliament. The Congress government plans to move a resolution opposing delimitation while saying it backs women's reservation in principle. The report says BJP leaders argue a state legislature cannot overturn a central law after presidential assent. New in this report: BJP and JD(S) plan to attack the government because no woman sits in the state Cabinet, and Leader of the Opposition R Ashoka says the Congress cannot champion women's empowerment without women in its own Cabinet.",
-    source: "The Hawk",
-    url: "https://www.thehawk.in/news/states-and-uts/karnataka/ktaka-assemblys-special-session-today-cong-to-oppose-delimitation-bjp-jds-flag-all-male-cabinet",
-    category: "states",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "karnataka-special-session"
   },
 ];
