@@ -6,6 +6,36 @@
 const STORIES = [
 
   {
+    headline: "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities",
+    blurb: "Deccan Herald reports that the Tamil Nadu government has appealed to the Supreme Court against the 22 December Madurai Bench ruling that struck down 10 entries covering Christian communities and converts in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016. The High Court, per the report, found the state had not produced quantifiable data on backwardness and inadequate representation; appointments already made are protected. The state calls the verdict legally unsustainable and has sought a stay. It argues that some of the communities are on the Central OBC list; the report says the High Court rejected that argument.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/tamil-nadu-moves-supreme-court-against-madras-hc-verdict-scrapping-quota-for-christian-communities-4272553",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "tn-christian-quota-hc"
+  },
+  {
+    headline: "Tamil Nadu: Despite judicial rulings on conversion and reservation, DMK and TVK seek Supreme Court intervention",
+    blurb: "Organiser reports that DMK president M K Stalin said his party would appeal to the Supreme Court against the High Court ruling and accused the TVK government of costing Christians their reservation benefits through 'incompetence'. It says Information and Publicity Minister Rajmohan told reporters the TVK government would file a Special Leave Petition, and that CPI leader Veerapandian, on 24 December, urged the state to appeal. The report is Organiser's own framing of the political race to challenge the ruling; those statements are the parties' claims.",
+    source: "Organiser",
+    url: "https://organiser.org/2026/12/26/434675/bharat/tamil-nadu-despite-judicial-rulings-on-conversion-and-reservation-dmk-and-tvk-seek-supreme-court-intervention/",
+    category: "courts",
+    lean: "right",
+    date: "2026-12-26",
+    topic: "tn-christian-quota-hc"
+  },
+  {
+    headline: "Bihar to fill women's quota vacancies with men",
+    blurb: "The Tribune reports that the Bihar cabinet, chaired by Chief Minister Samrat Choudhary in Hajipur on 30 December, approved a General Administration Department proposal to fill posts under the 35 per cent women's reservation with male candidates of the same category when eligible women are unavailable, in the same recruitment year. RJD's Tejashwi Yadav alleged the NDA is conspiring to undermine women's reservation and asked why the posts go to men after 21 years of NDA rule; CPI(M) MLA Ajay Kumar linked it to the delimitation law's women's quota. The report says no ruling-party leader was available for comment.",
+    source: "The Tribune",
+    url: "https://www.tribuneindia.com/news/india/bihar-to-fill-womens-quota-vacancies-with-men/",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "bihar-women-quota-vacancies"
+  },
+  {
     headline: "Telangana Assembly adopts anti-delimitation resolution amid Opposition protests",
     blurb: "Telangana Today reports that the Assembly adopted a resolution opposing the 132nd Constitutional Amendment, moved by Chief Minister A Revanth Reddy. It says he argued that a 50 per cent rise in Lok Sabha seats would favour larger northern states over the south, citing Uttar Pradesh and Kerala as examples. Speaker Gaddam Prasad Kumar declared it adopted by voice vote. The report does not say what legal effect the resolution has and notes only that the law had already been signed and notified. The Hans India, in a separate report, says the resolution has no bearing on the law, which President Murmu has already assented to.",
     source: "Telangana Today",
@@ -1126,16 +1156,6 @@ const STORIES = [
     topic: "lakshadweep-cargo"
   },
   {
-    headline: "'Don't act like my mother-in-law': Delhi CM slams AAP over comments on her attire",
-    blurb: "Deccan Herald, carrying a PTI report, says Delhi Chief Minister Rekha Gupta spoke in the Assembly on 23 December during a discussion on two CAG reports, one on disaster management. She accused the previous AAP government of neglecting disaster management, fire services and civic infrastructure, and rejected criticism of her clothes at a building-collapse site. Gupta also said an 18-company State Disaster Response Force had been approved and that Delhi has 66 fire stations against a need for 120; these figures are her statements and are not independently verified in the report. The article carries no response from AAP.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/dl-cm-cag-aap-4265346",
-    category: "states",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "delhi-winter-session"
-  },
-  {
     headline: "Punjab and Haryana High Court stays Mawan Dheeyan Satkar Yojana, 'Video Banao, Inaam Pao' scheme",
     blurb: "Zee News reports that the Punjab and Haryana High Court on 24 December issued an interim stay on the Punjab government's Mawan Dheeyan Satkar Yojana (cash support for women) and an associated video-prize contest, on a petition by the Sanjha Mulazam Manch employees' association. Justice Sandeep Moudgil is reported to have questioned spending of about Rs 12,000 crore a year on welfare schemes while employees' and pensioners' dues are pending; the state's counsel argued that the Supreme Court is already hearing the same issue. The written order was still awaited, and the report notes the next instalment was due on 1 January. The ruling AAP said it would decide its next step after reading the order and accused the BJP, Congress and Akali Dal of opposing the scheme.",
     source: "Zee News",
@@ -1466,16 +1486,6 @@ const STORIES = [
     topic: "lakshadweep-cargo"
   },
   {
-    headline: "Karnataka assembly adopts resolution rejecting recent constitutional amendment",
-    blurb: "Deccan Herald reports that the Karnataka Assembly adopted a resolution on 22 December rejecting the constitutional amendments passed through the Constitution (132nd Amendment) Bill, 2026, amid din, and then adjourned sine die. Chief Minister D K Shivakumar moved it; the text backs women's reservation under the 106th Amendment but says delimitation should not be linked to it. Leader of Opposition R Ashoka (BJP) argued a state cannot reject a central law already in force, and BJP MLAs tore the resolution. The paper says the Legislative Council adopted it too; the report does not describe any legal effect and gives no vote count.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/karnataka-assembly-adopts-resolution-rejecting-recent-constitutional-amendment-4263541",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "karnataka-special-session"
-  },
-  {
     headline: "Delhi Assembly suspends Atishi, five other AAP MLAs for remainder of Winter Session",
     blurb: "ThePrint reports that the Delhi Assembly suspended Leader of Opposition Atishi and five other AAP MLAs (Punardeep Singh Sahni, Kuldeep Kumar, Zubair Ahmad, Somdatt and Sanjeev Jha) for the rest of the Winter Session. Per the report, the action came under Rule 277 on a resolution moved by Parliamentary Affairs Minister Parvesh Sahib Singh and passed by voice vote. Speaker Vijender Gupta said the members had disrupted proceedings, and that Atishi must apologise or explain her alleged remarks on respect for the Sikh Gurus in the next session. The report carries no AAP response, and the text and date line differ on whether the sitting was Monday or Tuesday.",
     source: "ThePrint",
@@ -1484,16 +1494,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-22",
     topic: "delhi-winter-session"
-  },
-  {
-    headline: "153 militants of KCP factions surrender in Manipur, lay down 122 firearms",
-    blurb: "Business Standard, carrying a PTI report, says 153 cadres of three Kangleipak Communist Party factions surrendered at a homecoming ceremony in Imphal on 22 December: 95 from KCP (Nongdrenkhomba) with 79 firearms, 16 from KCP (Ibungo Ngangom) with 20, and 42 from KCP (Ningtamba) with 23. An unnamed police officer is quoted saying they returned to the mainstream. The report carries no statement from the state government and no reaction from other groups.",
-    source: "Business Standard",
-    url: "https://www.business-standard.com/india-news/153-militants-of-kcp-factions-surrender-in-manipur-lay-down-122-firearms-126122200258_1.html",
-    category: "defence",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "manipur-kcp-surrender"
   },
   {
     headline: "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
