@@ -134,41 +134,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,s
 .gl-tip[hidden]{display:none}
 .gl-tip b{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#b8300f;margin-bottom:4px}
 
-/* ---------- first-visit tour ---------- */
-body.tour-open{overflow:hidden}
-.tour-ov{position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.74);display:flex;align-items:center;justify-content:center;padding:18px;animation:tourIn .25s ease-out}
-.tour{position:relative;width:100%;max-width:520px;max-height:calc(100vh - 36px);overflow-y:auto;background:var(--paper-raised);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--red);padding:28px 28px 20px}
-.tour-x{position:absolute;top:8px;right:10px;background:none;border:0;color:var(--ink-dim);font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
-.tour-x:hover{color:var(--ink)}
-.tour-step{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:8px}
-.tour h2{font-family:var(--display);font-size:clamp(22px,5vw,28px);line-height:1.05;text-transform:uppercase;margin-bottom:14px;padding-right:26px}
-.tour p{font-size:15px;color:#cfccc4;margin-bottom:12px;line-height:1.55}
-.tour p b{color:var(--ink)}
-.tour .tour-note{font-size:13px;color:var(--ink-dim);border-left:3px solid var(--rule);padding-left:10px}
-.tour-leans{display:grid;gap:9px;margin:4px 0 14px}
-.tour-leans div{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:start;font-size:13.5px;color:#cfccc4;line-height:1.45}
-.tour-leans .lean-badge{cursor:default;text-align:center;font-size:10px;padding:3px 0}
-.tour-cta{display:inline-block;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--red)}
-.tour-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--rule)}
-.tour-dots{display:flex;gap:7px}
-.tour-dots i{width:8px;height:8px;border-radius:50%;background:var(--rule)}
-.tour-dots i.on{background:var(--red)}
-.tour-btns{display:flex;gap:8px;align-items:center}
-.tour-btns button{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:10px 16px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
-.tour-btns button[hidden]{display:none}
-.tour-btns .tour-skip{border-color:transparent;color:var(--ink-dim)}
-.tour-btns .tour-skip:hover{color:var(--ink)}
-.tour-btns .tour-back:hover{background:var(--ink);color:var(--paper)}
-.tour-btns .tour-next{background:var(--red);border-color:var(--red);color:#fff}
-.tour-btns .tour-next:hover{background:#ff5230;border-color:#ff5230}
-.tour button:focus-visible,.tour a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
-@keyframes tourIn{from{opacity:0}to{opacity:1}}
-@media(max-width:560px){
-  .tour-ov{align-items:flex-end;padding:0}
-  .tour{max-width:none;max-height:92vh;border-width:2px 0 0;box-shadow:none;border-top:3px solid var(--red);padding:24px 20px 18px}
-  .tour-leans div{grid-template-columns:84px 1fr}
-}
-@media(prefers-reduced-motion:reduce){.tour-ov{animation:none}}
 
 /* ======================================================================
    Clean look: no outlined boxes. Buttons, tags and filters sit on soft
@@ -194,13 +159,13 @@ html body .btn:hover{background:var(--hl-2);color:var(--ink)}
 html body .btn.solid{background:var(--red);color:#fff}
 html body .btn.solid:hover{background:#ff5a37;color:#fff}
 html body .cta{gap:10px;align-items:center}
-html body .abtn,html body .quick button,html body .suggestion,html body .tour-btns button,html body .lens-index a{background:var(--hl);border:0;border-radius:999px;padding:6px 13px;color:var(--ink-dim);text-decoration:none;box-shadow:none}
+html body .abtn,html body .quick button,html body .suggestion,html body .lens-index a{background:var(--hl);border:0;border-radius:999px;padding:6px 13px;color:var(--ink-dim);text-decoration:none;box-shadow:none}
 html body .abtn{margin:0 6px 6px 0}
 html body .quick button,html body .suggestion{margin:0 6px 8px 0;text-align:left}
-html body .abtn:hover,html body .quick button:hover,html body .suggestion:hover,html body .lens-index a:hover,html body .tour-btns button:hover{background:var(--hl-2);color:var(--ink)}
+html body .abtn:hover,html body .quick button:hover,html body .suggestion:hover,html body .lens-index a:hover{background:var(--hl-2);color:var(--ink)}
 html body .abtn.open{background:var(--hl-red);color:#ff8a6e}
-html body .tour-btns .tour-next,html body .chat-send{background:var(--red);color:#fff;border:0;border-radius:999px;padding:9px 18px}
-html body .chat-send:hover,html body .tour-btns .tour-next:hover{background:#ff5a37}
+html body .chat-send{background:var(--red);color:#fff;border:0;border-radius:999px;padding:9px 18px}
+html body .chat-send:hover{background:#ff5a37}
 
 /* filters (feed sidebar and phone chips) */
 html body .fopt{border:0;border-radius:10px;background:none}
@@ -231,8 +196,8 @@ html body .lane{border-right:0}
 html body .step::before{display:none}
 html body .badge.on{border-top-color:var(--yellow)}
 
-/* panels you talk to (AI chat, notes, tour) -> soft rounded panel */
-html body .chat-box,html body .chat-panel,html body .ai-box,html body .panel,html body .toc,html body .note,html body .warn,html body .tour{border:0;border-radius:16px;background:rgba(255,255,255,.045);box-shadow:none}
+/* panels you talk to (AI chat, notes) -> soft rounded panel */
+html body .chat-box,html body .chat-panel,html body .ai-box,html body .panel,html body .toc,html body .note,html body .warn{border:0;border-radius:16px;background:rgba(255,255,255,.045);box-shadow:none}
 html body .chat-box,html body .ai-box,html body .panel,html body .toc,html body .note,html body .warn{padding:20px 22px}
 html body .chat-panel.open{margin:6px 0 14px}
 html body .chat-panel>*:first-child{margin-top:16px}
@@ -261,7 +226,7 @@ html body .scrap:not(.today) .eyebrow{color:var(--ink-dim)}
    ====================================================================== */
 :root{--hand:'Crimson Text',Georgia,serif;--type:var(--mono)}
 html body .hand{font-style:italic;font-weight:600;font-size:20px;letter-spacing:0}
-html body .btn,html body .btn-sm,html body .abtn,html body .quick button,html body .suggestion,html body .chat-send,html body .tour-btns button,
+html body .btn,html body .btn-sm,html body .abtn,html body .quick button,html body .suggestion,html body .chat-send,
 html body .lens-index a,html body .read-link,html body .navlinks a,html body .tabbar a,html body .fopt,html body .aiBtn{font-family:var(--body);text-transform:none;letter-spacing:0}
 html body .btn{font-size:14.5px;font-weight:600}
 html body .btn-sm{font-size:13.5px}

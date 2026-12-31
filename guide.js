@@ -1,6 +1,5 @@
-/* THE POLITICAL RANT — reader guidance: jargon tooltips and the first-visit tour.
-   Loaded after site.js on every page. Nothing here is sent anywhere; the only thing
-   remembered is whether the tour has been seen (localStorage key pr_tour_v1). */
+/* THE POLITICAL RANT — reader guidance: jargon tooltips.
+   Loaded after site.js on every page. Nothing here is sent anywhere or remembered. */
 (() => {
   // ---------------------------------------------------------------
   // Glossary. Plain, neutral, short. "re" is a regex source for matching in text;
@@ -58,7 +57,7 @@
   // Tooltips: first mention of each term on a page becomes a dotted-underline button.
   // Text inside links, headings, buttons, the nav/footer, chat boxes and AI notes is left alone.
   // ---------------------------------------------------------------
-  const SKIP = 'a,button,input,textarea,select,script,style,noscript,h1,h2,h3,h4,h5,h6,summary,label,code,pre,svg,option,.gl,.ai-note,.chat-box,.topbar,footer,.ticker,.lean-wrap,.tour-ov,[data-nogloss],[contenteditable]';
+  const SKIP = 'a,button,input,textarea,select,script,style,noscript,h1,h2,h3,h4,h5,h6,summary,label,code,pre,svg,option,.gl,.ai-note,.chat-box,.topbar,footer,.ticker,.lean-wrap,[data-nogloss],[contenteditable]';
   const pageRoot = () => document.querySelector('.page') || document.body;
 
   function findMatches(text, used){
@@ -155,85 +154,10 @@
     mo.observe(root, {childList:true, subtree:true});
   }
 
-  // ---------------------------------------------------------------
-  // First-visit tour. Four short steps, skippable, shown once on the home page.
-  // ---------------------------------------------------------------
-  const SEEN = 'pr_tour_v1';
-  const seen = () => { try{ return localStorage.getItem(SEEN) === '1'; }catch(e){ return false; } };
-  const markSeen = () => { try{ localStorage.setItem(SEEN, '1'); }catch(e){} };
-
-  function steps(){
-    const onStart = /start\.html$/.test(location.pathname);
-    return [
-      {t:'One story, many tellings',
-       h:'<p>Different outlets report the same event in different ways. We don’t pick a winner. We show you the spread, with a link to every original, so you can judge the framing yourself.</p><p class="tour-note">No ads, no algorithms, no login.</p>'},
-      {t:'Every outlet has a lean tag',
-       h:'<p>Each story shows which way its outlet generally leans:</p><div class="tour-leans">' +
-         '<div><span class="lean-badge lean-left">LEFT</span> Tends to scrutinise the government and stress civil liberties and inequality.</div>' +
-         '<div><span class="lean-badge lean-center">CENTER</span> Mainstream, not firmly on either side.</div>' +
-         '<div><span class="lean-badge lean-right">RIGHT</span> Tends to favour the BJP and frame issues through cultural conservatism.</div>' +
-         '<div><span class="lean-badge lean-state-run">STATE-RUN</span> Government-funded, so shaped by whoever is in power.</div></div>' +
-         '<p class="tour-note">These tags are our editorial opinion about an outlet’s general tendency. They are not a fact-check of any one story.</p>'},
-      {t:'Compare, don’t just read',
-       h:'<p><b>Compare</b> puts one event side by side across outlets, and <b>Blindspots</b> on the same page shows stories one side covers and the other barely mentions. <b>Trackers</b> follows big stories state by state, and <b>My reading</b> shows where your own reading leans. Both are in the menu.</p><p class="tour-note">Your reading profile stays on your device.</p>'},
-      {t:'Stuck on a word?',
-       h:'<p>Words with a dotted underline explain themselves. Try it on <button type="button" class="gl" data-k="delimitation">delimitation</button>: hover, or tap on a phone.</p><p><b>Politics 101</b> teaches the basics from scratch, and the AI explainers can answer questions. The AI can be wrong, so check the original reporting.</p>' +
-         (onStart ? '' : '<p><a class="tour-cta" href="start.html">Open the Start here guide →</a></p>')}
-    ];
-  }
-
-  function startTour(){
-    if(document.querySelector('.tour-ov')) return;
-    const S = steps(), prev = document.activeElement; let i = 0;
-    const ov = document.createElement('div'); ov.className = 'tour-ov';
-    ov.innerHTML = '<div class="tour" role="dialog" aria-modal="true" aria-labelledby="tourT">' +
-      '<button type="button" class="tour-x" aria-label="Close the tour">×</button>' +
-      '<div class="tour-body"></div>' +
-      '<div class="tour-nav"><span class="tour-dots" aria-hidden="true"></span><span class="tour-btns"><button type="button" class="tour-skip">Skip</button><button type="button" class="tour-back">Back</button><button type="button" class="tour-next">Next</button></span></div></div>';
-    document.body.appendChild(ov); document.body.classList.add('tour-open');
-    const body = ov.querySelector('.tour-body'), dots = ov.querySelector('.tour-dots');
-    const back = ov.querySelector('.tour-back'), next = ov.querySelector('.tour-next'), skip = ov.querySelector('.tour-skip');
-    function render(){
-      const s = S[i];
-      body.innerHTML = '<p class="tour-step">Step ' + (i + 1) + ' of ' + S.length + '</p><h2 id="tourT">' + s.t + '</h2>' + s.h;
-      dots.innerHTML = S.map((_, j) => '<i' + (j === i ? ' class="on"' : '') + '></i>').join('');
-      back.hidden = i === 0; skip.hidden = i === S.length - 1;
-      next.textContent = i === S.length - 1 ? 'Done' : 'Next';
-      next.focus();
-    }
-    function close(){
-      markSeen(); hideTip();
-      document.removeEventListener('keydown', onKey, true);
-      ov.remove(); document.body.classList.remove('tour-open');
-      if(prev && prev.focus) try{ prev.focus(); }catch(e){}
-    }
-    function onKey(e){
-      if(e.key === 'Escape'){ if(tip && !tip.hidden){ hideTip(); } else close(); e.stopPropagation(); return; }
-      if(e.key !== 'Tab') return;
-      const f = [...ov.querySelectorAll('button,a[href]')].filter(x => !x.hidden && x.offsetParent !== null);
-      if(!f.length) return;
-      const first = f[0], last = f[f.length - 1];
-      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
-      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
-    }
-    next.onclick = () => { if(i < S.length - 1){ i++; render(); } else close(); };
-    back.onclick = () => { if(i > 0){ i--; render(); } };
-    skip.onclick = close; ov.querySelector('.tour-x').onclick = close;
-    ov.addEventListener('click', e => { if(e.target === ov) close(); });
-    ov.addEventListener('click', e => { if(e.target.closest('.tour-cta')) markSeen(); });
-    document.addEventListener('keydown', onKey, true);
-    render();
-  }
-
   function init(){
+    try{ localStorage.removeItem('pr_tour_v1'); }catch(e){} // left over from the old popup tour
     bindTips(); glossify(); watchPage();
-    document.addEventListener('click', e => {
-      if(e.target.closest && e.target.closest('[data-tour]')){ e.preventDefault(); startTour(); }
-    });
-    const home = /^\/(index\.html)?$/.test(location.pathname);
-    let returning = false; try{ returning = PR.getLog().length > 0; }catch(e){}
-    // The tour opens only when someone asks for it (links with data-tour), never on its own.
   }
 
-  PR.GLOSSARY = G; PR.glossify = glossify; PR.startTour = startTour; PR.guideInit = init;
+  PR.GLOSSARY = G; PR.glossify = glossify; PR.guideInit = init;
 })();

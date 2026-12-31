@@ -48,7 +48,7 @@ const PR = (() => {
     el.className = 'site';
     el.innerHTML = `<div class="wrap">
       <p class="f-about"><b>The Political Rant.</b> Every story links to its source. We show how each side reports it and leave the verdict to you. No ads, no algorithms.</p>
-      <nav class="f-links" aria-label="More"><a href="feed.html">Every story</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search</a><a href="start.html">Start here</a><a href="#" data-tour>Quick tour</a><a href="about.html">About</a><a href="methodology.html">How we label outlets</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact</a><a href="support.html">Support us</a><span id="installSlot"></span></nav>
+      <nav class="f-links" aria-label="More"><a href="feed.html">Every story</a><a href="lenses.html#blindspots">Blindspots</a><a href="search.html">Search</a><a href="start.html">Start here</a><a href="new-here.html">New here?</a><a href="about.html">About</a><a href="methodology.html">How we label outlets</a><a href="privacy.html">Privacy</a><a href="mailto:thepoliticalrant1@gmail.com">Contact</a><a href="support.html">Support us</a><span id="installSlot"></span></nav>
     </div>`;
     document.querySelector('.page').appendChild(el);
   }
