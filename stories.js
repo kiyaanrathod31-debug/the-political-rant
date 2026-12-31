@@ -6,6 +6,16 @@
 const STORIES = [
 
   {
+    headline: "Dec 30 Highlights: Akhilesh Pushes For Early SP-Congress Deal, Parliament Winter Session Ends Amid Opposition Criticism",
+    blurb: "Outlook's live blog for 30 December says both Houses were adjourned sine die, ending a session that began on 21 December. It reports that the Opposition walked out during the tribal-issues debate, with Congress MP Pawan Khera saying its questions went unanswered, and that Trinamool MPs left the Rajya Sabha after a Rule 267 notice was declined. Congress's Rashid Alvi and Gaurav Gogoi criticised the short session; Union Minister Arjun Ram Meghwal claimed productivity of 146 per cent in the Lok Sabha and 119 per cent in the Rajya Sabha, and Kiren Rijiju accused Congress of walking out. These are the speakers' own claims. The blog also reports Akhilesh Yadav saying efforts to finalise the SP-Congress alliance were on.",
+    source: "Outlook",
+    url: "https://www.outlookindia.com/national/breaking-news-india-live-updates-parliament-winter-session-tobacco-board-amendment-banking-reforms-bill-himachal-suv-accident-imd-weather-alert-today-dec-30",
+    category: "national",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "parliament-winter-session"
+  },
+  {
     headline: "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities",
     blurb: "Deccan Herald reports that the Tamil Nadu government has appealed to the Supreme Court against the 22 December Madurai Bench ruling that struck down 10 entries covering Christian communities and converts in Schedule I of the Tamil Nadu Government Servants (Conditions of Service) Act, 2016. The High Court, per the report, found the state had not produced quantifiable data on backwardness and inadequate representation; appointments already made are protected. The state calls the verdict legally unsustainable and has sought a stay. It argues that some of the communities are on the Central OBC list; the report says the High Court rejected that argument.",
     source: "Deccan Herald",
