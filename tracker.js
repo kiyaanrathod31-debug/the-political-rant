@@ -2,7 +2,7 @@
 // TRACKER DATA — edit by hand as things change
 // ============================================================
 const TRACKER = {
-  updated: "31 Dec 2026",
+  updated: "1 Jan 2027",
   needed: 14,
   states: {
     // status: ratified | scheduled | rejected | undecided | unknown
@@ -28,7 +28,7 @@ const TRACKER = {
         GA:[2,4],KA:[3,4],TG:[4,4],AP:[5,4],TR:[7,4],MZ:[8,4],KL:[3,5],TN:[4,5]},
   assent: "President Droupadi Murmu gave assent on 12 December and the Centre issued the gazette notification the same day, IANS reports. The Law Ministry notified the Delimitation Commission on 30 December, headed by retired Supreme Court judge Satish Chandra Sharma with CEC Gyanesh Kumar as a member, with a two-year tenure, LiveLaw reports. Delhi voted to ratify on 11 Dec and Puducherry on 16 Dec, but as Union Territories neither counts.",
   watch: [
-    {title:"Delimitation Commission constituted", date:"2026-12-30", note:"LiveLaw reports the Law Ministry notified a Commission under the Delimitation Act, 2026 with Justice Satish Chandra Sharma as chairperson; The Wire reports opposition parties criticised the composition, which are their claims."},
+    {title:"Delimitation Commission constituted", date:"2026-12-30", note:"LiveLaw reports the Law Ministry notified a Commission under the Delimitation Act, 2026 with Justice Satish Chandra Sharma as chairperson; The Hans India reports he formally took charge at Nirvachan Sadan on 31 December; The Wire reports opposition parties criticised the composition, which are their claims."},
         {title:"Telangana Assembly winter session", date:"2026-12-21", end:"2026-12-30", note:"The Assembly adopted a resolution rejecting the delimitation amendment on 30 December, Telangana Today and The Hans India report; neither describes any legal effect on the law."},
     {title:"Winter Session of Parliament", date:"2026-12-21", end:"2026-12-30", note:"Ran 21 to 30 December. The Hawk (PTI) reports the Lok Sabha was adjourned sine die on 30 December, with Speaker Om Birla citing over 141 per cent productivity and seven Bills passed."},
     {title:"Parliament debate on tribal issues", date:"2026-12-28", end:"2026-12-29", note:"Deccan Herald reported, citing government sources, that the Lok Sabha would discuss tribal unrest on 28 December and the Rajya Sabha on 29 December. The Lok Sabha debate took place on 28 December; IANS reports the Rajya Sabha was scheduled to take up a short-duration discussion on 29 December, with the BJP issuing a three-line whip to its members."},

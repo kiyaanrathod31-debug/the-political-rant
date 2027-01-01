@@ -1,9 +1,39 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 31 December 2026
+// Last updated: 1 January 2027
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "SC Sharma takes charge as Delimit panel chairman",
+    blurb: "The Hans India reports that retired Supreme Court judge Satish Chandra Sharma formally took charge as Delimitation Commission chairman at Nirvachan Sadan in New Delhi on Thursday, a day after his appointment, according to the Election Commission. The paper says the notification gives the Commission a two-year term to 30 December 2028 and reads that timeline as pointing to a map ready for the 2029 Lok Sabha polls; that reading is the paper's own inference. The earlier reports on this page carry the opposition's objections.",
+    source: "The Hans India",
+    url: "https://www.thehansindia.com/news/cities/new-delhi/sc-sharma-takes-charge-as-delimit-panel-chairman-1158092",
+    category: "national",
+    lean: "center",
+    date: "2027-01-01",
+    topic: "delimitation-commission"
+  },
+  {
+    headline: "Delimitation Commission chief part of major Supreme Court verdicts",
+    blurb: "A PTI report carried by Siasat looks back at rulings involving Justice Sharma: as Delhi High Court Chief Justice he led the bench that in February 2023 upheld the Agnipath recruitment scheme, and on the Supreme Court he was on benches in the Banke Bihari temple corridor order and in a matter where strictures against a Noida district magistrate were stayed. It also notes that reports say his son has been standing counsel for the Election Commission in the Madhya Pradesh High Court, and that a petitioner filed a curative petition over it. Those are reported claims, not findings.",
+    source: "Siasat",
+    url: "https://www.siasat.com/delimitation-commission-chief-part-of-major-supreme-court-verdicts-3611261/",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "delimitation-commission"
+  },
+  {
+    headline: "Centre Clears Appointments Of Justice Vibhu Bakhru As Jharkhand HC Chief Justice, Justice Ramachandra Rao As Karnataka HC Chief Justice",
+    blurb: "LiveLaw reports that the Centre notified the moves on 31 December after consulting the Chief Justice of India: Justice Vibhu Bakhru goes from Karnataka to Jharkhand, and Justice M.S. Ramachandra Rao from Tripura to Karnataka. The Supreme Court Collegium had recommended the transfers in November. The report adds that the Centre separately notified new Chief Justices for several other High Courts the same day, including Gujarat, Delhi, Telangana, Uttarakhand and Tripura.",
+    source: "LiveLaw",
+    url: "https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507",
+    category: "courts",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "hc-chief-justices-appointed"
+  },
   {
     headline: "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
     blurb: "LiveLaw reports that the Law Ministry notified the Delimitation Commission on 30 December under Section 3 of the Delimitation Act, 2026, with retired Supreme Court judge Satish Chandra Sharma as chairperson and Chief Election Commissioner Gyanesh Kumar as an ex-officio member, alongside the State Election Commissioners of the states concerned. Its tenure is two years from publication of the notification. The report also notes that Justice Sharma retired on 29 November and that his appointment follows earlier discussion of his son serving as standing counsel to the Election Commission.",
@@ -1474,24 +1504,4 @@ const STORIES = [
     date: "2026-12-22",
     topic: "sir-final-rolls"
   },
-  {
-    headline: "India engaging with world on its own terms: Jaishankar in Lok Sabha",
-    blurb: "The Tribune reports that External Affairs Minister S Jaishankar told the Lok Sabha on Monday that India engaged its partners during PM Modi's recent four-nation tour on its own terms and without diluting its autonomy, calling it the \"diplomacy of new Bharat\". The report quotes him as saying the visit to Canada was Modi's first bilateral trip there since 2015, and that a more fragmented global order requires India to broaden its partnerships. The report carries no opposition response; it notes only that Congress members protested during Commerce Minister Piyush Goyal's Rajya Sabha statement on the US, EU and Canada trade agreements.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/india/india-engaging-with-world-on-its-own-terms-jaishankar-in-lok-sabha/",
-    category: "world",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "trade-deals-parliament"
-  },
-  {
-    headline: "Rajya Sabha clears bill extending protection to unauthorised Delhi colonies till 2030",
-    blurb: "The Pioneer reports that the Rajya Sabha passed the Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 on 22 December. It says the protection, which now runs to 31 December 2026, also covers hawkers and structures such as schools, religious and cultural institutions and agricultural godowns, and that the original Act was valid until 2014 and has been extended repeatedly. Minister Manohar Lal Khattar is quoted saying residents of jhuggis will be rehabilitated within 3 to 5 km of where they live and that four years are needed to finish road network plans, regulations and development plans. Members of several parties urged a permanent solution rather than temporary relief.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/delhi/rajya-sabha-delhi-unauthorised-colonies-protection-2030",
-    category: "national",
-    lean: "right",
-    date: "2026-12-22",
-    topic: "delhi-colonies-protection-bill"
-  }
 ];
