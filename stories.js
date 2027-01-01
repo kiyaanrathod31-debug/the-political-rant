@@ -5,6 +5,56 @@
 
 const STORIES = [
   {
+    headline: "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore ration cardholders",
+    blurb: "DT Next reports that Chief Minister C Joseph Vijay's government announced a Pongal package of Rs 1,000 in cash, 1 kg of raw rice, 1 kg of sugar and a sugarcane for rice ration cardholders and residents of Sri Lankan Tamil rehabilitation camps. The paper says Rs 2,597.90 crore has been earmarked and the items will be given through fair price shops. The report gives no distribution dates and carries no opposition reaction.",
+    source: "DT Next",
+    url: "https://www.dtnext.in/news/tamilnadu/tamil-nadu-announces-rs-1000-pongal-cash-gift-for-226-crore-ration-cardholders",
+    category: "states",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "tn-pongal-gift-hamper"
+  },
+  {
+    headline: "Vijay announces Rs 1,000 Pongal cash assistance for over 2.26 crore beneficiaries",
+    blurb: "National Herald, with PTI inputs, reports the same Tamil Nadu announcement, citing a government statement that puts the beneficiaries at 2,26,57,912 people, including 19,748 Sri Lankan Tamil families in rehabilitation camps, and the cost at about Rs 2,597.90 crore. It says rice-category ration card holders are eligible and the package is distributed through public distribution system outlets. The article does not carry any reaction from opposition parties.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/politics/vijay-announces-rs-1000-pongal-cash-assistance-for-over-226-crore-beneficiaries",
+    category: "states",
+    lean: "left",
+    date: "2026-12-30",
+    topic: "tn-pongal-gift-hamper"
+  },
+  {
+    headline: "Windfall tax on diesel exports cut to zero from 1 January 2027",
+    blurb: "Nation Press reports, citing a government order cited in media reports, that the windfall tax on diesel exports has been cut to zero from 1 January 2027, from Rs 0.50 a litre. It says the levy had already been lowered on 17 December and that it is reviewed fortnightly, so the zero rate can change. The page's own rate history appears inconsistent, so the earlier figures are yet to be confirmed and are left out here.",
+    source: "Nation Press",
+    url: "https://www.nationpress.com/business/diesel-export-windfall-tax-cut-to-zero",
+    category: "economy",
+    lean: "center",
+    date: "2027-01-01",
+    topic: "diesel-windfall-tax-zero"
+  },
+  {
+    headline: "Union Minister Announces 24 Amrit Bharat Trains and Digital Rail Reforms",
+    blurb: "Asianet Newsable, carrying an ANI report, says Railways Minister Ashwini Vaishnaw told reporters in New Delhi that the government aims to run 24 more Amrit Bharat services in 2027, and that an upgraded Passenger Reservation System is expected to go live in May with full rollout in June. He also spoke of an upcoming semiconductor packaging facility and a planned Indian mobile phone brand. These are the minister's stated plans, not completed projects.",
+    source: "Asianet Newsable",
+    url: "https://newsable.asianetnews.com/business/union-minister-announces-24-amrit-bharat-trains-and-digital-rail-reforms-articleshow-dheoov2",
+    category: "national",
+    lean: "center",
+    date: "2027-01-01",
+    topic: "vaishnaw-rail-plans-2027"
+  },
+  {
+    headline: "MP to observe 2027 as 'Nari Shakti Vandan Varsh'; launch in Jabalpur on Jan 2",
+    blurb: "Punjab Kesari's English edition, carrying an IANS report from Bhopal, says Madhya Pradesh Chief Minister Mohan Yadav announced that the state will observe 2027 as a year-long women's empowerment initiative, to be launched in Jabalpur on 2 January with Vice President CP Radhakrishnan as chief guest. The report says four districts have already appointed 'Nari Shakti-Nari Vandan' Superintendents of Police. It carries no opposition reaction.",
+    source: "Punjab Kesari English",
+    url: "https://english.punjabkesari.com/india/mp-to-observe-2027-as-nari-shakti-vandan-varsh-launch-in-jabalpur-on-jan-2",
+    category: "states",
+    lean: "center",
+    date: "2027-01-01",
+    topic: "mp-nari-shakti-vandan-varsh"
+  },
+  {
     headline: "UCC To Come Into Force In MP On Jan 1: CM Yadav",
     blurb: "Deccan Chronicle reports that Chief Minister Mohan Yadav said in Bhopal that the Madhya Pradesh Uniform Civil Code will take effect on 1 January, after the President's assent to the Bill the Assembly passed in July. As the paper describes it, the code makes marriage registration compulsory, requires live-in couples to register within a month, carries up to five years' jail for a live-in relationship entered while already married, bans polygamy, triple talaq and nikah halala, and gives sons and daughters equal inheritance. Scheduled Tribes and certain protected communities are exempt. The report carries no opposition reaction, and the paper does not say whether detailed rules have been notified.",
     source: "Deccan Chronicle",
@@ -1453,55 +1503,5 @@ const STORIES = [
     lean: "right",
     date: "2026-12-23",
     topic: "delhi-colonies-protection-bill"
-  },
-  {
-    headline: "Slum dwellers, unauthorised colonies get four-year relief from demolition",
-    blurb: "The Tribune reports that the Rajya Sabha on 22 December passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026, extending protection from punitive action for Delhi's slum dwellers, street vendors and unauthorised colonies from 31 December 2026 to 31 December 2030. Housing Minister Manohar Lal Khattar said a resurvey found 221 of 353 jhuggi dwellers eligible for rehabilitation, and promised resettlement within 3 to 5 km of existing sites. The report says Congress-led opposition parties walked out before his reply, and Congress chief whip Jairam Ramesh said seven amendments submitted by Ajay Maken were not accepted or listed, which he called undemocratic. It adds that MPs across parties questioned the repeated extensions and asked for a permanent mechanism.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/delhi/slum-dwellers-unauthorised-colonies-get-four-year-relief-from-demolition",
-    category: "national",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "delhi-colonies-protection-bill"
-  },
-  {
-    headline: "Kharge Takes on Rajya Sabha Chairman, Nadda Hits Back as House Erupts in Political Row",
-    blurb: "The Morning Voice reports that on 22 December, the second day of the Winter Session, Congress president Mallikarjun Kharge told Rajya Sabha Chairman C P Radhakrishnan that he sometimes acted like an \"RSS volunteer\". Leader of the House J P Nadda called the remark inappropriate and asked for it to be removed from the record, and the treasury benches protested. The report does not say whether the remark was expunged and carries no response from the Chairman. Kharge's remark came while he was seeking a discussion on tribal rights. The outlet is not yet in the site's outlet map; its lean label is provisional.",
-    source: "The Morning Voice",
-    url: "https://tmv.in/article/kharge-takes-on-rajya-sabha-chairman-nadda-hits-back-as-house-erupts-in-political-row",
-    category: "national",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "rs-kharge-chair-remark"
-  },
-  {
-    headline: "LS Clears ₹1.57 Lakh Cr Supplementary Grants; FM Blames West Asia War Exigencies",
-    blurb: "Deccan Chronicle reports that the Lok Sabha passed the first batch of supplementary demands for grants for 2026-27 on 22 December, authorising additional spending of Rs 1.57 lakh crore, of which Rs 1.10 lakh crore is net cash outgo. The largest items it lists are about Rs 30,000 crore for renewable energy (mostly the PM Surya Ghar scheme), Rs 21,800 crore for fertiliser subsidies and Rs 13,600 crore for defence. Finance Minister Nirmala Sitharaman said the demands reflect the exigencies of the time, tied them to supply-chain disruption from the Middle East war, and rejected the suggestion that they show poor budget planning. Congress MP NK Premachandran argued they pointed to shortcomings in preparing the Budget.",
-    source: "Deccan Chronicle",
-    url: "https://www.deccanchronicle.com/nation/ls-clears-157-lakh-cr-supplementary-grants-fm-blames-west-asia-war-exigencies-2016533",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "supplementary-grants"
-  },
-  {
-    headline: "From 5 to 10 yr in jail: Anti-doping Bill sets tougher penalties for organised doping, drug trafficking",
-    blurb: "ThePrint explains the National Anti-Doping (Amendment) Bill, 2026, introduced in the Rajya Sabha to align the 2022 Act with the revised World Anti-Doping Code that takes effect on 1 January. A new chapter on offences would cover trafficking, selling, prescribing and administering banned substances, with up to five years in jail, or up to ten where athletes under 18, commercial activity or organised crime are involved. The Sports Ministry says athletes would not be penalised for a positive test alone unless personally involved in criminal activity. The report carries no Opposition reaction; Outlook's live blog says the Rajya Sabha passed the Bill on 23 December.",
-    source: "ThePrint",
-    url: "https://theprint.in/india/from-5-to-10-yr-in-jail-anti-doping-bill-sets-tougher-penalties-for-organised-doping-drug-trafficking/3133291/",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "anti-doping-bill"
-  },
-  {
-    headline: "Modi govt proposes raising FDI ceiling for public sector banks up to 49%, overhaul of boards",
-    blurb: "ThePrint sets out what the Banking Corporate Governance Reforms Bill, 2026 contains. The foreign investment cap in public sector banks would go from 20 per cent to as much as 49 per cent, with the actual limit set by government notification, and any non-government investor seeking 5 per cent or more of a bank's capital or voting rights would need prior RBI approval. SBI's local boards would be abolished, its central board would need at least one woman independent director, and tenure limits for chairs, MDs and directors would be revised. The report quotes no party reaction.",
-    source: "ThePrint",
-    url: "https://theprint.in/economy/modi-govt-proposes-raising-fdi-ceiling-for-public-sector-banks-up-to-49-overhaul-of-boards/3133541/",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "banking-reforms-bill"
   }
 ];
