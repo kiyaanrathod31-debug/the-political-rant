@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "China's support for Pakistan during Op Sindoor, Brahmaputra dam plans hampered India ties: US report",
+    blurb: "Deccan Herald reports that the US Defence Department's annual report on China's military, sent to Congress, says Beijing's attempt to improve ties with India in 2025 was set back by its backing for Pakistan during the May 2025 crisis and by its Yarlung Tsangpo (Brahmaputra) dam project. The article lists the steps the report credits China with, such as reducing troops along the LAC and hosting Prime Minister Modi. It carries no direct statement from the Chinese government, and the findings are the US report's own assessment.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/india/chinas-support-for-pakistan-during-op-sindoor-brahmaputra-dam-plans-hampered-india-ties-us-report-4272335",
+    category: "defence",
+    lean: "center",
+    date: "2026-12-30",
+    topic: "pentagon-china-report-india"
+  },
+  {
+    headline: "China\u2019s bid to reset ties with India in 2025 undermined by support for Pakistan during Operation Sindoor, dam project in Tibet: Pentagon report",
+    blurb: "OpIndia covers the same US report and adds that it says China's 2025 national security white paper lists Arunachal Pradesh among Beijing's core interests, a territory China claims. The piece also summarises the report's sections on PLA modernisation goals for 2027 and 2049 and a purge of senior PLA leaders. It quotes no reaction from either government, and all of this is the report's description as relayed by the outlet.",
+    source: "OpIndia",
+    url: "https://www.opindia.com/news-updates/chinas-bid-to-reset-ties-with-india-in-2025-undermined-by-support-for-pakistan-during-operation-sindoor-dam-project-in-tibet-pentagon-report/",
+    category: "defence",
+    lean: "right",
+    date: "2026-12-30",
+    topic: "pentagon-china-report-india"
+  },
+  {
     headline: "Tamil Nadu announces Rs 1,000 Pongal cash gift for 2.26 crore ration cardholders",
     blurb: "DT Next reports that Chief Minister C Joseph Vijay's government announced a Pongal package of Rs 1,000 in cash, 1 kg of raw rice, 1 kg of sugar and a sugarcane for rice ration cardholders and residents of Sri Lankan Tamil rehabilitation camps. The paper says Rs 2,597.90 crore has been earmarked and the items will be given through fair price shops. The report gives no distribution dates and carries no opposition reaction.",
     source: "DT Next",
