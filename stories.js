@@ -5,6 +5,26 @@
 
 const STORIES = [
   {
+    headline: "UCC To Come Into Force In MP On Jan 1: CM Yadav",
+    blurb: "Deccan Chronicle reports that Chief Minister Mohan Yadav said in Bhopal that the Madhya Pradesh Uniform Civil Code will take effect on 1 January, after the President's assent to the Bill the Assembly passed in July. As the paper describes it, the code makes marriage registration compulsory, requires live-in couples to register within a month, carries up to five years' jail for a live-in relationship entered while already married, bans polygamy, triple talaq and nikah halala, and gives sons and daughters equal inheritance. Scheduled Tribes and certain protected communities are exempt. The report carries no opposition reaction, and the paper does not say whether detailed rules have been notified.",
+    source: "Deccan Chronicle",
+    url: "https://www.deccanchronicle.com/nation/ucc-to-come-into-force-in-mp-on-jan-1-cm-yadav-2017867",
+    category: "states",
+    lean: "center",
+    date: "2026-12-27",
+    topic: "mp-ucc-jan-1"
+  },
+  {
+    headline: "UCC to come into force in Madhya Pradesh from January 1: Mohan Yadav",
+    blurb: "Newsonair, the public broadcaster's news service, reports Chief Minister Mohan Yadav announcing in Bhopal after Prime Minister Modi's Mann Ki Baat that the code applies from 1 January 2027, and describes its aim as equal rights, safety and justice for women. It adds that the state will observe 2027 as the 'Year of Women' and plans to implement women's reservation in that year. The report states the government's framing only and carries no reaction from the opposition.",
+    source: "Newsonair",
+    url: "https://newsonair.gov.in/ucc-to-come-into-force-in-madhya-pradesh-from-january-1-mohan-yadav/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-27",
+    topic: "mp-ucc-jan-1"
+  },
+  {
     headline: "SC Sharma takes charge as Delimit panel chairman",
     blurb: "The Hans India reports that retired Supreme Court judge Satish Chandra Sharma formally took charge as Delimitation Commission chairman at Nirvachan Sadan in New Delhi on Thursday, a day after his appointment, according to the Election Commission. The paper says the notification gives the Commission a two-year term to 30 December 2028 and reads that timeline as pointing to a map ready for the 2029 Lok Sabha polls; that reading is the paper's own inference. The earlier reports on this page carry the opposition's objections.",
     source: "The Hans India",
@@ -1483,25 +1503,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-22",
     topic: "banking-reforms-bill"
-  },
-  {
-    headline: "MeitY Summons Meta Over Facebook, Instagram Post Takedowns: What Is The Dispute?",
-    blurb: "Outlook reports that the IT ministry summoned Meta officials on 22 December to explain takedowns and blockings of Facebook and Instagram posts, saying it had taken cognisance of them. The page cites Reuters figures that Meta restricted 5.44 million items in India in the first half of 2026, against 41,357 in the previous six months; Meta attributes the rise to automated detection of identical copies under Indian legal requirements, not to more government requests. Congress alleges Meta applied its rules unevenly to posts by its leaders and has challenged the automated takedown framework in court; Meta denies political favouritism. These are allegations, not findings. A separate dispute over WhatsApp barring rival AI assistants is also linked.",
-    source: "Outlook",
-    url: "https://www.outlookindia.com/national/meity-summons-meta-facebook-instagram-post-takedowns-india-bjp-it",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "meity-meta-takedowns"
-  },
-  {
-    headline: "Andhra Pradesh rolls shrink by 38.27 lakh after SIR; draft list puts count at 3.78 crore",
-    blurb: "The South First reports that Andhra Pradesh's electorate stands at 3,78,00,437 after the Special Intensive Revision, down by almost 38.27 lakh from 4,16,27,694 before it. The report says 44.89 lakh names were left out of the draft list (15.22 lakh deceased, 14.44 lakh permanently shifted, 7.37 lakh duplicates and 7.78 lakh untraceable) and 6.62 lakh were added afterwards. It notes women outnumber men by about 6.75 lakh. The piece quotes no officials or parties, and its own dates and list labels are not fully consistent, so the figures are as reported by the outlet.",
-    source: "The South First",
-    url: "https://thesouthfirst.com/andhrapradesh/andhra-pradesh-voter-rolls-shrink-by-38-27-lakh-after-sir-final-count-at-3-78-crore/",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "sir-final-rolls"
-  },
+  }
 ];
