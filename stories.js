@@ -5,6 +5,46 @@
 
 const STORIES = [
   {
+    headline: "PM Modi to distribute 71,000 job letters today",
+    blurb: "Telangana Today's report on the 21st Rozgar Mela says Prime Minister Narendra Modi will join by video conference at 11 am on 2 January to hand over more than 71,000 appointment letters to new central recruits, including in Posts, Railways, Home Affairs, School Education, Financial Services and Defence. It says he will also release about Rs 3,900 crore under the PM-VBRY employment incentive scheme, which the government says will reach over 16.6 lakh first-time employees and more than one lakh employers. The 47 lakh additional private-sector jobs linked to the scheme is the government's figure; the report does not record any independent check or opposition response.",
+    source: "Telangana Today",
+    url: "https://telanganatoday.com/pm-modi-to-distribute-71-000-job-letters",
+    category: "economy",
+    lean: "center",
+    date: "2027-01-02",
+    topic: "rozgar-mela-pm-vbry"
+  },
+  {
+    headline: "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
+    blurb: "Business Today examines the PM-VBRY scheme ahead of the 2 January disbursal. It notes that the 47 lakh additional jobs are the government's own count, roughly 13.4 per cent of the 3.5 crore target, and that the scheme's two-year window is running out, so the pace would have to rise sharply. It also points out that registering existing informal workers with EPFO does not necessarily mean net new jobs, and that whether workers stay employed once incentives end is uncertain. The piece says it has not independently verified the official numbers.",
+    source: "Business Today",
+    url: "https://www.businesstoday.in/jobs/story/47-lakh-private-sector-jobs-in-17-months-is-indias-rs1-lakh-crore-employment-experiment-working-576785-2027-01-01",
+    category: "economy",
+    lean: "center",
+    date: "2027-01-02",
+    topic: "rozgar-mela-pm-vbry"
+  },
+  {
+    headline: "47 lakh private sector jobs in less than two years: Why is nobody talking about this employment story?",
+    blurb: "An OpIndia report argues the job figure for PM-VBRY received little attention. It attributes the 47 lakh additional private-sector jobs since August 2025 to a PIB release and argues that India's jobs debate leans too heavily on government recruitment while most jobs will come from private firms. It describes the incentive design (employees get up to one month's EPF wage, employers up to Rs 3,000 a month per additional hire) and concedes the real test is the quality and durability of the jobs. The article is favourable to the government and does not independently verify the official numbers.",
+    source: "OpIndia",
+    url: "https://opindia.com/2027/01/47-lakh-private-sector-jobs-in-less-than-two-years-why-is-nobody-talking-about-this-employment-story",
+    category: "economy",
+    lean: "right",
+    date: "2027-01-01",
+    topic: "rozgar-mela-pm-vbry"
+  },
+  {
+    headline: "President Murmu gives assent to anti-doping law, trafficking to attract up to 10 years in jail",
+    blurb: "A PTI report carried by The Pioneer says a Gazette notification records President Droupadi Murmu's assent on 31 December to the National Anti-Doping (Amendment) Act, 2026, which turns the bill into law. It reports jail terms of five to 10 years and fines of Rs 2 lakh to Rs 5 lakh for suppliers and traffickers of banned substances, with the top penalty for supplying minors. Sports Minister Mansukh Mandaviya is quoted as saying athletes will not be targeted and stay under sporting sanctions, and that doctors or manufacturers would face action only if they supplied banned substances to facilitate doping.",
+    source: "The Pioneer",
+    url: "https://dailypioneer.com/sports/president-murmu-assent-national-anti-doping-amendment-act-2026",
+    category: "national",
+    lean: "right",
+    date: "2027-01-01",
+    topic: "anti-doping-bill"
+  },
+  {
     headline: "Keralam minister asserts UDF will complete full term under Satheesan",
     blurb: "A PTI report on The Week's site, dated 31 December, quotes Keralam Health Minister K Muraleedharan saying Chief Minister V D Satheesan's government will complete its five-year term and that party members should not try to undermine the CM. He said a coordination committee set up by the Congress high command would not affect the government's functioning. The report links the row to criticism within Congress over the reinstatement of ADGP M R Ajithkumar and to unhappiness attributed to the Indian Union Muslim League; Muraleedharan said an inquiry had been ordered in the Ajithkumar matter and action would follow its outcome.",
     source: "The Week",
@@ -1325,16 +1365,6 @@ const STORIES = [
     topic: "sir-final-rolls"
   },
   {
-    headline: "Lakshadweep cargo row: Rahul Gandhi demands immediate restoration of supplies",
-    blurb: "National Herald, with PTI inputs, reports that Lok Sabha Leader of Opposition Rahul Gandhi urged the Centre on 22 December to withdraw what he calls cargo restrictions on Lakshadweep and restore supplies, alleging shut businesses and arrests of protesting residents. A 12-hour hartal was held on Androth the same day, and Kerala's Pinarayi Vijayan raised concerns about perishables and about 20,000 cargo-linked jobs. The report also records the administration's reply: District Collector Shivam Chandra called shortage reports incorrect and misleading, said regulations from September 2026 aim at security and orderly transport, and said 18 vessels were cleared to sail between 15 and 18 December.",
-    source: "National Herald",
-    url: "https://nationalheraldindia.com/national/lakshadweep-cargo-row-rahul-gandhi-demands-immediate-restoration-of-supplies",
-    category: "states",
-    lean: "left",
-    date: "2026-12-22",
-    topic: "lakshadweep-cargo"
-  },
-  {
     headline: "Punjab and Haryana High Court stays Mawan Dheeyan Satkar Yojana, 'Video Banao, Inaam Pao' scheme",
     blurb: "Zee News reports that the Punjab and Haryana High Court on 24 December issued an interim stay on the Punjab government's Mawan Dheeyan Satkar Yojana (cash support for women) and an associated video-prize contest, on a petition by the Sanjha Mulazam Manch employees' association. Justice Sandeep Moudgil is reported to have questioned spending of about Rs 12,000 crore a year on welfare schemes while employees' and pensioners' dues are pending; the state's counsel argued that the Supreme Court is already hearing the same issue. The written order was still awaited, and the report notes the next instalment was due on 1 January. The ruling AAP said it would decide its next step after reading the order and accused the BJP, Congress and Akali Dal of opposing the scheme.",
     source: "Zee News",
@@ -1423,36 +1453,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-24",
     topic: "cji-tirupati-visit"
-  },
-  {
-    headline: "Congress Cries Foul Over Debate, But Who Is Disrupting Parliament?",
-    blurb: "The Hans India, in a report dated 22 December, sets out the government-side answer to the opposition's complaint about the Winter Session. It says Lok Sabha Leader of Opposition Rahul Gandhi claimed two of his questions, on police action against students and on the silencing of activists, creators and the media, were blocked. Parliamentary Affairs Minister Kiren Rijiju is reported as saying Gandhi's microphone was never switched off and that he had kept the House waiting for over 90 minutes during the delimitation discussion, while BJP MPs accused Congress of playing the victim. Priyanka Gandhi Vadra is quoted saying opposition members are repeatedly denied a chance to raise public issues, naming Adivasi concerns in Chhattisgarh and Lakshadweep. The piece notes she did not directly say why the House was being disrupted; the framing in its headline is the outlet's own.",
-    source: "The Hans India",
-    url: "https://www.thehansindia.com/amp/news/national/congress-cries-foul-over-debate-but-who-is-disrupting-parliament-1154428",
-    category: "national",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "parliament-winter-session"
-  },
-  {
-    headline: "Delhi HC directs AAP to remove social media posts targeting CM Rekha Gupta",
-    blurb: "Deccan Herald, carrying a PTI report dated 22 December, says Justice Manoj Jain of the Delhi High Court passed an interim order on 21 December directing the Aam Aadmi Party to take down four posts from its X and Instagram handles within 24 hours. Chief Minister Rekha Gupta has sued for a permanent injunction against AI-generated images and videos of her posted by AAP accounts, and her counsel says the new posts are virtually the same as earlier ones. The report says the court observed that criticising government policy is allowed but that the portrayal could not be called permissible political satire. It adds that a 6 November order had already directed removal of AI videos the court called defamatory. AAP's counsel sought an adjournment to take instructions, and the report gives no AAP position on the merits or a next hearing date.",
-    source: "Deccan Herald",
-    url: "https://deccanherald.com/india/delhi/delhi-hc-directs-aap-to-remove-social-media-posts-targeting-cm-rekha-gupta-4263431",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "delhi-hc-aap-rekha-posts"
-  },
-  {
-    headline: "Allahabad High Court: Peaceful Demonstrations Are A Fundamental Right; Temporary Traffic Disruption Is No Ground For NSA Detention",
-    blurb: "LiveLaw reports that a bench of Justices Atul Sreedharan and Achal Sachdev set aside a National Security Act detention order passed by the Kasganj District Magistrate on 19 May 2026 and directed the detainee's release unless he is wanted in another case. The State had cited processions, including one said to have blocked a national highway for about two hours, and did not allege violence. The report says the court held that a peaceful procession is an exercise of the right to demonstrate, that a traffic jam is a law-and-order matter that can be prosecuted under the BNS rather than a public-order ground for preventive detention, and that the grounds were vague and the delay unexplained. The report does not carry a State response.",
-    source: "LiveLaw",
-    url: "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-peaceful-protest-traffic-disruption-nsa-detention-563613",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "allahabad-hc-nsa-protest"
   },
   {
     headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
