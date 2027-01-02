@@ -45,6 +45,66 @@ const STORIES = [
     topic: "anti-doping-bill"
   },
   {
+    headline: "'Avalanche struck 2-3 days ago': Union minister flags communication breakdown, puts death toll at over 60",
+    blurb: "Deccan Herald's 31 December report says Union minister Jitendra Singh put the toll from the avalanche at Gund Gul Sheikh village in Gurez at more than 65, while the headline says over 60, and that he said the slide may have happened two or three days earlier, with a network breakdown delaying word. It says rescuers had retrieved 28 bodies and 35 people were still trapped, and that J&K Chief Minister Omar Abdullah met Home Minister Amit Shah in Delhi to ask for more NDRF teams, machinery and helicopters. The figures in the report differ and are yet to be confirmed.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/jammu-and-kashmir/over-60-dead-in-gurez-avalanche-in-jk-says-union-minister-jitendra-singh-flags-communication-breakdown-due-to-bad-weather-4273517",
+    category: "states",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "gurez-avalanche"
+  },
+  {
+    headline: "NDRF and Army jointly coordinating relief & rescue operations following avalanche in Gurez: Jitendra Singh",
+    blurb: "News On AIR reports that Union minister Jitendra Singh said in a social media post, after speaking to the J&K chief secretary, that the NDRF and Army are running joint relief and rescue work in Gurez. It quotes him as saying over 65 villagers are anticipated to have died, a projection rather than a confirmed count, that bad weather is hampering helicopters, and that other residents will be moved to safer places once conditions allow. He said all necessary resources are being mobilised to reach affected families.",
+    source: "News On AIR",
+    url: "https://newsonair.gov.in/ndrf-and-army-jointly-coordinating-relief-rescue-operations-following-avalanche-in-gurez-jitendra-singh/",
+    category: "states",
+    lean: "state-run",
+    date: "2026-12-31",
+    topic: "gurez-avalanche"
+  },
+  {
+    headline: "J&K avalanche: Death toll crosses 65 in Gurez sector",
+    blurb: "National Herald reports that Jitendra Singh said more than 65 people are feared dead after an avalanche hit GG Sheikh village in the Tulail area, and that news emerged only after villagers reached a spot with mobile connectivity. It says CM Omar Abdullah had earlier said the toll was yet to be ascertained but could be around 60, and that LG Manoj Sinha expressed grief. Authorities are preparing to shift remaining villagers before another spell of bad weather expected after 2 or 3 January.",
+    source: "National Herald",
+    url: "https://www.nationalheraldindia.com/national/over-65-feared-dead-in-jks-gurez-avalanche-bad-weather-hampers-rescue-operations",
+    category: "states",
+    lean: "left",
+    date: "2026-12-31",
+    topic: "gurez-avalanche"
+  },
+  {
+    headline: "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez Valley",
+    blurb: "Swarajya's report says the avalanche followed several days of heavy snowfall that also disrupted roads, power and communications in Bandipora district near the Line of Control. It says Prime Minister Narendra Modi announced Rs 2 lakh from the PMNRF for the next of kin of each person who died and Rs 50,000 for each injured, that Defence Minister Rajnath Singh said the armed forces are assisting the civil administration, and that the IAF is helping with evacuation. It describes the 65 figure as an expected toll, not a confirmed one.",
+    source: "Swarajya",
+    url: "https://swarajyamag.com/states/over-65-dead-many-missing-as-massive-avalanche-buries-village-in-jks-gurez-valley",
+    category: "states",
+    lean: "right",
+    date: "2026-12-31",
+    topic: "gurez-avalanche"
+  },
+  {
+    headline: "Gurez Avalanche: BJP Targets Omar Abdullah Over 'Delayed' Response, NC Hits Back As Political Blame Game Erupts",
+    blurb: "Free Press Journal reports that BJP leader Sunil Sharma alleged timely evacuation was possible and that the chief minister and ministers were busy making reels in Srinagar, and questioned why word reached authorities only on Wednesday evening. The National Conference accused the BJP of politicising the tragedy, with MLA Zafar Choudhary saying the BJP has ignored people's hardships. It also reports PDP chief Mehbooba Mufti urging the Centre to step in and parties not to politicise the disaster, and residents protesting in Srinagar over what they say were ignored weather warnings. Casualty figures in the report conflict.",
+    source: "Free Press Journal",
+    url: "https://www.freepressjournal.in/india/gurez-avalanche-bjp-targets-omar-abdullah-over-delayed-response-nc-hits-back-as-political-blame-game-erupts",
+    category: "states",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "gurez-avalanche"
+  },
+  {
+    headline: "India-UK trade agreement: Second phase of tariff cuts on whisky, gin, beer from January 1",
+    blurb: "A PTI report carried by Deccan Herald says a Finance Ministry notification dated 30 December amends the 14 July customs notification that put the India-UK trade agreement into effect from 15 July. From 1 January 2027 it lists lower duties on beer (96.4 to 92.7 per cent) and on spirits, and raises the annual quota for British cars up to 1,500cc from 2,329 to 6,000 units, with the in-quota duty cut from 25 to 20 per cent. An official is quoted as saying the notification is unconnected to the ongoing Scotch whisky dispute.",
+    source: "Deccan Herald",
+    url: "https://deccanherald.com/business/india-uk-trade-agreement-second-phase-of-tariff-cuts-on-whisky-gin-beer-from-january-1-4273363",
+    category: "economy",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "india-uk-ceta-phase-two"
+  },
+  {
     headline: "Keralam minister asserts UDF will complete full term under Satheesan",
     blurb: "A PTI report on The Week's site, dated 31 December, quotes Keralam Health Minister K Muraleedharan saying Chief Minister V D Satheesan's government will complete its five-year term and that party members should not try to undermine the CM. He said a coordination committee set up by the Congress high command would not affect the government's functioning. The report links the row to criticism within Congress over the reinstatement of ADGP M R Ajithkumar and to unhappiness attributed to the Indian Union Muslim League; Muraleedharan said an inquiry had been ordered in the Ajithkumar matter and action would follow its outcome.",
     source: "The Week",
@@ -1385,16 +1445,6 @@ const STORIES = [
     topic: "himachal-cabinet-shimla-ban"
   },
   {
-    headline: "Sheikh Hasina Tried To Enter Bangladesh Through Petrapole Border But Was Turned Back, Claims Tarique Rahman's Aide",
-    blurb: "Swarajya reports a Facebook post of 22 December by Md Rashed Khan, described as a political assistant to Bangladesh PM Tarique Rahman, claiming that Sheikh Hasina travelled from New Delhi to the Petrapole border and was turned back because she lacked valid travel documents. Khan also alleges that Awami League leaders had arranged for party workers to receive her. The report says these claims are not independently verified and carries no confirmation from Indian authorities or Hasina's representatives; the MEA is reported only as calling for peace in Bangladesh and describing extradition as a legal matter. Hasina has said she may return between 25 and 27 December.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/world/sheikh-hasina-tried-to-enter-bangladesh-through-petrapole-border-but-was-turned-back-claims-tarique-rahmans-aide",
-    category: "world",
-    lean: "right",
-    date: "2026-12-23",
-    topic: "hasina-return"
-  },
-  {
     headline: "Parliament LIVE: Lok Sabha passes GST law amendments; changes effective from 2027",
     blurb: "The Federal's live blog records the Lok Sabha passing the three GST amendment Bills by voice vote on 24 December. As reported, the changes end tax officers' power of arrest, raise the prosecution threshold to Rs 5 crore and set a Rs 10,000 minimum for show-cause notices; the CGST and UT GST changes take effect on 1 April 2027. Finance Minister Sitharaman defended the move as a reform and accused INDIA bloc parties of opposing simplification they had sought, according to the blog. Opposition MPs raised concerns about traders and the working of GST appellate tribunals, and AIMIM's Asaduddin Owaisi called the legislation a New Year gift for large businesses.",
     source: "The Federal",
@@ -1425,16 +1475,6 @@ const STORIES = [
     topic: "rbi-mpc-minutes"
   },
   {
-    headline: "'DMK will fight to uphold social justice': MK Stalin on HC verdict scrapping Christian quota",
-    blurb: "The News Minute reports that DMK president M K Stalin, reacting to the Madras High Court ruling of 22 December, said he was shocked by it and argued the state had not placed adequate data or historical records before the court. He urged the TVK government to appeal at once and said the DMK would appeal on its own if it does not. He also accused Chief Minister C Joseph Vijay of focusing on public events over legal duties. VCK's D Ravikumar and Congress's S Peter Alphonse also criticised the verdict, per the report, which carries no official response from the state government.",
-    source: "The News Minute",
-    url: "https://www.thenewsminute.com/tamil-nadu/dmk-will-fight-to-uphold-social-justice-mk-stalin-on-hc-verdict-scrapping-christian-quota",
-    category: "courts",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "madras-hc-christian-quota"
-  },
-  {
     headline: "CM Vijay to chair Cabinet meet on December 24",
     blurb: "DT Next says that, according to sources, the Tamil Nadu Cabinet meeting on 24 December under Chief Minister C Joseph Vijay was set to take up the proposed Pongal gift hamper, approvals for industrial projects, the Mekedatu issue and convening the Assembly for the Governor's address. The Mekedatu item follows Karnataka receiving permission for preliminary survey work. The report does not give the outcome of the meeting; what the Cabinet decided is yet to be confirmed from our sources.",
     source: "DT Next",
@@ -1463,45 +1503,5 @@ const STORIES = [
     lean: "center",
     date: "2026-12-24",
     topic: "gst-amendment-bills"
-  },
-  {
-    headline: "Everyone has right to celebrate religion; Bengal govt has made Christmas arrangements: CM Suvendu Adhikari",
-    blurb: "Deccan Herald, carrying a PTI report, says Chief Minister Suvendu Adhikari told reporters at the state secretariat on 23 December that everyone in West Bengal has the right to follow and celebrate their religion, and that the government has arranged lighting, water and other facilities for Christmas at Park Street in Kolkata, as in earlier years. He said ministers and MLAs will stay away from Christmas events until rescue work at the Chinakuri mine ends. The report links his remarks to claims made last month by the Bengal Christian Council that churches were attacked at nine places; it notes that Kolkata Police has separately announced traffic restrictions for 24 and 25 December.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/west-bengal/everyone-has-right-to-celebrate-religion-bengal-govt-has-made-christmas-arrangements-cm-suvendu-adhikari-4265580",
-    category: "states",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "bengal-christmas-security"
-  },
-  {
-    headline: "JSW Group proposes Rs 45,000-crore EV hub, industrial park in Singur: Suvendu Adhikari",
-    blurb: "The Tribune reports that Chief Minister Suvendu Adhikari said JSW Group wrote to him proposing a Rs 45,000 crore integrated EV manufacturing facility, industrial park, healthcare hub, sports centre and township at Singur in Hooghly district, on the former Tata Nano site. Adhikari said the state plans to buy about 997 acres, mostly private land, at market rates with owners' consent and without compulsory acquisition. Reports differ on the first phase: the Tribune quotes Adhikari at Rs 23,000 crore, while The Week and Millennium Post carry Rs 25,000 crore. The Tribune carries no opposition reaction, and the figures are the Chief Minister's account, not a JSW statement.",
-    source: "The Tribune",
-    url: "https://www.tribuneindia.com/news/business/jsw-group-proposes-rs-45000-crore-ev-hub-industrial-park-in-singur-suvendu-adhikari",
-    category: "economy",
-    lean: "center",
-    date: "2026-12-23",
-    topic: "singur-jsw-ev-hub"
-  },
-  {
-    headline: "Telangana Has 19% Fewer Names at the End of SIR",
-    blurb: "The Wire reports that the final rolls notified on 22 December show about 2.7 crore voters in Telangana, against 3.38 crore before the Special Intensive Revision, a net fall of about 68 lakh or 19 per cent. It says 73.39 lakh names were struck off in the August draft as absent, shifted, dead or duplicate, about six lakh were added since, and only 10,704 of the removed names were restored. Chief Electoral Officer C Sudarshan Reddy is quoted saying the annual summary revision could not be held this year and will be notified next month, with the updated list due in March. The report carries no reaction from political parties.",
-    source: "The Wire",
-    url: "https://m.thewire.in/article/government/telangana-has-19-fewer-names-at-the-end-of-sir",
-    category: "states",
-    lean: "left",
-    date: "2026-12-23",
-    topic: "sir-final-rolls"
-  },
-  {
-    headline: "Parliament Winter Session 2026 Live Updates: NCT Bill passes Lok Sabha test after Rajya Sabha nod",
-    blurb: "The Pioneer's live blog for 23 December says the Lok Sabha passed the National Capital Territory of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026 that day, after the Rajya Sabha had cleared it. The Bill extends protection against demolition for jhuggi residents and specified unauthorised colonies until 31 December 2030. The same blog reports the Rajya Sabha passed the Appropriation Bill for about Rs 1.1 lakh crore in additional spending, and that the government and Opposition have settled on a tribal affairs debate on 28 December, with a discussion on electoral roll revisions still unresolved.",
-    source: "The Pioneer",
-    url: "https://dailypioneer.com/india/parliament-winter-session-2026-live-updates-lok-sabha-and-rajya-sabha-take-up-key-business",
-    category: "national",
-    lean: "right",
-    date: "2026-12-23",
-    topic: "delhi-colonies-protection-bill"
   }
 ];
