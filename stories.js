@@ -1,9 +1,39 @@
 // ============================================================
 // THE POLITICAL RANT — STORY FEED
-// Last updated: 1 January 2027
+// Last updated: 2 January 2027
 // ============================================================
 
 const STORIES = [
+  {
+    headline: "Keralam minister asserts UDF will complete full term under Satheesan",
+    blurb: "A PTI report on The Week's site, dated 31 December, quotes Keralam Health Minister K Muraleedharan saying Chief Minister V D Satheesan's government will complete its five-year term and that party members should not try to undermine the CM. He said a coordination committee set up by the Congress high command would not affect the government's functioning. The report links the row to criticism within Congress over the reinstatement of ADGP M R Ajithkumar and to unhappiness attributed to the Indian Union Muslim League; Muraleedharan said an inquiry had been ordered in the Ajithkumar matter and action would follow its outcome.",
+    source: "The Week",
+    url: "https://theweek.in/wire-updates/national/2026/12/31/udf-govt-will-complete-five-year-term-under-satheesan-s-leadership-says-minister-muraleedharan.html",
+    category: "states",
+    lean: "center",
+    date: "2026-12-31",
+    topic: "kerala-ajithkumar-reinstatement"
+  },
+  {
+    headline: "Keralam CM Satheesan's prolonging silence aggravates internal unrest over reinstating IPS officer",
+    blurb: "Deccan Herald reports that Chief Minister Satheesan had not publicly explained the decision to revoke ADGP M R Ajithkumar's suspension, which had been due to run to February 2027, and that the officer was then posted as vigilance officer of the Kerala Public Service Commission. It says former KPCC president V M Sudheeran saw no justification for the move, IUML leaders conveyed displeasure, and K C Venugopal said workers' unhappiness would be passed to the party leadership. Supporters of the CM, the report says, argue the posting is a demotion in effect; the article does not independently verify any side's claims.",
+    source: "Deccan Herald",
+    url: "https://www.deccanherald.com/india/keralam/keralam-cm-satheesans-prolonging-silence-aggravates-internal-unrest-over-reinstating-ips-officer-4271761",
+    category: "states",
+    lean: "center",
+    date: "2026-12-29",
+    topic: "kerala-ajithkumar-reinstatement"
+  },
+  {
+    headline: "Reinstatement of ADGP Ajith Kumar, accused of RSS ties, sparks row in Kerala's UDF",
+    blurb: "Maktoob Media reports that the Kerala government reinstated ADGP Ajith Kumar before his extended suspension ended, reportedly without consulting the Congress leadership or the IUML, and not through Cabinet discussion. It lists the reactions it gathered: Congress spokesperson Jinto John asked the CM to explain, IUML youth and student wings questioned the decision, and CPI(M) state secretary M V Govindan called it a penalty for the UDF's stand. Ajith Kumar has described his 2023 meetings with RSS leaders as personal or courtesy visits, and a departmental inquiry, the article says, could not conclusively establish their purpose.",
+    source: "Maktoob Media",
+    url: "https://maktoobmedia.com/post?id=117250&slug=reinstatement-of-adgp-ajith-kumar-accused-of-rss-ties-sparks-row-in-keralas-udf",
+    category: "states",
+    lean: "left",
+    date: "2026-12-28",
+    topic: "kerala-ajithkumar-reinstatement"
+  },
   {
     headline: "China's support for Pakistan during Op Sindoor, Brahmaputra dam plans hampered India ties: US report",
     blurb: "Deccan Herald reports that the US Defence Department's annual report on China's military, sent to Congress, says Beijing's attempt to improve ties with India in 2025 was set back by its backing for Pakistan during the May 2025 crisis and by its Yarlung Tsangpo (Brahmaputra) dam project. The article lists the steps the report credits China with, such as reducing troops along the LAC and hosting Prime Minister Modi. It carries no direct statement from the Chinese government, and the findings are the US report's own assessment.",
@@ -343,36 +373,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-23",
     topic: "up-sp-congress-seat-sharing"
-  },
-  {
-    headline: "Chinakuri mine blast: 34 bodies recovered, three more accused surrender",
-    blurb: "National Herald reports that 34 of 42 bodies had been recovered from the Chinakuri coal mine in Paschim Bardhaman by 19 December, with eight still underground. It says three more accused, including a person described as a company director linked to the mine, surrendered before an Asansol court, taking the number arrested to six, and that one of four sought earlier remains at large. Relatives protested after operations were halted for over 12 hours by a ventilation fault. The report also says the Centre ordered a nationwide mine safety audit. The charges are not detailed in the report.",
-    source: "National Herald",
-    url: "https://www.nationalheraldindia.com/national/chinakuri-mine-blast-34-bodies-recovered-three-more-accused-surrender",
-    category: "states",
-    lean: "left",
-    date: "2026-12-19",
-    topic: "chinakuri-mine-blast"
-  },
-  {
-    headline: "How Suvendu govt came to the rescue of the families of victims affected by the West Bengal mine disaster",
-    blurb: "OpIndia reports on the compensation announced for families of the Chinakuri victims: Rs 97 lakh per deceased worker, which it breaks down, citing a journalist's post, as Rs 77 lakh from Coal India, Rs 8 lakh from the state disaster management department and Rs 12 lakh from the Chief Minister's Relief Fund. It also lists a job for one adult family member, children's education support and medical help, and says the state sought Army help after Chief Minister Suvendu Adhikari briefed Home Minister Amit Shah. Citing PTI, it says three people had been arrested by then.",
-    source: "OpIndia",
-    url: "https://www.opindia.com/news-updates/west-bengal-mine-disaster-suvendu-government-plan-of-action-details/",
-    category: "states",
-    lean: "right",
-    date: "2026-12-19",
-    topic: "chinakuri-mine-blast"
-  },
-  {
-    headline: "Yogi Government Launches CM KAMAL Yojana, To Provide Rs 20,000 Financial Assistance And Interest-Free Loans To Three Crore Women",
-    blurb: "Swarajya's report on the scheme's launch lays out the government's design: about three crore women get Rs 10,000 to start an enterprise, then help securing interest-free, collateral-free bank loans of roughly Rs 5 lakh to Rs 10 lakh, with a further Rs 10,000 once a loan is sanctioned. It lists eligibility as women aged 18 to 60, one per family, registered as UP voters, with regular government employees excluded. The article puts the initial cost at about Rs 30,000 crore, rising to Rs 60,000 crore if all qualify for the second grant, and notes the launch comes ahead of the 2027 Assembly elections.",
-    source: "Swarajya",
-    url: "https://swarajyamag.com/politics/yogi-government-launches-cm-kamal-yojana-to-provide-rs-20000-financial-assistance-and-interest-free-loans-to-three-crore-women",
-    category: "states",
-    lean: "right",
-    date: "2026-12-11",
-    topic: "up-cm-kamal"
   },
   {
     headline: "India advises citizens in Cuba to exercise caution following US strikes",
@@ -1285,16 +1285,6 @@ const STORIES = [
     topic: "jharkhand-delimitation-resolution"
   },
   {
-    headline: "Karnataka passes Bill, gives its symbols a legal shield",
-    blurb: "Deccan Herald reports that the Karnataka Assembly unanimously passed the Karnataka State Symbols (Prevention of Improper Use) Bill on 22 December, giving legal recognition to the state flag, emblem and anthem, with penalties of up to Rs 50,000 and up to six months in jail for improper use. Chief Minister D K Shivakumar said it follows the central Emblems and Names (Prevention of Improper Use) Act, 1950, and that the Kannada flag would remain subordinate to the National Flag. Leader of the Opposition R Ashoka welcomed the Bill but called it only a beginning, and BJP MLA S Suresh Kumar asked whether it could withstand judicial scrutiny. The report does not say when it takes effect.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/karnataka/karnataka-gives-its-symbols-a-legal-shield-4262960",
-    category: "states",
-    lean: "center",
-    date: "2026-12-22",
-    topic: "karnataka-state-symbols"
-  },
-  {
     headline: "Karnataka state flag | BJP leader Bommai questions 'Satyamev Jayate' in Hindi; CM Shivakumar promises Kannada script fix",
     blurb: "Deccan Herald reports that BJP MP and former chief minister Basavaraj Bommai, while backing the flag's official status, asked on 22 December why 'Satyamev Jayate' on the state flag is written in Hindi and said the text should be wholly in Kannada. Chief Minister D K Shivakumar said on Tuesday that the government will amend the Bill so the words appear in Kannada script instead of Devanagari, saying a suggestion in the Legislative Council prompted this. The report describes the amendment as a minor one and does not give a timeline.",
     source: "Deccan Herald",
@@ -1463,16 +1453,6 @@ const STORIES = [
     lean: "center",
     date: "2026-12-22",
     topic: "allahabad-hc-nsa-protest"
-  },
-  {
-    headline: "Delhi springs 'surprise' as BJP appoints new Gujarat party president",
-    blurb: "Deccan Herald reports that the BJP named Ajay Brambhatt (also spelled Brahmbhatt), a general secretary from Nadiad in Kheda district, as its Gujarat state president on 21 December, replacing Jagdish Vishwakarma, whose tenure ended early; Vishwakarma had succeeded C R Paatil. The paper says party insiders described the choice as a surprise, and that the state unit did not circulate the central office's press release for hours. Gujarat's assembly election is due in 2027.",
-    source: "Deccan Herald",
-    url: "https://www.deccanherald.com/india/ajaybhai-brambhatt-appointed-bjps-gujarat-chief-4262705",
-    category: "national",
-    lean: "center",
-    date: "2026-12-21",
-    topic: "gujarat-bjp-chief"
   },
   {
     headline: "Lok Sabha passes three GST amendment bills; arrest powers, prosecution threshold and tax notices in focus",
